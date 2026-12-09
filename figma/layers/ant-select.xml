@@ -1,0 +1,28 @@
+<canvas id="2:75720" name="Ant v6 · Select" x="0" y="0" width="0" height="0">
+  <section id="2:78317" name="Select" x="2.2737367544323206e-13" y="0" width="1440" height="1970">
+    <instance id="2:78318" name=".Component Cover" x="20" y="20" width="1400" height="280" />
+    <frame id="2:78319" name=" " x="10" y="320" width="1420" height="1640">
+      <frame id="2:78320" name="Select" x="80" y="80" width="680" height="1480">
+        <symbol id="2:78321" name="Multiple=False, Searchable=False, State=default, Open=False, Wrap=False" x="24" y="25" width="200" height="32" />
+        <symbol id="2:78323" name="Multiple=False, Searchable=False, State=default, Open=False, Wrap=True" x="24" y="773" width="129" height="32" />
+        <symbol id="2:78325" name="Multiple=False, Searchable=False, State=hover, Open=False, Wrap=False" x="244" y="25" width="200" height="32" />
+        <symbol id="2:78327" name="Multiple=False, Searchable=False, State=hover, Open=False, Wrap=True" x="244" y="773" width="129" height="32" />
+        <symbol id="2:78329" name="Multiple=True, Searchable=False, State=default, Open=False, Wrap=False" x="24" y="271" width="200" height="32" />
+        <symbol id="2:78331" name="Multiple=True, Searchable=False, State=default, Open=False, Wrap=True" x="24" y="1019" width="154" height="32" />
+        <symbol id="2:78333" name="Multiple=True, Searchable=False, State=hover, Open=False, Wrap=False" x="241" y="272" width="200" height="32" />
+        <symbol id="2:78335" name="Multiple=True, Searchable=False, State=hover, Open=False, Wrap=True" x="241" y="1020" width="154" height="32" />
+        <symbol id="2:78337" name="Multiple=False, Searchable=True, State=default, Open=False, Wrap=False" x="24" y="493" width="200" height="32" />
+        <symbol id="2:78339" name="Multiple=False, Searchable=True, State=default, Open=False, Wrap=True" x="24" y="1241" width="129" height="32" />
+        <symbol id="2:78341" name="Multiple=False, Searchable=True, State=hover, Open=False, Wrap=False" x="239" y="493" width="200" height="32" />
+        <symbol id="2:78343" name="Multiple=False, Searchable=True, State=hover, Open=False, Wrap=True" x="239" y="1241" width="129" height="32" />
+        <symbol id="2:78345" name="Multiple=True, Searchable=False, State=active, Open=True, Wrap=False" x="458" y="272" width="200" height="32" />
+        <symbol id="2:78349" name="Multiple=True, Searchable=False, State=active, Open=True, Wrap=True" x="458" y="1020" width="154" height="32" />
+        <symbol id="2:78353" name="Multiple=False, Searchable=False, State=active, Open=True, Wrap=False" x="460" y="25" width="200" height="32" />
+        <symbol id="2:78357" name="Multiple=False, Searchable=False, State=active, Open=True, Wrap=True" x="460" y="773" width="129" height="32" />
+        <symbol id="2:78361" name="Multiple=False, Searchable=True, State=active, Open=True, Wrap=False" x="454" y="493" width="200" height="32" />
+        <symbol id="2:78365" name="Multiple=False, Searchable=True, State=active, Open=True, Wrap=True" x="454" y="1241" width="129" height="32" />
+      </frame>
+    </frame>
+  </section>
+  <section id="2:78369" name="Sub components" x="1640" y="0" width="4066" height="1216" />
+</canvas>

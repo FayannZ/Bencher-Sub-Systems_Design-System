@@ -1,0 +1,525 @@
+<canvas id="2:75718" name="Ant v6 · Colors" x="0" y="0" width="0" height="0">
+  <section id="2:75797" name="Colors" x="-584" y="2371" width="2100" height="1172">
+    <instance id="2:75798" name=".Component Cover" x="20" y="20" width="2060" height="224" />
+    <frame id="2:75799" name=" " x="20" y="264" width="1020" height="888">
+      <frame id="2:75800" name="Colors" x="80" y="40" width="860" height="768">
+        <frame id="2:75801" name="theader" x="0" y="0" width="860" height="40">
+          <frame id="2:75802" name="title" x="0" y="9" width="300" height="22" />
+          <frame id="2:75803" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75804" name="1" x="0" y="0" width="40" height="40">
+              <text id="2:75805" name="1" x="16.5" y="18" width="7" height="22" />
+            </frame>
+            <frame id="2:75806" name="2" x="56" y="0" width="40" height="40">
+              <text id="2:75807" name="2" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:75808" name="3" x="112" y="0" width="40" height="40">
+              <text id="2:75809" name="3" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:75810" name="4" x="168" y="0" width="40" height="40">
+              <text id="2:75811" name="4" x="15" y="18" width="10" height="22" />
+            </frame>
+            <frame id="2:75812" name="5" x="224" y="0" width="40" height="40">
+              <text id="2:75813" name="5" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:75814" name="6" x="280" y="0" width="40" height="40">
+              <text id="2:75815" name="6" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:75816" name="7" x="336" y="0" width="40" height="40">
+              <text id="2:75817" name="7" x="16" y="18" width="8" height="22" />
+            </frame>
+            <frame id="2:75818" name="8" x="392" y="0" width="40" height="40">
+              <text id="2:75819" name="8" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:75820" name="9" x="448" y="0" width="40" height="40">
+              <text id="2:75821" name="9" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:75822" name="10" x="504" y="0" width="40" height="40">
+              <text id="2:75823" name="10" x="12" y="18" width="16" height="22" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="2:75824" name="red" x="0" y="56" width="860" height="40">
+          <frame id="2:75825" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75826" name="Dust Red" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75827" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75828" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75829" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75830" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75831" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75832" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75833" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75834" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75835" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75836" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75837" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75838" name="volcano" x="0" y="112" width="860" height="40">
+          <frame id="2:75839" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75840" name="Volcano" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75841" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75842" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75843" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75844" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75845" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75846" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75847" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75848" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75849" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75850" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75851" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75852" name="orange" x="0" y="168" width="860" height="40">
+          <frame id="2:75853" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75854" name="Sunset Orange" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75855" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75856" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75857" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75858" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75859" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75860" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75861" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75862" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75863" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75864" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75865" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75866" name="gold" x="0" y="224" width="860" height="40">
+          <frame id="2:75867" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75868" name="Calendula Gold" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75869" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75870" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75871" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75872" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75873" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75874" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75875" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75876" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75877" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75878" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75879" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75880" name="yellow" x="0" y="280" width="860" height="40">
+          <frame id="2:75881" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75882" name="Sunrise Yellow" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75883" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75884" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75885" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75886" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75887" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75888" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75889" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75890" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75891" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75892" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75893" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75894" name="lime" x="0" y="336" width="860" height="40">
+          <frame id="2:75895" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75896" name="Sunrise Yellow" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75897" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75898" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75899" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75900" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75901" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75902" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75903" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75904" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75905" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75906" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75907" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75908" name="green" x="0" y="392" width="860" height="40">
+          <frame id="2:75909" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75910" name="Polar Green" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75911" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75912" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75913" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75914" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75915" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75916" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75917" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75918" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75919" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75920" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75921" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75922" name="cyan" x="0" y="448" width="860" height="40">
+          <frame id="2:75923" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75924" name="Cyan" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75925" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75926" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75927" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75928" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75929" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75930" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75931" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75932" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75933" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75934" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75935" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75936" name="blue" x="0" y="504" width="860" height="40">
+          <frame id="2:75937" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75938" name="Daybreak Blue" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75939" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75940" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75941" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75942" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75943" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75944" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75945" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75946" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75947" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75948" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75949" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75950" name="geek blue" x="0" y="560" width="860" height="40">
+          <frame id="2:75951" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75952" name="Geek Blue" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75953" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75954" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75955" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75956" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75957" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75958" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75959" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75960" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75961" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75962" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75963" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75964" name="purple" x="0" y="616" width="860" height="40">
+          <frame id="2:75965" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75966" name="Golden Purple" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75967" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75968" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75969" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75970" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75971" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75972" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75973" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75974" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75975" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75976" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75977" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75978" name="magenta" x="0" y="672" width="860" height="40">
+          <frame id="2:75979" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75980" name="French Magenta" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75981" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75982" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75983" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75984" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75985" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:75986" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:75987" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:75988" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:75989" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:75990" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:75991" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:75992" name="magenta" x="0" y="728" width="860" height="40">
+          <frame id="2:75993" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:75994" name="Gray" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:75995" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:75996" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:75997" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:75998" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:75999" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76000" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76001" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76002" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76003" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76004" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76005" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="2:76006" name=" " x="1060" y="264" width="1020" height="888">
+      <frame id="2:76007" name="Colors" x="80" y="40" width="860" height="768">
+        <frame id="2:76008" name="theader" x="0" y="0" width="860" height="40">
+          <frame id="2:76009" name="title" x="0" y="9" width="300" height="22" />
+          <frame id="2:76010" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76011" name="1" x="0" y="0" width="40" height="40">
+              <text id="2:76012" name="1" x="16.5" y="18" width="7" height="22" />
+            </frame>
+            <frame id="2:76013" name="2" x="56" y="0" width="40" height="40">
+              <text id="2:76014" name="2" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:76015" name="3" x="112" y="0" width="40" height="40">
+              <text id="2:76016" name="3" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:76017" name="4" x="168" y="0" width="40" height="40">
+              <text id="2:76018" name="4" x="15" y="18" width="10" height="22" />
+            </frame>
+            <frame id="2:76019" name="5" x="224" y="0" width="40" height="40">
+              <text id="2:76020" name="5" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:76021" name="6" x="280" y="0" width="40" height="40">
+              <text id="2:76022" name="6" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:76023" name="7" x="336" y="0" width="40" height="40">
+              <text id="2:76024" name="7" x="16" y="18" width="8" height="22" />
+            </frame>
+            <frame id="2:76025" name="8" x="392" y="0" width="40" height="40">
+              <text id="2:76026" name="8" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:76027" name="9" x="448" y="0" width="40" height="40">
+              <text id="2:76028" name="9" x="15.5" y="18" width="9" height="22" />
+            </frame>
+            <frame id="2:76029" name="10" x="504" y="0" width="40" height="40">
+              <text id="2:76030" name="10" x="12" y="18" width="16" height="22" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="2:76031" name="red" x="0" y="56" width="860" height="40">
+          <frame id="2:76032" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76033" name="Dust Red" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76034" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76035" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76036" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76037" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76038" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76039" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76040" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76041" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76042" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76043" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76044" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76045" name="volcano" x="0" y="112" width="860" height="40">
+          <frame id="2:76046" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76047" name="Volcano" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76048" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76049" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76050" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76051" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76052" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76053" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76054" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76055" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76056" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76057" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76058" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76059" name="orange" x="0" y="168" width="860" height="40">
+          <frame id="2:76060" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76061" name="Sunset Orange" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76062" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76063" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76064" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76065" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76066" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76067" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76068" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76069" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76070" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76071" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76072" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76073" name="gold" x="0" y="224" width="860" height="40">
+          <frame id="2:76074" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76075" name="Calendula Gold" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76076" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76077" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76078" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76079" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76080" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76081" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76082" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76083" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76084" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76085" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76086" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76087" name="yellow" x="0" y="280" width="860" height="40">
+          <frame id="2:76088" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76089" name="Sunrise Yellow" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76090" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76091" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76092" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76093" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76094" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76095" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76096" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76097" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76098" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76099" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76100" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76101" name="lime" x="0" y="336" width="860" height="40">
+          <frame id="2:76102" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76103" name="Sunrise Yellow" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76104" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76105" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76106" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76107" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76108" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76109" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76110" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76111" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76112" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76113" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76114" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76115" name="green" x="0" y="392" width="860" height="40">
+          <frame id="2:76116" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76117" name="Polar Green" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76118" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76119" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76120" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76121" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76122" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76123" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76124" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76125" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76126" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76127" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76128" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76129" name="cyan" x="0" y="448" width="860" height="40">
+          <frame id="2:76130" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76131" name="Cyan" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76132" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76133" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76134" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76135" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76136" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76137" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76138" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76139" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76140" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76141" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76142" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76143" name="blue" x="0" y="504" width="860" height="40">
+          <frame id="2:76144" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76145" name="Daybreak Blue" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76146" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76147" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76148" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76149" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76150" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76151" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76152" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76153" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76154" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76155" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76156" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76157" name="geek blue" x="0" y="560" width="860" height="40">
+          <frame id="2:76158" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76159" name="Geek Blue" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76160" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76161" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76162" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76163" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76164" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76165" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76166" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76167" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76168" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76169" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76170" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76171" name="purple" x="0" y="616" width="860" height="40">
+          <frame id="2:76172" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76173" name="Golden Purple" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76174" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76175" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76176" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76177" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76178" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76179" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76180" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76181" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76182" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76183" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76184" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76185" name="magenta" x="0" y="672" width="860" height="40">
+          <frame id="2:76186" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76187" name="French Magenta" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76188" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76189" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76190" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76191" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76192" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76193" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76194" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76195" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76196" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76197" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76198" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+        <frame id="2:76199" name="magenta" x="0" y="728" width="860" height="40">
+          <frame id="2:76200" name="title" x="0" y="9" width="300" height="22">
+            <text id="2:76201" name="Gray" x="0" y="0" width="300" height="22" />
+          </frame>
+          <frame id="2:76202" name="colors" x="316" y="0" width="544" height="40">
+            <frame id="2:76203" name="1" x="0" y="0" width="40" height="40" />
+            <frame id="2:76204" name="2" x="56" y="0" width="40" height="40" />
+            <frame id="2:76205" name="3" x="112" y="0" width="40" height="40" />
+            <frame id="2:76206" name="4" x="168" y="0" width="40" height="40" />
+            <frame id="2:76207" name="5" x="224" y="0" width="40" height="40" />
+            <frame id="2:76208" name="6" x="280" y="0" width="40" height="40" />
+            <frame id="2:76209" name="7" x="336" y="0" width="40" height="40" />
+            <frame id="2:76210" name="8" x="392" y="0" width="40" height="40" />
+            <frame id="2:76211" name="9" x="448" y="0" width="40" height="40" />
+            <frame id="2:76212" name="10" x="504" y="0" width="40" height="40" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </section>
+</canvas>

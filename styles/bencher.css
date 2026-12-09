@@ -1,0 +1,66 @@
+/* Bencher · Brand — Figma variables and text styles. */
+:root {
+  --bencher-identity-blue: #1f6fff;
+  --bencher-identity-navy: #153a78;
+  --bencher-identity-cream: #f4ead5;
+  --bencher-hero-surface: #171717;
+  --bencher-hero-grid-line: #444441;
+  --bencher-hero-highlight: #1769ff;
+  --bencher-hero-content: #ffffff;
+  --bencher-hero-content-secondary: #c2c2bd;
+  --bencher-hero-cell-px: 48px;
+  --bencher-hero-line-px: 1px;
+  --bencher-hero-follow-ms: 60ms;
+  --bencher-hero-trail-ms: 920ms;
+  --bencher-hero-trail-limit: 12;
+  --bencher-hero-symbol: var(--bencher-hero-surface);
+  --bencher-action-primary: var(--bencher-hero-highlight);
+}
+
+.bencher-display-h0-latin {
+  font-family: "Geist", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 0em;
+}
+
+.bencher-display-h0-cjk {
+  font-family: "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 0em;
+}
+
+.bencher-wordmark {
+  font-family: "Share Tech Mono", monospace;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 22px;
+  letter-spacing: 0em;
+}
+
+.bencher-meta {
+  font-family: "Geist Mono", monospace;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.06em;
+}
+
+.bencher-note {
+  font-family: "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 23px;
+  letter-spacing: 0em;
+}
+
+.bencher-grid-glyph {
+  font-family: "Geist Mono", monospace;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -0.08em;
+}

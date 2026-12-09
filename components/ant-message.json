@@ -1,0 +1,376 @@
+{
+  "pageId": "2:75730",
+  "pageName": "Ant v6 · Message",
+  "components": [
+    {
+      "id": "2:86780",
+      "name": "Message",
+      "key": "bb37741be794b401dec4accaad69014fee2c5106",
+      "type": "COMPONENT_SET",
+      "description": "The Message component provides brief feedback or alerts as floating notifications. It’s used to inform users about the result of an action, such as success, error, or warning, and appears temporarily without interrupting workflow.",
+      "properties": {
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "loading",
+            "info",
+            "success",
+            "error",
+            "warning"
+          ]
+        }
+      },
+      "defaultVariantId": "2:86781",
+      "variants": [
+        {
+          "id": "2:86781",
+          "name": "Type=default",
+          "key": "0081abc26314ec1101329f8fc0c04c46846293b3",
+          "values": {
+            "Type": "default"
+          },
+          "width": 143,
+          "height": 40,
+          "description": "import { message } from 'antd';\n\nmessage.info('This is a message');",
+          "style": 0
+        },
+        {
+          "id": "2:86783",
+          "name": "Type=loading",
+          "key": "dd33829fe8aa6adeb7d099a1b9ff2f4f7704b3b2",
+          "values": {
+            "Type": "loading"
+          },
+          "width": 117,
+          "height": 40,
+          "description": "import { message } from 'antd';\n\nmessage.loading('Action in progress..', 2.5);",
+          "style": 0
+        },
+        {
+          "id": "2:86787",
+          "name": "Type=info",
+          "key": "db0550ecdb54640ffe2367728dd4873c3c42dc7b",
+          "values": {
+            "Type": "info"
+          },
+          "width": 171,
+          "height": 40,
+          "description": "import { message } from 'antd';\n\nmessage.info('This is a info message');",
+          "style": 0
+        },
+        {
+          "id": "2:86791",
+          "name": "Type=success",
+          "key": "78722e549e6d048c4baf063eaf3c4a76ccc644f4",
+          "values": {
+            "Type": "success"
+          },
+          "width": 227,
+          "height": 40,
+          "description": "import { message } from 'antd';\n\nmessage.success('This is a success message');",
+          "style": 0
+        },
+        {
+          "id": "2:86795",
+          "name": "Type=error",
+          "key": "085397b3fa493df5209ea7ccb842254760fadb4b",
+          "values": {
+            "Type": "error"
+          },
+          "width": 214,
+          "height": 40,
+          "description": "import { message } from 'antd';\n\nmessage.error('This is a error message');",
+          "style": 0
+        },
+        {
+          "id": "2:86799",
+          "name": "Type=warning",
+          "key": "4cbec88d30f0337c983d1e5baf41a1c591514677",
+          "values": {
+            "Type": "warning"
+          },
+          "width": 226,
+          "height": 40,
+          "description": "import { message } from 'antd';\n\nmessage.warning('This is a warning message');",
+          "style": 0
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:86781",
+        "name": "Type=default",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 143,
+        "height": 40,
+        "style": 0,
+        "children": [
+          {
+            "id": "2:86782",
+            "name": "Hello, Ant Design!",
+            "type": "TEXT",
+            "x": 12,
+            "y": 9,
+            "width": 119,
+            "height": 22,
+            "style": 1,
+            "runs": [
+              {
+                "characters": "Hello, Ant Design!",
+                "start": 0,
+                "end": 18,
+                "fontSize": 14,
+                "fontName": {
+                  "family": "SF Pro",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400,
+                    "wdth": 100
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 0.8799999952316284,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "styles": [
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 9,
+      "paddingRight": 12,
+      "paddingBottom": 9,
+      "paddingLeft": 12,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:18aaa449532d7c6c3c147b3f495d8e14b08c631a/4365:116"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 8,
+      "topLeftRadius": 8,
+      "topRightRadius": 8,
+      "bottomLeftRadius": 8,
+      "bottomRightRadius": 8,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 28,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "offset": {
+            "x": 0,
+            "y": 9
+          },
+          "spread": 8,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 6,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.11999999731779099
+          },
+          "offset": {
+            "x": 0,
+            "y": 3
+          },
+          "spread": -4,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": 0,
+            "y": 6
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ],
+      "effectStyleId": "S:28bf46ce3885134e44644b07075c570ace346c4c,49:83",
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5dd5a0a650da5bc41f33a3faa87046f0a30b28b6/508:4800"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:a10366f07c0ec6720d74f633d223e0c246128b85/4214:53"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5dd5a0a650da5bc41f33a3faa87046f0a30b28b6/508:4800"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:a10366f07c0ec6720d74f633d223e0c246128b85/4214:53"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:e217cc0bfb98d5f2c24bf8959fed9f84da14ad1f/4213:11"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:e217cc0bfb98d5f2c24bf8959fed9f84da14ad1f/4213:11"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:e217cc0bfb98d5f2c24bf8959fed9f84da14ad1f/4213:11"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:e217cc0bfb98d5f2c24bf8959fed9f84da14ad1f/4213:11"
+        },
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:18aaa449532d7c6c3c147b3f495d8e14b08c631a/4365:116"
+          }
+        ]
+      }
+    },
+    {
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.8799999952316284,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    }
+  ]
+}

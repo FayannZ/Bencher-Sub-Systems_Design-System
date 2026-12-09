@@ -1,0 +1,1286 @@
+{
+  "id": "2:44868",
+  "name": "Colors",
+  "columns": [
+    "colors",
+    "Light",
+    "Dark"
+  ],
+  "groups": [
+    {
+      "name": "red",
+      "id": "2:44876",
+      "rows": [
+        {
+          "id": "2:44879",
+          "name": "red/1",
+          "label": "1",
+          "values": {
+            "Light": "#fff1f0",
+            "Dark": "#2a1215"
+          }
+        },
+        {
+          "id": "2:44899",
+          "name": "red/2",
+          "label": "2",
+          "values": {
+            "Light": "#ffccc7",
+            "Dark": "#431418"
+          }
+        },
+        {
+          "id": "2:44919",
+          "name": "red/3",
+          "label": "3",
+          "values": {
+            "Light": "#ffa39e",
+            "Dark": "#58181c"
+          }
+        },
+        {
+          "id": "2:44939",
+          "name": "red/4",
+          "label": "4",
+          "values": {
+            "Light": "#ff7875",
+            "Dark": "#791a1f"
+          }
+        },
+        {
+          "id": "2:44959",
+          "name": "red/5",
+          "label": "5",
+          "values": {
+            "Light": "#ff4d4f",
+            "Dark": "#a61d24"
+          }
+        },
+        {
+          "id": "2:44979",
+          "name": "red/6",
+          "label": "6",
+          "values": {
+            "Light": "#f5222d",
+            "Dark": "#d32029"
+          }
+        },
+        {
+          "id": "2:44999",
+          "name": "red/7",
+          "label": "7",
+          "values": {
+            "Light": "#cf1322",
+            "Dark": "#e84749"
+          }
+        },
+        {
+          "id": "2:45019",
+          "name": "red/8",
+          "label": "8",
+          "values": {
+            "Light": "#a8071a",
+            "Dark": "#f37370"
+          }
+        },
+        {
+          "id": "2:45039",
+          "name": "red/9",
+          "label": "9",
+          "values": {
+            "Light": "#820014",
+            "Dark": "#f89f9a"
+          }
+        },
+        {
+          "id": "2:45059",
+          "name": "red/10",
+          "label": "10",
+          "values": {
+            "Light": "#5c0011",
+            "Dark": "#fac8c3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "volcano",
+      "id": "2:45079",
+      "rows": [
+        {
+          "id": "2:45082",
+          "name": "volcano/1",
+          "label": "1",
+          "values": {
+            "Light": "#fff2e8",
+            "Dark": "#2b1611"
+          }
+        },
+        {
+          "id": "2:45102",
+          "name": "volcano/2",
+          "label": "2",
+          "values": {
+            "Light": "#ffd8bf",
+            "Dark": "#441d12"
+          }
+        },
+        {
+          "id": "2:45122",
+          "name": "volcano/3",
+          "label": "3",
+          "values": {
+            "Light": "#ffbb96",
+            "Dark": "#592716"
+          }
+        },
+        {
+          "id": "2:45142",
+          "name": "volcano/4",
+          "label": "4",
+          "values": {
+            "Light": "#ff9c6e",
+            "Dark": "#7c3118"
+          }
+        },
+        {
+          "id": "2:45162",
+          "name": "volcano/5",
+          "label": "5",
+          "values": {
+            "Light": "#ff7a45",
+            "Dark": "#aa3e19"
+          }
+        },
+        {
+          "id": "2:45182",
+          "name": "volcano/6",
+          "label": "6",
+          "values": {
+            "Light": "#fa541c",
+            "Dark": "#d84a1b"
+          }
+        },
+        {
+          "id": "2:45202",
+          "name": "volcano/7",
+          "label": "7",
+          "values": {
+            "Light": "#d4380d",
+            "Dark": "#e87040"
+          }
+        },
+        {
+          "id": "2:45222",
+          "name": "volcano/8",
+          "label": "8",
+          "values": {
+            "Light": "#ad2102",
+            "Dark": "#f3956a"
+          }
+        },
+        {
+          "id": "2:45242",
+          "name": "volcano/9",
+          "label": "9",
+          "values": {
+            "Light": "#871400",
+            "Dark": "#f8b692"
+          }
+        },
+        {
+          "id": "2:45262",
+          "name": "volcano/10",
+          "label": "10",
+          "values": {
+            "Light": "#610b00",
+            "Dark": "#fad4bc"
+          }
+        }
+      ]
+    },
+    {
+      "name": "orange",
+      "id": "2:45282",
+      "rows": [
+        {
+          "id": "2:45285",
+          "name": "orange/1",
+          "label": "1",
+          "values": {
+            "Light": "#fff7e6",
+            "Dark": "#2b1d11"
+          }
+        },
+        {
+          "id": "2:45305",
+          "name": "orange/2",
+          "label": "2",
+          "values": {
+            "Light": "#ffe7ba",
+            "Dark": "#442a11"
+          }
+        },
+        {
+          "id": "2:45325",
+          "name": "orange/3",
+          "label": "3",
+          "values": {
+            "Light": "#ffd591",
+            "Dark": "#593815"
+          }
+        },
+        {
+          "id": "2:45345",
+          "name": "orange/4",
+          "label": "4",
+          "values": {
+            "Light": "#ffc069",
+            "Dark": "#7c4a15"
+          }
+        },
+        {
+          "id": "2:45365",
+          "name": "orange/5",
+          "label": "5",
+          "values": {
+            "Light": "#ffa940",
+            "Dark": "#aa6215"
+          }
+        },
+        {
+          "id": "2:45385",
+          "name": "orange/6",
+          "label": "6",
+          "values": {
+            "Light": "#fa8c16",
+            "Dark": "#d87a16"
+          }
+        },
+        {
+          "id": "2:45405",
+          "name": "orange/7",
+          "label": "7",
+          "values": {
+            "Light": "#d46b08",
+            "Dark": "#e89a3c"
+          }
+        },
+        {
+          "id": "2:45425",
+          "name": "orange/8",
+          "label": "8",
+          "values": {
+            "Light": "#ad4e00",
+            "Dark": "#f3b765"
+          }
+        },
+        {
+          "id": "2:45445",
+          "name": "orange/9",
+          "label": "9",
+          "values": {
+            "Light": "#873800",
+            "Dark": "#f8cf8d"
+          }
+        },
+        {
+          "id": "2:45465",
+          "name": "orange/10",
+          "label": "10",
+          "values": {
+            "Light": "#612500",
+            "Dark": "#fae3b7"
+          }
+        }
+      ]
+    },
+    {
+      "name": "gold",
+      "id": "2:45485",
+      "rows": [
+        {
+          "id": "2:45488",
+          "name": "gold/1",
+          "label": "1",
+          "values": {
+            "Light": "#fffbe6",
+            "Dark": "#2b2111"
+          }
+        },
+        {
+          "id": "2:45508",
+          "name": "gold/2",
+          "label": "2",
+          "values": {
+            "Light": "#fff1b8",
+            "Dark": "#443111"
+          }
+        },
+        {
+          "id": "2:45528",
+          "name": "gold/3",
+          "label": "3",
+          "values": {
+            "Light": "#ffe58f",
+            "Dark": "#594214"
+          }
+        },
+        {
+          "id": "2:45548",
+          "name": "gold/4",
+          "label": "4",
+          "values": {
+            "Light": "#ffd666",
+            "Dark": "#7c5914"
+          }
+        },
+        {
+          "id": "2:45568",
+          "name": "gold/5",
+          "label": "5",
+          "values": {
+            "Light": "#ffc53d",
+            "Dark": "#aa7714"
+          }
+        },
+        {
+          "id": "2:45588",
+          "name": "gold/6",
+          "label": "6",
+          "values": {
+            "Light": "#faad14",
+            "Dark": "#d89614"
+          }
+        },
+        {
+          "id": "2:45608",
+          "name": "gold/7",
+          "label": "7",
+          "values": {
+            "Light": "#d48806",
+            "Dark": "#e8b339"
+          }
+        },
+        {
+          "id": "2:45628",
+          "name": "gold/8",
+          "label": "8",
+          "values": {
+            "Light": "#ad6800",
+            "Dark": "#f3cc62"
+          }
+        },
+        {
+          "id": "2:45648",
+          "name": "gold/9",
+          "label": "9",
+          "values": {
+            "Light": "#874d00",
+            "Dark": "#f8df8b"
+          }
+        },
+        {
+          "id": "2:45668",
+          "name": "gold/10",
+          "label": "10",
+          "values": {
+            "Light": "#613400",
+            "Dark": "#faedb5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "yellow",
+      "id": "2:45688",
+      "rows": [
+        {
+          "id": "2:45691",
+          "name": "yellow/1",
+          "label": "1",
+          "values": {
+            "Light": "#feffe6",
+            "Dark": "#2b2611"
+          }
+        },
+        {
+          "id": "2:45711",
+          "name": "yellow/2",
+          "label": "2",
+          "values": {
+            "Light": "#ffffb8",
+            "Dark": "#443b11"
+          }
+        },
+        {
+          "id": "2:45731",
+          "name": "yellow/3",
+          "label": "3",
+          "values": {
+            "Light": "#fffb8f",
+            "Dark": "#595014"
+          }
+        },
+        {
+          "id": "2:45751",
+          "name": "yellow/4",
+          "label": "4",
+          "values": {
+            "Light": "#fff566",
+            "Dark": "#7c6e14"
+          }
+        },
+        {
+          "id": "2:45771",
+          "name": "yellow/5",
+          "label": "5",
+          "values": {
+            "Light": "#ffec3d",
+            "Dark": "#aa9514"
+          }
+        },
+        {
+          "id": "2:45791",
+          "name": "yellow/6",
+          "label": "6",
+          "values": {
+            "Light": "#fadb14",
+            "Dark": "#d8bd14"
+          }
+        },
+        {
+          "id": "2:45811",
+          "name": "yellow/7",
+          "label": "7",
+          "values": {
+            "Light": "#d4b106",
+            "Dark": "#e8d639"
+          }
+        },
+        {
+          "id": "2:45831",
+          "name": "yellow/8",
+          "label": "8",
+          "values": {
+            "Light": "#ad8b00",
+            "Dark": "#f3ea62"
+          }
+        },
+        {
+          "id": "2:45851",
+          "name": "yellow/9",
+          "label": "9",
+          "values": {
+            "Light": "#876800",
+            "Dark": "#f8f48b"
+          }
+        },
+        {
+          "id": "2:45871",
+          "name": "yellow/10",
+          "label": "10",
+          "values": {
+            "Light": "#614700",
+            "Dark": "#fafab5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "lime",
+      "id": "2:45891",
+      "rows": [
+        {
+          "id": "2:45894",
+          "name": "lime/1",
+          "label": "1",
+          "values": {
+            "Light": "#fcffe6",
+            "Dark": "#1f2611"
+          }
+        },
+        {
+          "id": "2:45914",
+          "name": "lime/2",
+          "label": "2",
+          "values": {
+            "Light": "#f4ffb8",
+            "Dark": "#2e3c10"
+          }
+        },
+        {
+          "id": "2:45934",
+          "name": "lime/3",
+          "label": "3",
+          "values": {
+            "Light": "#eaff8f",
+            "Dark": "#3e4f13"
+          }
+        },
+        {
+          "id": "2:45954",
+          "name": "lime/4",
+          "label": "4",
+          "values": {
+            "Light": "#d3f261",
+            "Dark": "#536d13"
+          }
+        },
+        {
+          "id": "2:45974",
+          "name": "lime/5",
+          "label": "5",
+          "values": {
+            "Light": "#bae637",
+            "Dark": "#6f9412"
+          }
+        },
+        {
+          "id": "2:45994",
+          "name": "lime/6",
+          "label": "6",
+          "values": {
+            "Light": "#a0d911",
+            "Dark": "#8bbb11"
+          }
+        },
+        {
+          "id": "2:46014",
+          "name": "lime/7",
+          "label": "7",
+          "values": {
+            "Light": "#7cb305",
+            "Dark": "#a9d134"
+          }
+        },
+        {
+          "id": "2:46034",
+          "name": "lime/8",
+          "label": "8",
+          "values": {
+            "Light": "#5b8c00",
+            "Dark": "#c9e75d"
+          }
+        },
+        {
+          "id": "2:46054",
+          "name": "lime/9",
+          "label": "9",
+          "values": {
+            "Light": "#3f6600",
+            "Dark": "#e4f88b"
+          }
+        },
+        {
+          "id": "2:46074",
+          "name": "lime/10",
+          "label": "10",
+          "values": {
+            "Light": "#254000",
+            "Dark": "#f0fab5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "green",
+      "id": "2:46094",
+      "rows": [
+        {
+          "id": "2:46097",
+          "name": "green/1",
+          "label": "1",
+          "values": {
+            "Light": "#f6ffed",
+            "Dark": "#092b00"
+          }
+        },
+        {
+          "id": "2:46117",
+          "name": "green/2",
+          "label": "2",
+          "values": {
+            "Light": "#d9f7be",
+            "Dark": "#135200"
+          }
+        },
+        {
+          "id": "2:46137",
+          "name": "green/3",
+          "label": "3",
+          "values": {
+            "Light": "#b7eb8f",
+            "Dark": "#237804"
+          }
+        },
+        {
+          "id": "2:46157",
+          "name": "green/4",
+          "label": "4",
+          "values": {
+            "Light": "#95de64",
+            "Dark": "#389e0d"
+          }
+        },
+        {
+          "id": "2:46177",
+          "name": "green/5",
+          "label": "5",
+          "values": {
+            "Light": "#73d13d",
+            "Dark": "#52c41a"
+          }
+        },
+        {
+          "id": "2:46197",
+          "name": "green/6",
+          "label": "6",
+          "values": {
+            "Light": "#52c41a",
+            "Dark": "#73d13d"
+          }
+        },
+        {
+          "id": "2:46217",
+          "name": "green/7",
+          "label": "7",
+          "values": {
+            "Light": "#389e0d",
+            "Dark": "#95de64"
+          }
+        },
+        {
+          "id": "2:46237",
+          "name": "green/8",
+          "label": "8",
+          "values": {
+            "Light": "#237804",
+            "Dark": "#b7eb8f"
+          }
+        },
+        {
+          "id": "2:46257",
+          "name": "green/9",
+          "label": "9",
+          "values": {
+            "Light": "#135200",
+            "Dark": "#d9f7be"
+          }
+        },
+        {
+          "id": "2:46277",
+          "name": "green/10",
+          "label": "10",
+          "values": {
+            "Light": "#092b00",
+            "Dark": "#f6ffed"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cyan",
+      "id": "2:46297",
+      "rows": [
+        {
+          "id": "2:46300",
+          "name": "cyan/1",
+          "label": "1",
+          "values": {
+            "Light": "#e6fffb",
+            "Dark": "#112123"
+          }
+        },
+        {
+          "id": "2:46320",
+          "name": "cyan/2",
+          "label": "2",
+          "values": {
+            "Light": "#b5f5ec",
+            "Dark": "#113536"
+          }
+        },
+        {
+          "id": "2:46340",
+          "name": "cyan/3",
+          "label": "3",
+          "values": {
+            "Light": "#87e8de",
+            "Dark": "#144848"
+          }
+        },
+        {
+          "id": "2:46360",
+          "name": "cyan/4",
+          "label": "4",
+          "values": {
+            "Light": "#5cdbd3",
+            "Dark": "#146262"
+          }
+        },
+        {
+          "id": "2:46380",
+          "name": "cyan/5",
+          "label": "5",
+          "values": {
+            "Light": "#36cfc9",
+            "Dark": "#138585"
+          }
+        },
+        {
+          "id": "2:46400",
+          "name": "cyan/6",
+          "label": "6",
+          "values": {
+            "Light": "#13c2c2",
+            "Dark": "#13a8a8"
+          }
+        },
+        {
+          "id": "2:46420",
+          "name": "cyan/7",
+          "label": "7",
+          "values": {
+            "Light": "#08979c",
+            "Dark": "#33bcb7"
+          }
+        },
+        {
+          "id": "2:46440",
+          "name": "cyan/8",
+          "label": "8",
+          "values": {
+            "Light": "#006d75",
+            "Dark": "#58d1c9"
+          }
+        },
+        {
+          "id": "2:46460",
+          "name": "cyan/9",
+          "label": "9",
+          "values": {
+            "Light": "#00474f",
+            "Dark": "#84e2d8"
+          }
+        },
+        {
+          "id": "2:46480",
+          "name": "cyan/10",
+          "label": "10",
+          "values": {
+            "Light": "#002329",
+            "Dark": "#b2f1e8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "blue",
+      "id": "2:46500",
+      "rows": [
+        {
+          "id": "2:46503",
+          "name": "blue/1",
+          "label": "1",
+          "values": {
+            "Light": "#e6f4ff",
+            "Dark": "#111a2c"
+          }
+        },
+        {
+          "id": "2:46523",
+          "name": "blue/2",
+          "label": "2",
+          "values": {
+            "Light": "#bae0ff",
+            "Dark": "#112545"
+          }
+        },
+        {
+          "id": "2:46543",
+          "name": "blue/3",
+          "label": "3",
+          "values": {
+            "Light": "#91caff",
+            "Dark": "#15325b"
+          }
+        },
+        {
+          "id": "2:46563",
+          "name": "blue/4",
+          "label": "4",
+          "values": {
+            "Light": "#69b1ff",
+            "Dark": "#15417e"
+          }
+        },
+        {
+          "id": "2:46583",
+          "name": "blue/5",
+          "label": "5",
+          "values": {
+            "Light": "#4096ff",
+            "Dark": "#1554ad"
+          }
+        },
+        {
+          "id": "2:46603",
+          "name": "blue/6",
+          "label": "6",
+          "values": {
+            "Light": "#1677ff",
+            "Dark": "#1668dc"
+          }
+        },
+        {
+          "id": "2:46623",
+          "name": "blue/7",
+          "label": "7",
+          "values": {
+            "Light": "#0958d9",
+            "Dark": "#3c89e8"
+          }
+        },
+        {
+          "id": "2:46643",
+          "name": "blue/8",
+          "label": "8",
+          "values": {
+            "Light": "#003eb3",
+            "Dark": "#65a9f3"
+          }
+        },
+        {
+          "id": "2:46663",
+          "name": "blue/9",
+          "label": "9",
+          "values": {
+            "Light": "#002c8c",
+            "Dark": "#8dc5f8"
+          }
+        },
+        {
+          "id": "2:46683",
+          "name": "blue/10",
+          "label": "10",
+          "values": {
+            "Light": "#001d66",
+            "Dark": "#b7dcfa"
+          }
+        }
+      ]
+    },
+    {
+      "name": "geekblue",
+      "id": "2:46703",
+      "rows": [
+        {
+          "id": "2:46706",
+          "name": "geekblue/1",
+          "label": "1",
+          "values": {
+            "Light": "#f0f5ff",
+            "Dark": "#131629"
+          }
+        },
+        {
+          "id": "2:46726",
+          "name": "geekblue/2",
+          "label": "2",
+          "values": {
+            "Light": "#d6e4ff",
+            "Dark": "#161d40"
+          }
+        },
+        {
+          "id": "2:46746",
+          "name": "geekblue/3",
+          "label": "3",
+          "values": {
+            "Light": "#adc6ff",
+            "Dark": "#1c2755"
+          }
+        },
+        {
+          "id": "2:46766",
+          "name": "geekblue/4",
+          "label": "4",
+          "values": {
+            "Light": "#85a5ff",
+            "Dark": "#203175"
+          }
+        },
+        {
+          "id": "2:46786",
+          "name": "geekblue/5",
+          "label": "5",
+          "values": {
+            "Light": "#597ef7",
+            "Dark": "#263ea0"
+          }
+        },
+        {
+          "id": "2:46806",
+          "name": "geekblue/6",
+          "label": "6",
+          "values": {
+            "Light": "#2f54eb",
+            "Dark": "#2b4acb"
+          }
+        },
+        {
+          "id": "2:46826",
+          "name": "geekblue/7",
+          "label": "7",
+          "values": {
+            "Light": "#1d39c4",
+            "Dark": "#5273e0"
+          }
+        },
+        {
+          "id": "2:46846",
+          "name": "geekblue/8",
+          "label": "8",
+          "values": {
+            "Light": "#10239e",
+            "Dark": "#7f9ef3"
+          }
+        },
+        {
+          "id": "2:46866",
+          "name": "geekblue/9",
+          "label": "9",
+          "values": {
+            "Light": "#061178",
+            "Dark": "#a8c1f8"
+          }
+        },
+        {
+          "id": "2:46886",
+          "name": "geekblue/10",
+          "label": "10",
+          "values": {
+            "Light": "#030852",
+            "Dark": "#d2e0fa"
+          }
+        }
+      ]
+    },
+    {
+      "name": "purple",
+      "id": "2:46906",
+      "rows": [
+        {
+          "id": "2:46909",
+          "name": "purple/1",
+          "label": "1",
+          "values": {
+            "Light": "#f9f0ff",
+            "Dark": "#1a1325"
+          }
+        },
+        {
+          "id": "2:46929",
+          "name": "purple/2",
+          "label": "2",
+          "values": {
+            "Light": "#efdbff",
+            "Dark": "#24163a"
+          }
+        },
+        {
+          "id": "2:46949",
+          "name": "purple/3",
+          "label": "3",
+          "values": {
+            "Light": "#d3adf7",
+            "Dark": "#301c4d"
+          }
+        },
+        {
+          "id": "2:46969",
+          "name": "purple/4",
+          "label": "4",
+          "values": {
+            "Light": "#b37feb",
+            "Dark": "#3e2069"
+          }
+        },
+        {
+          "id": "2:46989",
+          "name": "purple/5",
+          "label": "5",
+          "values": {
+            "Light": "#9254de",
+            "Dark": "#51258f"
+          }
+        },
+        {
+          "id": "2:47009",
+          "name": "purple/6",
+          "label": "6",
+          "values": {
+            "Light": "#722ed1",
+            "Dark": "#642ab5"
+          }
+        },
+        {
+          "id": "2:47029",
+          "name": "purple/7",
+          "label": "7",
+          "values": {
+            "Light": "#531dab",
+            "Dark": "#854eca"
+          }
+        },
+        {
+          "id": "2:47049",
+          "name": "purple/8",
+          "label": "8",
+          "values": {
+            "Light": "#391085",
+            "Dark": "#ab7ae0"
+          }
+        },
+        {
+          "id": "2:47069",
+          "name": "purple/9",
+          "label": "9",
+          "values": {
+            "Light": "#22075e",
+            "Dark": "#cda8f0"
+          }
+        },
+        {
+          "id": "2:47089",
+          "name": "purple/10",
+          "label": "10",
+          "values": {
+            "Light": "#120338",
+            "Dark": "#ebd7fa"
+          }
+        }
+      ]
+    },
+    {
+      "name": "magenta",
+      "id": "2:47109",
+      "rows": [
+        {
+          "id": "2:47112",
+          "name": "magenta/1",
+          "label": "1",
+          "values": {
+            "Light": "#fff0f6",
+            "Dark": "#291321"
+          }
+        },
+        {
+          "id": "2:47132",
+          "name": "magenta/2",
+          "label": "2",
+          "values": {
+            "Light": "#ffd6e7",
+            "Dark": "#40162f"
+          }
+        },
+        {
+          "id": "2:47152",
+          "name": "magenta/3",
+          "label": "3",
+          "values": {
+            "Light": "#ffadd2",
+            "Dark": "#551c3b"
+          }
+        },
+        {
+          "id": "2:47172",
+          "name": "magenta/4",
+          "label": "4",
+          "values": {
+            "Light": "#ff85c0",
+            "Dark": "#75204f"
+          }
+        },
+        {
+          "id": "2:47192",
+          "name": "magenta/5",
+          "label": "5",
+          "values": {
+            "Light": "#f759ab",
+            "Dark": "#a02669"
+          }
+        },
+        {
+          "id": "2:47212",
+          "name": "magenta/6",
+          "label": "6",
+          "values": {
+            "Light": "#eb2f96",
+            "Dark": "#cb2b83"
+          }
+        },
+        {
+          "id": "2:47232",
+          "name": "magenta/7",
+          "label": "7",
+          "values": {
+            "Light": "#c41d7f",
+            "Dark": "#e0529c"
+          }
+        },
+        {
+          "id": "2:47252",
+          "name": "magenta/8",
+          "label": "8",
+          "values": {
+            "Light": "#9e1068",
+            "Dark": "#f37fb7"
+          }
+        },
+        {
+          "id": "2:47272",
+          "name": "magenta/9",
+          "label": "9",
+          "values": {
+            "Light": "#780650",
+            "Dark": "#f8a8cc"
+          }
+        },
+        {
+          "id": "2:47292",
+          "name": "magenta/10",
+          "label": "10",
+          "values": {
+            "Light": "#520339",
+            "Dark": "#fad2e3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "gray",
+      "id": "2:47312",
+      "rows": [
+        {
+          "id": "2:47315",
+          "name": "gray/1",
+          "label": "1",
+          "values": {
+            "Light": "#ffffff",
+            "Dark": "#ffffff"
+          }
+        },
+        {
+          "id": "2:47335",
+          "name": "gray/2",
+          "label": "2",
+          "values": {
+            "Light": "#fafafa",
+            "Dark": "#fafafa"
+          }
+        },
+        {
+          "id": "2:47355",
+          "name": "gray/3",
+          "label": "3",
+          "values": {
+            "Light": "#f5f5f5",
+            "Dark": "#f5f5f5"
+          }
+        },
+        {
+          "id": "2:47375",
+          "name": "gray/4",
+          "label": "4",
+          "values": {
+            "Light": "#f0f0f0",
+            "Dark": "#f0f0f0"
+          }
+        },
+        {
+          "id": "2:47395",
+          "name": "gray/5",
+          "label": "5",
+          "values": {
+            "Light": "#d9d9d9",
+            "Dark": "#d9d9d9"
+          }
+        },
+        {
+          "id": "2:47415",
+          "name": "gray/6",
+          "label": "6",
+          "values": {
+            "Light": "#bfbfbf",
+            "Dark": "#bfbfbf"
+          }
+        },
+        {
+          "id": "2:47435",
+          "name": "gray/7",
+          "label": "7",
+          "values": {
+            "Light": "#8c8c8c",
+            "Dark": "#8c8c8c"
+          }
+        },
+        {
+          "id": "2:47455",
+          "name": "gray/8",
+          "label": "8",
+          "values": {
+            "Light": "#595959",
+            "Dark": "#595959"
+          }
+        },
+        {
+          "id": "2:47475",
+          "name": "gray/9",
+          "label": "9",
+          "values": {
+            "Light": "#434343",
+            "Dark": "#434343"
+          }
+        },
+        {
+          "id": "2:47495",
+          "name": "gray/10",
+          "label": "10",
+          "values": {
+            "Light": "#262626",
+            "Dark": "#262626"
+          }
+        },
+        {
+          "id": "2:47515",
+          "name": "gray/11",
+          "label": "11",
+          "values": {
+            "Light": "#1f1f1f",
+            "Dark": "#1f1f1f"
+          }
+        },
+        {
+          "id": "2:47535",
+          "name": "gray/12",
+          "label": "12",
+          "values": {
+            "Light": "#141414",
+            "Dark": "#141414"
+          }
+        },
+        {
+          "id": "2:47555",
+          "name": "gray/13",
+          "label": "13",
+          "values": {
+            "Light": "#000000",
+            "Dark": "#000000"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "2:32085",
+  "name": "Responsive",
+  "columns": [
+    "responsive",
+    "Mobile",
+    "Tablet",
+    "Desktop SM",
+    "Desktop"
+  ],
+  "groups": [
+    {
+      "name": "default",
+      "id": "2:32097",
+      "rows": [
+        {
+          "id": "2:32099",
+          "name": "device",
+          "label": "device",
+          "values": {
+            "Mobile": "480",
+            "Tablet": "screenMD",
+            "Desktop SM": "1024",
+            "Desktop": "1440"
+          }
+        },
+        {
+          "id": "2:32115",
+          "name": "deviceMin",
+          "label": "deviceMin",
+          "values": {
+            "Mobile": "screenXSMin",
+            "Tablet": "screenMDMin",
+            "Desktop SM": "screenLGMin",
+            "Desktop": "screenXLMin"
+          }
+        },
+        {
+          "id": "2:32134",
+          "name": "deviceMax",
+          "label": "deviceMax",
+          "values": {
+            "Mobile": "screenSMMax",
+            "Tablet": "screenMDMax",
+            "Desktop SM": "screenLGMax",
+            "Desktop": "screenXLMax"
+          }
+        },
+        {
+          "id": "2:32153",
+          "name": "hideOnDesktop",
+          "label": "hideOnDesktop",
+          "values": {
+            "Mobile": "true",
+            "Tablet": "true",
+            "Desktop SM": "true",
+            "Desktop": "false"
+          }
+        },
+        {
+          "id": "2:32180",
+          "name": "hideOnDesktopSM",
+          "label": "hideOnDesktopSM",
+          "values": {
+            "Mobile": "true",
+            "Tablet": "true",
+            "Desktop SM": "false",
+            "Desktop": "true"
+          }
+        },
+        {
+          "id": "2:32207",
+          "name": "hideOnTablet",
+          "label": "hideOnTablet",
+          "values": {
+            "Mobile": "true",
+            "Tablet": "false",
+            "Desktop SM": "true",
+            "Desktop": "true"
+          }
+        },
+        {
+          "id": "2:32234",
+          "name": "hideOnMobile",
+          "label": "hideOnMobile",
+          "values": {
+            "Mobile": "false",
+            "Tablet": "true",
+            "Desktop SM": "true",
+            "Desktop": "true"
+          }
+        },
+        {
+          "id": "2:32261",
+          "name": "onlyDesktop",
+          "label": "onlyDesktop",
+          "values": {
+            "Mobile": "false",
+            "Tablet": "false",
+            "Desktop SM": "false",
+            "Desktop": "true"
+          }
+        },
+        {
+          "id": "2:32288",
+          "name": "onlyDesktopSM",
+          "label": "onlyDesktopSM",
+          "values": {
+            "Mobile": "false",
+            "Tablet": "false",
+            "Desktop SM": "true",
+            "Desktop": "false"
+          }
+        },
+        {
+          "id": "2:32315",
+          "name": "onlyTablet",
+          "label": "onlyTablet",
+          "values": {
+            "Mobile": "false",
+            "Tablet": "true",
+            "Desktop SM": "false",
+            "Desktop": "false"
+          }
+        },
+        {
+          "id": "2:32342",
+          "name": "onlyMobile",
+          "label": "onlyMobile",
+          "values": {
+            "Mobile": "true",
+            "Tablet": "false",
+            "Desktop SM": "false",
+            "Desktop": "false"
+          }
+        },
+        {
+          "id": "2:32369",
+          "name": "gutter",
+          "label": "gutter",
+          "values": {
+            "Mobile": "8",
+            "Tablet": "12",
+            "Desktop SM": "16",
+            "Desktop": "16"
+          }
+        },
+        {
+          "id": "2:32384",
+          "name": "pageOffset",
+          "label": "pageOffset",
+          "values": {
+            "Mobile": "16",
+            "Tablet": "16",
+            "Desktop SM": "24",
+            "Desktop": "24"
+          }
+        }
+      ]
+    }
+  ]
+}

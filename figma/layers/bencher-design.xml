@@ -1,0 +1,366 @@
+<canvas id="0:1" name="01 · Bencher Design" x="0" y="0" width="0" height="0">
+  <frame id="2:74542" name="Bencher Design" x="-672" y="-400" width="1344" height="1328">
+    <frame id="2:74543" name="Design system masthead" x="48" y="0" width="1248" height="68">
+      <instance id="2:74544" name="Bencher mark" x="-5" y="15" width="36" height="36" />
+      <text id="2:74553" name="Bencher Design masthead" x="34" y="23" width="167" height="22" />
+      <text id="2:74554" name="System edition" x="820" y="25" width="380" height="18" />
+      <rounded-rectangle id="2:74555" name="Masthead separator" x="0" y="67" width="1248" height="1" />
+    </frame>
+    <frame id="2:74556" name="01 · Brand Hero / Hover playground" x="48" y="84" width="1248" height="432">
+      <frame id="2:74557" name="Interactive 48 px substrate" x="0" y="0" width="1248" height="432">
+        <frame id="2:74558" name="Grid row 1" x="0" y="0" width="1248" height="48">
+          <instance id="2:74559" name="Cell 1:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:74563" name="Cell 1:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:74567" name="Cell 1:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:74571" name="Cell 1:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:74575" name="Cell 1:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:74579" name="Cell 1:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:74583" name="Cell 1:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:74587" name="Cell 1:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:74591" name="Cell 1:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:74595" name="Cell 1:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:74599" name="Cell 1:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:74603" name="Cell 1:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:74607" name="Cell 1:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:74611" name="Cell 1:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:74615" name="Cell 1:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:74619" name="Cell 1:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:74623" name="Cell 1:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:74627" name="Cell 1:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:74631" name="Cell 1:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:74635" name="Cell 1:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:74639" name="Cell 1:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:74643" name="Cell 1:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:74647" name="Cell 1:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:74651" name="Cell 1:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:74655" name="Cell 1:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:74659" name="Cell 1:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+        <frame id="2:74663" name="Grid row 2" x="0" y="48" width="1248" height="48">
+          <instance id="2:74664" name="Cell 2:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:74668" name="Cell 2:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:74672" name="Cell 2:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:74676" name="Cell 2:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:74680" name="Cell 2:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:74684" name="Cell 2:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:74688" name="Cell 2:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:74692" name="Cell 2:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:74696" name="Cell 2:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:74700" name="Cell 2:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:74704" name="Cell 2:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:74708" name="Cell 2:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:74712" name="Cell 2:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:74716" name="Cell 2:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:74720" name="Cell 2:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:74724" name="Cell 2:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:74728" name="Cell 2:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:74732" name="Cell 2:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:74736" name="Cell 2:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:74740" name="Cell 2:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:74744" name="Cell 2:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:74748" name="Cell 2:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:74752" name="Cell 2:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:74756" name="Cell 2:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:74760" name="Cell 2:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:74764" name="Cell 2:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+        <frame id="2:74768" name="Grid row 3" x="0" y="96" width="1248" height="48">
+          <instance id="2:74769" name="Cell 3:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:74773" name="Cell 3:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:74777" name="Cell 3:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:74781" name="Cell 3:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:74785" name="Cell 3:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:74789" name="Cell 3:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:74793" name="Cell 3:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:74797" name="Cell 3:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:74801" name="Cell 3:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:74805" name="Cell 3:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:74809" name="Cell 3:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:74813" name="Cell 3:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:74817" name="Cell 3:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:74821" name="Cell 3:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:74825" name="Cell 3:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:74829" name="Cell 3:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:74833" name="Cell 3:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:74837" name="Cell 3:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:74841" name="Cell 3:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:74845" name="Cell 3:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:74849" name="Cell 3:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:74853" name="Cell 3:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:74857" name="Cell 3:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:74861" name="Cell 3:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:74865" name="Cell 3:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:74869" name="Cell 3:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+        <frame id="2:74873" name="Grid row 4" x="0" y="144" width="1248" height="48">
+          <instance id="2:74874" name="Cell 4:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:74878" name="Cell 4:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:74882" name="Cell 4:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:74886" name="Cell 4:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:74890" name="Cell 4:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:74894" name="Cell 4:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:74898" name="Cell 4:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:74902" name="Cell 4:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:74906" name="Cell 4:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:74910" name="Cell 4:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:74914" name="Cell 4:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:74918" name="Cell 4:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:74922" name="Cell 4:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:74926" name="Cell 4:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:74930" name="Cell 4:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:74934" name="Cell 4:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:74938" name="Cell 4:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:74942" name="Cell 4:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:74946" name="Cell 4:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:74950" name="Cell 4:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:74954" name="Cell 4:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:74958" name="Cell 4:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:74962" name="Cell 4:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:74966" name="Cell 4:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:74970" name="Cell 4:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:74974" name="Cell 4:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+        <frame id="2:74978" name="Grid row 5" x="0" y="192" width="1248" height="48">
+          <instance id="2:74979" name="Cell 5:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:74983" name="Cell 5:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:74987" name="Cell 5:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:74991" name="Cell 5:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:74995" name="Cell 5:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:74999" name="Cell 5:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:75003" name="Cell 5:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:75007" name="Cell 5:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:75011" name="Cell 5:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:75015" name="Cell 5:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:75019" name="Cell 5:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:75023" name="Cell 5:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:75027" name="Cell 5:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:75031" name="Cell 5:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:75035" name="Cell 5:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:75039" name="Cell 5:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:75043" name="Cell 5:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:75047" name="Cell 5:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:75051" name="Cell 5:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:75055" name="Cell 5:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:75059" name="Cell 5:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:75063" name="Cell 5:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:75067" name="Cell 5:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:75071" name="Cell 5:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:75075" name="Cell 5:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:75079" name="Cell 5:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+        <frame id="2:75083" name="Grid row 6" x="0" y="240" width="1248" height="48">
+          <instance id="2:75084" name="Cell 6:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:75088" name="Cell 6:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:75092" name="Cell 6:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:75096" name="Cell 6:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:75100" name="Cell 6:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:75104" name="Cell 6:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:75108" name="Cell 6:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:75112" name="Cell 6:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:75116" name="Cell 6:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:75120" name="Cell 6:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:75124" name="Cell 6:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:75128" name="Cell 6:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:75132" name="Cell 6:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:75136" name="Cell 6:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:75140" name="Cell 6:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:75144" name="Cell 6:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:75148" name="Cell 6:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:75152" name="Cell 6:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:75156" name="Cell 6:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:75160" name="Cell 6:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:75164" name="Cell 6:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:75168" name="Cell 6:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:75172" name="Cell 6:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:75176" name="Cell 6:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:75180" name="Cell 6:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:75184" name="Cell 6:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+        <frame id="2:75188" name="Grid row 7" x="0" y="288" width="1248" height="48">
+          <instance id="2:75189" name="Cell 7:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:75193" name="Cell 7:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:75197" name="Cell 7:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:75201" name="Cell 7:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:75205" name="Cell 7:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:75209" name="Cell 7:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:75213" name="Cell 7:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:75217" name="Cell 7:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:75221" name="Cell 7:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:75225" name="Cell 7:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:75229" name="Cell 7:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:75233" name="Cell 7:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:75237" name="Cell 7:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:75241" name="Cell 7:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:75245" name="Cell 7:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:75249" name="Cell 7:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:75253" name="Cell 7:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:75257" name="Cell 7:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:75261" name="Cell 7:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:75265" name="Cell 7:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:75269" name="Cell 7:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:75273" name="Cell 7:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:75277" name="Cell 7:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:75281" name="Cell 7:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:75285" name="Cell 7:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:75289" name="Cell 7:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+        <frame id="2:75293" name="Grid row 8" x="0" y="336" width="1248" height="48">
+          <instance id="2:75294" name="Cell 8:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:75298" name="Cell 8:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:75302" name="Cell 8:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:75306" name="Cell 8:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:75310" name="Cell 8:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:75314" name="Cell 8:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:75318" name="Cell 8:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:75322" name="Cell 8:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:75326" name="Cell 8:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:75330" name="Cell 8:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:75334" name="Cell 8:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:75338" name="Cell 8:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:75342" name="Cell 8:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:75346" name="Cell 8:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:75350" name="Cell 8:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:75354" name="Cell 8:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:75358" name="Cell 8:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:75362" name="Cell 8:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:75366" name="Cell 8:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:75370" name="Cell 8:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:75374" name="Cell 8:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:75378" name="Cell 8:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:75382" name="Cell 8:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:75386" name="Cell 8:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:75390" name="Cell 8:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:75394" name="Cell 8:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+        <frame id="2:75398" name="Grid row 9" x="0" y="384" width="1248" height="48">
+          <instance id="2:75399" name="Cell 9:1" x="0" y="0" width="48" height="48" />
+          <instance id="2:75403" name="Cell 9:2" x="48" y="0" width="48" height="48" />
+          <instance id="2:75407" name="Cell 9:3" x="96" y="0" width="48" height="48" />
+          <instance id="2:75411" name="Cell 9:4" x="144" y="0" width="48" height="48" />
+          <instance id="2:75415" name="Cell 9:5" x="192" y="0" width="48" height="48" />
+          <instance id="2:75419" name="Cell 9:6" x="240" y="0" width="48" height="48" />
+          <instance id="2:75423" name="Cell 9:7" x="288" y="0" width="48" height="48" />
+          <instance id="2:75427" name="Cell 9:8" x="336" y="0" width="48" height="48" />
+          <instance id="2:75431" name="Cell 9:9" x="384" y="0" width="48" height="48" />
+          <instance id="2:75435" name="Cell 9:10" x="432" y="0" width="48" height="48" />
+          <instance id="2:75439" name="Cell 9:11" x="480" y="0" width="48" height="48" />
+          <instance id="2:75443" name="Cell 9:12" x="528" y="0" width="48" height="48" />
+          <instance id="2:75447" name="Cell 9:13" x="576" y="0" width="48" height="48" />
+          <instance id="2:75451" name="Cell 9:14" x="624" y="0" width="48" height="48" />
+          <instance id="2:75455" name="Cell 9:15" x="672" y="0" width="48" height="48" />
+          <instance id="2:75459" name="Cell 9:16" x="720" y="0" width="48" height="48" />
+          <instance id="2:75463" name="Cell 9:17" x="768" y="0" width="48" height="48" />
+          <instance id="2:75467" name="Cell 9:18" x="816" y="0" width="48" height="48" />
+          <instance id="2:75471" name="Cell 9:19" x="864" y="0" width="48" height="48" />
+          <instance id="2:75475" name="Cell 9:20" x="912" y="0" width="48" height="48" />
+          <instance id="2:75479" name="Cell 9:21" x="960" y="0" width="48" height="48" />
+          <instance id="2:75483" name="Cell 9:22" x="1008" y="0" width="48" height="48" />
+          <instance id="2:75487" name="Cell 9:23" x="1056" y="0" width="48" height="48" />
+          <instance id="2:75491" name="Cell 9:24" x="1104" y="0" width="48" height="48" />
+          <instance id="2:75495" name="Cell 9:25" x="1152" y="0" width="48" height="48" />
+          <instance id="2:75499" name="Cell 9:26" x="1200" y="0" width="48" height="48" />
+        </frame>
+      </frame>
+      <frame id="2:75503" name="Hero headline stack" x="48" y="150" width="438" height="230">
+        <text id="2:75504" name="Eyebrow" x="0" y="0" width="150" height="18" />
+        <text id="2:75505" name="Hero title Chinese" x="0" y="26" width="288" height="56" />
+        <frame id="2:75506" name="Bencher display line" x="0" y="90" width="438" height="76">
+          <text id="2:75507" name="Bencher display" x="0" y="0" width="415" height="76" />
+          <rounded-rectangle id="2:75508" name="Brand caret" x="427" y="12" width="11" height="52" />
+        </frame>
+        <text id="2:75509" name="Hero title conclusion" x="0" y="174" width="394" height="56" />
+      </frame>
+      <frame id="2:75510" name="Hero explanation and Ant actions" x="818" y="226" width="382" height="146">
+        <text id="2:75511" name="Hero copy" x="0" y="0" width="382" height="72" />
+        <rounded-rectangle id="2:75717" name="CTA hover exclusion" x="104" y="94" width="278" height="40" />
+        <frame id="2:75512" name="Ant Button instances" x="104" y="94" width="278" height="40">
+          <instance id="2:75513" name="Ant Button · 品牌主操作" x="0" y="0" width="150" height="40" />
+          <instance id="2:75533" name="Ant Button · 次操作" x="162" y="0" width="116" height="40" />
+        </frame>
+      </frame>
+    </frame>
+    <text id="2:75553" name="Preview instruction" x="48" y="532" width="221" height="18" />
+    <text id="2:75554" name="How to preview" x="440" y="529" width="336" height="23" />
+    <rounded-rectangle id="2:75555" name="Overview separator" x="48" y="575" width="1248" height="1" />
+    <text id="2:75556" name="Index" x="48" y="599" width="174" height="18" />
+    <text id="2:75557" name="Foundations heading" x="48" y="623" width="420" height="45" />
+    <text id="2:75558" name="Foundation boundary" x="48" y="677" width="517" height="23" />
+    <frame id="2:75559" name="Foundation cards" x="48" y="725" width="1248" height="260">
+      <frame id="2:75560" name="色彩 Palette" x="0" y="0" width="400" height="260">
+        <text id="2:75563" name="Card index" x="20" y="18" width="103" height="18" />
+        <text id="2:75564" name="Card title" x="20" y="47" width="168" height="32" />
+        <rounded-rectangle id="2:75569" name="深色底" x="20" y="97" width="80" height="49" />
+        <text id="2:75570" name="Role 0" x="20" y="153" width="42" height="23" />
+        <text id="2:75571" name="Hex 0" x="20" y="181" width="55" height="18" />
+        <rounded-rectangle id="2:75572" name="网格线" x="113" y="97" width="80" height="49" />
+        <text id="2:75573" name="Role 1" x="113" y="153" width="42" height="23" />
+        <text id="2:75574" name="Hex 1" x="113" y="181" width="55" height="18" />
+        <rounded-rectangle id="2:75575" name="官网高亮" x="206" y="97" width="80" height="49" />
+        <text id="2:75576" name="Role 2" x="206" y="153" width="56" height="23" />
+        <text id="2:75577" name="Hex 2" x="206" y="181" width="55" height="18" />
+        <rounded-rectangle id="2:75578" name="官方标记" x="299" y="97" width="80" height="49" />
+        <text id="2:75579" name="Role 3" x="299" y="153" width="56" height="23" />
+        <text id="2:75580" name="Hex 3" x="299" y="181" width="55" height="18" />
+        <text id="2:75581" name="Palette scope" x="20" y="218" width="183" height="23" />
+      </frame>
+      <frame id="2:75561" name="网格行为 Motion" x="424" y="0" width="400" height="260">
+        <text id="2:75565" name="Card index" x="20" y="18" width="158" height="18" />
+        <text id="2:75566" name="Card title" x="20" y="47" width="168" height="32" />
+        <frame id="2:75582" name="3-step motion storyboard" x="20" y="91" width="352" height="49">
+          <instance id="2:75583" name="Motion state 1" x="0" y="0" width="48" height="48" />
+          <instance id="2:75587" name="Motion state 2" x="48" y="0" width="48" height="48" />
+          <instance id="2:75591" name="Motion state 3" x="96" y="0" width="48" height="48" />
+          <instance id="2:75595" name="Motion state 4" x="144" y="0" width="48" height="48" />
+          <instance id="2:75599" name="Motion state 5" x="192" y="0" width="48" height="48" />
+          <instance id="2:75603" name="Motion state 6" x="240" y="0" width="48" height="48" />
+          <instance id="2:75607" name="Motion state 7" x="288" y="0" width="48" height="48" />
+        </frame>
+        <text id="2:75611" name="Movement note" x="20" y="150" width="360" height="23" />
+        <text id="2:75612" name="Trail note" x="20" y="179" width="360" height="23" />
+        <text id="2:75613" name="Accessible fallback" x="20" y="226" width="360" height="23" />
+      </frame>
+      <frame id="2:75562" name="使用边界 Scope" x="848" y="0" width="400" height="260">
+        <text id="2:75567" name="Card index" x="20" y="18" width="134" height="18" />
+        <text id="2:75568" name="Card title" x="20" y="47" width="147" height="32" />
+        <text id="2:75614" name="Brand uses" x="20" y="95" width="350" height="23" />
+        <text id="2:75615" name="Ant uses" x="20" y="144" width="348" height="46" />
+        <text id="2:75616" name="Type extension" x="20" y="220" width="350" height="23" />
+      </frame>
+    </frame>
+    <frame id="2:75617" name="02 · Ant v6 composition example" x="48" y="1013" width="1248" height="218">
+      <text id="2:75618" name="Index" x="20" y="19" width="166" height="18" />
+      <text id="2:75619" name="Title" x="20" y="47" width="373" height="34" />
+      <text id="2:75620" name="Example note" x="20" y="88" width="518" height="23" />
+      <frame id="2:75621" name="Bencher brand cue" x="20" y="135" width="398" height="64">
+        <rounded-rectangle id="2:75622" name="Grid guide" x="0" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75623" name="Grid guide" x="24" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75624" name="Grid guide" x="48" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75625" name="Grid guide" x="72" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75626" name="Grid guide" x="96" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75627" name="Grid guide" x="120" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75628" name="Grid guide" x="144" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75629" name="Grid guide" x="168" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75630" name="Grid guide" x="192" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75631" name="Grid guide" x="216" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75632" name="Grid guide" x="240" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75633" name="Grid guide" x="264" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75634" name="Grid guide" x="288" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75635" name="Grid guide" x="312" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75636" name="Grid guide" x="336" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75637" name="Grid guide" x="360" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75638" name="Grid guide" x="384" y="0" width="1" height="64" />
+        <rounded-rectangle id="2:75639" name="Grid guide" x="0" y="24" width="398" height="1" />
+        <rounded-rectangle id="2:75640" name="Grid guide" x="0" y="48" width="398" height="1" />
+        <frame id="2:75641" name="Wordmark backplate" x="14" y="8" width="146" height="48">
+          <text id="2:75642" name="Wordmark" x="10" y="13" width="119" height="22" />
+        </frame>
+      </frame>
+      <instance id="2:75643" name="Ant original primary" x="650" y="147" width="94" height="40" />
+      <instance id="2:75655" name="Ant original secondary" x="756" y="147" width="62" height="40" />
+      <instance id="2:75667" name="Ant original Input" x="880" y="151" width="200" height="32" />
+    </frame>
+    <rounded-rectangle id="2:75709" name="Footer separator" x="48" y="1260" width="1248" height="1" />
+    <text id="2:75710" name="Footer" x="48" y="1282" width="443" height="18" />
+    <text id="2:75711" name="Footer edition" x="1125" y="1282" width="126" height="18" />
+  </frame>
+</canvas>

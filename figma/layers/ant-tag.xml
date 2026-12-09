@@ -1,0 +1,62 @@
+<canvas id="2:75722" name="Ant v6 · Tag" x="0" y="0" width="0" height="0">
+  <section id="2:81224" name="Tag" x="0" y="0" width="1440" height="945">
+    <instance id="2:81225" name=".Component Cover" x="20" y="20" width="1400" height="280" />
+    <frame id="2:81226" name=" " x="10" y="320" width="1420" height="615">
+      <frame id="2:81227" name="Tag" x="80" y="80" width="505" height="455">
+        <symbol id="2:81228" name="Variant=outlined, Color=default, Status=default, Checkable=False" x="93" y="24" width="35" height="22" />
+        <symbol id="2:81234" name="Variant=solid, Color=default, Status=default, Checkable=False" x="161" y="24" width="35" height="22" />
+        <symbol id="2:81240" name="Variant=outlined, Color=red, Status=default, Checkable=False" x="93" y="56" width="35" height="22" />
+        <symbol id="2:81246" name="Variant=solid, Color=red, Status=default, Checkable=False" x="161" y="56" width="35" height="22" />
+        <symbol id="2:81252" name="Variant=outlined, Color=volcano, Status=default, Checkable=False" x="93" y="88" width="35" height="22" />
+        <symbol id="2:81258" name="Variant=solid, Color=volcano, Status=default, Checkable=False" x="161" y="88" width="35" height="22" />
+        <symbol id="2:81264" name="Variant=outlined, Color=orange, Status=default, Checkable=False" x="93" y="120" width="35" height="22" />
+        <symbol id="2:81270" name="Variant=solid, Color=orange, Status=default, Checkable=False" x="161" y="120" width="35" height="22" />
+        <symbol id="2:81276" name="Variant=outlined, Color=gold, Status=default, Checkable=False" x="93" y="152" width="35" height="22" />
+        <symbol id="2:81282" name="Variant=solid, Color=gold, Status=default, Checkable=False" x="161" y="152" width="35" height="22" />
+        <symbol id="2:81288" name="Variant=outlined, Color=yellow, Status=default, Checkable=False" x="93" y="184" width="35" height="22" />
+        <symbol id="2:81294" name="Variant=solid, Color=yellow, Status=default, Checkable=False" x="161" y="184" width="35" height="22" />
+        <symbol id="2:81300" name="Variant=outlined, Color=lime, Status=default, Checkable=False" x="93" y="216" width="35" height="22" />
+        <symbol id="2:81306" name="Variant=solid, Color=lime, Status=default, Checkable=False" x="161" y="216" width="35" height="22" />
+        <symbol id="2:81312" name="Variant=outlined, Color=green, Status=default, Checkable=False" x="93" y="248" width="35" height="22" />
+        <symbol id="2:81318" name="Variant=solid, Color=green, Status=default, Checkable=False" x="161" y="248" width="35" height="22" />
+        <symbol id="2:81324" name="Variant=outlined, Color=cyan, Status=default, Checkable=False" x="93" y="280" width="35" height="22" />
+        <symbol id="2:81330" name="Variant=solid, Color=cyan, Status=default, Checkable=False" x="161" y="280" width="35" height="22" />
+        <symbol id="2:81336" name="Variant=outlined, Color=blue, Status=default, Checkable=False" x="93" y="312" width="35" height="22" />
+        <symbol id="2:81342" name="Variant=solid, Color=blue, Status=default, Checkable=False" x="161" y="312" width="35" height="22" />
+        <symbol id="2:81348" name="Variant=outlined, Color=geekblue, Status=default, Checkable=False" x="93" y="344" width="35" height="22" />
+        <symbol id="2:81354" name="Variant=solid, Color=geekblue, Status=default, Checkable=False" x="161" y="344" width="35" height="22" />
+        <symbol id="2:81360" name="Variant=outlined, Color=purple, Status=default, Checkable=False" x="93" y="376" width="35" height="22" />
+        <symbol id="2:81366" name="Variant=solid, Color=purple, Status=default, Checkable=False" x="161" y="376" width="35" height="22" />
+        <symbol id="2:81372" name="Variant=outlined, Color=magenta, Status=default, Checkable=False" x="93" y="408" width="35" height="22" />
+        <symbol id="2:81378" name="Variant=solid, Color=magenta, Status=default, Checkable=False" x="161" y="408" width="35" height="22" />
+        <symbol id="2:81384" name="Variant=filled, Color=default, Status=default, Checkable=False" x="25" y="24" width="35" height="22" />
+        <symbol id="2:81390" name="Variant=filled, Color=red, Status=default, Checkable=False" x="25" y="56" width="35" height="22" />
+        <symbol id="2:81396" name="Variant=filled, Color=volcano, Status=default, Checkable=False" x="25" y="88" width="35" height="22" />
+        <symbol id="2:81402" name="Variant=filled, Color=orange, Status=default, Checkable=False" x="25" y="120" width="35" height="22" />
+        <symbol id="2:81408" name="Variant=filled, Color=gold, Status=default, Checkable=False" x="25" y="152" width="35" height="22" />
+        <symbol id="2:81414" name="Variant=filled, Color=yellow, Status=default, Checkable=False" x="25" y="184" width="35" height="22" />
+        <symbol id="2:81420" name="Variant=filled, Color=lime, Status=default, Checkable=False" x="25" y="216" width="35" height="22" />
+        <symbol id="2:81426" name="Variant=filled, Color=green, Status=default, Checkable=False" x="25" y="248" width="35" height="22" />
+        <symbol id="2:81432" name="Variant=filled, Color=cyan, Status=default, Checkable=False" x="25" y="280" width="35" height="22" />
+        <symbol id="2:81438" name="Variant=filled, Color=blue, Status=default, Checkable=False" x="25" y="312" width="35" height="22" />
+        <symbol id="2:81444" name="Variant=filled, Color=geekblue, Status=default, Checkable=False" x="25" y="344" width="35" height="22" />
+        <symbol id="2:81450" name="Variant=filled, Color=purple, Status=default, Checkable=False" x="25" y="376" width="35" height="22" />
+        <symbol id="2:81456" name="Variant=filled, Color=magenta, Status=default, Checkable=False" x="25" y="408" width="35" height="22" />
+        <symbol id="2:81462" name="Variant=outlined, Color=default, Status=success, Checkable=False" x="295" y="24" width="54" height="22" />
+        <symbol id="2:81466" name="Variant=solid, Color=default, Status=success, Checkable=False" x="364" y="24" width="54" height="22" />
+        <symbol id="2:81470" name="Variant=filled, Color=default, Status=success, Checkable=False" x="231" y="24" width="54" height="22" />
+        <symbol id="2:81474" name="Variant=outlined, Color=default, Status=processing, Checkable=False" x="295" y="56" width="54" height="22" />
+        <symbol id="2:81478" name="Variant=solid, Color=default, Status=processing, Checkable=False" x="364" y="56" width="54" height="22" />
+        <symbol id="2:81482" name="Variant=filled, Color=default, Status=processing, Checkable=False" x="231" y="56" width="54" height="22" />
+        <symbol id="2:81486" name="Variant=outlined, Color=default, Status=error, Checkable=False" x="295" y="88" width="54" height="22" />
+        <symbol id="2:81490" name="Variant=solid, Color=default, Status=error, Checkable=False" x="364" y="88" width="54" height="22" />
+        <symbol id="2:81494" name="Variant=filled, Color=default, Status=error, Checkable=False" x="231" y="88" width="54" height="22" />
+        <symbol id="2:81498" name="Variant=outlined, Color=default, Status=warning, Checkable=False" x="295" y="120" width="54" height="22" />
+        <symbol id="2:81502" name="Variant=solid, Color=default, Status=warning, Checkable=False" x="364" y="120" width="54" height="22" />
+        <symbol id="2:81506" name="Variant=filled, Color=default, Status=warning, Checkable=False" x="231" y="120" width="54" height="22" />
+        <symbol id="2:81510" name="Variant=filled, Color=default, Status=default, Checkable=True" x="445" y="24" width="35" height="22" />
+      </frame>
+    </frame>
+  </section>
+  <section id="2:81512" name="Sub components" x="1640" y="0" width="1440" height="464" />
+</canvas>

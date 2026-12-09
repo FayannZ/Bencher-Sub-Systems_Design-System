@@ -1,0 +1,161 @@
+[
+  {
+    "id": "S:a5c6cfad0dce54b7337ee5f084a3de84069b0459,",
+    "key": "a5c6cfad0dce54b7337ee5f084a3de84069b0459",
+    "name": "Brand/Display/H0 · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Geist",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {}
+  },
+  {
+    "id": "S:cd68c3d08a4bb16dbef01a7d89920d34643987da,",
+    "key": "cd68c3d08a4bb16dbef01a7d89920d34643987da",
+    "name": "Brand/Display/H0 · CJK",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {}
+  },
+  {
+    "id": "S:967fa7f749624a182490183eba6d8df1c68961cf,",
+    "key": "967fa7f749624a182490183eba6d8df1c68961cf",
+    "name": "Brand/Wordmark",
+    "description": "",
+    "fontName": {
+      "family": "Share Tech Mono",
+      "style": "Regular"
+    },
+    "fontSize": 22,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {}
+  },
+  {
+    "id": "S:8cbaffc39fe82854ac254e71e3d3d2ffa91404c3,",
+    "key": "8cbaffc39fe82854ac254e71e3d3d2ffa91404c3",
+    "name": "Brand/Meta",
+    "description": "",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 12,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 6
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {}
+  },
+  {
+    "id": "S:f72aa3196be341f7ab28a3e7f8b188638d5658c7,",
+    "key": "f72aa3196be341f7ab28a3e7f8b188638d5658c7",
+    "name": "Brand/Note",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 23
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {}
+  },
+  {
+    "id": "S:669f73a66769318513339d9c55c9a922a3da82f8,",
+    "key": "669f73a66769318513339d9c55c9a922a3da82f8",
+    "name": "Brand/Grid glyph",
+    "description": "",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -8
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {}
+  }
+]

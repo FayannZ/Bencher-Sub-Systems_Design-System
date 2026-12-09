@@ -1,0 +1,1172 @@
+{
+  "id": "2:30276",
+  "name": "Alias",
+  "columns": [
+    "alias",
+    "Light",
+    "Dark"
+  ],
+  "groups": [
+    {
+      "name": "default",
+      "id": "2:30284",
+      "rows": [
+        {
+          "id": "2:30286",
+          "name": "colorLink",
+          "label": "colorLink",
+          "description": "Control the color of hyperlink.",
+          "values": {
+            "Light": "#1677ff",
+            "Dark": "#1668dc"
+          }
+        },
+        {
+          "id": "2:30308",
+          "name": "colorSplit",
+          "label": "colorSplit",
+          "description": "Used as the color of separator, this color is the same as colorBorderSecondary but with transparency.",
+          "values": {
+            "Light": "#eeeff1",
+            "Dark": "#313337"
+          }
+        },
+        {
+          "id": "2:30330",
+          "name": "fontSizeIcon",
+          "label": "fontSizeIcon",
+          "description": "Control the font size of operation icon in Select, Cascader, etc. Normally same as fontSizeSM.",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:30343",
+          "name": "controlInteractiveSize",
+          "label": "controlInteractiveSize",
+          "description": "Control the interactive size of control component.",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:30356",
+          "name": "paddingXL",
+          "label": "paddingXL",
+          "description": "Control the extra large padding of the element.",
+          "values": {
+            "Light": "sizeXL",
+            "Dark": "sizeXL"
+          }
+        },
+        {
+          "id": "2:30371",
+          "name": "paddingLG",
+          "label": "paddingLG",
+          "description": "Control the large padding of the element.",
+          "values": {
+            "Light": "sizeLG",
+            "Dark": "sizeLG"
+          }
+        },
+        {
+          "id": "2:30386",
+          "name": "paddingMD",
+          "label": "paddingMD",
+          "description": "Control the medium padding of the element.",
+          "values": {
+            "Light": "sizeMD",
+            "Dark": "sizeMD"
+          }
+        },
+        {
+          "id": "2:30401",
+          "name": "padding",
+          "label": "padding",
+          "description": "Control the padding of the element.",
+          "values": {
+            "Light": "size",
+            "Dark": "size"
+          }
+        },
+        {
+          "id": "2:30416",
+          "name": "paddingSM",
+          "label": "paddingSM",
+          "description": "Control the small padding of the element.",
+          "values": {
+            "Light": "sizeSM",
+            "Dark": "sizeSM"
+          }
+        },
+        {
+          "id": "2:30431",
+          "name": "paddingXS",
+          "label": "paddingXS",
+          "description": "Control the extra small padding of the element.",
+          "values": {
+            "Light": "sizeXS",
+            "Dark": "sizeXS"
+          }
+        },
+        {
+          "id": "2:30446",
+          "name": "paddingXXS",
+          "label": "paddingXXS",
+          "description": "Control the extra extra small padding of the element.",
+          "values": {
+            "Light": "sizeXXS",
+            "Dark": "sizeXXS"
+          }
+        },
+        {
+          "id": "2:30461",
+          "name": "marginXXL",
+          "label": "marginXXL",
+          "description": "Control the margin of an element, with the largest size.",
+          "values": {
+            "Light": "sizeXXL",
+            "Dark": "sizeXXL"
+          }
+        },
+        {
+          "id": "2:30476",
+          "name": "marginXL",
+          "label": "marginXL",
+          "description": "Control the margin of an element, with an extra-large size.",
+          "values": {
+            "Light": "sizeXL",
+            "Dark": "sizeXL"
+          }
+        },
+        {
+          "id": "2:30491",
+          "name": "marginLG",
+          "label": "marginLG",
+          "description": "Control the margin of an element, with a large size.",
+          "values": {
+            "Light": "sizeLG",
+            "Dark": "sizeLG"
+          }
+        },
+        {
+          "id": "2:30506",
+          "name": "marginMD",
+          "label": "marginMD",
+          "description": "Control the margin of an element, with a medium-large size.",
+          "values": {
+            "Light": "sizeMD",
+            "Dark": "sizeMD"
+          }
+        },
+        {
+          "id": "2:30521",
+          "name": "margin",
+          "label": "margin",
+          "description": "Control the margin of an element, with a medium size.",
+          "values": {
+            "Light": "size",
+            "Dark": "size"
+          }
+        },
+        {
+          "id": "2:30536",
+          "name": "marginSM",
+          "label": "marginSM",
+          "description": "Control the margin of an element, with a medium-small size.",
+          "values": {
+            "Light": "sizeSM",
+            "Dark": "sizeSM"
+          }
+        },
+        {
+          "id": "2:30551",
+          "name": "marginXS",
+          "label": "marginXS",
+          "description": "Control the margin of an element, with a small size.",
+          "values": {
+            "Light": "sizeXS",
+            "Dark": "sizeXS"
+          }
+        },
+        {
+          "id": "2:30566",
+          "name": "marginXXS",
+          "label": "marginXXS",
+          "description": "Control the margin of an element, with the smallest size.",
+          "values": {
+            "Light": "sizeXXS",
+            "Dark": "sizeXXS"
+          }
+        },
+        {
+          "id": "2:30581",
+          "name": "controlPaddingHorizontal",
+          "label": "controlPaddingHorizontal",
+          "description": "Control the horizontal padding of an element.",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:30594",
+          "name": "controlPaddingHorizontalSM",
+          "label": "controlPaddingHorizontalSM",
+          "description": "Control the horizontal padding of an element with a small-medium size.",
+          "values": {
+            "Light": "8",
+            "Dark": "8"
+          }
+        },
+        {
+          "id": "2:30607",
+          "name": "paddingContentHorizontalLG",
+          "label": "paddingContentHorizontalLG",
+          "description": "Control the horizontal padding of content element, suitable for large screen devices.",
+          "values": {
+            "Light": "sizeLG",
+            "Dark": "sizeLG"
+          }
+        },
+        {
+          "id": "2:30622",
+          "name": "paddingContentVerticalLG",
+          "label": "paddingContentVerticalLG",
+          "description": "Control the vertical padding of content element, suitable for large screen devices.",
+          "values": {
+            "Light": "sizeMS",
+            "Dark": "sizeMS"
+          }
+        },
+        {
+          "id": "2:30637",
+          "name": "paddingContentHorizontal",
+          "label": "paddingContentHorizontal",
+          "description": "Control the horizontal padding of content element.",
+          "values": {
+            "Light": "sizeMS",
+            "Dark": "sizeMS"
+          }
+        },
+        {
+          "id": "2:30652",
+          "name": "paddingContentVertical",
+          "label": "paddingContentVertical",
+          "description": "Control the vertical padding of content element.",
+          "values": {
+            "Light": "sizeSM",
+            "Dark": "sizeSM"
+          }
+        },
+        {
+          "id": "2:30667",
+          "name": "paddingContentHorizontalSM",
+          "label": "paddingContentHorizontalSM",
+          "description": "Control the horizontal padding of content element, suitable for small screen devices.",
+          "values": {
+            "Light": "size",
+            "Dark": "size"
+          }
+        },
+        {
+          "id": "2:30682",
+          "name": "paddingContentVerticalSM",
+          "label": "paddingContentVerticalSM",
+          "description": "Control the vertical padding of content element, suitable for small screen devices.",
+          "values": {
+            "Light": "sizeXS",
+            "Dark": "sizeXS"
+          }
+        },
+        {
+          "id": "2:30697",
+          "name": "colorLinkHover",
+          "label": "colorLinkHover",
+          "description": "Control the color of hyperlink when hovering.",
+          "values": {
+            "Light": "#69b1ff",
+            "Dark": "#15417e"
+          }
+        },
+        {
+          "id": "2:30719",
+          "name": "colorLinkActive",
+          "label": "colorLinkActive",
+          "description": "Control the color of hyperlink when clicked.",
+          "values": {
+            "Light": "#0958d9",
+            "Dark": "#1554ad"
+          }
+        },
+        {
+          "id": "2:30741",
+          "name": "colorFillContent",
+          "label": "colorFillContent",
+          "description": "Control the background color of content area.",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        },
+        {
+          "id": "2:30765",
+          "name": "colorFillContentHover",
+          "label": "colorFillContentHover",
+          "description": "Control the style of background color of content area when mouse hovers over it.",
+          "values": {
+            "Light": "colorFill",
+            "Dark": "colorFill"
+          }
+        },
+        {
+          "id": "2:30789",
+          "name": "colorFillAlter",
+          "label": "colorFillAlter",
+          "description": "Control the alternative background color of element.",
+          "values": {
+            "Light": "colorFillQuaternary",
+            "Dark": "colorFillQuaternary"
+          }
+        },
+        {
+          "id": "2:30813",
+          "name": "colorBgContainerDisabled",
+          "label": "colorBgContainerDisabled",
+          "description": "Control the background color of container in disabled state.",
+          "values": {
+            "Light": "colorFillTertiary",
+            "Dark": "colorFillTertiary"
+          }
+        },
+        {
+          "id": "2:30837",
+          "name": "colorBorderBg",
+          "label": "colorBorderBg",
+          "description": "Control the color of background border of element.",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:30861",
+          "name": "colorTextPlaceholder",
+          "label": "colorTextPlaceholder",
+          "description": "Control the color of placeholder text.",
+          "values": {
+            "Light": "colorTextQuaternary",
+            "Dark": "colorTextQuaternary"
+          }
+        },
+        {
+          "id": "2:30885",
+          "name": "colorTextDisabled",
+          "label": "colorTextDisabled",
+          "description": "Control the color of text in disabled state.",
+          "values": {
+            "Light": "colorTextQuaternary",
+            "Dark": "colorTextQuaternary"
+          }
+        },
+        {
+          "id": "2:30909",
+          "name": "colorTextHeading",
+          "label": "colorTextHeading",
+          "description": "Control the font color of heading.",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:30933",
+          "name": "colorTextLabel",
+          "label": "colorTextLabel",
+          "description": "Control the font color of text label.",
+          "values": {
+            "Light": "colorTextSecondary",
+            "Dark": "colorTextSecondary"
+          }
+        },
+        {
+          "id": "2:30957",
+          "name": "colorTextDescription",
+          "label": "colorTextDescription",
+          "description": "Control the font color of text description.",
+          "values": {
+            "Light": "colorTextTertiary",
+            "Dark": "colorTextTertiary"
+          }
+        },
+        {
+          "id": "2:30981",
+          "name": "colorTextLightSolid",
+          "label": "colorTextLightSolid",
+          "description": "Control the highlight color of text with background color, such as the text in Primary Button components.",
+          "values": {
+            "Light": "colorWhite",
+            "Dark": "colorWhite"
+          }
+        },
+        {
+          "id": "2:31005",
+          "name": "colorHighlight",
+          "label": "colorHighlight",
+          "description": "Control the color of page element when highlighted.",
+          "values": {
+            "Light": "colorErrorBorderHover",
+            "Dark": "colorErrorBorderHover"
+          }
+        },
+        {
+          "id": "2:31029",
+          "name": "colorBgTextHover",
+          "label": "colorBgTextHover",
+          "description": "Control the background color of text in hover state.",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        },
+        {
+          "id": "2:31053",
+          "name": "colorBgTextActive",
+          "label": "colorBgTextActive",
+          "description": "Control the background color of text in active state.",
+          "values": {
+            "Light": "colorFill",
+            "Dark": "colorFill"
+          }
+        },
+        {
+          "id": "2:31077",
+          "name": "colorIcon",
+          "label": "colorIcon",
+          "description": "Weak action. Such as `allowClear` or Alert close button",
+          "values": {
+            "Light": "colorTextTertiary",
+            "Dark": "colorTextTertiary"
+          }
+        },
+        {
+          "id": "2:31101",
+          "name": "colorIconHover",
+          "label": "colorIconHover",
+          "description": "Weak action hover color. Such as `allowClear` or Alert close button",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:31125",
+          "name": "colorErrorOutline",
+          "label": "colorErrorOutline",
+          "description": "Control the outline color of input component in error state.",
+          "values": {
+            "Light": {
+              "color": "#ff4d4f",
+              "opacity": "10%"
+            },
+            "Dark": {
+              "color": "#ff4d4f",
+              "opacity": "10%"
+            }
+          }
+        },
+        {
+          "id": "2:31149",
+          "name": "colorWarningOutline",
+          "label": "colorWarningOutline",
+          "description": "Control the outline color of input component in warning state.",
+          "values": {
+            "Light": {
+              "color": "#faad14",
+              "opacity": "10%"
+            },
+            "Dark": {
+              "color": "#faad14",
+              "opacity": "10%"
+            }
+          }
+        },
+        {
+          "id": "2:31173",
+          "name": "controlItemBgHover",
+          "label": "controlItemBgHover",
+          "description": "Control the background color of control component item when hovering.",
+          "values": {
+            "Light": "colorFillTertiary",
+            "Dark": "colorFillTertiary"
+          }
+        },
+        {
+          "id": "2:31197",
+          "name": "controlItemBgActive",
+          "label": "controlItemBgActive",
+          "description": "Control the background color of control component item when active.",
+          "values": {
+            "Light": "colorPrimaryBg",
+            "Dark": "colorPrimaryBg"
+          }
+        },
+        {
+          "id": "2:31221",
+          "name": "controlItemBgActiveHover",
+          "label": "controlItemBgActiveHover",
+          "description": "Control the background color of control component item when hovering and active.",
+          "values": {
+            "Light": "colorPrimaryBgHover",
+            "Dark": "colorPrimaryBgHover"
+          }
+        },
+        {
+          "id": "2:31245",
+          "name": "controlItemBgActiveDisabled",
+          "label": "controlItemBgActiveDisabled",
+          "description": "Control the background color of control component item when active and disabled.",
+          "values": {
+            "Light": "colorFill",
+            "Dark": "colorFill"
+          }
+        },
+        {
+          "id": "2:31269",
+          "name": "controlTmpOutline",
+          "label": "controlTmpOutline",
+          "description": "Default style outline color.",
+          "values": {
+            "Light": "colorFillQuaternary",
+            "Dark": "colorFillQuaternary"
+          }
+        },
+        {
+          "id": "2:31293",
+          "name": "controlOutline",
+          "label": "controlOutline",
+          "description": "Control the outline color of input component.",
+          "values": {
+            "Light": {
+              "color": "#0591ff",
+              "opacity": "10%"
+            },
+            "Dark": {
+              "color": "#0591ff",
+              "opacity": "10%"
+            }
+          }
+        },
+        {
+          "id": "2:31317",
+          "name": "controlOutlineWidth",
+          "label": "controlOutlineWidth",
+          "description": "Control the outline width of input component.",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:31330",
+          "name": "opacityLoading",
+          "label": "opacityLoading",
+          "description": "Control the opacity of the loading state.",
+          "values": {
+            "Light": "65",
+            "Dark": "65"
+          }
+        },
+        {
+          "id": "2:31343",
+          "name": "screenXS",
+          "label": "screenXS",
+          "description": "Control the screen width of extra small screens.",
+          "values": {
+            "Light": "320",
+            "Dark": "320"
+          }
+        },
+        {
+          "id": "2:31356",
+          "name": "screenSM",
+          "label": "screenSM",
+          "description": "Control the screen width of small screens.",
+          "values": {
+            "Light": "576",
+            "Dark": "576"
+          }
+        },
+        {
+          "id": "2:31369",
+          "name": "screenMD",
+          "label": "screenMD",
+          "description": "Control the screen width of medium screens.",
+          "values": {
+            "Light": "768",
+            "Dark": "768"
+          }
+        },
+        {
+          "id": "2:31382",
+          "name": "screenLG",
+          "label": "screenLG",
+          "description": "Control the screen width of large screens.",
+          "values": {
+            "Light": "992",
+            "Dark": "992"
+          }
+        },
+        {
+          "id": "2:31395",
+          "name": "screenXL",
+          "label": "screenXL",
+          "description": "Control the screen width of extra large screens.",
+          "values": {
+            "Light": "1200",
+            "Dark": "1200"
+          }
+        },
+        {
+          "id": "2:31408",
+          "name": "screenXXL",
+          "label": "screenXXL",
+          "description": "Control the screen width of extra extra large screens.",
+          "values": {
+            "Light": "1600",
+            "Dark": "1600"
+          }
+        },
+        {
+          "id": "2:31421",
+          "name": "screenXSMin",
+          "label": "screenXSMin",
+          "description": "Control the minimum width of extra small screens.",
+          "values": {
+            "Light": "screenXS",
+            "Dark": "screenXS"
+          }
+        },
+        {
+          "id": "2:31436",
+          "name": "screenXSMax",
+          "label": "screenXSMax",
+          "description": "Control the maximum width of extra small screens.",
+          "values": {
+            "Light": "575",
+            "Dark": "575"
+          }
+        },
+        {
+          "id": "2:31449",
+          "name": "screenSMMin",
+          "label": "screenSMMin",
+          "description": "Control the minimum width of small screens.",
+          "values": {
+            "Light": "screenSM",
+            "Dark": "screenSM"
+          }
+        },
+        {
+          "id": "2:31464",
+          "name": "screenSMMax",
+          "label": "screenSMMax",
+          "description": "Control the maximum width of small screens.",
+          "values": {
+            "Light": "767",
+            "Dark": "767"
+          }
+        },
+        {
+          "id": "2:31477",
+          "name": "screenMDMin",
+          "label": "screenMDMin",
+          "description": "Control the minimum width of medium screens.",
+          "values": {
+            "Light": "screenMD",
+            "Dark": "screenMD"
+          }
+        },
+        {
+          "id": "2:31492",
+          "name": "screenMDMax",
+          "label": "screenMDMax",
+          "description": "Control the maximum width of medium screens.",
+          "values": {
+            "Light": "991",
+            "Dark": "991"
+          }
+        },
+        {
+          "id": "2:31505",
+          "name": "screenLGMin",
+          "label": "screenLGMin",
+          "description": "Control the minimum width of large screens.",
+          "values": {
+            "Light": "screenLG",
+            "Dark": "screenLG"
+          }
+        },
+        {
+          "id": "2:31520",
+          "name": "screenLGMax",
+          "label": "screenLGMax",
+          "description": "Control the maximum width of large screens.",
+          "values": {
+            "Light": "1199",
+            "Dark": "1199"
+          }
+        },
+        {
+          "id": "2:31533",
+          "name": "screenXLMin",
+          "label": "screenXLMin",
+          "description": "Control the minimum width of extra large screens.",
+          "values": {
+            "Light": "screenXL",
+            "Dark": "screenXL"
+          }
+        },
+        {
+          "id": "2:31548",
+          "name": "screenXLMax",
+          "label": "screenXLMax",
+          "description": "Control the maximum width of extra large screens.",
+          "values": {
+            "Light": "1599",
+            "Dark": "1599"
+          }
+        },
+        {
+          "id": "2:31561",
+          "name": "screenXXLMin",
+          "label": "screenXXLMin",
+          "description": "Control the minimum width of extra extra large screens.",
+          "values": {
+            "Light": "screenXXL",
+            "Dark": "screenXXL"
+          }
+        },
+        {
+          "id": "2:31576",
+          "name": "lineWidthFocus",
+          "label": "lineWidthFocus",
+          "values": {
+            "Light": "3",
+            "Dark": "3"
+          }
+        },
+        {
+          "id": "2:31587",
+          "name": "linkDecoration",
+          "label": "linkDecoration",
+          "description": "Control the text decoration style of a link.",
+          "values": {
+            "Light": "none",
+            "Dark": "none"
+          }
+        },
+        {
+          "id": "2:31600",
+          "name": "linkFocusDecoration",
+          "label": "linkFocusDecoration",
+          "description": "Control the text decoration style of a link on focus.",
+          "values": {
+            "Light": "none",
+            "Dark": "none"
+          }
+        },
+        {
+          "id": "2:31613",
+          "name": "linkHoverDecoration",
+          "label": "linkHoverDecoration",
+          "description": "Control the text decoration style of a link on mouse hover.",
+          "values": {
+            "Light": "none",
+            "Dark": "none"
+          }
+        },
+        {
+          "id": "2:31626",
+          "name": "fontWeightStrong",
+          "label": "fontWeightStrong",
+          "values": {
+            "Light": "700",
+            "Dark": "700"
+          }
+        },
+        {
+          "id": "2:31637",
+          "name": "fontWeightNormal",
+          "label": "fontWeightNormal",
+          "values": {
+            "Light": "400",
+            "Dark": "400"
+          }
+        },
+        {
+          "id": "2:31648",
+          "name": "drawerWidth",
+          "label": "drawerWidth",
+          "values": {
+            "Light": "378",
+            "Dark": "378"
+          }
+        },
+        {
+          "id": "2:31659",
+          "name": "drawerWidthMD",
+          "label": "drawerWidthMD",
+          "values": {
+            "Light": "520",
+            "Dark": "520"
+          }
+        },
+        {
+          "id": "2:31670",
+          "name": "drawerWidthLG",
+          "label": "drawerWidthLG",
+          "values": {
+            "Light": "736",
+            "Dark": "736"
+          }
+        }
+      ]
+    },
+    {
+      "name": "fontStyle",
+      "id": "2:31681",
+      "rows": [
+        {
+          "id": "2:31684",
+          "name": "fontStyle/reqularItalic",
+          "label": "reqularItalic",
+          "values": {
+            "Light": "Reqular Italic",
+            "Dark": "Reqular Italic"
+          }
+        },
+        {
+          "id": "2:31695",
+          "name": "fontStyle/semiboldItalic",
+          "label": "semiboldItalic",
+          "values": {
+            "Light": "Semibold Italic",
+            "Dark": "Semibold Italic"
+          }
+        },
+        {
+          "id": "2:31706",
+          "name": "fontStyle/regularItalic",
+          "label": "regularItalic",
+          "values": {
+            "Light": "Regular Italic",
+            "Dark": "Regular Italic"
+          }
+        },
+        {
+          "id": "2:31717",
+          "name": "fontStyle/mediumItalic",
+          "label": "mediumItalic",
+          "values": {
+            "Light": "Medium Italic",
+            "Dark": "Medium Italic"
+          }
+        }
+      ]
+    },
+    {
+      "name": "layout",
+      "id": "2:31728",
+      "rows": [
+        {
+          "id": "2:31731",
+          "name": "layout/sidebarWidthMD",
+          "label": "sidebarWidthMD",
+          "values": {
+            "Light": "256",
+            "Dark": "256"
+          }
+        },
+        {
+          "id": "2:31742",
+          "name": "layout/sidebarWidthSm",
+          "label": "sidebarWidthSm",
+          "values": {
+            "Light": "180",
+            "Dark": "180"
+          }
+        },
+        {
+          "id": "2:31753",
+          "name": "layout/sidebarWidthLG",
+          "label": "sidebarWidthLG",
+          "values": {
+            "Light": "360",
+            "Dark": "360"
+          }
+        },
+        {
+          "id": "2:31764",
+          "name": "layout/sidebarCollapsedWidth",
+          "label": "sidebarCollapsedWidth",
+          "values": {
+            "Light": "48",
+            "Dark": "48"
+          }
+        },
+        {
+          "id": "2:31775",
+          "name": "layout/colorBgSidebar",
+          "label": "colorBgSidebar",
+          "values": {
+            "Light": "#fbfbfb",
+            "Dark": "colorBgElevated"
+          }
+        },
+        {
+          "id": "2:31796",
+          "name": "layout/headerHeight",
+          "label": "headerHeight",
+          "values": {
+            "Light": "44",
+            "Dark": "44"
+          }
+        },
+        {
+          "id": "2:31807",
+          "name": "layout/footerHeight",
+          "label": "footerHeight",
+          "values": {
+            "Light": "34",
+            "Dark": "33"
+          }
+        }
+      ]
+    },
+    {
+      "name": "opacity",
+      "id": "2:31818",
+      "rows": [
+        {
+          "id": "2:31821",
+          "name": "opacity/0",
+          "label": "0",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:31832",
+          "name": "opacity/1",
+          "label": "1",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:31843",
+          "name": "opacity/2",
+          "label": "2",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:31854",
+          "name": "opacity/3",
+          "label": "3",
+          "values": {
+            "Light": "6",
+            "Dark": "6"
+          }
+        },
+        {
+          "id": "2:31865",
+          "name": "opacity/4",
+          "label": "4",
+          "values": {
+            "Light": "8",
+            "Dark": "8"
+          }
+        },
+        {
+          "id": "2:31876",
+          "name": "opacity/5",
+          "label": "5",
+          "values": {
+            "Light": "10",
+            "Dark": "10"
+          }
+        },
+        {
+          "id": "2:31887",
+          "name": "opacity/6",
+          "label": "6",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:31898",
+          "name": "opacity/7",
+          "label": "7",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:31909",
+          "name": "opacity/8",
+          "label": "8",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:31920",
+          "name": "opacity/9",
+          "label": "9",
+          "values": {
+            "Light": "25",
+            "Dark": "25"
+          }
+        },
+        {
+          "id": "2:31931",
+          "name": "opacity/10",
+          "label": "10",
+          "values": {
+            "Light": "30",
+            "Dark": "30"
+          }
+        },
+        {
+          "id": "2:31942",
+          "name": "opacity/11",
+          "label": "11",
+          "values": {
+            "Light": "0.3499999940395355",
+            "Dark": "35"
+          }
+        },
+        {
+          "id": "2:31953",
+          "name": "opacity/12",
+          "label": "12",
+          "values": {
+            "Light": "40",
+            "Dark": "40"
+          }
+        },
+        {
+          "id": "2:31964",
+          "name": "opacity/13",
+          "label": "13",
+          "values": {
+            "Light": "45",
+            "Dark": "45"
+          }
+        },
+        {
+          "id": "2:31975",
+          "name": "opacity/14",
+          "label": "14",
+          "values": {
+            "Light": "50",
+            "Dark": "50"
+          }
+        },
+        {
+          "id": "2:31986",
+          "name": "opacity/15",
+          "label": "15",
+          "values": {
+            "Light": "55",
+            "Dark": "55"
+          }
+        },
+        {
+          "id": "2:31997",
+          "name": "opacity/16",
+          "label": "16",
+          "values": {
+            "Light": "60",
+            "Dark": "60"
+          }
+        },
+        {
+          "id": "2:32008",
+          "name": "opacity/17",
+          "label": "17",
+          "values": {
+            "Light": "65",
+            "Dark": "65"
+          }
+        },
+        {
+          "id": "2:32019",
+          "name": "opacity/18",
+          "label": "18",
+          "values": {
+            "Light": "70",
+            "Dark": "70"
+          }
+        },
+        {
+          "id": "2:32030",
+          "name": "opacity/19",
+          "label": "19",
+          "values": {
+            "Light": "75",
+            "Dark": "75"
+          }
+        },
+        {
+          "id": "2:32041",
+          "name": "opacity/20",
+          "label": "20",
+          "values": {
+            "Light": "80",
+            "Dark": "80"
+          }
+        },
+        {
+          "id": "2:32052",
+          "name": "opacity/21",
+          "label": "21",
+          "values": {
+            "Light": "85",
+            "Dark": "85"
+          }
+        },
+        {
+          "id": "2:32063",
+          "name": "opacity/22",
+          "label": "22",
+          "values": {
+            "Light": "90",
+            "Dark": "90"
+          }
+        },
+        {
+          "id": "2:32074",
+          "name": "opacity/23",
+          "label": "23",
+          "values": {
+            "Light": "95",
+            "Dark": "95"
+          }
+        }
+      ]
+    }
+  ]
+}

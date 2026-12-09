@@ -1,0 +1,36 @@
+<canvas id="2:2" name="02 · 品牌组件 Brand components" x="0" y="0" width="0" height="0">
+  <frame id="2:74498" name="Bencher · Brand components" x="0" y="0" width="1100" height="438">
+    <frame id="2:74499" name="01 / 官方像素箭头" x="32" y="170" width="313" height="222">
+      <text id="2:74505" name="Label" x="16" y="16" width="126" height="18" />
+      <symbol id="2:74508" name="Bencher / Pixel arrow" x="16" y="54" width="80" height="80" />
+      <text id="2:74517" name="Wordmark" x="110" y="82" width="119" height="22" />
+      <text id="2:74518" name="Note" x="16" y="168" width="168" height="23" />
+    </frame>
+    <frame id="2:74500" name="02 / Hero 单元格变体" x="361" y="170" width="331" height="222">
+      <text id="2:74506" name="Label" x="16" y="16" width="111" height="18" />
+      <frame id="2:74527" name="Bencher / Hero grid tile" x="16" y="68" width="120" height="48">
+        <symbol id="2:74519" name="State=Idle" x="0" y="0" width="48" height="48" />
+        <symbol id="2:74523" name="State=Active" x="72" y="0" width="48" height="48" />
+      </frame>
+      <text id="2:74529" name="State labels" x="16" y="125" width="126" height="18" />
+      <text id="2:74530" name="Note" x="16" y="168" width="231" height="23" />
+    </frame>
+    <frame id="2:74501" name="03 / 装饰符号" x="708" y="170" width="360" height="222">
+      <text id="2:74507" name="Label" x="16" y="16" width="111" height="18" />
+      <text id="2:74531" name="Decorative glyph ≠" x="18" y="61" width="48" height="32" />
+      <text id="2:74532" name="Decorative glyph ◎" x="84" y="61" width="48" height="32" />
+      <text id="2:74533" name="Decorative glyph ⌁" x="150" y="61" width="48" height="32" />
+      <text id="2:74534" name="Decorative glyph ◉" x="216" y="61" width="48" height="32" />
+      <text id="2:74535" name="Decorative glyph &lt;/&gt;" x="282" y="61" width="48" height="32" />
+      <text id="2:74536" name="Decorative glyph ☰" x="18" y="103" width="48" height="32" />
+      <text id="2:74537" name="Decorative glyph ∿" x="84" y="103" width="48" height="32" />
+      <text id="2:74538" name="Decorative glyph ⌘" x="150" y="103" width="48" height="32" />
+      <text id="2:74539" name="Decorative glyph ✦" x="216" y="103" width="48" height="32" />
+      <text id="2:74540" name="Decorative glyph √" x="282" y="103" width="48" height="32" />
+      <text id="2:74541" name="Note" x="16" y="168" width="210" height="23" />
+    </frame>
+    <text id="2:74502" name="Index" x="32" y="30" width="261" height="18" />
+    <text id="2:74503" name="Heading" x="32" y="60" width="192" height="56" />
+    <text id="2:74504" name="Intro" x="32" y="121" width="337" height="23" />
+  </frame>
+</canvas>

@@ -1,0 +1,335 @@
+{
+  "id": "2:29769",
+  "name": "Seed",
+  "columns": [
+    "seed",
+    "Light",
+    "Dark"
+  ],
+  "groups": [
+    {
+      "name": "default",
+      "id": "2:29777",
+      "rows": [
+        {
+          "id": "2:29779",
+          "name": "colorPrimary",
+          "label": "colorPrimary",
+          "description": "Brand color is one of the most direct visual elements to reflect the characteristics and communication of the product. After you have selected the brand color, we will automatically generate a complete color palette and assign it effective design semantics.",
+          "values": {
+            "Light": "colorPrimaryBase",
+            "Dark": "colorPrimaryBase"
+          }
+        },
+        {
+          "id": "2:29803",
+          "name": "colorSuccess",
+          "label": "colorSuccess",
+          "description": "Used to represent the token sequence of operation success, such as Result, Progress and other components will use these map tokens.",
+          "values": {
+            "Light": "colorSuccessBase",
+            "Dark": "colorSuccessBase"
+          }
+        },
+        {
+          "id": "2:29827",
+          "name": "colorWarning",
+          "label": "colorWarning",
+          "description": "Used to represent the warning map token, such as Notification, Alert, etc. Alert or Control component(like Input) will use these map tokens.",
+          "values": {
+            "Light": "colorWarningBase",
+            "Dark": "colorWarningBase"
+          }
+        },
+        {
+          "id": "2:29851",
+          "name": "colorError",
+          "label": "colorError",
+          "description": "Used to represent the visual elements of the operation failure, such as the error Button, error Result component, etc.",
+          "values": {
+            "Light": "colorErrorBase",
+            "Dark": "colorErrorBase"
+          }
+        },
+        {
+          "id": "2:29875",
+          "name": "colorInfo",
+          "label": "colorInfo",
+          "description": "Used to represent the operation information of the Token sequence, such as Alert, Tag, Progress, and other components use these map tokens.",
+          "values": {
+            "Light": "colorInfoBase",
+            "Dark": "colorInfoBase"
+          }
+        },
+        {
+          "id": "2:29899",
+          "name": "colorTextBase",
+          "label": "colorTextBase",
+          "description": "Used to derive the base variable of the text color gradient. In v5, we added a layer of text color derivation algorithm to produce gradient variables of text color gradient. But please do not use this Seed Token directly in the code!",
+          "values": {
+            "Light": "#000000",
+            "Dark": "#ffffff"
+          }
+        },
+        {
+          "id": "2:29921",
+          "name": "colorBgBase",
+          "label": "colorBgBase",
+          "description": "Used to derive the base variable of the background color gradient. In v5, we added a layer of background color derivation algorithm to produce map token of background color. But PLEASE DO NOT USE this Seed Token directly in the code!",
+          "values": {
+            "Light": "#ffffff",
+            "Dark": "#000000"
+          }
+        },
+        {
+          "id": "2:29943",
+          "name": "sizeUnit",
+          "label": "sizeUnit",
+          "description": "The unit of size change, in Ant Design, our base unit is 4, which is more fine-grained control of the size step",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:29956",
+          "name": "sizeStep",
+          "label": "sizeStep",
+          "description": "The base step of size change, the size step combined with the size change unit, can derive various size steps. By adjusting the step, you can get different layout modes, such as the size step of the compact mode of V5 is 2",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:29969",
+          "name": "sizePopupArrow",
+          "label": "sizePopupArrow",
+          "description": "The size of the component arrow",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:29982",
+          "name": "controlHeight",
+          "label": "controlHeight",
+          "description": "The height of the basic controls such as buttons and input boxes",
+          "values": {
+            "Light": "32",
+            "Dark": "32"
+          }
+        },
+        {
+          "id": "2:29995",
+          "name": "opacityImage",
+          "label": "opacityImage",
+          "description": "Define default Image opacity. Useful when in dark-like theme",
+          "values": {
+            "Light": "100",
+            "Dark": "100"
+          }
+        },
+        {
+          "id": "2:30008",
+          "name": "fontFamily",
+          "label": "fontFamily",
+          "description": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+          "values": {
+            "Light": "SF Pro",
+            "Dark": "SF Pro"
+          }
+        },
+        {
+          "id": "2:30021",
+          "name": "fontFamilyCode",
+          "label": "fontFamilyCode",
+          "description": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace",
+          "values": {
+            "Light": "SFMono-Regular",
+            "Dark": "SFMono-Regular"
+          }
+        },
+        {
+          "id": "2:30034",
+          "name": "fontSize",
+          "label": "fontSize",
+          "description": "The most widely used font size in the design system, from which the text gradient will be derived.",
+          "values": {
+            "Light": "14",
+            "Dark": "14"
+          }
+        },
+        {
+          "id": "2:30047",
+          "name": "lineWidth",
+          "label": "lineWidth",
+          "description": "Border width of base components",
+          "values": {
+            "Light": "1",
+            "Dark": "1"
+          }
+        },
+        {
+          "id": "2:30060",
+          "name": "hairline",
+          "label": "hairline",
+          "description": "Hairline border width of base components",
+          "values": {
+            "Light": "0.5",
+            "Dark": "0.5"
+          }
+        },
+        {
+          "id": "2:30073",
+          "name": "borderRadius",
+          "label": "borderRadius",
+          "description": "Border radius of base components",
+          "values": {
+            "Light": "6",
+            "Dark": "6"
+          }
+        },
+        {
+          "id": "2:30086",
+          "name": "zIndexPopupBase",
+          "label": "zIndexPopupBase",
+          "description": "Base zIndex of component like FloatButton, Affix which can be cover by large popup",
+          "values": {
+            "Light": "1000",
+            "Dark": "1000"
+          }
+        },
+        {
+          "id": "2:30099",
+          "name": "lineType",
+          "label": "lineType",
+          "description": "Border style of base components",
+          "values": {
+            "Light": "solid",
+            "Dark": "solid"
+          }
+        },
+        {
+          "id": "2:30112",
+          "name": "motion",
+          "label": "motion",
+          "description": "Used to configure the motion effect, when it is `false`, the motion is turned off",
+          "values": {
+            "Light": "true",
+            "Dark": "true"
+          }
+        },
+        {
+          "id": "2:30131",
+          "name": "motionBase",
+          "label": "motionBase",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:30142",
+          "name": "motionEaseInBack",
+          "label": "motionEaseInBack",
+          "description": "Preset motion curve.",
+          "values": {
+            "Light": "cubic-bezier(0.71, -0.46, 0.88, 0.6)",
+            "Dark": "cubic-bezier(0.71, -0.46, 0.88, 0.6)"
+          }
+        },
+        {
+          "id": "2:30155",
+          "name": "motionEaseInOut",
+          "label": "motionEaseInOut",
+          "description": "Preset motion curve.",
+          "values": {
+            "Light": "cubic-bezier(0.645, 0.045, 0.355, 1)",
+            "Dark": "cubic-bezier(0.645, 0.045, 0.355, 1)"
+          }
+        },
+        {
+          "id": "2:30168",
+          "name": "motionEaseInOutCirc",
+          "label": "motionEaseInOutCirc",
+          "description": "Preset motion curve.",
+          "values": {
+            "Light": "cubic-bezier(0.78, 0.14, 0.15, 0.86)",
+            "Dark": "cubic-bezier(0.78, 0.14, 0.15, 0.86)"
+          }
+        },
+        {
+          "id": "2:30181",
+          "name": "motionEaseInQuint",
+          "label": "motionEaseInQuint",
+          "description": "Preset motion curve.",
+          "values": {
+            "Light": "cubic-bezier(0.755, 0.05, 0.855, 0.06)",
+            "Dark": "cubic-bezier(0.755, 0.05, 0.855, 0.06)"
+          }
+        },
+        {
+          "id": "2:30194",
+          "name": "motionEaseOut",
+          "label": "motionEaseOut",
+          "description": "Preset motion curve.",
+          "values": {
+            "Light": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+            "Dark": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+          }
+        },
+        {
+          "id": "2:30207",
+          "name": "motionEaseOutBack",
+          "label": "motionEaseOutBack",
+          "description": "Preset motion curve.",
+          "values": {
+            "Light": "cubic-bezier(0.12, 0.4, 0.29, 1.46)",
+            "Dark": "cubic-bezier(0.12, 0.4, 0.29, 1.46)"
+          }
+        },
+        {
+          "id": "2:30220",
+          "name": "motionEaseOutCirc",
+          "label": "motionEaseOutCirc",
+          "description": "Preset motion curve.",
+          "values": {
+            "Light": "cubic-bezier(0.08, 0.82, 0.17, 1)",
+            "Dark": "cubic-bezier(0.08, 0.82, 0.17, 1)"
+          }
+        },
+        {
+          "id": "2:30233",
+          "name": "motionEaseOutQuint",
+          "label": "motionEaseOutQuint",
+          "description": "Preset motion curve.",
+          "values": {
+            "Light": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "Dark": "cubic-bezier(0.23, 1, 0.32, 1)"
+          }
+        },
+        {
+          "id": "2:30246",
+          "name": "motionUnit",
+          "label": "motionUnit",
+          "values": {
+            "Light": "0.10000000149011612",
+            "Dark": "0.10000000149011612"
+          }
+        },
+        {
+          "id": "2:30257",
+          "name": "wireframe",
+          "label": "wireframe",
+          "description": "Used to change the visual effect of the component to wireframe, if you need to use the V4 effect, you need to enable the configuration item",
+          "values": {
+            "Light": "false",
+            "Dark": "false"
+          }
+        }
+      ]
+    }
+  ]
+}

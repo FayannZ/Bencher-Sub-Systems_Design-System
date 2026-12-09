@@ -1,0 +1,2656 @@
+{
+  "pageId": "2:12",
+  "pageName": "Ant v6 · Form",
+  "components": [
+    {
+      "id": "2:73114",
+      "name": "Form Item",
+      "key": "a1fdae4ac437df2a77e8b325056ede8b091a149c",
+      "type": "COMPONENT_SET",
+      "description": "The Form component manages user input, validation, and data submission. It supports layout control, nested fields, and real-time feedback, making it ideal for creating structured, interactive, and accessible data-entry experiences.",
+      "properties": {
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "Text",
+          "variantOptions": [
+            "Text",
+            "Password",
+            "Number",
+            "Select",
+            "Mention",
+            "AutoComplete",
+            "Date Picker",
+            "Date Range Picker",
+            "Time",
+            "Textarea",
+            "Checkbox",
+            "Radio",
+            "Switch",
+            "Search",
+            "Input Addon",
+            "Segmented",
+            "Color Picker",
+            "Slider",
+            "Rate"
+          ]
+        }
+      },
+      "defaultVariantId": "2:73115",
+      "variants": [
+        {
+          "id": "2:73115",
+          "name": "Type=Text",
+          "key": "4464df618ff41e0b0ae501c640d881b32a516456",
+          "values": {
+            "Type": "Text"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73119",
+          "name": "Type=Password",
+          "key": "f83ee49cd41129368699d4858d30f7f7fdbe5ef0",
+          "values": {
+            "Type": "Password"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.Password /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73123",
+          "name": "Type=Number",
+          "key": "133ad94cccc915f4c0612fa25620dadf5bc44d6f",
+          "values": {
+            "Type": "Number"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, InputNumber } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;InputNumber /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73127",
+          "name": "Type=Select",
+          "key": "5a3b0d6c237131c8c3dd776f2bc8006fd6013d23",
+          "values": {
+            "Type": "Select"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Select } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Select options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73131",
+          "name": "Type=Mention",
+          "key": "708cdf6c9fc1589b2f9b5b19222019ad367b6227",
+          "values": {
+            "Type": "Mention"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Mentions } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Mentions options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73135",
+          "name": "Type=AutoComplete",
+          "key": "a463bb05b251adc7a5b89fac805d614fddd46678",
+          "values": {
+            "Type": "AutoComplete"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, AutoComplete } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;AutoComplete options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73139",
+          "name": "Type=Date Picker",
+          "key": "8e4181de24bab0e4cec40409aeeff72222f302f0",
+          "values": {
+            "Type": "Date Picker"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, DatePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;DatePicker /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73143",
+          "name": "Type=Date Range Picker",
+          "key": "3ebb2d78a01cf207abbe183a96f9829e59efdc96",
+          "values": {
+            "Type": "Date Range Picker"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, DatePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;DatePicker.RangePicker /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73147",
+          "name": "Type=Time",
+          "key": "58c63a8e10a9d6c163ad37b90b5a3a017f0cfd29",
+          "values": {
+            "Type": "Time"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, TimePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;TimePicker /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73151",
+          "name": "Type=Textarea",
+          "key": "ec42047343a260457654e42e0904bc59a01fb1a2",
+          "values": {
+            "Type": "Textarea"
+          },
+          "width": 320,
+          "height": 106,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.TextArea /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73155",
+          "name": "Type=Checkbox",
+          "key": "8a918d5cd25826c3c6421dd098930c0a8a83e9a2",
+          "values": {
+            "Type": "Checkbox"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Checkbox } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Checkbox&gt;Checkbox&lt;/Checkbox&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73160",
+          "name": "Type=Radio",
+          "key": "0d0d361eb991e9818c9e9d0f7183516414f4c605",
+          "values": {
+            "Type": "Radio"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Radio } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Radio.Group options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73165",
+          "name": "Type=Switch",
+          "key": "9f496a8af14a3afb23edc325d365e4f0e9e90f9b",
+          "values": {
+            "Type": "Switch"
+          },
+          "width": 320,
+          "height": 76,
+          "description": "import { Form, Switch } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Switch /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73169",
+          "name": "Type=Search",
+          "key": "1360b55a9f239b1c66488fdb2ea8bde205e392ab",
+          "values": {
+            "Type": "Search"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.Search /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73173",
+          "name": "Type=Input Addon",
+          "key": "677d2dc83864121ee528612e03762b324edc8992",
+          "values": {
+            "Type": "Input Addon"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input addonBefore=\"http://\" /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73177",
+          "name": "Type=Segmented",
+          "key": "5a0cccd9051fcc3cdce9cd5afd1538d82d159d00",
+          "values": {
+            "Type": "Segmented"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, Segmented } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Segmented options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73181",
+          "name": "Type=Color Picker",
+          "key": "6740f97e219720719ecd1556d778a040204672eb",
+          "values": {
+            "Type": "Color Picker"
+          },
+          "width": 320,
+          "height": 86,
+          "description": "import { Form, ColorPicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;ColorPicker /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73185",
+          "name": "Type=Slider",
+          "key": "83016a9ccdc15a4b9b41148b07308d564167a61c",
+          "values": {
+            "Type": "Slider"
+          },
+          "width": 320,
+          "height": 88,
+          "description": "import { Form, Slider } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Slider /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:73189",
+          "name": "Type=Rate",
+          "key": "4efe5607e7c965dfbc7da0cb89a0a24a7d2da432",
+          "values": {
+            "Type": "Rate"
+          },
+          "width": 320,
+          "height": 74,
+          "description": "import { Form, Rate } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Rate /&gt;\n&lt;/Form.Item&gt;",
+          "style": 0
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:73115",
+        "name": "Type=Text",
+        "type": "COMPONENT",
+        "x": 20,
+        "y": 20,
+        "width": 320,
+        "height": 86,
+        "style": 0,
+        "children": [
+          {
+            "id": "2:73116",
+            "name": "Form Item Label",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 320,
+            "height": 30,
+            "style": 1,
+            "source": {
+              "id": "2:73327",
+              "key": "9832c82ee86f6161817e0bd06b465251492269d7",
+              "name": "Direction=Vertical, Content Type=Text, labelAlign=left"
+            }
+          },
+          {
+            "id": "2:73117",
+            "name": "Input",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 30,
+            "width": 320,
+            "height": 32,
+            "style": 2,
+            "source": {
+              "id": "2:4341",
+              "key": "a42e1625f2ef66eab2575cc4a575e9fddb469056",
+              "name": "Variant=outlined, Size=default, State=default, Status=default, Disabled=False"
+            }
+          },
+          {
+            "id": "2:73118",
+            "name": ".Form Item Footer",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 62,
+            "width": 320,
+            "height": 24,
+            "style": 3,
+            "source": {
+              "id": "2:73387",
+              "key": "ffab751ceccb0150aef84f08f58c53bd96423adf",
+              "name": "Extra=default"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:73193",
+      "name": "Form Item Horizontal",
+      "key": "e656ecca63467d91ac0eebb5d5f2a7f7158a76f9",
+      "type": "COMPONENT_SET",
+      "description": "The Form component manages user input, validation, and data submission. It supports layout control, nested fields, and real-time feedback, making it ideal for creating structured, interactive, and accessible data-entry experiences.",
+      "properties": {
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "Text",
+          "variantOptions": [
+            "Text",
+            "Password",
+            "Number",
+            "Select",
+            "Mention",
+            "AutoComplete",
+            "Date Picker",
+            "Date Range Picker",
+            "Time",
+            "Textarea",
+            "Checkbox",
+            "Radio",
+            "Switch",
+            "Search",
+            "Input Addon",
+            "Segmented",
+            "Color Picker",
+            "Slider",
+            "Rate"
+          ]
+        }
+      },
+      "defaultVariantId": "2:73194",
+      "variants": [
+        {
+          "id": "2:73194",
+          "name": "Type=Text",
+          "key": "1044e83a83ee03ff7c2c15d39ec560b9daa6c6bf",
+          "values": {
+            "Type": "Text"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73201",
+          "name": "Type=Password",
+          "key": "deed9586013b56f51166f3bc6ccbfed50b585933",
+          "values": {
+            "Type": "Password"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.Password /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73208",
+          "name": "Type=Number",
+          "key": "30be7aa7f233862d67d92dc0c0424a3a86666c61",
+          "values": {
+            "Type": "Number"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, InputNumber } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;InputNumber /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73215",
+          "name": "Type=Select",
+          "key": "855cf75ce47cd4b6167d465e72c321b1c355af26",
+          "values": {
+            "Type": "Select"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Select } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Select options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73221",
+          "name": "Type=Mention",
+          "key": "8d77ea76368ffb546e3eded54e595cefbb347256",
+          "values": {
+            "Type": "Mention"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Mentions } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Mentions options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73228",
+          "name": "Type=AutoComplete",
+          "key": "04857cb6fa3e269652330f887ce4f4abe30d856e",
+          "values": {
+            "Type": "AutoComplete"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, AutoComplete } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;AutoComplete options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73235",
+          "name": "Type=Date Picker",
+          "key": "a914e06faad4f4e2bee857dc9bf400a297c8b143",
+          "values": {
+            "Type": "Date Picker"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, DatePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;DatePicker /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73242",
+          "name": "Type=Date Range Picker",
+          "key": "ef02e0beeec8219d87d75a4b5938595a591a330e",
+          "values": {
+            "Type": "Date Range Picker"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, DatePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;DatePicker.RangePicker /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73249",
+          "name": "Type=Time",
+          "key": "6dbcad9f2fafb87eabe69b9390b31511cdb7393b",
+          "values": {
+            "Type": "Time"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, TimePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;TimePicker /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73256",
+          "name": "Type=Textarea",
+          "key": "3b48448e006d851b910eda9295fed69e4c6128b2",
+          "values": {
+            "Type": "Textarea"
+          },
+          "width": 452,
+          "height": 76,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.TextArea /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73263",
+          "name": "Type=Checkbox",
+          "key": "9dc66b3ce99d73fe3027c310c914b363367e5065",
+          "values": {
+            "Type": "Checkbox"
+          },
+          "width": 452,
+          "height": 140,
+          "description": "import { Form, Checkbox } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Checkbox&gt;Checkbox&lt;/Checkbox&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73270",
+          "name": "Type=Radio",
+          "key": "8bfa3334b89cc9643f6154c36bfc79a782dad1b4",
+          "values": {
+            "Type": "Radio"
+          },
+          "width": 452,
+          "height": 140,
+          "description": "import { Form, Radio } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Radio.Group options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73277",
+          "name": "Type=Switch",
+          "key": "0753d8a0f4c4a0af8a5133789224b100c5bc7935",
+          "values": {
+            "Type": "Switch"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Switch } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Switch /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73284",
+          "name": "Type=Search",
+          "key": "de78251793dafe310e482dcb02ad848eb2443fd4",
+          "values": {
+            "Type": "Search"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.Search /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73291",
+          "name": "Type=Input Addon",
+          "key": "1b46a5f1bf070be9196fe0c560ea58c1e5acc69e",
+          "values": {
+            "Type": "Input Addon"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input addonBefore=\"http://\" /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73298",
+          "name": "Type=Segmented",
+          "key": "31e2113871b316491adc47a16de9f72ae35acaa2",
+          "values": {
+            "Type": "Segmented"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Segmented } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Segmented options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73305",
+          "name": "Type=Color Picker",
+          "key": "20fec525762494aa5da3d447a2e2eb601c8ae376",
+          "values": {
+            "Type": "Color Picker"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, ColorPicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;ColorPicker /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73312",
+          "name": "Type=Slider",
+          "key": "e0f86002cbc582f0194197f533049f0f5d4239a4",
+          "values": {
+            "Type": "Slider"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Slider } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Slider /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:73319",
+          "name": "Type=Rate",
+          "key": "c28a17060fecfe8ea563419278cc3adfcbffe692",
+          "values": {
+            "Type": "Rate"
+          },
+          "width": 452,
+          "height": 56,
+          "description": "import { Form, Rate } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Rate /&gt;\n&lt;/Form.Item&gt;",
+          "style": 4
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:73194",
+        "name": "Type=Text",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 452,
+        "height": 56,
+        "style": 4,
+        "children": [
+          {
+            "id": "2:73195",
+            "name": "label",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 180,
+            "height": 32,
+            "style": 5,
+            "children": [
+              {
+                "id": "2:73196",
+                "name": "Form Item Label",
+                "type": "INSTANCE",
+                "x": 0,
+                "y": 0,
+                "width": 180,
+                "height": 32,
+                "style": 6,
+                "source": {
+                  "id": "2:73347",
+                  "key": "43789f5901a69a8c1f200c0d9f3faad8411fe7f1",
+                  "name": "Direction=horizontal, Content Type=Text, labelAlign=left"
+                }
+              }
+            ]
+          },
+          {
+            "id": "2:73197",
+            "name": "field",
+            "type": "FRAME",
+            "x": 180,
+            "y": 0,
+            "width": 272,
+            "height": 56,
+            "style": 7,
+            "children": [
+              {
+                "id": "2:73198",
+                "name": "item",
+                "type": "FRAME",
+                "x": 0,
+                "y": 0,
+                "width": 272,
+                "height": 32,
+                "style": 8,
+                "children": [
+                  {
+                    "id": "2:73199",
+                    "name": "Input",
+                    "type": "INSTANCE",
+                    "x": 0,
+                    "y": 0,
+                    "width": 272,
+                    "height": 32,
+                    "style": 2,
+                    "source": {
+                      "id": "2:4341",
+                      "key": "a42e1625f2ef66eab2575cc4a575e9fddb469056",
+                      "name": "Variant=outlined, Size=default, State=default, Status=default, Disabled=False"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "2:73200",
+                "name": ".Form Item Footer",
+                "type": "INSTANCE",
+                "x": 0,
+                "y": 32,
+                "width": 272,
+                "height": 24,
+                "style": 3,
+                "source": {
+                  "id": "2:73387",
+                  "key": "ffab751ceccb0150aef84f08f58c53bd96423adf",
+                  "name": "Extra=default"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:73326",
+      "name": "Form Item Label",
+      "key": "2d0c87fc5fd3979af3e04b1aba3f11f3edbb6952",
+      "type": "COMPONENT_SET",
+      "description": "The Form component manages user input, validation, and data submission. It supports layout control, nested fields, and real-time feedback, making it ideal for creating structured, interactive, and accessible data-entry experiences.",
+      "properties": {
+        "Info#750:14": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Optional#750:15": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Required#750:16": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Text#750:17": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "Show colon#750:20": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Show Icon#1167:0": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Direction": {
+          "type": "VARIANT",
+          "defaultValue": "Vertical",
+          "variantOptions": [
+            "Vertical",
+            "horizontal"
+          ]
+        },
+        "Content Type": {
+          "type": "VARIANT",
+          "defaultValue": "Text",
+          "variantOptions": [
+            "Text",
+            "Slot"
+          ]
+        },
+        "labelAlign": {
+          "type": "VARIANT",
+          "defaultValue": "left",
+          "variantOptions": [
+            "left",
+            "right"
+          ]
+        }
+      },
+      "defaultVariantId": "2:73327",
+      "variants": [
+        {
+          "id": "2:73327",
+          "name": "Direction=Vertical, Content Type=Text, labelAlign=left",
+          "key": "9832c82ee86f6161817e0bd06b465251492269d7",
+          "values": {
+            "Direction": "Vertical",
+            "Content Type": "Text",
+            "labelAlign": "left"
+          },
+          "width": 320,
+          "height": 30,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:73337",
+          "name": "Direction=Vertical, Content Type=Slot, labelAlign=left",
+          "key": "7cb351f3ecc1f5ba4d7631b5d2d06ace73eada3f",
+          "values": {
+            "Direction": "Vertical",
+            "Content Type": "Slot",
+            "labelAlign": "left"
+          },
+          "width": 320,
+          "height": 30,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:73347",
+          "name": "Direction=horizontal, Content Type=Text, labelAlign=left",
+          "key": "43789f5901a69a8c1f200c0d9f3faad8411fe7f1",
+          "values": {
+            "Direction": "horizontal",
+            "Content Type": "Text",
+            "labelAlign": "left"
+          },
+          "width": 51,
+          "height": 32,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "style": 18
+        },
+        {
+          "id": "2:73359",
+          "name": "Direction=horizontal, Content Type=Text, labelAlign=right",
+          "key": "4b3f77ddba9b8ca3acebda54b77ddc00cbddaa7f",
+          "values": {
+            "Direction": "horizontal",
+            "Content Type": "Text",
+            "labelAlign": "right"
+          },
+          "width": 51,
+          "height": 32,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" labelAlign=\"right\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "style": 19
+        },
+        {
+          "id": "2:73371",
+          "name": "Direction=horizontal, Content Type=Slot, labelAlign=left",
+          "key": "9ef40985df6faed4b152b4857bb72e854eea802a",
+          "values": {
+            "Direction": "horizontal",
+            "Content Type": "Slot",
+            "labelAlign": "left"
+          },
+          "width": 65,
+          "height": 32,
+          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "style": 18
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:73327",
+        "name": "Direction=Vertical, Content Type=Text, labelAlign=left",
+        "type": "COMPONENT",
+        "x": 20,
+        "y": 20,
+        "width": 320,
+        "height": 30,
+        "style": 9,
+        "children": [
+          {
+            "id": "2:73328",
+            "name": "icon-container",
+            "type": "FRAME",
+            "x": 0,
+            "y": 4,
+            "width": 20,
+            "height": 14,
+            "style": 10,
+            "children": [
+              {
+                "id": "2:73329",
+                "name": "Icon",
+                "type": "INSTANCE",
+                "x": 0,
+                "y": 0,
+                "width": 14,
+                "height": 14,
+                "style": 11,
+                "source": {
+                  "id": "2:60",
+                  "key": "3a034b7d5c5332fbdaeb986b43c8732cb6f12434",
+                  "name": "Size=14"
+                }
+              }
+            ]
+          },
+          {
+            "id": "2:73330",
+            "name": ".Required Mark",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 11,
+            "height": 22,
+            "style": 12,
+            "source": {
+              "id": "2:73416",
+              "key": "e47b57b2048f40d35dca0ab37afd0c163eba0cf0",
+              "name": "Content Type=Asterisk"
+            }
+          },
+          {
+            "id": "2:73331",
+            "name": "Label",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 36,
+            "height": 22,
+            "style": 13,
+            "runs": [
+              {
+                "characters": "Label",
+                "start": 0,
+                "end": 5,
+                "fontSize": 14,
+                "fontName": {
+                  "family": "SF Pro",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400,
+                    "wdth": 100
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 0.8799999952316284,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:da4393623388c74aa3efb24696fa2b810ed001bb/4277:510"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+              }
+            ]
+          },
+          {
+            "id": "2:73332",
+            "name": "optional",
+            "type": "FRAME",
+            "x": 36,
+            "y": 0,
+            "width": 68,
+            "height": 22,
+            "style": 14,
+            "children": [
+              {
+                "id": "2:73333",
+                "name": "(optional)",
+                "type": "TEXT",
+                "x": 4,
+                "y": 0,
+                "width": 64,
+                "height": 22,
+                "style": 15,
+                "runs": [
+                  {
+                    "characters": "(optional)",
+                    "start": 0,
+                    "end": 10,
+                    "fontSize": 14,
+                    "fontName": {
+                      "family": "SF Pro",
+                      "style": "Regular",
+                      "variationSettings": {
+                        "wght": 400,
+                        "wdth": 100
+                      }
+                    },
+                    "textDecoration": "NONE",
+                    "lineHeight": {
+                      "unit": "PIXELS",
+                      "value": 22
+                    },
+                    "letterSpacing": {
+                      "unit": "PERCENT",
+                      "value": 0
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 0.44999998807907104,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0,
+                          "g": 0,
+                          "b": 0
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:a36b5e4bf9d4260dc6c90b40ce49c7b43c970f72/792:214"
+                          }
+                        }
+                      }
+                    ],
+                    "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2:73334",
+            "name": "info",
+            "type": "FRAME",
+            "x": 36,
+            "y": 5,
+            "width": 16,
+            "height": 12,
+            "style": 14,
+            "children": [
+              {
+                "id": "2:73335",
+                "name": "Icon",
+                "type": "INSTANCE",
+                "x": 4,
+                "y": 0,
+                "width": 12,
+                "height": 12,
+                "style": 16,
+                "source": {
+                  "id": "2:58",
+                  "key": "f1180eeaec707a62f6b25205ad48ecaf2b962cd6",
+                  "name": "Size=12"
+                }
+              },
+              {
+                "id": "2:73336",
+                "name": "Tooltip",
+                "type": "INSTANCE",
+                "x": -14,
+                "y": -44,
+                "width": 47,
+                "height": 34,
+                "style": 17,
+                "source": {
+                  "id": "2:600",
+                  "key": "5daf39024f1b27e49bcca8dde83ce12b1ab3e25b",
+                  "name": "Color=Default, Wrap=False"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:73386",
+      "name": ".Form Item Footer",
+      "key": "4b299c0fa39aa71336dab2d8d7d409535023e018",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "properties": {
+        "Extra": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "required",
+            "help",
+            "required & help"
+          ]
+        }
+      },
+      "defaultVariantId": "2:73387",
+      "variants": [
+        {
+          "id": "2:73387",
+          "name": "Extra=default",
+          "key": "ffab751ceccb0150aef84f08f58c53bd96423adf",
+          "values": {
+            "Extra": "default"
+          },
+          "width": 312,
+          "height": 24,
+          "style": 20
+        },
+        {
+          "id": "2:73388",
+          "name": "Extra=required",
+          "key": "ea5f149e983253431a0c4562cc6ccdb466bb6628",
+          "values": {
+            "Extra": "required"
+          },
+          "width": 312,
+          "height": 24,
+          "style": 21
+        },
+        {
+          "id": "2:73392",
+          "name": "Extra=help",
+          "key": "fca40384b236f0d7553c916e4a2549b7c27311fc",
+          "values": {
+            "Extra": "help"
+          },
+          "width": 312,
+          "height": 46,
+          "style": 22
+        },
+        {
+          "id": "2:73395",
+          "name": "Extra=required & help",
+          "key": "41018280eced7b29d2df1b593adf953451d65c85",
+          "values": {
+            "Extra": "required & help"
+          },
+          "width": 312,
+          "height": 68,
+          "style": 22
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:73387",
+        "name": "Extra=default",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 312,
+        "height": 24,
+        "style": 20,
+        "children": []
+      }
+    },
+    {
+      "id": "2:73401",
+      "name": ".Form Item Extra",
+      "key": "2b7e5d6f81c4d34868dcd77890d11a3c6b721a4c",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "properties": {
+        "Extra Text#747:13": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "text",
+          "variantOptions": [
+            "text",
+            "slot"
+          ]
+        }
+      },
+      "defaultVariantId": "2:73402",
+      "variants": [
+        {
+          "id": "2:73402",
+          "name": "Type=text",
+          "key": "34c34b78174a6aadd60cba07e09df7d4144a29d2",
+          "values": {
+            "Type": "text"
+          },
+          "width": 312,
+          "height": 22,
+          "style": 0
+        },
+        {
+          "id": "2:73404",
+          "name": "Type=slot",
+          "key": "d4ccd1a23badbc106140b309d7d9fd4088ad282a",
+          "values": {
+            "Type": "slot"
+          },
+          "width": 312,
+          "height": 22,
+          "style": 0
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:73402",
+        "name": "Type=text",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 312,
+        "height": 22,
+        "style": 0,
+        "children": [
+          {
+            "id": "2:73403",
+            "name": "We must make sure that your are a human.",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 312,
+            "height": 22,
+            "style": 23,
+            "runs": [
+              {
+                "characters": "We must make sure that your are a human.",
+                "start": 0,
+                "end": 40,
+                "fontSize": 14,
+                "fontName": {
+                  "family": "SF Pro",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400,
+                    "wdth": 100
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 0.44999998807907104,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:765b6ca76c0aeedd42d3f5783ae90cb88f8011c0/508:5409"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:73406",
+      "name": ".Form Item Help",
+      "key": "bf5a910c565e845cfe31c5e79ed07613255f60ce",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "properties": {
+        "ValidateStatus": {
+          "type": "VARIANT",
+          "defaultValue": "error",
+          "variantOptions": [
+            "error",
+            "success",
+            "warning",
+            "validating"
+          ]
+        }
+      },
+      "defaultVariantId": "2:73407",
+      "variants": [
+        {
+          "id": "2:73407",
+          "name": "ValidateStatus=error",
+          "key": "c83ee496037e20d1431acc9d63d0d90c3ca9db8e",
+          "values": {
+            "ValidateStatus": "error"
+          },
+          "width": 312,
+          "height": 22,
+          "style": 24
+        },
+        {
+          "id": "2:73409",
+          "name": "ValidateStatus=success",
+          "key": "6f5675cac75e024d76546cb3b69a03c1f63c3962",
+          "values": {
+            "ValidateStatus": "success"
+          },
+          "width": 312,
+          "height": 22,
+          "style": 24
+        },
+        {
+          "id": "2:73411",
+          "name": "ValidateStatus=warning",
+          "key": "31d5848f93dc8f55107476b9c58bae1d5f2664dc",
+          "values": {
+            "ValidateStatus": "warning"
+          },
+          "width": 312,
+          "height": 22,
+          "style": 24
+        },
+        {
+          "id": "2:73413",
+          "name": "ValidateStatus=validating",
+          "key": "ba3285b8b23cfc5fb55d715734110c5d73fa8578",
+          "values": {
+            "ValidateStatus": "validating"
+          },
+          "width": 312,
+          "height": 22,
+          "style": 24
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:73407",
+        "name": "ValidateStatus=error",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 312,
+        "height": 22,
+        "style": 24,
+        "children": [
+          {
+            "id": "2:73408",
+            "name": "This field is required",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 312,
+            "height": 22,
+            "style": 25,
+            "runs": [
+              {
+                "characters": "This field is required",
+                "start": 0,
+                "end": 22,
+                "fontSize": 14,
+                "fontName": {
+                  "family": "SF Pro",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400,
+                    "wdth": 100
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 0.3019607961177826,
+                      "b": 0.30980393290519714
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:26b541fbf0a013b44c007d2a952647fff4accd6a/1365:12"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:73415",
+      "name": ".Required Mark",
+      "key": "8de5321d42f557476512cdb66192e43499b73129",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "properties": {
+        "Content Type": {
+          "type": "VARIANT",
+          "defaultValue": "Asterisk",
+          "variantOptions": [
+            "Asterisk",
+            "Slot"
+          ]
+        }
+      },
+      "defaultVariantId": "2:73416",
+      "variants": [
+        {
+          "id": "2:73416",
+          "name": "Content Type=Asterisk",
+          "key": "e47b57b2048f40d35dca0ab37afd0c163eba0cf0",
+          "values": {
+            "Content Type": "Asterisk"
+          },
+          "width": 11,
+          "height": 22,
+          "style": 26
+        },
+        {
+          "id": "2:73418",
+          "name": "Content Type=Slot",
+          "key": "ece0bcb97d71e39c383648308514223edd742eb1",
+          "values": {
+            "Content Type": "Slot"
+          },
+          "width": 46,
+          "height": 22,
+          "style": 28
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:73416",
+        "name": "Content Type=Asterisk",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 11,
+        "height": 22,
+        "style": 26,
+        "children": [
+          {
+            "id": "2:73417",
+            "name": "*",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 7,
+            "height": 22,
+            "style": 27,
+            "runs": [
+              {
+                "characters": "*",
+                "start": 0,
+                "end": 1,
+                "fontSize": 14,
+                "fontName": {
+                  "family": "SF Pro",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400,
+                    "wdth": 100
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 0.3019607961177826,
+                      "b": 0.30980393290519714
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:05226999468067432ece002738841545ad6d2a90/4277:532"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "styles": [
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 8,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fe036cc2b6a1cb2a07ba5cd42c3c6c33046145d4/4277:493"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:def88394dc8aa8354fecf363ed5d238dafa02b98/4365:99"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8509804010391235,
+            "g": 0.8509804010391235,
+            "b": 0.8509804010391235
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:75ff03b73c18a15fc743d232b8a9eb0802944831/1614:5"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 6,
+      "topLeftRadius": 6,
+      "topRightRadius": 6,
+      "bottomLeftRadius": 6,
+      "bottomRightRadius": 6,
+      "boundVariables": {
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+        },
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:def88394dc8aa8354fecf363ed5d238dafa02b98/4365:99"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:75ff03b73c18a15fc743d232b8a9eb0802944831/1614:5"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:3647a045356de50a6e9a3bd3884109192c34add3/508:4726"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 10,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6d17f651119d71ece92ff72b89b3f5dab17e8f93/4277:525"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "minHeight": 32,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "minHeight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:8d318f2968ec4b855fc7da8ca63331a8c79c5636/508:5312"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 8,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fe036cc2b6a1cb2a07ba5cd42c3c6c33046145d4/4277:493"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 6,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": false,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:4159ca4044fc2dec4f82aacfd23b35233cb48279/4213:13"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 4,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": false,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:222a8bddb0ad224c913bea77e3ddeacd97dbb04a/508:4805"
+        }
+      }
+    },
+    {
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.8799999952316284,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:da4393623388c74aa3efb24696fa2b810ed001bb/4277:510"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:da4393623388c74aa3efb24696fa2b810ed001bb/4277:510"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 4,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": false,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:222a8bddb0ad224c913bea77e3ddeacd97dbb04a/508:4805"
+        }
+      }
+    },
+    {
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.44999998807907104,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:a36b5e4bf9d4260dc6c90b40ce49c7b43c970f72/792:214"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:a36b5e4bf9d4260dc6c90b40ce49c7b43c970f72/792:214"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "CENTER",
+        "vertical": "MAX"
+      },
+      "opacity": 1,
+      "visible": false,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 28,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "offset": {
+            "x": 0,
+            "y": 9
+          },
+          "spread": 8,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 6,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.11999999731779099
+          },
+          "offset": {
+            "x": 0,
+            "y": 3
+          },
+          "spread": -4,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": 0,
+            "y": 6
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ],
+      "effectStyleId": "S:f510230171feffaff30d14316afea7cc2bc52e45,50:103"
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6d17f651119d71ece92ff72b89b3f5dab17e8f93/4277:525"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MAX",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6d17f651119d71ece92ff72b89b3f5dab17e8f93/4277:525"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:3647a045356de50a6e9a3bd3884109192c34add3/508:4726"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "minHeight": 24,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "minHeight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:3647a045356de50a6e9a3bd3884109192c34add3/508:4726"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 24,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "minHeight": 24,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:694b3d9c2a21eee9e35a46e0fe952bd544ace629/508:4841"
+        },
+        "minHeight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:3647a045356de50a6e9a3bd3884109192c34add3/508:4726"
+        }
+      }
+    },
+    {
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.44999998807907104,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:765b6ca76c0aeedd42d3f5783ae90cb88f8011c0/508:5409"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "fillStyleId": "S:6ce8ca601e9098e736229c694b48ecd487efefb0,508:5411",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:765b6ca76c0aeedd42d3f5783ae90cb88f8011c0/508:5409"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 0.3019607961177826,
+            "b": 0.30980393290519714
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:26b541fbf0a013b44c007d2a952647fff4accd6a/1365:12"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:26b541fbf0a013b44c007d2a952647fff4accd6a/1365:12"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 4,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:222a8bddb0ad224c913bea77e3ddeacd97dbb04a/508:4805"
+        }
+      }
+    },
+    {
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 0.3019607961177826,
+            "b": 0.30980393290519714
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:05226999468067432ece002738841545ad6d2a90/4277:532"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:05226999468067432ece002738841545ad6d2a90/4277:532"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 4,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:222a8bddb0ad224c913bea77e3ddeacd97dbb04a/508:4805"
+        }
+      }
+    }
+  ]
+}

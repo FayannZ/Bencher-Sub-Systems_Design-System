@@ -1,0 +1,308 @@
+{
+  "id": "2:32399",
+  "name": "Text Styles",
+  "columns": [
+    "Text Styles",
+    "Value",
+    "Preview"
+  ],
+  "groups": [
+    {
+      "name": "XXSmall",
+      "id": "2:32407",
+      "rows": [
+        {
+          "id": "2:32410",
+          "name": "XXSmall/Regular",
+          "label": "Regular",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightNormal",
+            "font-size": "fontSizeXXS",
+            "line-height": "15 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:32469",
+          "name": "XXSmall/Medium",
+          "label": "Medium",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightStrong",
+            "font-size": "fontSizeXXS",
+            "line-height": "15 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        }
+      ]
+    },
+    {
+      "name": "XSmall",
+      "id": "2:32528",
+      "rows": [
+        {
+          "id": "2:32531",
+          "name": "XSmall/Regular",
+          "label": "Regular",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightNormal",
+            "font-size": "fontSizeXS",
+            "line-height": "18 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:32590",
+          "name": "XSmall/Medium",
+          "label": "Medium",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightStrong",
+            "font-size": "fontSizeXS",
+            "line-height": "18 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        }
+      ]
+    },
+    {
+      "name": "Small",
+      "id": "2:32649",
+      "rows": [
+        {
+          "id": "2:32652",
+          "name": "Small/Regular",
+          "label": "Regular",
+          "values": {
+            "font-family": "fontFamily",
+            "font-weight": "fontWeightNormal",
+            "font-size": "fontSizeSM",
+            "line-height": "20 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:32711",
+          "name": "Small/Medium",
+          "label": "Medium",
+          "values": {
+            "font-family": "fontFamily",
+            "font-weight": "fontWeightStrong",
+            "font-size": "fontSizeSM",
+            "line-height": "20 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        }
+      ]
+    },
+    {
+      "name": "Base",
+      "id": "2:32770",
+      "rows": [
+        {
+          "id": "2:32773",
+          "name": "Base/Regular",
+          "label": "Regular",
+          "values": {
+            "font-family": "fontFamily",
+            "font-weight": "fontWeightNormal",
+            "font-size": "fontSize",
+            "line-height": "22 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:32832",
+          "name": "Base/Strong",
+          "label": "Strong",
+          "values": {
+            "font-family": "fontFamily",
+            "font-weight": "fontWeightStrong",
+            "font-size": "fontSize",
+            "line-height": "22 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        }
+      ]
+    },
+    {
+      "name": "Large",
+      "id": "2:32891",
+      "rows": [
+        {
+          "id": "2:32894",
+          "name": "Large/Regular",
+          "label": "Regular",
+          "values": {
+            "font-family": "fontFamily",
+            "font-weight": "fontWeightNormal",
+            "font-size": "fontSizeLG",
+            "line-height": "24 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:32953",
+          "name": "Large/Medium",
+          "label": "Medium",
+          "values": {
+            "font-family": "fontFamily",
+            "font-weight": "fontWeightStrong",
+            "font-size": "fontSizeLG",
+            "line-height": "24 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        }
+      ]
+    },
+    {
+      "name": "Huge",
+      "id": "2:33012",
+      "rows": [
+        {
+          "id": "2:33015",
+          "name": "Huge/Regular",
+          "label": "Regular",
+          "values": {
+            "font-family": "fontFamily",
+            "font-weight": "fontWeightNormal",
+            "font-size": "fontSizeXL",
+            "line-height": "28 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:33074",
+          "name": "Huge/Medium",
+          "label": "Medium",
+          "values": {
+            "font-family": "fontFamily",
+            "font-weight": "fontWeightStrong",
+            "font-size": "fontSizeXL",
+            "line-height": "28 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        }
+      ]
+    },
+    {
+      "name": "Heading",
+      "id": "2:33133",
+      "rows": [
+        {
+          "id": "2:33136",
+          "name": "Heading/1",
+          "label": "1",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightStrong",
+            "font-size": "fontSizeHeading1",
+            "line-height": "46 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:33195",
+          "name": "Heading/2",
+          "label": "2",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightStrong",
+            "font-size": "fontSizeHeading2",
+            "line-height": "38 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:33254",
+          "name": "Heading/3",
+          "label": "3",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightStrong",
+            "font-size": "fontSizeHeading3",
+            "line-height": "32 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:33313",
+          "name": "Heading/4",
+          "label": "4",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightStrong",
+            "font-size": "fontSizeHeading4",
+            "line-height": "28 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        },
+        {
+          "id": "2:33372",
+          "name": "Heading/5",
+          "label": "5",
+          "values": {
+            "font-family": "fontFamily",
+            "font-style": "fontWeightStrong",
+            "font-size": "fontSizeHeading5",
+            "line-height": "24 px",
+            "letter-spacing": "0 %",
+            "paragraph-spacing": "0",
+            "paragraph-indent": "0"
+          },
+          "preview": "The quick brown fox jumps over the lazy dog"
+        }
+      ]
+    }
+  ]
+}

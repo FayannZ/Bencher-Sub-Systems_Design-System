@@ -1,0 +1,7427 @@
+[
+  {
+    "id": "18:79",
+    "name": "step-backward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/step-backward.svg"
+  },
+  {
+    "id": "18:81",
+    "name": "step-forward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/step-forward.svg"
+  },
+  {
+    "id": "18:83",
+    "name": "fast-backward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fast-backward.svg"
+  },
+  {
+    "id": "18:85",
+    "name": "fast-forward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fast-forward.svg"
+  },
+  {
+    "id": "18:87",
+    "name": "shrink",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/shrink.svg"
+  },
+  {
+    "id": "18:89",
+    "name": "arrows-alt",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/arrows-alt.svg"
+  },
+  {
+    "id": "18:91",
+    "name": "down",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/down.svg"
+  },
+  {
+    "id": "18:93",
+    "name": "up",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/up.svg"
+  },
+  {
+    "id": "18:95",
+    "name": "left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/left.svg"
+  },
+  {
+    "id": "18:97",
+    "name": "right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/right.svg"
+  },
+  {
+    "id": "18:99",
+    "name": "caret-up",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/caret-up.svg"
+  },
+  {
+    "id": "18:101",
+    "name": "caret-down",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/caret-down.svg"
+  },
+  {
+    "id": "18:103",
+    "name": "caret-left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/caret-left.svg"
+  },
+  {
+    "id": "18:105",
+    "name": "caret-right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/caret-right.svg"
+  },
+  {
+    "id": "18:107",
+    "name": "up-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/up-circle.svg"
+  },
+  {
+    "id": "18:110",
+    "name": "down-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/down-circle.svg"
+  },
+  {
+    "id": "18:113",
+    "name": "left-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/left-circle.svg"
+  },
+  {
+    "id": "18:116",
+    "name": "right-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/right-circle.svg"
+  },
+  {
+    "id": "18:119",
+    "name": "double-right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/double-right.svg"
+  },
+  {
+    "id": "18:121",
+    "name": "double-left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/double-left.svg"
+  },
+  {
+    "id": "18:123",
+    "name": "vertical-left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/vertical-left.svg"
+  },
+  {
+    "id": "18:125",
+    "name": "vertical-right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/vertical-right.svg"
+  },
+  {
+    "id": "18:127",
+    "name": "vertical-align-top",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/vertical-align-top.svg"
+  },
+  {
+    "id": "18:129",
+    "name": "vertical-align-middle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/vertical-align-middle.svg"
+  },
+  {
+    "id": "18:131",
+    "name": "vertical-align-bottom",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/vertical-align-bottom.svg"
+  },
+  {
+    "id": "18:133",
+    "name": "forward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/forward.svg"
+  },
+  {
+    "id": "18:135",
+    "name": "backward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/backward.svg"
+  },
+  {
+    "id": "18:137",
+    "name": "rollback",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/rollback.svg"
+  },
+  {
+    "id": "18:139",
+    "name": "enter",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/enter.svg"
+  },
+  {
+    "id": "18:141",
+    "name": "retweet",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/retweet.svg"
+  },
+  {
+    "id": "18:143",
+    "name": "swap",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/swap.svg"
+  },
+  {
+    "id": "18:145",
+    "name": "swap-right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/swap-right.svg"
+  },
+  {
+    "id": "18:147",
+    "name": "swap-left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/swap-left.svg"
+  },
+  {
+    "id": "18:149",
+    "name": "arrow-up",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/arrow-up.svg"
+  },
+  {
+    "id": "18:151",
+    "name": "arrow-down",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/arrow-down.svg"
+  },
+  {
+    "id": "18:153",
+    "name": "arrow-left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/arrow-left.svg"
+  },
+  {
+    "id": "18:155",
+    "name": "arrow-right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/arrow-right.svg"
+  },
+  {
+    "id": "18:157",
+    "name": "play-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/play-circle.svg"
+  },
+  {
+    "id": "18:160",
+    "name": "up-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/up-square.svg"
+  },
+  {
+    "id": "18:163",
+    "name": "down-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/down-square.svg"
+  },
+  {
+    "id": "18:166",
+    "name": "left-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/left-square.svg"
+  },
+  {
+    "id": "18:169",
+    "name": "right-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/right-square.svg"
+  },
+  {
+    "id": "18:172",
+    "name": "login",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/login.svg"
+  },
+  {
+    "id": "18:174",
+    "name": "logout",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/logout.svg"
+  },
+  {
+    "id": "18:176",
+    "name": "menu-fold",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/menu-fold.svg"
+  },
+  {
+    "id": "18:178",
+    "name": "menu-unfold",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/menu-unfold.svg"
+  },
+  {
+    "id": "18:180",
+    "name": "border-bottom",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border-bottom.svg"
+  },
+  {
+    "id": "18:182",
+    "name": "border-horizontal",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border-horizontal.svg"
+  },
+  {
+    "id": "18:184",
+    "name": "border-inner",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border-inner.svg"
+  },
+  {
+    "id": "18:186",
+    "name": "border-outer",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border-outer.svg"
+  },
+  {
+    "id": "18:188",
+    "name": "border-left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border-left.svg"
+  },
+  {
+    "id": "18:190",
+    "name": "border-right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border-right.svg"
+  },
+  {
+    "id": "18:192",
+    "name": "border-top",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border-top.svg"
+  },
+  {
+    "id": "18:194",
+    "name": "border-verticle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border-verticle.svg"
+  },
+  {
+    "id": "18:196",
+    "name": "pic-center",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pic-center.svg"
+  },
+  {
+    "id": "18:198",
+    "name": "pic-left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pic-left.svg"
+  },
+  {
+    "id": "18:200",
+    "name": "pic-right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pic-right.svg"
+  },
+  {
+    "id": "18:202",
+    "name": "radius-bottomleft",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/radius-bottomleft.svg"
+  },
+  {
+    "id": "18:204",
+    "name": "radius-bottomright",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/radius-bottomright.svg"
+  },
+  {
+    "id": "18:206",
+    "name": "radius-upleft",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/radius-upleft.svg"
+  },
+  {
+    "id": "18:208",
+    "name": "radius-upright",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/radius-upright.svg"
+  },
+  {
+    "id": "18:210",
+    "name": "fullscreen",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fullscreen.svg"
+  },
+  {
+    "id": "18:212",
+    "name": "fullscreen-exit",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fullscreen-exit.svg"
+  },
+  {
+    "id": "18:217",
+    "name": "step-backward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/step-backward.svg"
+  },
+  {
+    "id": "18:219",
+    "name": "step-forward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/step-forward.svg"
+  },
+  {
+    "id": "18:221",
+    "name": "fast-backward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/fast-backward.svg"
+  },
+  {
+    "id": "18:223",
+    "name": "fast-forward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/fast-forward.svg"
+  },
+  {
+    "id": "18:225",
+    "name": "caret-up",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/caret-up.svg"
+  },
+  {
+    "id": "18:227",
+    "name": "caret-down",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/caret-down.svg"
+  },
+  {
+    "id": "18:229",
+    "name": "caret-left",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/caret-left.svg"
+  },
+  {
+    "id": "18:231",
+    "name": "caret-right",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/caret-right.svg"
+  },
+  {
+    "id": "18:233",
+    "name": "up-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/up-circle.svg"
+  },
+  {
+    "id": "18:235",
+    "name": "down-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/down-circle.svg"
+  },
+  {
+    "id": "18:237",
+    "name": "left-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/left-circle.svg"
+  },
+  {
+    "id": "18:239",
+    "name": "right-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/right-circle.svg"
+  },
+  {
+    "id": "18:241",
+    "name": "forward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/forward.svg"
+  },
+  {
+    "id": "18:243",
+    "name": "backward",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/backward.svg"
+  },
+  {
+    "id": "18:245",
+    "name": "play-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/play-circle.svg"
+  },
+  {
+    "id": "18:247",
+    "name": "up-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/up-square.svg"
+  },
+  {
+    "id": "18:249",
+    "name": "down-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/down-square.svg"
+  },
+  {
+    "id": "18:251",
+    "name": "left-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/left-square.svg"
+  },
+  {
+    "id": "18:253",
+    "name": "right-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Filled",
+    "path": "assets/icons/filled/right-square.svg"
+  },
+  {
+    "id": "18:258",
+    "name": "up-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/up-circle.svg"
+  },
+  {
+    "id": "18:262",
+    "name": "down-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/down-circle.svg"
+  },
+  {
+    "id": "18:266",
+    "name": "left-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/left-circle.svg"
+  },
+  {
+    "id": "18:270",
+    "name": "right-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/right-circle.svg"
+  },
+  {
+    "id": "18:274",
+    "name": "play-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/play-circle.svg"
+  },
+  {
+    "id": "18:278",
+    "name": "up-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/up-square.svg"
+  },
+  {
+    "id": "18:282",
+    "name": "down-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/down-square.svg"
+  },
+  {
+    "id": "18:286",
+    "name": "left-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/left-square.svg"
+  },
+  {
+    "id": "18:290",
+    "name": "right-square",
+    "width": 24,
+    "height": 24,
+    "category": "Directional",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/right-square.svg"
+  },
+  {
+    "id": "18:299",
+    "name": "question",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/question.svg"
+  },
+  {
+    "id": "18:301",
+    "name": "question-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/question-circle.svg"
+  },
+  {
+    "id": "18:304",
+    "name": "plus",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/plus.svg"
+  },
+  {
+    "id": "18:307",
+    "name": "plus-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/plus-circle.svg"
+  },
+  {
+    "id": "18:310",
+    "name": "pause",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pause.svg"
+  },
+  {
+    "id": "18:312",
+    "name": "pause-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pause-circle.svg"
+  },
+  {
+    "id": "18:314",
+    "name": "minus",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/minus.svg"
+  },
+  {
+    "id": "18:316",
+    "name": "minus-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/minus-circle.svg"
+  },
+  {
+    "id": "18:319",
+    "name": "plus-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/plus-square.svg"
+  },
+  {
+    "id": "18:322",
+    "name": "minus-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/minus-square.svg"
+  },
+  {
+    "id": "18:325",
+    "name": "info",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/info.svg"
+  },
+  {
+    "id": "18:327",
+    "name": "info-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/info-circle.svg"
+  },
+  {
+    "id": "18:330",
+    "name": "exclamation",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/exclamation.svg"
+  },
+  {
+    "id": "18:332",
+    "name": "exclamation-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/exclamation-circle.svg"
+  },
+  {
+    "id": "18:335",
+    "name": "close",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/close.svg"
+  },
+  {
+    "id": "18:337",
+    "name": "close-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/close-circle.svg"
+  },
+  {
+    "id": "18:339",
+    "name": "close-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/close-square.svg"
+  },
+  {
+    "id": "18:341",
+    "name": "check",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/check.svg"
+  },
+  {
+    "id": "18:343",
+    "name": "check-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/check-circle.svg"
+  },
+  {
+    "id": "18:346",
+    "name": "check-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/check-square.svg"
+  },
+  {
+    "id": "18:349",
+    "name": "clock-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/clock-circle.svg"
+  },
+  {
+    "id": "18:352",
+    "name": "warning",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/warning.svg"
+  },
+  {
+    "id": "18:354",
+    "name": "issues-close",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/issues-close.svg"
+  },
+  {
+    "id": "18:356",
+    "name": "stop",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/stop.svg"
+  },
+  {
+    "id": "18:361",
+    "name": "question-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/question-circle.svg"
+  },
+  {
+    "id": "18:363",
+    "name": "plus-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/plus-circle.svg"
+  },
+  {
+    "id": "18:365",
+    "name": "pause-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/pause-circle.svg"
+  },
+  {
+    "id": "18:367",
+    "name": "minus-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/minus-circle.svg"
+  },
+  {
+    "id": "18:369",
+    "name": "plus-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/plus-square.svg"
+  },
+  {
+    "id": "18:371",
+    "name": "minus-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/minus-square.svg"
+  },
+  {
+    "id": "18:373",
+    "name": "info-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/info-circle.svg"
+  },
+  {
+    "id": "18:375",
+    "name": "exclamation-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/exclamation-circle.svg"
+  },
+  {
+    "id": "18:377",
+    "name": "close-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/close-circle.svg"
+  },
+  {
+    "id": "18:379",
+    "name": "close-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/close-square.svg"
+  },
+  {
+    "id": "18:381",
+    "name": "check-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/check-circle.svg"
+  },
+  {
+    "id": "18:383",
+    "name": "check-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/check-square.svg"
+  },
+  {
+    "id": "18:385",
+    "name": "clock-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/clock-circle.svg"
+  },
+  {
+    "id": "18:387",
+    "name": "warning",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/warning.svg"
+  },
+  {
+    "id": "18:389",
+    "name": "stop",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Filled",
+    "path": "assets/icons/filled/stop.svg"
+  },
+  {
+    "id": "18:394",
+    "name": "question-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/question-circle.svg"
+  },
+  {
+    "id": "18:398",
+    "name": "plus-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/plus-circle.svg"
+  },
+  {
+    "id": "18:402",
+    "name": "pause-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/pause-circle.svg"
+  },
+  {
+    "id": "18:406",
+    "name": "minus-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/minus-circle.svg"
+  },
+  {
+    "id": "18:410",
+    "name": "plus-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/plus-square.svg"
+  },
+  {
+    "id": "18:414",
+    "name": "minus-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/minus-square.svg"
+  },
+  {
+    "id": "18:418",
+    "name": "info-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/info-circle.svg"
+  },
+  {
+    "id": "18:422",
+    "name": "exclamation-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/exclamation-circle.svg"
+  },
+  {
+    "id": "18:426",
+    "name": "close-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/close-circle.svg"
+  },
+  {
+    "id": "18:430",
+    "name": "close-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/close-square.svg"
+  },
+  {
+    "id": "18:434",
+    "name": "check-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/check-circle.svg"
+  },
+  {
+    "id": "18:438",
+    "name": "check-square",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/check-square.svg"
+  },
+  {
+    "id": "18:442",
+    "name": "clock-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/clock-circle.svg"
+  },
+  {
+    "id": "18:446",
+    "name": "warning",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/warning.svg"
+  },
+  {
+    "id": "18:450",
+    "name": "stop",
+    "width": 24,
+    "height": 24,
+    "category": "Suggested",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/stop.svg"
+  },
+  {
+    "id": "18:458",
+    "name": "edit",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/edit.svg"
+  },
+  {
+    "id": "18:460",
+    "name": "form",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/form.svg"
+  },
+  {
+    "id": "18:463",
+    "name": "copy",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/copy.svg"
+  },
+  {
+    "id": "18:465",
+    "name": "scissor",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/scissor.svg"
+  },
+  {
+    "id": "18:467",
+    "name": "delete",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/delete.svg"
+  },
+  {
+    "id": "18:469",
+    "name": "snippets",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/snippets.svg"
+  },
+  {
+    "id": "18:471",
+    "name": "diff",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/diff.svg"
+  },
+  {
+    "id": "18:473",
+    "name": "highlight",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/highlight.svg"
+  },
+  {
+    "id": "18:475",
+    "name": "align-center",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/align-center.svg"
+  },
+  {
+    "id": "18:477",
+    "name": "align-left",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/align-left.svg"
+  },
+  {
+    "id": "18:479",
+    "name": "align-right",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/align-right.svg"
+  },
+  {
+    "id": "18:481",
+    "name": "bg-colors",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bg-colors.svg"
+  },
+  {
+    "id": "18:483",
+    "name": "bold",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bold.svg"
+  },
+  {
+    "id": "18:485",
+    "name": "italic",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/italic.svg"
+  },
+  {
+    "id": "18:487",
+    "name": "underline",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/underline.svg"
+  },
+  {
+    "id": "18:489",
+    "name": "strikethrough",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/strikethrough.svg"
+  },
+  {
+    "id": "18:491",
+    "name": "redo",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/redo.svg"
+  },
+  {
+    "id": "18:493",
+    "name": "undo",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/undo.svg"
+  },
+  {
+    "id": "18:495",
+    "name": "zoom-in",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/zoom-in.svg"
+  },
+  {
+    "id": "18:497",
+    "name": "zoom-out",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/zoom-out.svg"
+  },
+  {
+    "id": "18:499",
+    "name": "font-colors",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/font-colors.svg"
+  },
+  {
+    "id": "18:501",
+    "name": "font-size",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/font-size.svg"
+  },
+  {
+    "id": "18:503",
+    "name": "line-height",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/line-height.svg"
+  },
+  {
+    "id": "18:505",
+    "name": "dash",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dash.svg"
+  },
+  {
+    "id": "18:507",
+    "name": "small-dash",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/small-dash.svg"
+  },
+  {
+    "id": "18:509",
+    "name": "sort-ascending",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/sort-ascending.svg"
+  },
+  {
+    "id": "18:511",
+    "name": "sort-descending",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/sort-descending.svg"
+  },
+  {
+    "id": "18:513",
+    "name": "drag",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/drag.svg"
+  },
+  {
+    "id": "18:515",
+    "name": "ordered-list",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ordered-list.svg"
+  },
+  {
+    "id": "18:517",
+    "name": "unordered-list",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/unordered-list.svg"
+  },
+  {
+    "id": "18:519",
+    "name": "radius-setting",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/radius-setting.svg"
+  },
+  {
+    "id": "18:521",
+    "name": "column-width",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/column-width.svg"
+  },
+  {
+    "id": "18:523",
+    "name": "column-height",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/column-height.svg"
+  },
+  {
+    "id": "18:528",
+    "name": "edit",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Filled",
+    "path": "assets/icons/filled/edit.svg"
+  },
+  {
+    "id": "18:530",
+    "name": "copy",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Filled",
+    "path": "assets/icons/filled/copy.svg"
+  },
+  {
+    "id": "18:532",
+    "name": "delete",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Filled",
+    "path": "assets/icons/filled/delete.svg"
+  },
+  {
+    "id": "18:534",
+    "name": "snippets",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Filled",
+    "path": "assets/icons/filled/snippets.svg"
+  },
+  {
+    "id": "18:536",
+    "name": "diff",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Filled",
+    "path": "assets/icons/filled/diff.svg"
+  },
+  {
+    "id": "18:538",
+    "name": "highlight",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Filled",
+    "path": "assets/icons/filled/highlight.svg"
+  },
+  {
+    "id": "18:543",
+    "name": "edit",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/edit.svg"
+  },
+  {
+    "id": "18:546",
+    "name": "copy",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/copy.svg"
+  },
+  {
+    "id": "18:550",
+    "name": "delete",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/delete.svg"
+  },
+  {
+    "id": "18:553",
+    "name": "snippets",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/snippets.svg"
+  },
+  {
+    "id": "18:556",
+    "name": "diff",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/diff.svg"
+  },
+  {
+    "id": "18:561",
+    "name": "highlight",
+    "width": 24,
+    "height": 24,
+    "category": "Editor",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/highlight.svg"
+  },
+  {
+    "id": "18:569",
+    "name": "area-chart",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/area-chart.svg"
+  },
+  {
+    "id": "18:571",
+    "name": "pie-chart",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pie-chart.svg"
+  },
+  {
+    "id": "18:573",
+    "name": "bar-chart",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bar-chart.svg"
+  },
+  {
+    "id": "18:575",
+    "name": "dot-chart",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dot-chart.svg"
+  },
+  {
+    "id": "18:577",
+    "name": "line-chart",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/line-chart.svg"
+  },
+  {
+    "id": "18:579",
+    "name": "radar-chart",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/radar-chart.svg"
+  },
+  {
+    "id": "18:581",
+    "name": "heat-map",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/heat-map.svg"
+  },
+  {
+    "id": "18:583",
+    "name": "fall",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fall.svg"
+  },
+  {
+    "id": "18:585",
+    "name": "rise",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/rise.svg"
+  },
+  {
+    "id": "18:587",
+    "name": "stock",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/stock.svg"
+  },
+  {
+    "id": "18:589",
+    "name": "box-plot",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/box-plot.svg"
+  },
+  {
+    "id": "18:591",
+    "name": "fund",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fund.svg"
+  },
+  {
+    "id": "18:593",
+    "name": "sliders",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/sliders.svg"
+  },
+  {
+    "id": "18:598",
+    "name": "pie-chart",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Filled",
+    "path": "assets/icons/filled/pie-chart.svg"
+  },
+  {
+    "id": "18:600",
+    "name": "box-plot",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Filled",
+    "path": "assets/icons/filled/box-plot.svg"
+  },
+  {
+    "id": "18:602",
+    "name": "fund",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Filled",
+    "path": "assets/icons/filled/fund.svg"
+  },
+  {
+    "id": "18:604",
+    "name": "sliders",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Filled",
+    "path": "assets/icons/filled/sliders.svg"
+  },
+  {
+    "id": "18:609",
+    "name": "pie-chart",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/pie-chart.svg"
+  },
+  {
+    "id": "18:615",
+    "name": "box-plot",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/box-plot.svg"
+  },
+  {
+    "id": "18:618",
+    "name": "fund",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/fund.svg"
+  },
+  {
+    "id": "18:622",
+    "name": "sliders",
+    "width": 24,
+    "height": 24,
+    "category": "Data",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/sliders.svg"
+  },
+  {
+    "id": "18:630",
+    "name": "android",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/android.svg"
+  },
+  {
+    "id": "18:632",
+    "name": "apple",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/apple.svg"
+  },
+  {
+    "id": "18:634",
+    "name": "windows",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/windows.svg"
+  },
+  {
+    "id": "18:636",
+    "name": "ie",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ie.svg"
+  },
+  {
+    "id": "18:638",
+    "name": "chrome",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/chrome.svg"
+  },
+  {
+    "id": "18:640",
+    "name": "github",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/github.svg"
+  },
+  {
+    "id": "18:642",
+    "name": "aliwangwang",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/aliwangwang.svg"
+  },
+  {
+    "id": "18:644",
+    "name": "dingding",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dingding.svg"
+  },
+  {
+    "id": "18:646",
+    "name": "weibo-square",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/weibo-square.svg"
+  },
+  {
+    "id": "18:648",
+    "name": "weibo-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/weibo-circle.svg"
+  },
+  {
+    "id": "18:650",
+    "name": "taobao-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/taobao-circle.svg"
+  },
+  {
+    "id": "18:652",
+    "name": "html5",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/html5.svg"
+  },
+  {
+    "id": "18:654",
+    "name": "weibo",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/weibo.svg"
+  },
+  {
+    "id": "18:656",
+    "name": "twitter",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/twitter.svg"
+  },
+  {
+    "id": "18:658",
+    "name": "wechat",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/wechat.svg"
+  },
+  {
+    "id": "18:660",
+    "name": "whats-app",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/whats-app.svg"
+  },
+  {
+    "id": "18:663",
+    "name": "youtube",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/youtube.svg"
+  },
+  {
+    "id": "18:665",
+    "name": "alipay-circle 1",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/alipay-circle-1.svg"
+  },
+  {
+    "id": "18:667",
+    "name": "taobao",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/taobao.svg"
+  },
+  {
+    "id": "18:669",
+    "name": "dingtalk",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dingtalk.svg"
+  },
+  {
+    "id": "18:671",
+    "name": "skype",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/skype.svg"
+  },
+  {
+    "id": "18:673",
+    "name": "qq",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/qq.svg"
+  },
+  {
+    "id": "18:675",
+    "name": "medium-workmark",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/medium-workmark.svg"
+  },
+  {
+    "id": "18:677",
+    "name": "gitlab",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/gitlab.svg"
+  },
+  {
+    "id": "18:679",
+    "name": "medium",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/medium.svg"
+  },
+  {
+    "id": "18:681",
+    "name": "linkedin",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/linkedin.svg"
+  },
+  {
+    "id": "18:683",
+    "name": "google-plus",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/google-plus.svg"
+  },
+  {
+    "id": "18:685",
+    "name": "dropbox",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dropbox.svg"
+  },
+  {
+    "id": "18:687",
+    "name": "facebook",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/facebook.svg"
+  },
+  {
+    "id": "18:689",
+    "name": "codepen",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/codepen.svg"
+  },
+  {
+    "id": "18:691",
+    "name": "code-sandbox",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/code-sandbox.svg"
+  },
+  {
+    "id": "18:693",
+    "name": "amazon",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/amazon.svg"
+  },
+  {
+    "id": "18:695",
+    "name": "google",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/google.svg"
+  },
+  {
+    "id": "18:697",
+    "name": "codepen-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/codepen-circle.svg"
+  },
+  {
+    "id": "18:699",
+    "name": "alipay",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/alipay.svg"
+  },
+  {
+    "id": "18:701",
+    "name": "ant-design",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ant-design.svg"
+  },
+  {
+    "id": "18:703",
+    "name": "ant-cloud",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ant-cloud.svg"
+  },
+  {
+    "id": "18:705",
+    "name": "aliyun",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/aliyun.svg"
+  },
+  {
+    "id": "18:707",
+    "name": "zhihu",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/zhihu.svg"
+  },
+  {
+    "id": "18:709",
+    "name": "slack",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/slack.svg"
+  },
+  {
+    "id": "18:711",
+    "name": "slack-square",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/slack-square.svg"
+  },
+  {
+    "id": "18:713",
+    "name": "behance",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/behance.svg"
+  },
+  {
+    "id": "18:715",
+    "name": "behance-square",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/behance-square.svg"
+  },
+  {
+    "id": "18:717",
+    "name": "dribbble",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dribbble.svg"
+  },
+  {
+    "id": "18:719",
+    "name": "dribbble-square",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dribbble-square.svg"
+  },
+  {
+    "id": "18:721",
+    "name": "instagram",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/instagram.svg"
+  },
+  {
+    "id": "18:723",
+    "name": "yuque",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/yuque.svg"
+  },
+  {
+    "id": "18:725",
+    "name": "alibaba",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/alibaba.svg"
+  },
+  {
+    "id": "18:727",
+    "name": "yahoo",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/yahoo.svg"
+  },
+  {
+    "id": "18:729",
+    "name": "reddit",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/reddit.svg"
+  },
+  {
+    "id": "18:731",
+    "name": "sketch",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/sketch.svg"
+  },
+  {
+    "id": "18:733",
+    "name": "wechat-work",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/wechat-work.svg"
+  },
+  {
+    "id": "18:735",
+    "name": "open-a-i",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/open-a-i.svg"
+  },
+  {
+    "id": "18:737",
+    "name": "discord",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/discord.svg"
+  },
+  {
+    "id": "18:739",
+    "name": "x",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/x.svg"
+  },
+  {
+    "id": "18:741",
+    "name": "bilibili",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bilibili.svg"
+  },
+  {
+    "id": "18:743",
+    "name": "pinterest",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pinterest.svg"
+  },
+  {
+    "id": "18:745",
+    "name": "tik-tok",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/tik-tok.svg"
+  },
+  {
+    "id": "18:747",
+    "name": "spotify",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/spotify.svg"
+  },
+  {
+    "id": "18:749",
+    "name": "twitch",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/twitch.svg"
+  },
+  {
+    "id": "18:751",
+    "name": "linux",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/linux.svg"
+  },
+  {
+    "id": "18:753",
+    "name": "java",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/java.svg"
+  },
+  {
+    "id": "18:755",
+    "name": "java-script",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/java-script.svg"
+  },
+  {
+    "id": "18:757",
+    "name": "python",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/python.svg"
+  },
+  {
+    "id": "18:760",
+    "name": "ruby",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ruby.svg"
+  },
+  {
+    "id": "18:762",
+    "name": "dot-net",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dot-net.svg"
+  },
+  {
+    "id": "18:765",
+    "name": "kubernetes",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/kubernetes.svg"
+  },
+  {
+    "id": "18:767",
+    "name": "docker",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/docker.svg"
+  },
+  {
+    "id": "18:769",
+    "name": "baidu",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/baidu.svg"
+  },
+  {
+    "id": "18:771",
+    "name": "harmony-o-s",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/harmony-o-s.svg"
+  },
+  {
+    "id": "18:776",
+    "name": "android",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/android.svg"
+  },
+  {
+    "id": "18:778",
+    "name": "apple",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/apple.svg"
+  },
+  {
+    "id": "18:780",
+    "name": "windows",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/windows.svg"
+  },
+  {
+    "id": "18:782",
+    "name": "chrome",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/chrome.svg"
+  },
+  {
+    "id": "18:784",
+    "name": "github",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/github.svg"
+  },
+  {
+    "id": "18:786",
+    "name": "aliwangwang",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/aliwangwang.svg"
+  },
+  {
+    "id": "18:788",
+    "name": "weibo-square",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/weibo-square.svg"
+  },
+  {
+    "id": "18:790",
+    "name": "weibo-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/weibo-circle.svg"
+  },
+  {
+    "id": "18:792",
+    "name": "taobao-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/taobao-circle.svg"
+  },
+  {
+    "id": "18:794",
+    "name": "html5",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/html5.svg"
+  },
+  {
+    "id": "18:796",
+    "name": "wechat",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/wechat.svg"
+  },
+  {
+    "id": "18:798",
+    "name": "youtube",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/youtube.svg"
+  },
+  {
+    "id": "18:800",
+    "name": "alipay-circle 1",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/alipay-circle-1.svg"
+  },
+  {
+    "id": "18:802",
+    "name": "skype",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/skype.svg"
+  },
+  {
+    "id": "18:804",
+    "name": "gitlab",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/gitlab.svg"
+  },
+  {
+    "id": "18:806",
+    "name": "linkedin",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/linkedin.svg"
+  },
+  {
+    "id": "18:808",
+    "name": "facebook",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/facebook.svg"
+  },
+  {
+    "id": "18:810",
+    "name": "code-sandbox-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/code-sandbox-circle.svg"
+  },
+  {
+    "id": "18:812",
+    "name": "codepen-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/codepen-circle.svg"
+  },
+  {
+    "id": "18:814",
+    "name": "slack-square",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/slack-square.svg"
+  },
+  {
+    "id": "18:816",
+    "name": "behance-square",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/behance-square.svg"
+  },
+  {
+    "id": "18:818",
+    "name": "dribbble-square",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/dribbble-square.svg"
+  },
+  {
+    "id": "18:820",
+    "name": "instagram",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/instagram.svg"
+  },
+  {
+    "id": "18:822",
+    "name": "yuque",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/yuque.svg"
+  },
+  {
+    "id": "18:824",
+    "name": "yahoo",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/yahoo.svg"
+  },
+  {
+    "id": "18:826",
+    "name": "wechat-work",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/wechat-work.svg"
+  },
+  {
+    "id": "18:828",
+    "name": "open-a-i",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/open-a-i.svg"
+  },
+  {
+    "id": "18:830",
+    "name": "discord",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/discord.svg"
+  },
+  {
+    "id": "18:832",
+    "name": "x",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/x.svg"
+  },
+  {
+    "id": "18:837",
+    "name": "bilibili",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/bilibili.svg"
+  },
+  {
+    "id": "18:840",
+    "name": "pinterest",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/pinterest.svg"
+  },
+  {
+    "id": "18:842",
+    "name": "tik-tok",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/tik-tok.svg"
+  },
+  {
+    "id": "18:844",
+    "name": "spotify",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/spotify.svg"
+  },
+  {
+    "id": "18:846",
+    "name": "twitch",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Filled",
+    "path": "assets/icons/filled/twitch.svg"
+  },
+  {
+    "id": "18:852",
+    "name": "html5",
+    "width": 24,
+    "height": 24,
+    "category": "Brand and Logos",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/html5.svg"
+  },
+  {
+    "id": "18:861",
+    "name": "account-book",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/account-book.svg"
+  },
+  {
+    "id": "18:863",
+    "name": "aim",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/aim.svg"
+  },
+  {
+    "id": "18:866",
+    "name": "alert",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/alert.svg"
+  },
+  {
+    "id": "18:868",
+    "name": "apartment",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/apartment.svg"
+  },
+  {
+    "id": "18:870",
+    "name": "api",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/api.svg"
+  },
+  {
+    "id": "18:872",
+    "name": "appstore-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/appstore-add.svg"
+  },
+  {
+    "id": "18:874",
+    "name": "appstore",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/appstore.svg"
+  },
+  {
+    "id": "18:876",
+    "name": "audio",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/audio.svg"
+  },
+  {
+    "id": "18:878",
+    "name": "audio-muted",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/audio-muted.svg"
+  },
+  {
+    "id": "18:881",
+    "name": "audit",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/audit.svg"
+  },
+  {
+    "id": "18:883",
+    "name": "bank",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bank.svg"
+  },
+  {
+    "id": "18:885",
+    "name": "barcode",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/barcode.svg"
+  },
+  {
+    "id": "18:887",
+    "name": "bars",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bars.svg"
+  },
+  {
+    "id": "18:889",
+    "name": "bell",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bell.svg"
+  },
+  {
+    "id": "18:891",
+    "name": "block",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/block.svg"
+  },
+  {
+    "id": "18:893",
+    "name": "book",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/book.svg"
+  },
+  {
+    "id": "18:895",
+    "name": "border",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/border.svg"
+  },
+  {
+    "id": "18:897",
+    "name": "borderless-table",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/borderless-table.svg"
+  },
+  {
+    "id": "18:899",
+    "name": "branches",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/branches.svg"
+  },
+  {
+    "id": "18:901",
+    "name": "bug",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bug.svg"
+  },
+  {
+    "id": "18:904",
+    "name": "build",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/build.svg"
+  },
+  {
+    "id": "18:906",
+    "name": "bulb",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/bulb.svg"
+  },
+  {
+    "id": "18:908",
+    "name": "calculator",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/calculator.svg"
+  },
+  {
+    "id": "18:910",
+    "name": "calendar",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/calendar.svg"
+  },
+  {
+    "id": "18:912",
+    "name": "camera",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/camera.svg"
+  },
+  {
+    "id": "18:914",
+    "name": "car",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/car.svg"
+  },
+  {
+    "id": "18:916",
+    "name": "carry-out",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/carry-out.svg"
+  },
+  {
+    "id": "18:918",
+    "name": "ci-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ci-circle.svg"
+  },
+  {
+    "id": "18:920",
+    "name": "ci",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ci.svg"
+  },
+  {
+    "id": "18:922",
+    "name": "clear",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/clear.svg"
+  },
+  {
+    "id": "18:924",
+    "name": "cloud-download",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/cloud-download.svg"
+  },
+  {
+    "id": "18:927",
+    "name": "cloud",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/cloud.svg"
+  },
+  {
+    "id": "18:929",
+    "name": "cloud-server",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/cloud-server.svg"
+  },
+  {
+    "id": "18:933",
+    "name": "cloud-sync",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/cloud-sync.svg"
+  },
+  {
+    "id": "18:936",
+    "name": "cloud-upload",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/cloud-upload.svg"
+  },
+  {
+    "id": "18:939",
+    "name": "cluster",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/cluster.svg"
+  },
+  {
+    "id": "18:941",
+    "name": "code",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/code.svg"
+  },
+  {
+    "id": "18:943",
+    "name": "coffee",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/coffee.svg"
+  },
+  {
+    "id": "18:945",
+    "name": "comment",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/comment.svg"
+  },
+  {
+    "id": "18:949",
+    "name": "compass",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/compass.svg"
+  },
+  {
+    "id": "18:951",
+    "name": "compress",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/compress.svg"
+  },
+  {
+    "id": "18:953",
+    "name": "console-sql",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/console-sql.svg"
+  },
+  {
+    "id": "18:957",
+    "name": "contacts",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/contacts.svg"
+  },
+  {
+    "id": "18:959",
+    "name": "container",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/container.svg"
+  },
+  {
+    "id": "18:961",
+    "name": "control",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/control.svg"
+  },
+  {
+    "id": "18:963",
+    "name": "copyright",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/copyright.svg"
+  },
+  {
+    "id": "18:965",
+    "name": "credit-card",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/credit-card.svg"
+  },
+  {
+    "id": "18:967",
+    "name": "crown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/crown.svg"
+  },
+  {
+    "id": "18:969",
+    "name": "customer-service",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/customer-service.svg"
+  },
+  {
+    "id": "18:971",
+    "name": "dashboard",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dashboard.svg"
+  },
+  {
+    "id": "18:973",
+    "name": "database",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/database.svg"
+  },
+  {
+    "id": "18:975",
+    "name": "delete-column",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/delete-column.svg"
+  },
+  {
+    "id": "18:977",
+    "name": "delete-row",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/delete-row.svg"
+  },
+  {
+    "id": "18:979",
+    "name": "delivered-procedure",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/delivered-procedure.svg"
+  },
+  {
+    "id": "18:981",
+    "name": "deployment-unit",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/deployment-unit.svg"
+  },
+  {
+    "id": "18:983",
+    "name": "desktop",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/desktop.svg"
+  },
+  {
+    "id": "18:985",
+    "name": "disconnect",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/disconnect.svg"
+  },
+  {
+    "id": "18:987",
+    "name": "dislike",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dislike.svg"
+  },
+  {
+    "id": "18:989",
+    "name": "dollar",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/dollar.svg"
+  },
+  {
+    "id": "18:991",
+    "name": "download",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/download.svg"
+  },
+  {
+    "id": "18:993",
+    "name": "ellipsis",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ellipsis.svg"
+  },
+  {
+    "id": "18:995",
+    "name": "environment",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/environment.svg"
+  },
+  {
+    "id": "18:997",
+    "name": "euro-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/euro-circle.svg"
+  },
+  {
+    "id": "18:999",
+    "name": "euro",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/euro.svg"
+  },
+  {
+    "id": "18:1001",
+    "name": "exception",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/exception.svg"
+  },
+  {
+    "id": "18:1003",
+    "name": "expand-alt",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/expand-alt.svg"
+  },
+  {
+    "id": "18:1005",
+    "name": "expand",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/expand.svg"
+  },
+  {
+    "id": "18:1007",
+    "name": "experiment",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/experiment.svg"
+  },
+  {
+    "id": "18:1009",
+    "name": "export",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/export.svg"
+  },
+  {
+    "id": "18:1011",
+    "name": "eye",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/eye.svg"
+  },
+  {
+    "id": "18:1013",
+    "name": "eye-invisible",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/eye-invisible.svg"
+  },
+  {
+    "id": "18:1016",
+    "name": "field-binary",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/field-binary.svg"
+  },
+  {
+    "id": "18:1018",
+    "name": "field-number",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/field-number.svg"
+  },
+  {
+    "id": "18:1020",
+    "name": "field-string",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/field-string.svg"
+  },
+  {
+    "id": "18:1022",
+    "name": "field-time",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/field-time.svg"
+  },
+  {
+    "id": "18:1025",
+    "name": "file-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-add.svg"
+  },
+  {
+    "id": "18:1027",
+    "name": "file-done",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-done.svg"
+  },
+  {
+    "id": "18:1029",
+    "name": "file-excel",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-excel.svg"
+  },
+  {
+    "id": "18:1031",
+    "name": "file-exclamation",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-exclamation.svg"
+  },
+  {
+    "id": "18:1033",
+    "name": "file",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file.svg"
+  },
+  {
+    "id": "18:1035",
+    "name": "file-gif",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-gif.svg"
+  },
+  {
+    "id": "18:1039",
+    "name": "file-image",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-image.svg"
+  },
+  {
+    "id": "18:1041",
+    "name": "file-jpg",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-jpg.svg"
+  },
+  {
+    "id": "18:1043",
+    "name": "file-markdown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-markdown.svg"
+  },
+  {
+    "id": "18:1045",
+    "name": "file-pdf",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-pdf.svg"
+  },
+  {
+    "id": "18:1047",
+    "name": "file-ppt",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-ppt.svg"
+  },
+  {
+    "id": "18:1049",
+    "name": "file-protect",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-protect.svg"
+  },
+  {
+    "id": "18:1051",
+    "name": "file-search",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-search.svg"
+  },
+  {
+    "id": "18:1053",
+    "name": "file-sync",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-sync.svg"
+  },
+  {
+    "id": "18:1055",
+    "name": "file-text",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-text.svg"
+  },
+  {
+    "id": "18:1057",
+    "name": "file-unknown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-unknown.svg"
+  },
+  {
+    "id": "18:1059",
+    "name": "file-word",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-word.svg"
+  },
+  {
+    "id": "18:1061",
+    "name": "file-zip",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/file-zip.svg"
+  },
+  {
+    "id": "18:1063",
+    "name": "filter",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/filter.svg"
+  },
+  {
+    "id": "18:1065",
+    "name": "fire",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fire.svg"
+  },
+  {
+    "id": "18:1067",
+    "name": "flag",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/flag.svg"
+  },
+  {
+    "id": "18:1069",
+    "name": "folder-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/folder-add.svg"
+  },
+  {
+    "id": "18:1071",
+    "name": "folder",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/folder.svg"
+  },
+  {
+    "id": "18:1073",
+    "name": "folder-open",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/folder-open.svg"
+  },
+  {
+    "id": "18:1075",
+    "name": "folder-view",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/folder-view.svg"
+  },
+  {
+    "id": "18:1079",
+    "name": "fork",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fork.svg"
+  },
+  {
+    "id": "18:1081",
+    "name": "format-painter",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/format-painter.svg"
+  },
+  {
+    "id": "18:1083",
+    "name": "frown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/frown.svg"
+  },
+  {
+    "id": "18:1085",
+    "name": "function",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/function.svg"
+  },
+  {
+    "id": "18:1087",
+    "name": "fund-projection-screen",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fund-projection-screen.svg"
+  },
+  {
+    "id": "18:1090",
+    "name": "fund-view",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/fund-view.svg"
+  },
+  {
+    "id": "18:1094",
+    "name": "funnel-plot",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/funnel-plot.svg"
+  },
+  {
+    "id": "18:1096",
+    "name": "gateway",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/gateway.svg"
+  },
+  {
+    "id": "18:1098",
+    "name": "gif",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/gif.svg"
+  },
+  {
+    "id": "18:1100",
+    "name": "gift",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/gift.svg"
+  },
+  {
+    "id": "18:1102",
+    "name": "global",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/global.svg"
+  },
+  {
+    "id": "18:1104",
+    "name": "gold",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/gold.svg"
+  },
+  {
+    "id": "18:1106",
+    "name": "group",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/group.svg"
+  },
+  {
+    "id": "18:1109",
+    "name": "hdd",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/hdd.svg"
+  },
+  {
+    "id": "18:1111",
+    "name": "heart",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/heart.svg"
+  },
+  {
+    "id": "18:1113",
+    "name": "history",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/history.svg"
+  },
+  {
+    "id": "18:1115",
+    "name": "holder",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/holder.svg"
+  },
+  {
+    "id": "18:1117",
+    "name": "home",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/home.svg"
+  },
+  {
+    "id": "18:1119",
+    "name": "hourglass",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/hourglass.svg"
+  },
+  {
+    "id": "18:1121",
+    "name": "idcard",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/idcard.svg"
+  },
+  {
+    "id": "18:1123",
+    "name": "import",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/import.svg"
+  },
+  {
+    "id": "18:1125",
+    "name": "inbox",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/inbox.svg"
+  },
+  {
+    "id": "18:1127",
+    "name": "insert-row-above",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/insert-row-above.svg"
+  },
+  {
+    "id": "18:1129",
+    "name": "insert-row-below",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/insert-row-below.svg"
+  },
+  {
+    "id": "18:1131",
+    "name": "insert-row-left",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/insert-row-left.svg"
+  },
+  {
+    "id": "18:1133",
+    "name": "insert-row-right",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/insert-row-right.svg"
+  },
+  {
+    "id": "18:1135",
+    "name": "insurance",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/insurance.svg"
+  },
+  {
+    "id": "18:1137",
+    "name": "interaction",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/interaction.svg"
+  },
+  {
+    "id": "18:1139",
+    "name": "key",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/key.svg"
+  },
+  {
+    "id": "18:1141",
+    "name": "laptop",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/laptop.svg"
+  },
+  {
+    "id": "18:1143",
+    "name": "layout",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/layout.svg"
+  },
+  {
+    "id": "18:1145",
+    "name": "like",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/like.svg"
+  },
+  {
+    "id": "18:1147",
+    "name": "line",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/line.svg"
+  },
+  {
+    "id": "18:1149",
+    "name": "link",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/link.svg"
+  },
+  {
+    "id": "18:1151",
+    "name": "loading-3-quarters",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/loading-3-quarters.svg"
+  },
+  {
+    "id": "18:1153",
+    "name": "loading",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/loading.svg"
+  },
+  {
+    "id": "18:1155",
+    "name": "lock",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/lock.svg"
+  },
+  {
+    "id": "18:1157",
+    "name": "mac-command",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/mac-command.svg"
+  },
+  {
+    "id": "18:1160",
+    "name": "mail",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/mail.svg"
+  },
+  {
+    "id": "18:1162",
+    "name": "man",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/man.svg"
+  },
+  {
+    "id": "18:1164",
+    "name": "medicine-box",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/medicine-box.svg"
+  },
+  {
+    "id": "18:1166",
+    "name": "meh",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/meh.svg"
+  },
+  {
+    "id": "18:1168",
+    "name": "menu",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/menu.svg"
+  },
+  {
+    "id": "18:1170",
+    "name": "merge-cells",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/merge-cells.svg"
+  },
+  {
+    "id": "18:1172",
+    "name": "merge",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/merge.svg"
+  },
+  {
+    "id": "18:1175",
+    "name": "message",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/message.svg"
+  },
+  {
+    "id": "18:1177",
+    "name": "mobile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/mobile.svg"
+  },
+  {
+    "id": "18:1179",
+    "name": "money-collect",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/money-collect.svg"
+  },
+  {
+    "id": "18:1181",
+    "name": "monitor",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/monitor.svg"
+  },
+  {
+    "id": "18:1183",
+    "name": "Frame",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/frame.svg"
+  },
+  {
+    "id": "18:1185",
+    "name": "more",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/more.svg"
+  },
+  {
+    "id": "18:1187",
+    "name": "muted",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/muted.svg"
+  },
+  {
+    "id": "18:1189",
+    "name": "node-collapse",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/node-collapse.svg"
+  },
+  {
+    "id": "18:1191",
+    "name": "node-expand",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/node-expand.svg"
+  },
+  {
+    "id": "18:1193",
+    "name": "node-index",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/node-index.svg"
+  },
+  {
+    "id": "18:1195",
+    "name": "notification",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/notification.svg"
+  },
+  {
+    "id": "18:1197",
+    "name": "number",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/number.svg"
+  },
+  {
+    "id": "18:1199",
+    "name": "one-to-one",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/one-to-one.svg"
+  },
+  {
+    "id": "18:1203",
+    "name": "paper-clip",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/paper-clip.svg"
+  },
+  {
+    "id": "18:1205",
+    "name": "partition",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/partition.svg"
+  },
+  {
+    "id": "18:1207",
+    "name": "pay-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pay-circle.svg"
+  },
+  {
+    "id": "18:1209",
+    "name": "percentage",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/percentage.svg"
+  },
+  {
+    "id": "18:1211",
+    "name": "phone",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/phone.svg"
+  },
+  {
+    "id": "18:1213",
+    "name": "picture",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/picture.svg"
+  },
+  {
+    "id": "18:1215",
+    "name": "play-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/play-square.svg"
+  },
+  {
+    "id": "18:1218",
+    "name": "pound-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pound-circle.svg"
+  },
+  {
+    "id": "18:1220",
+    "name": "pound",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pound.svg"
+  },
+  {
+    "id": "18:1222",
+    "name": "poweroff",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/poweroff.svg"
+  },
+  {
+    "id": "18:1224",
+    "name": "printer",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/printer.svg"
+  },
+  {
+    "id": "18:1226",
+    "name": "product",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/product.svg"
+  },
+  {
+    "id": "18:1228",
+    "name": "profile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/profile.svg"
+  },
+  {
+    "id": "18:1230",
+    "name": "project",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/project.svg"
+  },
+  {
+    "id": "18:1232",
+    "name": "property-safety",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/property-safety.svg"
+  },
+  {
+    "id": "18:1234",
+    "name": "pull-request",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pull-request.svg"
+  },
+  {
+    "id": "18:1236",
+    "name": "pushpin",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/pushpin.svg"
+  },
+  {
+    "id": "18:1238",
+    "name": "qrcode",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/qrcode.svg"
+  },
+  {
+    "id": "18:1240",
+    "name": "read",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/read.svg"
+  },
+  {
+    "id": "18:1242",
+    "name": "reconciliation",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/reconciliation.svg"
+  },
+  {
+    "id": "18:1244",
+    "name": "red-envelope",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/red-envelope.svg"
+  },
+  {
+    "id": "18:1246",
+    "name": "reload",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/reload.svg"
+  },
+  {
+    "id": "18:1248",
+    "name": "rest",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/rest.svg"
+  },
+  {
+    "id": "18:1251",
+    "name": "robot",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/robot.svg"
+  },
+  {
+    "id": "18:1253",
+    "name": "rocket",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/rocket.svg"
+  },
+  {
+    "id": "18:1255",
+    "name": "rotate-left",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/rotate-left.svg"
+  },
+  {
+    "id": "18:1258",
+    "name": "rotate-right",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/rotate-right.svg"
+  },
+  {
+    "id": "18:1261",
+    "name": "safety-certificate",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/safety-certificate.svg"
+  },
+  {
+    "id": "18:1263",
+    "name": "safety",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/safety.svg"
+  },
+  {
+    "id": "18:1266",
+    "name": "save",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/save.svg"
+  },
+  {
+    "id": "18:1268",
+    "name": "scan",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/scan.svg"
+  },
+  {
+    "id": "18:1270",
+    "name": "schedule",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/schedule.svg"
+  },
+  {
+    "id": "18:1272",
+    "name": "search",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/search.svg"
+  },
+  {
+    "id": "18:1274",
+    "name": "security-scan",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/security-scan.svg"
+  },
+  {
+    "id": "18:1276",
+    "name": "select",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/select.svg"
+  },
+  {
+    "id": "18:1278",
+    "name": "send",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/send.svg"
+  },
+  {
+    "id": "18:1280",
+    "name": "setting",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/setting.svg"
+  },
+  {
+    "id": "18:1282",
+    "name": "shake",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/shake.svg"
+  },
+  {
+    "id": "18:1284",
+    "name": "share-alt",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/share-alt.svg"
+  },
+  {
+    "id": "18:1286",
+    "name": "shop",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/shop.svg"
+  },
+  {
+    "id": "18:1288",
+    "name": "shopping-cart",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/shopping-cart.svg"
+  },
+  {
+    "id": "18:1290",
+    "name": "shopping",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/shopping.svg"
+  },
+  {
+    "id": "18:1292",
+    "name": "signature",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/signature.svg"
+  },
+  {
+    "id": "18:1294",
+    "name": "sisternode",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/sisternode.svg"
+  },
+  {
+    "id": "18:1296",
+    "name": "skin",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/skin.svg"
+  },
+  {
+    "id": "18:1298",
+    "name": "smile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/smile.svg"
+  },
+  {
+    "id": "18:1300",
+    "name": "solution",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/solution.svg"
+  },
+  {
+    "id": "18:1302",
+    "name": "sound",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/sound.svg"
+  },
+  {
+    "id": "18:1304",
+    "name": "split-cells",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/split-cells.svg"
+  },
+  {
+    "id": "18:1306",
+    "name": "star",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/star.svg"
+  },
+  {
+    "id": "18:1308",
+    "name": "subnode",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/subnode.svg"
+  },
+  {
+    "id": "18:1310",
+    "name": "sun",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/sun.svg"
+  },
+  {
+    "id": "18:1312",
+    "name": "switcher",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/switcher.svg"
+  },
+  {
+    "id": "18:1314",
+    "name": "sync",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/sync.svg"
+  },
+  {
+    "id": "18:1316",
+    "name": "table",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/table.svg"
+  },
+  {
+    "id": "18:1318",
+    "name": "tablet",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/tablet.svg"
+  },
+  {
+    "id": "18:1320",
+    "name": "tag",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/tag.svg"
+  },
+  {
+    "id": "18:1322",
+    "name": "tags",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/tags.svg"
+  },
+  {
+    "id": "18:1324",
+    "name": "team",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/team.svg"
+  },
+  {
+    "id": "18:1326",
+    "name": "thunderbolt",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/thunderbolt.svg"
+  },
+  {
+    "id": "18:1328",
+    "name": "to-top",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/to-top.svg"
+  },
+  {
+    "id": "18:1330",
+    "name": "tool",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/tool.svg"
+  },
+  {
+    "id": "18:1332",
+    "name": "trademark-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/trademark-circle.svg"
+  },
+  {
+    "id": "18:1334",
+    "name": "trademark",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/trademark.svg"
+  },
+  {
+    "id": "18:1336",
+    "name": "transaction",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/transaction.svg"
+  },
+  {
+    "id": "18:1338",
+    "name": "translation",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/translation.svg"
+  },
+  {
+    "id": "18:1341",
+    "name": "trophy",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/trophy.svg"
+  },
+  {
+    "id": "18:1343",
+    "name": "truck",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/truck.svg"
+  },
+  {
+    "id": "18:1345",
+    "name": "ungroup",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/ungroup.svg"
+  },
+  {
+    "id": "18:1347",
+    "name": "unlock",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/unlock.svg"
+  },
+  {
+    "id": "18:1349",
+    "name": "upload",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/upload.svg"
+  },
+  {
+    "id": "18:1351",
+    "name": "usb",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/usb.svg"
+  },
+  {
+    "id": "18:1353",
+    "name": "user-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/user-add.svg"
+  },
+  {
+    "id": "18:1355",
+    "name": "user-delete",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/user-delete.svg"
+  },
+  {
+    "id": "18:1357",
+    "name": "user",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/user.svg"
+  },
+  {
+    "id": "18:1359",
+    "name": "user-switch",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/user-switch.svg"
+  },
+  {
+    "id": "18:1361",
+    "name": "usergroup-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/usergroup-add.svg"
+  },
+  {
+    "id": "18:1363",
+    "name": "usergroup-delete",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/usergroup-delete.svg"
+  },
+  {
+    "id": "18:1365",
+    "name": "verified",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/verified.svg"
+  },
+  {
+    "id": "18:1369",
+    "name": "video-camera-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/video-camera-add.svg"
+  },
+  {
+    "id": "18:1373",
+    "name": "video-camera",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/video-camera.svg"
+  },
+  {
+    "id": "18:1375",
+    "name": "wallet",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/wallet.svg"
+  },
+  {
+    "id": "18:1377",
+    "name": "wifi",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/wifi.svg"
+  },
+  {
+    "id": "18:1379",
+    "name": "woman",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Outlined",
+    "path": "assets/icons/outlined/woman.svg"
+  },
+  {
+    "id": "18:1384",
+    "name": "account-book",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/account-book.svg"
+  },
+  {
+    "id": "18:1386",
+    "name": "alert",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/alert.svg"
+  },
+  {
+    "id": "18:1388",
+    "name": "alipay-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/alipay-square.svg"
+  },
+  {
+    "id": "18:1390",
+    "name": "amazon-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/amazon-circle.svg"
+  },
+  {
+    "id": "18:1392",
+    "name": "amazon-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/amazon-square.svg"
+  },
+  {
+    "id": "18:1394",
+    "name": "api",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/api.svg"
+  },
+  {
+    "id": "18:1396",
+    "name": "appstore",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/appstore.svg"
+  },
+  {
+    "id": "18:1398",
+    "name": "audio",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/audio.svg"
+  },
+  {
+    "id": "18:1400",
+    "name": "bank",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/bank.svg"
+  },
+  {
+    "id": "18:1402",
+    "name": "behance-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/behance-circle.svg"
+  },
+  {
+    "id": "18:1404",
+    "name": "bell",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/bell.svg"
+  },
+  {
+    "id": "18:1406",
+    "name": "book",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/book.svg"
+  },
+  {
+    "id": "18:1408",
+    "name": "bug",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/bug.svg"
+  },
+  {
+    "id": "18:1411",
+    "name": "build",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/build.svg"
+  },
+  {
+    "id": "18:1413",
+    "name": "bulb",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/bulb.svg"
+  },
+  {
+    "id": "18:1415",
+    "name": "calculator",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/calculator.svg"
+  },
+  {
+    "id": "18:1417",
+    "name": "calendar",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/calendar.svg"
+  },
+  {
+    "id": "18:1419",
+    "name": "camera",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/camera.svg"
+  },
+  {
+    "id": "18:1421",
+    "name": "car",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/car.svg"
+  },
+  {
+    "id": "18:1423",
+    "name": "carry-out",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/carry-out.svg"
+  },
+  {
+    "id": "18:1425",
+    "name": "ci-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/ci-circle.svg"
+  },
+  {
+    "id": "18:1427",
+    "name": "cloud",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/cloud.svg"
+  },
+  {
+    "id": "18:1429",
+    "name": "code",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/code.svg"
+  },
+  {
+    "id": "18:1431",
+    "name": "code-sandbox-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/code-sandbox-square.svg"
+  },
+  {
+    "id": "18:1433",
+    "name": "codepen-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/codepen-square.svg"
+  },
+  {
+    "id": "18:1435",
+    "name": "compass",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/compass.svg"
+  },
+  {
+    "id": "18:1437",
+    "name": "contacts",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/contacts.svg"
+  },
+  {
+    "id": "18:1439",
+    "name": "container",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/container.svg"
+  },
+  {
+    "id": "18:1441",
+    "name": "control",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/control.svg"
+  },
+  {
+    "id": "18:1443",
+    "name": "credit-card",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/credit-card.svg"
+  },
+  {
+    "id": "18:1445",
+    "name": "crown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/crown.svg"
+  },
+  {
+    "id": "18:1447",
+    "name": "customer-service",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/customer-service.svg"
+  },
+  {
+    "id": "18:1449",
+    "name": "dashboard",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/dashboard.svg"
+  },
+  {
+    "id": "18:1451",
+    "name": "database",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/database.svg"
+  },
+  {
+    "id": "18:1453",
+    "name": "dingtalk-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/dingtalk-circle.svg"
+  },
+  {
+    "id": "18:1455",
+    "name": "dingtalk-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/dingtalk-square.svg"
+  },
+  {
+    "id": "18:1457",
+    "name": "dislike",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/dislike.svg"
+  },
+  {
+    "id": "18:1459",
+    "name": "dribbble-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/dribbble-circle.svg"
+  },
+  {
+    "id": "18:1461",
+    "name": "dropbox-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/dropbox-circle.svg"
+  },
+  {
+    "id": "18:1463",
+    "name": "dropbox-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/dropbox-square.svg"
+  },
+  {
+    "id": "18:1465",
+    "name": "environment",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/environment.svg"
+  },
+  {
+    "id": "18:1467",
+    "name": "euro-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/euro-circle.svg"
+  },
+  {
+    "id": "18:1469",
+    "name": "experiment",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/experiment.svg"
+  },
+  {
+    "id": "18:1471",
+    "name": "eye",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/eye.svg"
+  },
+  {
+    "id": "18:1473",
+    "name": "eye-invisible",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/eye-invisible.svg"
+  },
+  {
+    "id": "18:1476",
+    "name": "file-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-add.svg"
+  },
+  {
+    "id": "18:1478",
+    "name": "file-excel",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-excel.svg"
+  },
+  {
+    "id": "18:1480",
+    "name": "file-exclamation",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-exclamation.svg"
+  },
+  {
+    "id": "18:1482",
+    "name": "file",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file.svg"
+  },
+  {
+    "id": "18:1484",
+    "name": "file-image",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-image.svg"
+  },
+  {
+    "id": "18:1486",
+    "name": "file-markdown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-markdown.svg"
+  },
+  {
+    "id": "18:1488",
+    "name": "file-pdf",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-pdf.svg"
+  },
+  {
+    "id": "18:1490",
+    "name": "file-ppt",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-ppt.svg"
+  },
+  {
+    "id": "18:1492",
+    "name": "file-text",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-text.svg"
+  },
+  {
+    "id": "18:1494",
+    "name": "file-unknown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-unknown.svg"
+  },
+  {
+    "id": "18:1496",
+    "name": "file-word",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-word.svg"
+  },
+  {
+    "id": "18:1498",
+    "name": "file-zip",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/file-zip.svg"
+  },
+  {
+    "id": "18:1500",
+    "name": "filter",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/filter.svg"
+  },
+  {
+    "id": "18:1502",
+    "name": "fire",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/fire.svg"
+  },
+  {
+    "id": "18:1504",
+    "name": "flag",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/flag.svg"
+  },
+  {
+    "id": "18:1506",
+    "name": "folder-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/folder-add.svg"
+  },
+  {
+    "id": "18:1508",
+    "name": "folder",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/folder.svg"
+  },
+  {
+    "id": "18:1510",
+    "name": "folder-open",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/folder-open.svg"
+  },
+  {
+    "id": "18:1512",
+    "name": "format-painter",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/format-painter.svg"
+  },
+  {
+    "id": "18:1514",
+    "name": "frown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/frown.svg"
+  },
+  {
+    "id": "18:1516",
+    "name": "funnel-plot",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/funnel-plot.svg"
+  },
+  {
+    "id": "18:1518",
+    "name": "gift",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/gift.svg"
+  },
+  {
+    "id": "18:1520",
+    "name": "gold",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/gold.svg"
+  },
+  {
+    "id": "18:1522",
+    "name": "golden",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/golden.svg"
+  },
+  {
+    "id": "18:1524",
+    "name": "google-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/google-circle.svg"
+  },
+  {
+    "id": "18:1526",
+    "name": "google-plus-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/google-plus-circle.svg"
+  },
+  {
+    "id": "18:1528",
+    "name": "google-plus-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/google-plus-square.svg"
+  },
+  {
+    "id": "18:1530",
+    "name": "google-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/google-square.svg"
+  },
+  {
+    "id": "18:1532",
+    "name": "hdd",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/hdd.svg"
+  },
+  {
+    "id": "18:1534",
+    "name": "heart",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/heart.svg"
+  },
+  {
+    "id": "18:1536",
+    "name": "home",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/home.svg"
+  },
+  {
+    "id": "18:1538",
+    "name": "hourglass",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/hourglass.svg"
+  },
+  {
+    "id": "18:1540",
+    "name": "idcard",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/idcard.svg"
+  },
+  {
+    "id": "18:1542",
+    "name": "ie-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/ie-circle.svg"
+  },
+  {
+    "id": "18:1544",
+    "name": "ie-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/ie-square.svg"
+  },
+  {
+    "id": "18:1546",
+    "name": "insurance",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/insurance.svg"
+  },
+  {
+    "id": "18:1548",
+    "name": "interaction",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/interaction.svg"
+  },
+  {
+    "id": "18:1550",
+    "name": "layout",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/layout.svg"
+  },
+  {
+    "id": "18:1552",
+    "name": "like",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/like.svg"
+  },
+  {
+    "id": "18:1554",
+    "name": "lock",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/lock.svg"
+  },
+  {
+    "id": "18:1556",
+    "name": "mac-command",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/mac-command.svg"
+  },
+  {
+    "id": "18:1560",
+    "name": "mail",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/mail.svg"
+  },
+  {
+    "id": "18:1562",
+    "name": "medicine-box",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/medicine-box.svg"
+  },
+  {
+    "id": "18:1564",
+    "name": "medium-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/medium-circle.svg"
+  },
+  {
+    "id": "18:1566",
+    "name": "medium-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/medium-square.svg"
+  },
+  {
+    "id": "18:1568",
+    "name": "meh",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/meh.svg"
+  },
+  {
+    "id": "18:1570",
+    "name": "merge",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/merge.svg"
+  },
+  {
+    "id": "18:1572",
+    "name": "message",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/message.svg"
+  },
+  {
+    "id": "18:1574",
+    "name": "mobile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/mobile.svg"
+  },
+  {
+    "id": "18:1576",
+    "name": "money-collect",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/money-collect.svg"
+  },
+  {
+    "id": "18:1578",
+    "name": "moon",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/moon.svg"
+  },
+  {
+    "id": "18:1580",
+    "name": "muted",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/muted.svg"
+  },
+  {
+    "id": "18:1582",
+    "name": "notification",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/notification.svg"
+  },
+  {
+    "id": "18:1584",
+    "name": "pay-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/pay-circle.svg"
+  },
+  {
+    "id": "18:1586",
+    "name": "phone",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/phone.svg"
+  },
+  {
+    "id": "18:1588",
+    "name": "picture",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/picture.svg"
+  },
+  {
+    "id": "18:1590",
+    "name": "play-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/play-square.svg"
+  },
+  {
+    "id": "18:1592",
+    "name": "pound-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/pound-circle.svg"
+  },
+  {
+    "id": "18:1594",
+    "name": "printer",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/printer.svg"
+  },
+  {
+    "id": "18:1596",
+    "name": "product",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/product.svg"
+  },
+  {
+    "id": "18:1598",
+    "name": "profile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/profile.svg"
+  },
+  {
+    "id": "18:1600",
+    "name": "project",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/project.svg"
+  },
+  {
+    "id": "18:1602",
+    "name": "property-safety",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/property-safety.svg"
+  },
+  {
+    "id": "18:1604",
+    "name": "pushpin",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/pushpin.svg"
+  },
+  {
+    "id": "18:1606",
+    "name": "qq-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/qq-circle.svg"
+  },
+  {
+    "id": "18:1608",
+    "name": "qq-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/qq-square.svg"
+  },
+  {
+    "id": "18:1610",
+    "name": "read",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/read.svg"
+  },
+  {
+    "id": "18:1612",
+    "name": "reconciliation",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/reconciliation.svg"
+  },
+  {
+    "id": "18:1614",
+    "name": "red-envelope",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/red-envelope.svg"
+  },
+  {
+    "id": "18:1616",
+    "name": "reddit-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/reddit-circle.svg"
+  },
+  {
+    "id": "18:1618",
+    "name": "reddit-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/reddit-square.svg"
+  },
+  {
+    "id": "18:1620",
+    "name": "rest",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/rest.svg"
+  },
+  {
+    "id": "18:1622",
+    "name": "robot",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/robot.svg"
+  },
+  {
+    "id": "18:1624",
+    "name": "rocket",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/rocket.svg"
+  },
+  {
+    "id": "18:1626",
+    "name": "safety-certificate",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/safety-certificate.svg"
+  },
+  {
+    "id": "18:1628",
+    "name": "save",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/save.svg"
+  },
+  {
+    "id": "18:1630",
+    "name": "schedule",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/schedule.svg"
+  },
+  {
+    "id": "18:1632",
+    "name": "security-scan",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/security-scan.svg"
+  },
+  {
+    "id": "18:1634",
+    "name": "setting",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/setting.svg"
+  },
+  {
+    "id": "18:1636",
+    "name": "shop",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/shop.svg"
+  },
+  {
+    "id": "18:1638",
+    "name": "shopping",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/shopping.svg"
+  },
+  {
+    "id": "18:1640",
+    "name": "signal",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/signal.svg"
+  },
+  {
+    "id": "18:1642",
+    "name": "signature",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/signature.svg"
+  },
+  {
+    "id": "18:1644",
+    "name": "sketch-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/sketch-circle.svg"
+  },
+  {
+    "id": "18:1646",
+    "name": "sketch-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/sketch-square.svg"
+  },
+  {
+    "id": "18:1648",
+    "name": "skin",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/skin.svg"
+  },
+  {
+    "id": "18:1650",
+    "name": "slack-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/slack-circle.svg"
+  },
+  {
+    "id": "18:1652",
+    "name": "smile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/smile.svg"
+  },
+  {
+    "id": "18:1654",
+    "name": "sound",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/sound.svg"
+  },
+  {
+    "id": "18:1656",
+    "name": "star",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/star.svg"
+  },
+  {
+    "id": "18:1658",
+    "name": "sun",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/sun.svg"
+  },
+  {
+    "id": "18:1660",
+    "name": "switcher",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/switcher.svg"
+  },
+  {
+    "id": "18:1662",
+    "name": "tablet",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/tablet.svg"
+  },
+  {
+    "id": "18:1664",
+    "name": "tag",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/tag.svg"
+  },
+  {
+    "id": "18:1666",
+    "name": "tags",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/tags.svg"
+  },
+  {
+    "id": "18:1668",
+    "name": "taobao-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/taobao-square.svg"
+  },
+  {
+    "id": "18:1670",
+    "name": "thunderbolt",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/thunderbolt.svg"
+  },
+  {
+    "id": "18:1672",
+    "name": "tool",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/tool.svg"
+  },
+  {
+    "id": "18:1674",
+    "name": "trademark-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/trademark-circle.svg"
+  },
+  {
+    "id": "18:1676",
+    "name": "trophy",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/trophy.svg"
+  },
+  {
+    "id": "18:1678",
+    "name": "truck",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/truck.svg"
+  },
+  {
+    "id": "18:1680",
+    "name": "twitter-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/twitter-circle.svg"
+  },
+  {
+    "id": "18:1682",
+    "name": "twitter-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/twitter-square.svg"
+  },
+  {
+    "id": "18:1684",
+    "name": "unlock",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/unlock.svg"
+  },
+  {
+    "id": "18:1686",
+    "name": "usb",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/usb.svg"
+  },
+  {
+    "id": "18:1688",
+    "name": "video-camera",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/video-camera.svg"
+  },
+  {
+    "id": "18:1690",
+    "name": "wallet",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/wallet.svg"
+  },
+  {
+    "id": "18:1692",
+    "name": "zhihu-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/zhihu-circle.svg"
+  },
+  {
+    "id": "18:1694",
+    "name": "zhihu-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Filled",
+    "path": "assets/icons/filled/zhihu-square.svg"
+  },
+  {
+    "id": "18:1699",
+    "name": "account-book",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/account-book.svg"
+  },
+  {
+    "id": "18:1703",
+    "name": "alert",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/alert.svg"
+  },
+  {
+    "id": "18:1706",
+    "name": "api",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/api.svg"
+  },
+  {
+    "id": "18:1709",
+    "name": "appstore",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/appstore.svg"
+  },
+  {
+    "id": "18:1712",
+    "name": "audio",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/audio.svg"
+  },
+  {
+    "id": "18:1716",
+    "name": "bank",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/bank.svg"
+  },
+  {
+    "id": "18:1719",
+    "name": "bell",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/bell.svg"
+  },
+  {
+    "id": "18:1722",
+    "name": "book",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/book.svg"
+  },
+  {
+    "id": "18:1726",
+    "name": "bug",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/bug.svg"
+  },
+  {
+    "id": "18:1729",
+    "name": "build",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/build.svg"
+  },
+  {
+    "id": "18:1732",
+    "name": "bulb",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/bulb.svg"
+  },
+  {
+    "id": "18:1735",
+    "name": "calculator",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/calculator.svg"
+  },
+  {
+    "id": "18:1739",
+    "name": "calendar",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/calendar.svg"
+  },
+  {
+    "id": "18:1742",
+    "name": "camera",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/camera.svg"
+  },
+  {
+    "id": "18:1746",
+    "name": "car",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/car.svg"
+  },
+  {
+    "id": "18:1751",
+    "name": "carry-out",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/carry-out.svg"
+  },
+  {
+    "id": "18:1755",
+    "name": "ci-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/ci-circle.svg"
+  },
+  {
+    "id": "18:1759",
+    "name": "ci",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/ci.svg"
+  },
+  {
+    "id": "18:1763",
+    "name": "cloud",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/cloud.svg"
+  },
+  {
+    "id": "18:1766",
+    "name": "code",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/code.svg"
+  },
+  {
+    "id": "18:1770",
+    "name": "compass",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/compass.svg"
+  },
+  {
+    "id": "18:1774",
+    "name": "contacts",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/contacts.svg"
+  },
+  {
+    "id": "18:1779",
+    "name": "container",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/container.svg"
+  },
+  {
+    "id": "18:1784",
+    "name": "control",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/control.svg"
+  },
+  {
+    "id": "18:1789",
+    "name": "copyright",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/copyright.svg"
+  },
+  {
+    "id": "18:1793",
+    "name": "credit-card",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/credit-card.svg"
+  },
+  {
+    "id": "18:1797",
+    "name": "crown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/crown.svg"
+  },
+  {
+    "id": "18:1802",
+    "name": "customer-service",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/customer-service.svg"
+  },
+  {
+    "id": "18:1805",
+    "name": "dashboard",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/dashboard.svg"
+  },
+  {
+    "id": "18:1810",
+    "name": "database",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/database.svg"
+  },
+  {
+    "id": "18:1814",
+    "name": "dislike",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/dislike.svg"
+  },
+  {
+    "id": "18:1817",
+    "name": "dollar",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/dollar.svg"
+  },
+  {
+    "id": "18:1822",
+    "name": "environment",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/environment.svg"
+  },
+  {
+    "id": "18:1826",
+    "name": "euro-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/euro-circle.svg"
+  },
+  {
+    "id": "18:1830",
+    "name": "euro",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/euro.svg"
+  },
+  {
+    "id": "18:1834",
+    "name": "experiment",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/experiment.svg"
+  },
+  {
+    "id": "18:1838",
+    "name": "eye",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/eye.svg"
+  },
+  {
+    "id": "18:1843",
+    "name": "eye-invisible",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/eye-invisible.svg"
+  },
+  {
+    "id": "18:1847",
+    "name": "file-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-add.svg"
+  },
+  {
+    "id": "18:1851",
+    "name": "file-excel",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-excel.svg"
+  },
+  {
+    "id": "18:1855",
+    "name": "file-exclamation",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-exclamation.svg"
+  },
+  {
+    "id": "18:1859",
+    "name": "file",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file.svg"
+  },
+  {
+    "id": "18:1862",
+    "name": "file-image",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-image.svg"
+  },
+  {
+    "id": "18:1866",
+    "name": "file-markdown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-markdown.svg"
+  },
+  {
+    "id": "18:1870",
+    "name": "file-pdf",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-pdf.svg"
+  },
+  {
+    "id": "18:1876",
+    "name": "file-ppt",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-ppt.svg"
+  },
+  {
+    "id": "18:1881",
+    "name": "file-text",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-text.svg"
+  },
+  {
+    "id": "18:1885",
+    "name": "file-unknown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-unknown.svg"
+  },
+  {
+    "id": "18:1889",
+    "name": "file-word",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-word.svg"
+  },
+  {
+    "id": "18:1893",
+    "name": "file-zip",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/file-zip.svg"
+  },
+  {
+    "id": "18:1898",
+    "name": "filter",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/filter.svg"
+  },
+  {
+    "id": "18:1901",
+    "name": "fire",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/fire.svg"
+  },
+  {
+    "id": "18:1904",
+    "name": "flag",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/flag.svg"
+  },
+  {
+    "id": "18:1908",
+    "name": "folder-add",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/folder-add.svg"
+  },
+  {
+    "id": "18:1912",
+    "name": "folder",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/folder.svg"
+  },
+  {
+    "id": "18:1915",
+    "name": "folder-open",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/folder-open.svg"
+  },
+  {
+    "id": "18:1918",
+    "name": "frown",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/frown.svg"
+  },
+  {
+    "id": "18:1922",
+    "name": "funnel-plot",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/funnel-plot.svg"
+  },
+  {
+    "id": "18:1925",
+    "name": "gift",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/gift.svg"
+  },
+  {
+    "id": "18:1928",
+    "name": "gold",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/gold.svg"
+  },
+  {
+    "id": "18:1931",
+    "name": "hdd",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/hdd.svg"
+  },
+  {
+    "id": "18:1935",
+    "name": "heart",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/heart.svg"
+  },
+  {
+    "id": "18:1938",
+    "name": "home",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/home.svg"
+  },
+  {
+    "id": "18:1941",
+    "name": "hourglass",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/hourglass.svg"
+  },
+  {
+    "id": "18:1944",
+    "name": "idcard",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/idcard.svg"
+  },
+  {
+    "id": "18:1949",
+    "name": "insurance",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/insurance.svg"
+  },
+  {
+    "id": "18:1954",
+    "name": "interaction",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/interaction.svg"
+  },
+  {
+    "id": "18:1958",
+    "name": "layout",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/layout.svg"
+  },
+  {
+    "id": "18:1961",
+    "name": "like",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/like.svg"
+  },
+  {
+    "id": "18:1964",
+    "name": "lock",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/lock.svg"
+  },
+  {
+    "id": "18:1968",
+    "name": "mail",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/mail.svg"
+  },
+  {
+    "id": "18:1972",
+    "name": "medicine-box",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/medicine-box.svg"
+  },
+  {
+    "id": "18:1976",
+    "name": "meh",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/meh.svg"
+  },
+  {
+    "id": "18:1980",
+    "name": "message",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/message.svg"
+  },
+  {
+    "id": "18:1985",
+    "name": "mobile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/mobile.svg"
+  },
+  {
+    "id": "18:1989",
+    "name": "money-collect",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/money-collect.svg"
+  },
+  {
+    "id": "18:1993",
+    "name": "notification",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/notification.svg"
+  },
+  {
+    "id": "18:1996",
+    "name": "phone",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/phone.svg"
+  },
+  {
+    "id": "18:1999",
+    "name": "picture",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/picture.svg"
+  },
+  {
+    "id": "18:2005",
+    "name": "play-square",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/play-square.svg"
+  },
+  {
+    "id": "18:2009",
+    "name": "pound-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/pound-circle.svg"
+  },
+  {
+    "id": "18:2013",
+    "name": "printer",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/printer.svg"
+  },
+  {
+    "id": "18:2017",
+    "name": "profile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/profile.svg"
+  },
+  {
+    "id": "18:2021",
+    "name": "project",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/project.svg"
+  },
+  {
+    "id": "18:2025",
+    "name": "property-safety",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/property-safety.svg"
+  },
+  {
+    "id": "18:2029",
+    "name": "pushpin",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/pushpin.svg"
+  },
+  {
+    "id": "18:2032",
+    "name": "reconciliation",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/reconciliation.svg"
+  },
+  {
+    "id": "18:2038",
+    "name": "red-envelope",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/red-envelope.svg"
+  },
+  {
+    "id": "18:2043",
+    "name": "rest",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/rest.svg"
+  },
+  {
+    "id": "18:2047",
+    "name": "rocket",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/rocket.svg"
+  },
+  {
+    "id": "18:2051",
+    "name": "safety-certificate",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/safety-certificate.svg"
+  },
+  {
+    "id": "18:2055",
+    "name": "save",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/save.svg"
+  },
+  {
+    "id": "18:2059",
+    "name": "schedule",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/schedule.svg"
+  },
+  {
+    "id": "18:2064",
+    "name": "security-scan",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/security-scan.svg"
+  },
+  {
+    "id": "18:2069",
+    "name": "setting",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/setting.svg"
+  },
+  {
+    "id": "18:2074",
+    "name": "shop",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/shop.svg"
+  },
+  {
+    "id": "18:2077",
+    "name": "shopping",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/shopping.svg"
+  },
+  {
+    "id": "18:2080",
+    "name": "skin",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/skin.svg"
+  },
+  {
+    "id": "18:2083",
+    "name": "smile",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/smile.svg"
+  },
+  {
+    "id": "18:2087",
+    "name": "sound",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/sound.svg"
+  },
+  {
+    "id": "18:2090",
+    "name": "star",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/star.svg"
+  },
+  {
+    "id": "18:2093",
+    "name": "switcher",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/switcher.svg"
+  },
+  {
+    "id": "18:2098",
+    "name": "tablet",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/tablet.svg"
+  },
+  {
+    "id": "18:2102",
+    "name": "tag",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/tag.svg"
+  },
+  {
+    "id": "18:2106",
+    "name": "tags",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/tags.svg"
+  },
+  {
+    "id": "18:2111",
+    "name": "thunderbolt",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/thunderbolt.svg"
+  },
+  {
+    "id": "18:2114",
+    "name": "tool",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/tool.svg"
+  },
+  {
+    "id": "18:2117",
+    "name": "trademark-circle",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/trademark-circle.svg"
+  },
+  {
+    "id": "18:2122",
+    "name": "trophy",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/trophy.svg"
+  },
+  {
+    "id": "18:2125",
+    "name": "unlock",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/unlock.svg"
+  },
+  {
+    "id": "18:2129",
+    "name": "usb",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/usb.svg"
+  },
+  {
+    "id": "18:2133",
+    "name": "video-camera",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/video-camera.svg"
+  },
+  {
+    "id": "18:2137",
+    "name": "wallet",
+    "width": 24,
+    "height": 24,
+    "category": "Application",
+    "style": "Two Tone",
+    "path": "assets/icons/two-tone/wallet.svg"
+  }
+]

@@ -1,0 +1,262 @@
+{
+  "fileKey": "j8tBL2I8uq6VtvJNzcNqcl",
+  "source": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System",
+  "pages": [
+    {
+      "id": "0:1",
+      "name": "01 · Bencher Design",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=0-1",
+      "board": "boards/bencher-design.svg",
+      "layers": "figma/layers/bencher-design.xml",
+      "componentFamilies": 0,
+      "componentsIncludingVariants": 0
+    },
+    {
+      "id": "2:2",
+      "name": "02 · 品牌组件 Brand components",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-2",
+      "board": "boards/brand-components.svg",
+      "layers": "figma/layers/brand-components.xml",
+      "componentFamilies": 2,
+      "componentsIncludingVariants": 3,
+      "catalog": "components/brand-components.json"
+    },
+    {
+      "id": "2:3",
+      "name": "03 · 字阶 Typography",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-3",
+      "board": "boards/typography.svg",
+      "layers": "figma/layers/typography.xml",
+      "componentFamilies": 0,
+      "componentsIncludingVariants": 0
+    },
+    {
+      "id": "2:4",
+      "name": "Ant v6 · Components overview",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-4",
+      "board": "boards/ant-components-overview.png",
+      "layers": "figma/layers/ant-components-overview.xml",
+      "componentFamilies": 1,
+      "componentsIncludingVariants": 1,
+      "catalog": "components/ant-components-overview.json"
+    },
+    {
+      "id": "2:5",
+      "name": "Ant v6 · Variables & tokens",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-5",
+      "board": "boards/ant-variables-tokens.svg",
+      "layers": "figma/layers/ant-variables-tokens.xml",
+      "componentFamilies": 0,
+      "componentsIncludingVariants": 0
+    },
+    {
+      "id": "2:6",
+      "name": "Ant v6 · Layout",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-6",
+      "board": "boards/ant-layout.svg",
+      "layers": "figma/layers/ant-layout.xml",
+      "componentFamilies": 7,
+      "componentsIncludingVariants": 22,
+      "catalog": "components/ant-layout.json"
+    },
+    {
+      "id": "2:7",
+      "name": "Ant v6 · Button",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-7",
+      "board": "boards/ant-button.svg",
+      "layers": "figma/layers/ant-button.xml",
+      "componentFamilies": 3,
+      "componentsIncludingVariants": 1080,
+      "catalog": "components/ant-button.json"
+    },
+    {
+      "id": "2:8",
+      "name": "Ant v6 · Input",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-8",
+      "board": "boards/ant-input.svg",
+      "layers": "figma/layers/ant-input.xml",
+      "componentFamilies": 14,
+      "componentsIncludingVariants": 354,
+      "catalog": "components/ant-input.json"
+    },
+    {
+      "id": "2:9",
+      "name": "Ant v6 · Table",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-9",
+      "board": "boards/ant-table.svg",
+      "layers": "figma/layers/ant-table.xml",
+      "componentFamilies": 15,
+      "componentsIncludingVariants": 231,
+      "catalog": "components/ant-table.json"
+    },
+    {
+      "id": "2:10",
+      "name": "Ant v6 · Typography",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-10",
+      "board": "boards/ant-typography.svg",
+      "layers": "figma/layers/ant-typography.xml",
+      "componentFamilies": 6,
+      "componentsIncludingVariants": 147,
+      "catalog": "components/ant-typography.json"
+    },
+    {
+      "id": "2:11",
+      "name": "Ant v6 · Menu",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-11",
+      "board": "boards/ant-menu.svg",
+      "layers": "figma/layers/ant-menu.xml",
+      "componentFamilies": 20,
+      "componentsIncludingVariants": 104,
+      "catalog": "components/ant-menu.json"
+    },
+    {
+      "id": "2:12",
+      "name": "Ant v6 · Form",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-12",
+      "board": "boards/ant-form.svg",
+      "layers": "figma/layers/ant-form.xml",
+      "componentFamilies": 7,
+      "componentsIncludingVariants": 55,
+      "catalog": "components/ant-form.json"
+    },
+    {
+      "id": "2:75718",
+      "name": "Ant v6 · Colors",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75718",
+      "board": "boards/ant-colors.svg",
+      "layers": "figma/layers/ant-colors.xml",
+      "componentFamilies": 0,
+      "componentsIncludingVariants": 0
+    },
+    {
+      "id": "2:75719",
+      "name": "Ant v6 · Tabs",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75719",
+      "board": "boards/ant-tabs.svg",
+      "layers": "figma/layers/ant-tabs.xml",
+      "componentFamilies": 4,
+      "componentsIncludingVariants": 152,
+      "catalog": "components/ant-tabs.json"
+    },
+    {
+      "id": "2:75720",
+      "name": "Ant v6 · Select",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75720",
+      "board": "boards/ant-select.svg",
+      "layers": "figma/layers/ant-select.xml",
+      "componentFamilies": 10,
+      "componentsIncludingVariants": 127,
+      "catalog": "components/ant-select.json"
+    },
+    {
+      "id": "2:75721",
+      "name": "Ant v6 · Card",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75721",
+      "board": "boards/ant-card.svg",
+      "layers": "figma/layers/ant-card.xml",
+      "componentFamilies": 11,
+      "componentsIncludingVariants": 48,
+      "catalog": "components/ant-card.json"
+    },
+    {
+      "id": "2:75722",
+      "name": "Ant v6 · Tag",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75722",
+      "board": "boards/ant-tag.svg",
+      "layers": "figma/layers/ant-tag.xml",
+      "componentFamilies": 2,
+      "componentsIncludingVariants": 58,
+      "catalog": "components/ant-tag.json"
+    },
+    {
+      "id": "2:75723",
+      "name": "Ant v6 · Modal",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75723",
+      "board": "boards/ant-modal.svg",
+      "layers": "figma/layers/ant-modal.xml",
+      "componentFamilies": 7,
+      "componentsIncludingVariants": 28,
+      "catalog": "components/ant-modal.json"
+    },
+    {
+      "id": "2:75724",
+      "name": "Ant v6 · Alert",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75724",
+      "board": "boards/ant-alert.svg",
+      "layers": "figma/layers/ant-alert.xml",
+      "componentFamilies": 5,
+      "componentsIncludingVariants": 34,
+      "catalog": "components/ant-alert.json"
+    },
+    {
+      "id": "2:75725",
+      "name": "Ant v6 · Icon",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75725",
+      "board": "boards/ant-icon.svg",
+      "layers": "figma/layers/ant-icon.xml",
+      "componentFamilies": 1,
+      "componentsIncludingVariants": 11,
+      "catalog": "components/ant-icon.json"
+    },
+    {
+      "id": "2:75726",
+      "name": "Ant v6 · Pagination",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75726",
+      "board": "boards/ant-pagination.svg",
+      "layers": "figma/layers/ant-pagination.xml",
+      "componentFamilies": 4,
+      "componentsIncludingVariants": 64,
+      "catalog": "components/ant-pagination.json"
+    },
+    {
+      "id": "2:75727",
+      "name": "Ant v6 · Checkbox",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75727",
+      "board": "boards/ant-checkbox.svg",
+      "layers": "figma/layers/ant-checkbox.xml",
+      "componentFamilies": 2,
+      "componentsIncludingVariants": 20,
+      "catalog": "components/ant-checkbox.json"
+    },
+    {
+      "id": "2:75728",
+      "name": "Ant v6 · DatePicker",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75728",
+      "board": "boards/ant-datepicker.svg",
+      "layers": "figma/layers/ant-datepicker.xml",
+      "componentFamilies": 10,
+      "componentsIncludingVariants": 143,
+      "catalog": "components/ant-datepicker.json"
+    },
+    {
+      "id": "2:75729",
+      "name": "Ant v6 · Switch",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75729",
+      "board": "boards/ant-switch.svg",
+      "layers": "figma/layers/ant-switch.xml",
+      "componentFamilies": 6,
+      "componentsIncludingVariants": 46,
+      "catalog": "components/ant-switch.json"
+    },
+    {
+      "id": "2:75730",
+      "name": "Ant v6 · Message",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75730",
+      "board": "boards/ant-message.svg",
+      "layers": "figma/layers/ant-message.xml",
+      "componentFamilies": 1,
+      "componentsIncludingVariants": 6,
+      "catalog": "components/ant-message.json"
+    },
+    {
+      "id": "2:75731",
+      "name": "Ant v6 · Empty",
+      "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75731",
+      "board": "boards/ant-empty.svg",
+      "layers": "figma/layers/ant-empty.xml",
+      "componentFamilies": 2,
+      "componentsIncludingVariants": 7,
+      "catalog": "components/ant-empty.json"
+    }
+  ]
+}

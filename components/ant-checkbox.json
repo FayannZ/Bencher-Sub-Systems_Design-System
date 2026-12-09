@@ -1,0 +1,1010 @@
+{
+  "pageId": "2:75727",
+  "pageName": "Ant v6 · Checkbox",
+  "components": [
+    {
+      "id": "2:83527",
+      "name": "Checkbox",
+      "key": "e58364dac2e12d97a66dd58728e9cb1bd3336cd2",
+      "type": "COMPONENT_SET",
+      "description": "Checkboxes let users select one or more options independently. They’re ideal for multi-choice lists, enabling or disabling individual settings, or tasks like filtering.",
+      "properties": {
+        "Label#4253:0": {
+          "type": "TEXT",
+          "defaultValue": "Checkbox"
+        },
+        "Hover": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Disabled": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Checked": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Indeterminate": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Show Label": {
+          "type": "VARIANT",
+          "defaultValue": "True",
+          "variantOptions": [
+            "True",
+            "False"
+          ]
+        }
+      },
+      "defaultVariantId": "2:83528",
+      "variants": [
+        {
+          "id": "2:83528",
+          "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True",
+          "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+          "values": {
+            "Hover": "False",
+            "Disabled": "False",
+            "Checked": "False",
+            "Indeterminate": "False",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83533",
+          "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=False",
+          "key": "2e6b767ec9ceeeac957465251e566357d27e47e9",
+          "values": {
+            "Hover": "False",
+            "Disabled": "False",
+            "Checked": "False",
+            "Indeterminate": "False",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox /&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83536",
+          "name": "Hover=True, Disabled=False, Checked=False, Indeterminate=False, Show Label=True",
+          "key": "3134fb0f67d34ec8f57cf250e983a2814296bbd5",
+          "values": {
+            "Hover": "True",
+            "Disabled": "False",
+            "Checked": "False",
+            "Indeterminate": "False",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83541",
+          "name": "Hover=True, Disabled=False, Checked=False, Indeterminate=False, Show Label=False",
+          "key": "30371a4fea5d5a2b9b6e2df6afc7eff2d84fe6ad",
+          "values": {
+            "Hover": "True",
+            "Disabled": "False",
+            "Checked": "False",
+            "Indeterminate": "False",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox /&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83544",
+          "name": "Hover=False, Disabled=False, Checked=True, Indeterminate=False, Show Label=True",
+          "key": "4daaf72d8f09cceb4eea9b1450b8a075c72e261e",
+          "values": {
+            "Hover": "False",
+            "Disabled": "False",
+            "Checked": "True",
+            "Indeterminate": "False",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83550",
+          "name": "Hover=False, Disabled=False, Checked=True, Indeterminate=False, Show Label=False",
+          "key": "3c23542a480a2a420e5d395f1a0b84923fb52122",
+          "values": {
+            "Hover": "False",
+            "Disabled": "False",
+            "Checked": "True",
+            "Indeterminate": "False",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked /&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83554",
+          "name": "Hover=True, Disabled=False, Checked=True, Indeterminate=False, Show Label=True",
+          "key": "74e9ce651ffe63639f8d3242f3ac130f90c9ca37",
+          "values": {
+            "Hover": "True",
+            "Disabled": "False",
+            "Checked": "True",
+            "Indeterminate": "False",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83560",
+          "name": "Hover=True, Disabled=False, Checked=True, Indeterminate=False, Show Label=False",
+          "key": "32c6a3b1c8fd9ae6f432e8dc4d85349aa48375ed",
+          "values": {
+            "Hover": "True",
+            "Disabled": "False",
+            "Checked": "True",
+            "Indeterminate": "False",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked /&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83564",
+          "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=True, Show Label=True",
+          "key": "93710b22b318b5bdcee08a6f3946e7b73dad470e",
+          "values": {
+            "Hover": "False",
+            "Disabled": "False",
+            "Checked": "False",
+            "Indeterminate": "True",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox indeterminate&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83570",
+          "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=True, Show Label=False",
+          "key": "3feb01adf5cb8130076f224cdcae053935b97a1b",
+          "values": {
+            "Hover": "False",
+            "Disabled": "False",
+            "Checked": "False",
+            "Indeterminate": "True",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox indeterminate /&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83574",
+          "name": "Hover=True, Disabled=False, Checked=False, Indeterminate=True, Show Label=True",
+          "key": "f35269e16fce408ecc90160e6852f881d6641492",
+          "values": {
+            "Hover": "True",
+            "Disabled": "False",
+            "Checked": "False",
+            "Indeterminate": "True",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox indeterminate&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83580",
+          "name": "Hover=True, Disabled=False, Checked=False, Indeterminate=True, Show Label=False",
+          "key": "00a4552e17cf07ccb8cc5b06ce59e01a46072625",
+          "values": {
+            "Hover": "True",
+            "Disabled": "False",
+            "Checked": "False",
+            "Indeterminate": "True",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox indeterminate /&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83584",
+          "name": "Hover=False, Disabled=True, Checked=False, Indeterminate=False, Show Label=True",
+          "key": "a99647f3724eaf8d3205ab76eb8087d3e62e4918",
+          "values": {
+            "Hover": "False",
+            "Disabled": "True",
+            "Checked": "False",
+            "Indeterminate": "False",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox disabled&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83589",
+          "name": "Hover=False, Disabled=True, Checked=False, Indeterminate=False, Show Label=False",
+          "key": "4c4b50365fa426b7a6c771729b85efaf7a78eb37",
+          "values": {
+            "Hover": "False",
+            "Disabled": "True",
+            "Checked": "False",
+            "Indeterminate": "False",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox disabled /&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83592",
+          "name": "Hover=False, Disabled=True, Checked=True, Indeterminate=False, Show Label=True",
+          "key": "5f69913097ff566a2a496ba38172d96e31211e0e",
+          "values": {
+            "Hover": "False",
+            "Disabled": "True",
+            "Checked": "True",
+            "Indeterminate": "False",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked disabled&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83598",
+          "name": "Hover=False, Disabled=True, Checked=True, Indeterminate=False, Show Label=False",
+          "key": "2f7855f9807484f092679bb754ee69d8aa338f37",
+          "values": {
+            "Hover": "False",
+            "Disabled": "True",
+            "Checked": "True",
+            "Indeterminate": "False",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked disabled /&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83602",
+          "name": "Hover=False, Disabled=True, Checked=True, Indeterminate=True, Show Label=True",
+          "key": "60e6e10e33afa69f8e4b490e9d3a4c44093c68fe",
+          "values": {
+            "Hover": "False",
+            "Disabled": "True",
+            "Checked": "True",
+            "Indeterminate": "True",
+            "Show Label": "True"
+          },
+          "width": 98,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked indeterminate disabled&gt;Checkbox&lt;/Checkbox&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:83608",
+          "name": "Hover=False, Disabled=True, Checked=True, Indeterminate=True, Show Label=False",
+          "key": "ef9f6929222964b9d05f7aa000ffdb461bba86ef",
+          "values": {
+            "Hover": "False",
+            "Disabled": "True",
+            "Checked": "True",
+            "Indeterminate": "True",
+            "Show Label": "False"
+          },
+          "width": 16,
+          "height": 16,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked indeterminate disabled /&gt;",
+          "style": 0
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:83528",
+        "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True",
+        "type": "COMPONENT",
+        "x": 20,
+        "y": 20,
+        "width": 98,
+        "height": 22,
+        "style": 0,
+        "children": [
+          {
+            "id": "2:83529",
+            "name": "box",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 19,
+            "style": 1,
+            "children": [
+              {
+                "id": "2:83530",
+                "name": "checkbox-item",
+                "type": "FRAME",
+                "x": 0,
+                "y": 3,
+                "width": 16,
+                "height": 16,
+                "style": 2,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "2:83531",
+            "name": "label",
+            "type": "FRAME",
+            "x": 16,
+            "y": 0,
+            "width": 82,
+            "height": 22,
+            "style": 3,
+            "children": [
+              {
+                "id": "2:83532",
+                "name": "Checkbox",
+                "type": "TEXT",
+                "x": 8,
+                "y": 0,
+                "width": 66,
+                "height": 22,
+                "style": 4,
+                "runs": [
+                  {
+                    "characters": "Checkbox",
+                    "start": 0,
+                    "end": 8,
+                    "fontSize": 14,
+                    "fontName": {
+                      "family": "SF Pro",
+                      "style": "Regular",
+                      "variationSettings": {
+                        "wght": 400,
+                        "wdth": 100
+                      }
+                    },
+                    "textDecoration": "NONE",
+                    "lineHeight": {
+                      "unit": "PIXELS",
+                      "value": 22
+                    },
+                    "letterSpacing": {
+                      "unit": "PERCENT",
+                      "value": 0
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 0.8799999952316284,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0,
+                          "g": 0,
+                          "b": 0
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+                          }
+                        }
+                      }
+                    ],
+                    "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:83612",
+      "name": "Checkbox Group",
+      "key": "4698c1a65296db5b1a1d9b4da01d0ce7fea9be95",
+      "type": "COMPONENT_SET",
+      "description": "Checkbox.Group manages a set of checkboxes as one control, tracking the selected values together. Ideal for letting users choose multiple options from a related list.",
+      "properties": {
+        "Direction": {
+          "type": "VARIANT",
+          "defaultValue": "horizontal",
+          "variantOptions": [
+            "horizontal",
+            "vertical"
+          ]
+        }
+      },
+      "defaultVariantId": "2:83613",
+      "variants": [
+        {
+          "id": "2:83613",
+          "name": "Direction=horizontal",
+          "key": "fb0c2493a328b121146378cea2ef0e825267569c",
+          "values": {
+            "Direction": "horizontal"
+          },
+          "width": 416,
+          "height": 22,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox.Group options={['Apple', 'Pear', 'Orange']} /&gt;",
+          "style": 5
+        },
+        {
+          "id": "2:83622",
+          "name": "Direction=vertical",
+          "key": "413491c37732473e1f73699fa875a3f1819e3f8b",
+          "values": {
+            "Direction": "vertical"
+          },
+          "width": 98,
+          "height": 112,
+          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox.Group style={{ display: 'flex', flexDirection: 'column' }} options={['Apple', 'Pear', 'Orange']} /&gt;",
+          "style": 7
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:83613",
+        "name": "Direction=horizontal",
+        "type": "COMPONENT",
+        "x": 20,
+        "y": 20,
+        "width": 416,
+        "height": 22,
+        "style": 5,
+        "children": [
+          {
+            "id": "2:83614",
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 98,
+            "height": 22,
+            "style": 0,
+            "source": {
+              "id": "2:83528",
+              "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+              "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True"
+            }
+          },
+          {
+            "id": "2:83615",
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "x": 106,
+            "y": 0,
+            "width": 98,
+            "height": 22,
+            "style": 0,
+            "source": {
+              "id": "2:83528",
+              "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+              "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True"
+            }
+          },
+          {
+            "id": "2:83616",
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "x": 212,
+            "y": 0,
+            "width": 98,
+            "height": 22,
+            "style": 0,
+            "source": {
+              "id": "2:83528",
+              "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+              "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True"
+            }
+          },
+          {
+            "id": "2:83617",
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "x": 318,
+            "y": 0,
+            "width": 98,
+            "height": 22,
+            "style": 0,
+            "source": {
+              "id": "2:83528",
+              "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+              "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True"
+            }
+          },
+          {
+            "id": "2:83618",
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 120,
+            "width": 98,
+            "height": 22,
+            "style": 6,
+            "source": {
+              "id": "2:83528",
+              "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+              "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True"
+            }
+          },
+          {
+            "id": "2:83619",
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 150,
+            "width": 98,
+            "height": 22,
+            "style": 6,
+            "source": {
+              "id": "2:83528",
+              "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+              "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True"
+            }
+          },
+          {
+            "id": "2:83620",
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 180,
+            "width": 98,
+            "height": 22,
+            "style": 6,
+            "source": {
+              "id": "2:83528",
+              "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+              "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True"
+            }
+          },
+          {
+            "id": "2:83621",
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 210,
+            "width": 98,
+            "height": 22,
+            "style": 6,
+            "source": {
+              "id": "2:83528",
+              "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
+              "name": "Hover=False, Disabled=False, Checked=False, Indeterminate=False, Show Label=True"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "styles": [
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 3,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:32d18f8b3c49b36acd4e9d52a1a4f526149f7a9e/4365:105"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8509804010391235,
+            "g": 0.8509804010391235,
+            "b": 0.8509804010391235
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:75ff03b73c18a15fc743d232b8a9eb0802944831/1614:5"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 4,
+      "topLeftRadius": 4,
+      "topRightRadius": 4,
+      "bottomLeftRadius": 4,
+      "bottomRightRadius": 4,
+      "boundVariables": {
+        "width": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:b294d9f414a3fa012897606b110409fae6bf0bed/4214:152"
+        },
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:b294d9f414a3fa012897606b110409fae6bf0bed/4214:152"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:ba35d414ce163b84227685f57abb42830f8273c8/4213:9"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:ba35d414ce163b84227685f57abb42830f8273c8/4213:9"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:ba35d414ce163b84227685f57abb42830f8273c8/4213:9"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:ba35d414ce163b84227685f57abb42830f8273c8/4213:9"
+        },
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:32d18f8b3c49b36acd4e9d52a1a4f526149f7a9e/4365:105"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:75ff03b73c18a15fc743d232b8a9eb0802944831/1614:5"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 8,
+      "paddingBottom": 0,
+      "paddingLeft": 8,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:148c96c39245a371f5016436688da542d8c60621/508:4790"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:148c96c39245a371f5016436688da542d8c60621/508:4790"
+        }
+      }
+    },
+    {
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.8799999952316284,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 8,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.009999999776482582,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9340580701828003,
+            "g": 0.8833333253860474,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": false,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 8,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.009999999776482582,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9340580701828003,
+            "g": 0.8833333253860474,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        }
+      }
+    }
+  ]
+}

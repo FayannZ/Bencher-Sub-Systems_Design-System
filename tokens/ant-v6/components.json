@@ -1,0 +1,6667 @@
+{
+  "id": "2:33431",
+  "name": "Components",
+  "columns": [
+    "components",
+    "Light",
+    "Dark"
+  ],
+  "groups": [
+    {
+      "name": "Button",
+      "id": "2:33439",
+      "rows": [
+        {
+          "id": "2:33442",
+          "name": "Button/borderColorDisabled",
+          "label": "borderColorDisabled",
+          "description": "Border color of disabled button",
+          "values": {
+            "Light": "colorBorder",
+            "Dark": "colorBorder"
+          }
+        },
+        {
+          "id": "2:33466",
+          "name": "Button/contentFontSize",
+          "label": "contentFontSize",
+          "description": "Font size of button content",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:33481",
+          "name": "Button/contentFontSizeLG",
+          "label": "contentFontSizeLG",
+          "description": "Font size of large button content",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:33496",
+          "name": "Button/contentFontSizeSM",
+          "label": "contentFontSizeSM",
+          "description": "Font size of small button content",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:33511",
+          "name": "Button/contentLineHeight",
+          "label": "contentLineHeight",
+          "description": "Line height of button content",
+          "values": {
+            "Light": "lineHeight",
+            "Dark": "lineHeight"
+          }
+        },
+        {
+          "id": "2:33526",
+          "name": "Button/contentLineHeightLG",
+          "label": "contentLineHeightLG",
+          "description": "Line height of large button content",
+          "values": {
+            "Light": "lineHeightLG",
+            "Dark": "lineHeightLG"
+          }
+        },
+        {
+          "id": "2:33541",
+          "name": "Button/contentLineHeightSM",
+          "label": "contentLineHeightSM",
+          "description": "Line height of small button content",
+          "values": {
+            "Light": "lineHeightSM",
+            "Dark": "lineHeightSM"
+          }
+        },
+        {
+          "id": "2:33556",
+          "name": "Button/dangerColor",
+          "label": "dangerColor",
+          "description": "Text color of danger button",
+          "values": {
+            "Light": "colorTextLightSolid",
+            "Dark": "colorWhite"
+          }
+        },
+        {
+          "id": "2:33580",
+          "name": "Button/dangerShadow",
+          "label": "dangerShadow",
+          "description": "Shadow of danger button",
+          "values": {
+            "Light": "0 2px 0 rgba(255,38,5,0.06)",
+            "Dark": "0 2px 0 rgba(255,38,5,0.06)"
+          }
+        },
+        {
+          "id": "2:33593",
+          "name": "Button/defaultActiveBg",
+          "label": "defaultActiveBg",
+          "description": "Background color of default button when active",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:33617",
+          "name": "Button/defaultActiveBorderColor",
+          "label": "defaultActiveBorderColor",
+          "description": "Border color of default button when active",
+          "values": {
+            "Light": "colorPrimaryActive",
+            "Dark": "colorPrimaryActive"
+          }
+        },
+        {
+          "id": "2:33641",
+          "name": "Button/defaultActiveColor",
+          "label": "defaultActiveColor",
+          "description": "Text color of default button when active",
+          "values": {
+            "Light": "colorPrimaryActive",
+            "Dark": "colorPrimaryActive"
+          }
+        },
+        {
+          "id": "2:33665",
+          "name": "Button/defaultBg",
+          "label": "defaultBg",
+          "description": "Background color of default button",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:33689",
+          "name": "Button/defaultBorderColor",
+          "label": "defaultBorderColor",
+          "description": "Border color of default button",
+          "values": {
+            "Light": "colorBorder",
+            "Dark": "colorBorder"
+          }
+        },
+        {
+          "id": "2:33713",
+          "name": "Button/defaultColor",
+          "label": "defaultColor",
+          "description": "Text color of default button",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:33737",
+          "name": "Button/defaultGhostBorderColor",
+          "label": "defaultGhostBorderColor",
+          "description": "Border color of default ghost button",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:33761",
+          "name": "Button/defaultGhostColor",
+          "label": "defaultGhostColor",
+          "description": "Text color of default ghost button",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:33785",
+          "name": "Button/defaultHoverBg",
+          "label": "defaultHoverBg",
+          "description": "Background color of default button when hover",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:33809",
+          "name": "Button/defaultHoverBorderColor",
+          "label": "defaultHoverBorderColor",
+          "description": "Border color of default button",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:33833",
+          "name": "Button/defaultHoverColor",
+          "label": "defaultHoverColor",
+          "description": "Text color of default button when hover",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:33857",
+          "name": "Button/defaultShadow",
+          "label": "defaultShadow",
+          "description": "Shadow of default button",
+          "values": {
+            "Light": "0 2px 0 rgba(0,0,0,0.02)",
+            "Dark": "0 2px 0 rgba(0,0,0,0.02)"
+          }
+        },
+        {
+          "id": "2:33870",
+          "name": "Button/fontWeight",
+          "label": "fontWeight",
+          "description": "Font weight of text",
+          "values": {
+            "Light": "fontWeightNormal",
+            "Dark": "fontWeightNormal"
+          }
+        },
+        {
+          "id": "2:33885",
+          "name": "Button/ghostBg",
+          "label": "ghostBg",
+          "description": "Background color of ghost button",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:33909",
+          "name": "Button/groupBorderColor",
+          "label": "groupBorderColor",
+          "description": "Border color of button group",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:33933",
+          "name": "Button/iconGap",
+          "label": "iconGap",
+          "description": "Gap between icon and text",
+          "values": {
+            "Light": "marginXS",
+            "Dark": "marginXS"
+          }
+        },
+        {
+          "id": "2:33948",
+          "name": "Button/linkHoverBg",
+          "label": "linkHoverBg",
+          "description": "Background color of link button when hover",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:33972",
+          "name": "Button/onlyIconSize",
+          "label": "onlyIconSize",
+          "description": "Icon size of button which only contains icon",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:33987",
+          "name": "Button/onlyIconSizeLG",
+          "label": "onlyIconSizeLG",
+          "description": "Icon size of large button which only contains icon",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:34002",
+          "name": "Button/onlyIconSizeSM",
+          "label": "onlyIconSizeSM",
+          "description": "Icon size of small button which only contains icon",
+          "values": {
+            "Light": "fontSizeSM",
+            "Dark": "fontSizeSM"
+          }
+        },
+        {
+          "id": "2:34017",
+          "name": "Button/paddingBlock",
+          "label": "paddingBlock",
+          "description": "Vertical padding of button",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:34030",
+          "name": "Button/paddingBlockLG",
+          "label": "paddingBlockLG",
+          "description": "Vertical padding of large button",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:34043",
+          "name": "Button/paddingBlockSM",
+          "label": "paddingBlockSM",
+          "description": "Vertical padding of small button",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:34056",
+          "name": "Button/paddingInline",
+          "label": "paddingInline",
+          "description": "Horizontal padding of button",
+          "values": {
+            "Light": "15",
+            "Dark": "15"
+          }
+        },
+        {
+          "id": "2:34069",
+          "name": "Button/paddingInlineLG",
+          "label": "paddingInlineLG",
+          "description": "Horizontal padding of large button",
+          "values": {
+            "Light": "15",
+            "Dark": "15"
+          }
+        },
+        {
+          "id": "2:34082",
+          "name": "Button/paddingInlineSM",
+          "label": "paddingInlineSM",
+          "description": "Horizontal padding of large button",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:34095",
+          "name": "Button/primaryColor",
+          "label": "primaryColor",
+          "description": "Text color of primary button",
+          "values": {
+            "Light": "colorTextLightSolid",
+            "Dark": "colorTextLightSolid"
+          }
+        },
+        {
+          "id": "2:34119",
+          "name": "Button/primaryShadow",
+          "label": "primaryShadow",
+          "description": "Shadow of primary button",
+          "values": {
+            "Light": "0 2px 0 rgba(5,145,255,0.1)",
+            "Dark": "0 2px 0 rgba(5,145,255,0.1)"
+          }
+        },
+        {
+          "id": "2:34132",
+          "name": "Button/solidTextColor",
+          "label": "solidTextColor",
+          "description": "Default text color for solid buttons.",
+          "values": {
+            "Light": "#ffffff",
+            "Dark": "#000000"
+          }
+        },
+        {
+          "id": "2:34154",
+          "name": "Button/textHoverBg",
+          "label": "textHoverBg",
+          "description": "Background color of text button when hover",
+          "values": {
+            "Light": "colorFillTertiary",
+            "Dark": "colorFillTertiary"
+          }
+        },
+        {
+          "id": "2:34178",
+          "name": "Button/textTextActiveColor",
+          "label": "textTextActiveColor",
+          "description": "Default text color for text buttons on active",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:34202",
+          "name": "Button/textTextColor",
+          "label": "textTextColor",
+          "description": "Default text color for text buttons",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:34226",
+          "name": "Button/textTextHoverColor",
+          "label": "textTextHoverColor",
+          "description": "Default text color for text buttons on hover",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Typography",
+      "id": "2:34250",
+      "rows": [
+        {
+          "id": "2:34253",
+          "name": "Typography/titleMarginBottom",
+          "label": "titleMarginBottom",
+          "description": "Margin bottom of title",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:34266",
+          "name": "Typography/titleMarginTop",
+          "label": "titleMarginTop",
+          "description": "Margin top of title",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Divider",
+      "id": "2:34279",
+      "rows": [
+        {
+          "id": "2:34282",
+          "name": "Divider/orientationMargin",
+          "label": "orientationMargin",
+          "description": "Distance between text and edge, which should be a number between 0 and 1.",
+          "values": {
+            "Light": "0.05000000074505806",
+            "Dark": "0.05000000074505806"
+          }
+        },
+        {
+          "id": "2:34295",
+          "name": "Divider/textPaddingInline",
+          "label": "textPaddingInline",
+          "description": "Horizontal padding of text",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:34310",
+          "name": "Divider/verticalMarginInline",
+          "label": "verticalMarginInline",
+          "description": "Horizontal margin of vertical Divider",
+          "values": {
+            "Light": "marginXS",
+            "Dark": "marginXS"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Layout",
+      "id": "2:34325",
+      "rows": [
+        {
+          "id": "2:34328",
+          "name": "Layout/bodyBg",
+          "label": "bodyBg",
+          "description": "Background Color of body",
+          "values": {
+            "Light": "colorBgLayout",
+            "Dark": "colorBgLayout"
+          }
+        },
+        {
+          "id": "2:34352",
+          "name": "Layout/footerBg",
+          "label": "footerBg",
+          "description": "Background Color of footer",
+          "values": {
+            "Light": "colorBgLayout",
+            "Dark": "colorBgLayout"
+          }
+        },
+        {
+          "id": "2:34376",
+          "name": "Layout/footerPadding",
+          "label": "footerPadding",
+          "values": {
+            "Light": "24px 50px",
+            "Dark": "24px 50px"
+          }
+        },
+        {
+          "id": "2:34387",
+          "name": "Layout/headerBg",
+          "label": "headerBg",
+          "values": {
+            "Light": "#001529",
+            "Dark": "#001529"
+          }
+        },
+        {
+          "id": "2:34407",
+          "name": "Layout/headerColor",
+          "label": "headerColor",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:34429",
+          "name": "Layout/headerHeight",
+          "label": "headerHeight",
+          "values": {
+            "Light": "64",
+            "Dark": "64"
+          }
+        },
+        {
+          "id": "2:34440",
+          "name": "Layout/headerPadding",
+          "label": "headerPadding",
+          "values": {
+            "Light": "0 50px",
+            "Dark": "0 50px"
+          }
+        },
+        {
+          "id": "2:34451",
+          "name": "Layout/lightSiderBg",
+          "label": "lightSiderBg",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:34473",
+          "name": "Layout/lightTriggerBg",
+          "label": "lightTriggerBg",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:34495",
+          "name": "Layout/lightTriggerColor",
+          "label": "lightTriggerColor",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:34517",
+          "name": "Layout/siderBg",
+          "label": "siderBg",
+          "values": {
+            "Light": "#001529",
+            "Dark": "#001529"
+          }
+        },
+        {
+          "id": "2:34537",
+          "name": "Layout/triggerBg",
+          "label": "triggerBg",
+          "values": {
+            "Light": "#002140",
+            "Dark": "#002140"
+          }
+        },
+        {
+          "id": "2:34557",
+          "name": "Layout/triggerColor",
+          "label": "triggerColor",
+          "values": {
+            "Light": "colorTextLightSolid",
+            "Dark": "colorTextLightSolid"
+          }
+        },
+        {
+          "id": "2:34579",
+          "name": "Layout/triggerHeight",
+          "label": "triggerHeight",
+          "values": {
+            "Light": "48",
+            "Dark": "48"
+          }
+        },
+        {
+          "id": "2:34590",
+          "name": "Layout/zeroTriggerHeight",
+          "label": "zeroTriggerHeight",
+          "values": {
+            "Light": "40",
+            "Dark": "40"
+          }
+        },
+        {
+          "id": "2:34601",
+          "name": "Layout/zeroTriggerWidth",
+          "label": "zeroTriggerWidth",
+          "values": {
+            "Light": "40",
+            "Dark": "40"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Splitter",
+      "id": "2:34612",
+      "rows": [
+        {
+          "id": "2:34615",
+          "name": "Splitter/splitBarDraggableSize",
+          "label": "splitBarDraggableSize",
+          "description": "Drag and drop the identity element size",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:34628",
+          "name": "Splitter/splitBarSize",
+          "label": "splitBarSize",
+          "description": "Drag the element size",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:34641",
+          "name": "Splitter/splitTriggerSize",
+          "label": "splitTriggerSize",
+          "description": "Drag and drop trigger area size",
+          "values": {
+            "Light": "6",
+            "Dark": "6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Anchor",
+      "id": "2:34654",
+      "rows": [
+        {
+          "id": "2:34657",
+          "name": "Anchor/linkPaddingBlock",
+          "label": "linkPaddingBlock",
+          "description": "Vertical padding of link",
+          "values": {
+            "Light": "paddingXXS",
+            "Dark": "paddingXXS"
+          }
+        },
+        {
+          "id": "2:34672",
+          "name": "Anchor/linkPaddingInlineStart",
+          "label": "linkPaddingInlineStart",
+          "description": "Horizontal padding of link",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Breadcrumb",
+      "id": "2:34687",
+      "rows": [
+        {
+          "id": "2:34690",
+          "name": "Breadcrumb/iconFontSize",
+          "label": "iconFontSize",
+          "description": "Icon size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:34705",
+          "name": "Breadcrumb/itemColor",
+          "label": "itemColor",
+          "description": "Text color of Breadcrumb item",
+          "values": {
+            "Light": "colorTextDescription",
+            "Dark": "colorTextDescription"
+          }
+        },
+        {
+          "id": "2:34729",
+          "name": "Breadcrumb/lastItemColor",
+          "label": "lastItemColor",
+          "description": "Text color of the last item",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:34753",
+          "name": "Breadcrumb/linkColor",
+          "label": "linkColor",
+          "description": "Text color of link",
+          "values": {
+            "Light": "colorTextDescription",
+            "Dark": "colorTextDescription"
+          }
+        },
+        {
+          "id": "2:34777",
+          "name": "Breadcrumb/linkHoverColor",
+          "label": "linkHoverColor",
+          "description": "Color of hovered link",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:34801",
+          "name": "Breadcrumb/separatorColor",
+          "label": "separatorColor",
+          "description": "Color of separator",
+          "values": {
+            "Light": "colorTextDescription",
+            "Dark": "colorTextDescription"
+          }
+        },
+        {
+          "id": "2:34825",
+          "name": "Breadcrumb/separatorMargin",
+          "label": "separatorMargin",
+          "values": {
+            "Light": "marginXS",
+            "Dark": "marginXS"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dropdown",
+      "id": "2:34838",
+      "rows": [
+        {
+          "id": "2:34841",
+          "name": "Dropdown/paddingBlock",
+          "label": "paddingBlock",
+          "description": "Vertical padding of dropdown",
+          "values": {
+            "Light": "5",
+            "Dark": "5"
+          }
+        },
+        {
+          "id": "2:34854",
+          "name": "Dropdown/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of dropdown",
+          "values": {
+            "Light": "1050",
+            "Dark": "1050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Menu",
+      "id": "2:34867",
+      "rows": [
+        {
+          "id": "2:34870",
+          "name": "Menu/activeBarBorderWidth",
+          "label": "activeBarBorderWidth",
+          "description": "Border width of menu item active bar",
+          "values": {
+            "Light": "lineWidth",
+            "Dark": "lineWidth"
+          }
+        },
+        {
+          "id": "2:34885",
+          "name": "Menu/activeBarHeight",
+          "label": "activeBarHeight",
+          "description": "Height of menu item active bar",
+          "values": {
+            "Light": "lineWidthBold",
+            "Dark": "lineWidthBold"
+          }
+        },
+        {
+          "id": "2:34900",
+          "name": "Menu/activeBarWidth",
+          "label": "activeBarWidth",
+          "description": "Width of menu item active bar",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:34913",
+          "name": "Menu/collapsedIconSize",
+          "label": "collapsedIconSize",
+          "description": "Size of icon when collapsed",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:34928",
+          "name": "Menu/collapsedWidth",
+          "label": "collapsedWidth",
+          "description": "Width when collapsed",
+          "values": {
+            "Light": "80",
+            "Dark": "80"
+          }
+        },
+        {
+          "id": "2:34941",
+          "name": "Menu/dangerItemActiveBg",
+          "label": "dangerItemActiveBg",
+          "description": "Background color of danger menu item when active",
+          "values": {
+            "Light": "colorErrorBg",
+            "Dark": "colorErrorBg"
+          }
+        },
+        {
+          "id": "2:34965",
+          "name": "Menu/dangerItemColor",
+          "label": "dangerItemColor",
+          "description": "Color of danger menu item text",
+          "values": {
+            "Light": "colorError",
+            "Dark": "colorError"
+          }
+        },
+        {
+          "id": "2:34989",
+          "name": "Menu/dangerItemHoverColor",
+          "label": "dangerItemHoverColor",
+          "description": "Background color of danger menu item when active",
+          "values": {
+            "Light": "colorError",
+            "Dark": "colorError"
+          }
+        },
+        {
+          "id": "2:35013",
+          "name": "Menu/dangerItemSelectedBg",
+          "label": "dangerItemSelectedBg",
+          "description": "Background color of selected danger menu item",
+          "values": {
+            "Light": "colorErrorBg",
+            "Dark": "colorErrorBg"
+          }
+        },
+        {
+          "id": "2:35037",
+          "name": "Menu/dangerItemSelectedColor",
+          "label": "dangerItemSelectedColor",
+          "description": "Color of selected danger menu item text",
+          "values": {
+            "Light": "colorError",
+            "Dark": "colorError"
+          }
+        },
+        {
+          "id": "2:35061",
+          "name": "Menu/darkDangerItemActiveBg",
+          "label": "darkDangerItemActiveBg",
+          "description": "Background of active danger menu item in dark mode",
+          "values": {
+            "Light": "colorError",
+            "Dark": "colorError"
+          }
+        },
+        {
+          "id": "2:35085",
+          "name": "Menu/darkDangerItemColor",
+          "label": "darkDangerItemColor",
+          "description": "Color of danger menu item text in dark mode",
+          "values": {
+            "Light": "colorError",
+            "Dark": "colorError"
+          }
+        },
+        {
+          "id": "2:35109",
+          "name": "Menu/darkDangerItemHoverColor",
+          "label": "darkDangerItemHoverColor",
+          "description": "Background of hovered danger menu item in dark mode",
+          "values": {
+            "Light": "colorErrorHover",
+            "Dark": "colorErrorHover"
+          }
+        },
+        {
+          "id": "2:35133",
+          "name": "Menu/darkDangerItemSelectedBg",
+          "label": "darkDangerItemSelectedBg",
+          "description": "Background of active danger menu item in dark mode",
+          "values": {
+            "Light": "colorError",
+            "Dark": "colorError"
+          }
+        },
+        {
+          "id": "2:35157",
+          "name": "Menu/darkDangerItemSelectedColor",
+          "label": "darkDangerItemSelectedColor",
+          "description": "Color of selected danger menu item in dark mode",
+          "values": {
+            "Light": "colorTextLightSolid",
+            "Dark": "colorTextLightSolid"
+          }
+        },
+        {
+          "id": "2:35181",
+          "name": "Menu/darkGroupTitleColor",
+          "label": "darkGroupTitleColor",
+          "description": "Color of group title text in dark mode",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "65%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "65%"
+            }
+          }
+        },
+        {
+          "id": "2:35205",
+          "name": "Menu/darkItemBg",
+          "label": "darkItemBg",
+          "description": "Background of menu item in dark mode",
+          "values": {
+            "Light": "#001529",
+            "Dark": "#001529"
+          }
+        },
+        {
+          "id": "2:35227",
+          "name": "Menu/darkItemColor",
+          "label": "darkItemColor",
+          "description": "Color of menu item text in dark mode",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "65%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "65%"
+            }
+          }
+        },
+        {
+          "id": "2:35251",
+          "name": "Menu/darkItemDisabledColor",
+          "label": "darkItemDisabledColor",
+          "description": "Color of disabled menu item in dark mode",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "25%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "25%"
+            }
+          }
+        },
+        {
+          "id": "2:35275",
+          "name": "Menu/darkItemHoverBg",
+          "label": "darkItemHoverBg",
+          "description": "Background of hovered menu item in dark mode",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:35299",
+          "name": "Menu/darkItemHoverColor",
+          "label": "darkItemHoverColor",
+          "description": "Color of hovered menu item in dark mode",
+          "values": {
+            "Light": "colorTextLightSolid",
+            "Dark": "colorTextLightSolid"
+          }
+        },
+        {
+          "id": "2:35323",
+          "name": "Menu/darkItemSelectedBg",
+          "label": "darkItemSelectedBg",
+          "description": "Background of active menu item in dark mode",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:35347",
+          "name": "Menu/darkItemSelectedColor",
+          "label": "darkItemSelectedColor",
+          "description": "Color of selected menu item in dark mode",
+          "values": {
+            "Light": "colorTextLightSolid",
+            "Dark": "colorTextLightSolid"
+          }
+        },
+        {
+          "id": "2:35371",
+          "name": "Menu/darkPopupBg",
+          "label": "darkPopupBg",
+          "description": "The background color of the overlay menu in dark mode.",
+          "values": {
+            "Light": "#001529",
+            "Dark": "#001529"
+          }
+        },
+        {
+          "id": "2:35393",
+          "name": "Menu/darkSubMenuItemBg",
+          "label": "darkSubMenuItemBg",
+          "description": "Background of submenu item in dark mode",
+          "values": {
+            "Light": "#000c17",
+            "Dark": "#000c17"
+          }
+        },
+        {
+          "id": "2:35415",
+          "name": "Menu/dropdownWidth",
+          "label": "dropdownWidth",
+          "description": "Width of popup menu",
+          "values": {
+            "Light": "160",
+            "Dark": "160"
+          }
+        },
+        {
+          "id": "2:35428",
+          "name": "Menu/groupTitleColor",
+          "label": "groupTitleColor",
+          "description": "Color of group title text",
+          "values": {
+            "Light": "colorTextDescription",
+            "Dark": "colorTextDescription"
+          }
+        },
+        {
+          "id": "2:35452",
+          "name": "Menu/groupTitleFontSize",
+          "label": "groupTitleFontSize",
+          "description": "font-size of group title",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:35467",
+          "name": "Menu/groupTitleLineHeight",
+          "label": "groupTitleLineHeight",
+          "description": "line-height of group title",
+          "values": {
+            "Light": "1.5714285373687744",
+            "Dark": "1.5714285373687744"
+          }
+        },
+        {
+          "id": "2:35480",
+          "name": "Menu/horizontalItemBorderRadius",
+          "label": "horizontalItemBorderRadius",
+          "description": "Border radius of horizontal menu item",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:35493",
+          "name": "Menu/horizontalItemHoverBg",
+          "label": "horizontalItemHoverBg",
+          "description": "Background color of horizontal menu item when hover",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:35517",
+          "name": "Menu/horizontalItemHoverColor",
+          "label": "horizontalItemHoverColor",
+          "description": "Hover color of horizontal menu item text",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:35541",
+          "name": "Menu/horizontalItemSelectedBg",
+          "label": "horizontalItemSelectedBg",
+          "description": "Background color of horizontal menu item when selected",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:35565",
+          "name": "Menu/horizontalItemSelectedColor",
+          "label": "horizontalItemSelectedColor",
+          "description": "Color of selected horizontal menu item text",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:35589",
+          "name": "Menu/horizontalLineHeight",
+          "label": "horizontalLineHeight",
+          "description": "LineHeight of horizontal menu item",
+          "values": {
+            "Light": "46",
+            "Dark": "46"
+          }
+        },
+        {
+          "id": "2:35602",
+          "name": "Menu/iconMarginInlineEnd",
+          "label": "iconMarginInlineEnd",
+          "description": "Spacing between icon and text",
+          "values": {
+            "Light": "10",
+            "Dark": "10"
+          }
+        },
+        {
+          "id": "2:35615",
+          "name": "Menu/iconSize",
+          "label": "iconSize",
+          "description": "Size of icon",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:35630",
+          "name": "Menu/itemActiveBg",
+          "label": "itemActiveBg",
+          "description": "Background color of menu item when active",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:35654",
+          "name": "Menu/itemBg",
+          "label": "itemBg",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:35676",
+          "name": "Menu/itemBorderRadius",
+          "label": "itemBorderRadius",
+          "description": "Radius of menu item",
+          "values": {
+            "Light": "borderRadiusLG",
+            "Dark": "borderRadiusLG"
+          }
+        },
+        {
+          "id": "2:35691",
+          "name": "Menu/itemColor",
+          "label": "itemColor",
+          "description": "Color of menu item text",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:35715",
+          "name": "Menu/itemDisabledColor",
+          "label": "itemDisabledColor",
+          "description": "Color of disabled menu item text",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:35739",
+          "name": "Menu/itemHeight",
+          "label": "itemHeight",
+          "description": "Height of menu item",
+          "values": {
+            "Light": "controlHeightLG",
+            "Dark": "controlHeightLG"
+          }
+        },
+        {
+          "id": "2:35754",
+          "name": "Menu/itemHoverBg",
+          "label": "itemHoverBg",
+          "description": "Background color of menu item when hover",
+          "values": {
+            "Light": "colorBgTextHover",
+            "Dark": "colorBgTextHover"
+          }
+        },
+        {
+          "id": "2:35778",
+          "name": "Menu/itemHoverColor",
+          "label": "itemHoverColor",
+          "description": "Hover color of menu item text",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:35802",
+          "name": "Menu/itemMarginBlock",
+          "label": "itemMarginBlock",
+          "description": "margin-block of menu item",
+          "values": {
+            "Light": "marginXXS",
+            "Dark": "marginXXS"
+          }
+        },
+        {
+          "id": "2:35817",
+          "name": "Menu/itemMarginInline",
+          "label": "itemMarginInline",
+          "description": "Horizontal margin of menu item",
+          "values": {
+            "Light": "marginXXS",
+            "Dark": "marginXXS"
+          }
+        },
+        {
+          "id": "2:35832",
+          "name": "Menu/itemPaddingInline",
+          "label": "itemPaddingInline",
+          "description": "padding-inline of menu item",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:35847",
+          "name": "Menu/itemSelectedBg",
+          "label": "itemSelectedBg",
+          "description": "Background color of menu item when selected",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:35871",
+          "name": "Menu/itemSelectedColor",
+          "label": "itemSelectedColor",
+          "description": "Color of selected menu item text",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:35895",
+          "name": "Menu/popupBg",
+          "label": "popupBg",
+          "description": "Background color of popup",
+          "values": {
+            "Light": "colorBgElevated",
+            "Dark": "colorBgElevated"
+          }
+        },
+        {
+          "id": "2:35919",
+          "name": "Menu/subMenuItemBg",
+          "label": "subMenuItemBg",
+          "description": "Background color of sub-menu item",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:35943",
+          "name": "Menu/subMenuItemBorderRadius",
+          "label": "subMenuItemBorderRadius",
+          "description": "Radius of sub-menu item",
+          "values": {
+            "Light": "borderRadiusSM",
+            "Dark": "borderRadiusSM"
+          }
+        },
+        {
+          "id": "2:35958",
+          "name": "Menu/subMenuItemSelectedColor",
+          "label": "subMenuItemSelectedColor",
+          "description": "Color of submenu title when submenu has selected item",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:35982",
+          "name": "Menu/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of popup menu",
+          "values": {
+            "Light": "1050",
+            "Dark": "1050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pagination",
+      "id": "2:35995",
+      "rows": [
+        {
+          "id": "2:35998",
+          "name": "Pagination/itemActiveBg",
+          "label": "itemActiveBg",
+          "description": "Background color of active Pagination item",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:36022",
+          "name": "Pagination/itemActiveBgDisabled",
+          "label": "itemActiveBgDisabled",
+          "description": "Background color of disabled active Pagination item",
+          "values": {
+            "Light": "controlItemBgActiveDisabled",
+            "Dark": "controlItemBgActiveDisabled"
+          }
+        },
+        {
+          "id": "2:36046",
+          "name": "Pagination/itemActiveColorDisabled",
+          "label": "itemActiveColorDisabled",
+          "description": "Text color of disabled active Pagination item",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:36070",
+          "name": "Pagination/itemBg",
+          "label": "itemBg",
+          "description": "Background color of Pagination item",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:36094",
+          "name": "Pagination/itemInputBg",
+          "label": "itemInputBg",
+          "description": "Background color of input",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:36118",
+          "name": "Pagination/itemLinkBg",
+          "label": "itemLinkBg",
+          "description": "Background color of Pagination item link",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:36142",
+          "name": "Pagination/itemSize",
+          "label": "itemSize",
+          "description": "Size of Pagination item",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:36157",
+          "name": "Pagination/itemSizeSM",
+          "label": "itemSizeSM",
+          "description": "Size of small Pagination item",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:36172",
+          "name": "Pagination/miniOptionsSizeChangerTop",
+          "label": "miniOptionsSizeChangerTop",
+          "description": "Top of Pagination size changer",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Steps",
+      "id": "2:36185",
+      "rows": [
+        {
+          "id": "2:36188",
+          "name": "Steps/customIconFontSize",
+          "label": "customIconFontSize",
+          "description": "Font size of custom icon",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:36203",
+          "name": "Steps/customIconSize",
+          "label": "customIconSize",
+          "description": "Size of custom icon container",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:36218",
+          "name": "Steps/customIconTop",
+          "label": "customIconTop",
+          "description": "Top of custom icon",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:36233",
+          "name": "Steps/descriptionMaxWidth",
+          "label": "descriptionMaxWidth",
+          "description": "Max width of description area",
+          "values": {
+            "Light": "140",
+            "Dark": "140"
+          }
+        },
+        {
+          "id": "2:36246",
+          "name": "Steps/dotCurrentSize",
+          "label": "dotCurrentSize",
+          "description": "Current size of dot",
+          "values": {
+            "Light": "10",
+            "Dark": "10"
+          }
+        },
+        {
+          "id": "2:36259",
+          "name": "Steps/dotSize",
+          "label": "dotSize",
+          "description": "Size of dot",
+          "values": {
+            "Light": "8",
+            "Dark": "8"
+          }
+        },
+        {
+          "id": "2:36272",
+          "name": "Steps/iconFontSize",
+          "label": "iconFontSize",
+          "description": "Size of icon",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:36287",
+          "name": "Steps/iconSize",
+          "label": "iconSize",
+          "description": "Size of icon container",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:36302",
+          "name": "Steps/iconSizeSM",
+          "label": "iconSizeSM",
+          "description": "Size of small steps icon",
+          "values": {
+            "Light": "fontSizeHeading3",
+            "Dark": "fontSizeHeading3"
+          }
+        },
+        {
+          "id": "2:36317",
+          "name": "Steps/iconTop",
+          "label": "iconTop",
+          "description": "Top of icon",
+          "values": {
+            "Light": "-0.5",
+            "Dark": "-0.5"
+          }
+        },
+        {
+          "id": "2:36330",
+          "name": "Steps/navArrowColor",
+          "label": "navArrowColor",
+          "description": "Color of arrow in nav",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:36354",
+          "name": "Steps/navContentMaxWidth",
+          "label": "navContentMaxWidth",
+          "description": "Max width of nav content",
+          "values": {
+            "Light": "unset",
+            "Dark": "unset"
+          }
+        },
+        {
+          "id": "2:36367",
+          "name": "Steps/titleLineHeight",
+          "label": "titleLineHeight",
+          "description": "Line height of title",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tabs",
+      "id": "2:36382",
+      "rows": [
+        {
+          "id": "2:36385",
+          "name": "Tabs/cardBg",
+          "label": "cardBg",
+          "description": "Background color of card tab",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:36409",
+          "name": "Tabs/cardGutter",
+          "label": "cardGutter",
+          "description": "Gutter of card tab",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:36422",
+          "name": "Tabs/cardHeight",
+          "label": "cardHeight",
+          "description": "Height of card tab",
+          "values": {
+            "Light": "controlHeightLG",
+            "Dark": "controlHeightLG"
+          }
+        },
+        {
+          "id": "2:36437",
+          "name": "Tabs/cardHeightLG",
+          "label": "cardHeightLG",
+          "description": "Height of large card tab",
+          "values": {
+            "Light": "48",
+            "Dark": "48"
+          }
+        },
+        {
+          "id": "2:36450",
+          "name": "Tabs/cardHeightSM",
+          "label": "cardHeightSM",
+          "description": "Height of small card tab",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:36465",
+          "name": "Tabs/cardPadding",
+          "label": "cardPadding",
+          "description": "Padding of card tab",
+          "values": {
+            "Light": "8px 16px",
+            "Dark": "8px 16px"
+          }
+        },
+        {
+          "id": "2:36478",
+          "name": "Tabs/cardPaddingLG",
+          "label": "cardPaddingLG",
+          "description": "Padding of large card tab",
+          "values": {
+            "Light": "11px 16px",
+            "Dark": "11px 16px"
+          }
+        },
+        {
+          "id": "2:36491",
+          "name": "Tabs/cardPaddingSM",
+          "label": "cardPaddingSM",
+          "description": "Padding of small card tab",
+          "values": {
+            "Light": "4px 8px",
+            "Dark": "4px 8px"
+          }
+        },
+        {
+          "id": "2:36504",
+          "name": "Tabs/horizontalItemGutter",
+          "label": "horizontalItemGutter",
+          "description": "Horizontal gutter of horizontal tab",
+          "values": {
+            "Light": "32",
+            "Dark": "32"
+          }
+        },
+        {
+          "id": "2:36517",
+          "name": "Tabs/horizontalItemMargin",
+          "label": "horizontalItemMargin",
+          "description": "Horizontal margin of horizontal tab item",
+          "values": {
+            "Light": " ",
+            "Dark": " "
+          }
+        },
+        {
+          "id": "2:36530",
+          "name": "Tabs/horizontalItemMarginRTL",
+          "label": "horizontalItemMarginRTL",
+          "description": "Horizontal margin of horizontal tab item (RTL)",
+          "values": {
+            "Light": " ",
+            "Dark": " "
+          }
+        },
+        {
+          "id": "2:36543",
+          "name": "Tabs/horizontalItemPadding",
+          "label": "horizontalItemPadding",
+          "description": "Horizontal padding of horizontal tab item",
+          "values": {
+            "Light": "12px 0",
+            "Dark": "12px 0"
+          }
+        },
+        {
+          "id": "2:36556",
+          "name": "Tabs/horizontalItemPaddingLG",
+          "label": "horizontalItemPaddingLG",
+          "description": "Horizontal padding of large horizontal tab item",
+          "values": {
+            "Light": "16px 0",
+            "Dark": "16px 0"
+          }
+        },
+        {
+          "id": "2:36569",
+          "name": "Tabs/horizontalItemPaddingSM",
+          "label": "horizontalItemPaddingSM",
+          "description": "Horizontal padding of small horizontal tab item",
+          "values": {
+            "Light": "8px 0",
+            "Dark": "8px 0"
+          }
+        },
+        {
+          "id": "2:36582",
+          "name": "Tabs/horizontalMargin",
+          "label": "horizontalMargin",
+          "description": "Horizontal margin of horizontal tab",
+          "values": {
+            "Light": "0 0 16px 0",
+            "Dark": "0 0 16px 0"
+          }
+        },
+        {
+          "id": "2:36595",
+          "name": "Tabs/inkBarColor",
+          "label": "inkBarColor",
+          "description": "Color of indicator",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:36619",
+          "name": "Tabs/itemActiveColor",
+          "label": "itemActiveColor",
+          "description": "Text color of active tab",
+          "values": {
+            "Light": "colorPrimaryActive",
+            "Dark": "colorPrimaryActive"
+          }
+        },
+        {
+          "id": "2:36643",
+          "name": "Tabs/itemColor",
+          "label": "itemColor",
+          "description": "Text color of tab",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:36667",
+          "name": "Tabs/itemHoverColor",
+          "label": "itemHoverColor",
+          "description": "Text color of hover tab",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:36691",
+          "name": "Tabs/itemSelectedColor",
+          "label": "itemSelectedColor",
+          "description": "Text color of selected tab",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:36715",
+          "name": "Tabs/titleFontSize",
+          "label": "titleFontSize",
+          "description": "Font size of title",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:36730",
+          "name": "Tabs/titleFontSizeLG",
+          "label": "titleFontSizeLG",
+          "description": "Font size of large title",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:36745",
+          "name": "Tabs/titleFontSizeSM",
+          "label": "titleFontSizeSM",
+          "description": "Font size of small title",
+          "values": {
+            "Light": "fontSizeSM",
+            "Dark": "fontSizeSM"
+          }
+        },
+        {
+          "id": "2:36760",
+          "name": "Tabs/verticalItemMargin",
+          "label": "verticalItemMargin",
+          "description": "Vertical margin of vertical tab item",
+          "values": {
+            "Light": "16px 0 0 0",
+            "Dark": "16px 0 0 0"
+          }
+        },
+        {
+          "id": "2:36773",
+          "name": "Tabs/verticalItemPadding",
+          "label": "verticalItemPadding",
+          "description": "Vertical padding of vertical tab item",
+          "values": {
+            "Light": "8px 24px",
+            "Dark": "8px 24px"
+          }
+        },
+        {
+          "id": "2:36786",
+          "name": "Tabs/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of dropdown menu",
+          "values": {
+            "Light": "1050",
+            "Dark": "1050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AutoComplete",
+      "id": "2:36799",
+      "rows": [
+        {
+          "id": "2:36802",
+          "name": "AutoComplete/activeBorderColor",
+          "label": "activeBorderColor",
+          "description": "Active border color",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:36826",
+          "name": "AutoComplete/activeOutlineColor",
+          "label": "activeOutlineColor",
+          "description": "Active outline color",
+          "values": {
+            "Light": "controlOutline",
+            "Dark": "controlOutline"
+          }
+        },
+        {
+          "id": "2:36850",
+          "name": "AutoComplete/clearBg",
+          "label": "clearBg",
+          "description": "Background color of clear button",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:36874",
+          "name": "AutoComplete/hoverBorderColor",
+          "label": "hoverBorderColor",
+          "description": "Hover border color",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:36898",
+          "name": "AutoComplete/multipleItemBg",
+          "label": "multipleItemBg",
+          "description": "Background color of multiple tag",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        },
+        {
+          "id": "2:36922",
+          "name": "AutoComplete/multipleItemBorderColor",
+          "label": "multipleItemBorderColor",
+          "description": "Border color of multiple tag",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:36946",
+          "name": "AutoComplete/multipleItemBorderColorDisabled",
+          "label": "multipleItemBorderColorDisabled",
+          "description": "Border color of multiple tag when disabled",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:36970",
+          "name": "AutoComplete/multipleItemColorDisabled",
+          "label": "multipleItemColorDisabled",
+          "description": "Text color of multiple tag when disabled",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:36994",
+          "name": "AutoComplete/multipleItemHeight",
+          "label": "multipleItemHeight",
+          "description": "Height of multiple tag",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:37007",
+          "name": "AutoComplete/multipleItemHeightLG",
+          "label": "multipleItemHeightLG",
+          "description": "Height of multiple tag with large size",
+          "values": {
+            "Light": "32",
+            "Dark": "32"
+          }
+        },
+        {
+          "id": "2:37020",
+          "name": "AutoComplete/multipleItemHeightSM",
+          "label": "multipleItemHeightSM",
+          "description": "Height of multiple tag with small size",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:37033",
+          "name": "AutoComplete/multipleSelectorBgDisabled",
+          "label": "multipleSelectorBgDisabled",
+          "description": "Background color of multiple selector when disabled",
+          "values": {
+            "Light": "colorBgContainerDisabled",
+            "Dark": "colorBgContainerDisabled"
+          }
+        },
+        {
+          "id": "2:37057",
+          "name": "AutoComplete/optionActiveBg",
+          "label": "optionActiveBg",
+          "description": "Background color when option is active",
+          "values": {
+            "Light": "controlItemBgHover",
+            "Dark": "controlItemBgHover"
+          }
+        },
+        {
+          "id": "2:37081",
+          "name": "AutoComplete/optionFontSize",
+          "label": "optionFontSize",
+          "description": "Font size of option",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:37096",
+          "name": "AutoComplete/optionHeight",
+          "label": "optionHeight",
+          "description": "Height of option",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:37111",
+          "name": "AutoComplete/optionLineHeight",
+          "label": "optionLineHeight",
+          "description": "Line height of option",
+          "values": {
+            "Light": "1.5714285373687744",
+            "Dark": "1.5700000524520874"
+          }
+        },
+        {
+          "id": "2:37124",
+          "name": "AutoComplete/optionPadding",
+          "label": "optionPadding",
+          "description": "Padding of option",
+          "values": {
+            "Light": "5px 12px",
+            "Dark": "5px 12px"
+          }
+        },
+        {
+          "id": "2:37137",
+          "name": "AutoComplete/optionSelectedBg",
+          "label": "optionSelectedBg",
+          "description": "Background color when option is selected",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:37161",
+          "name": "AutoComplete/optionSelectedColor",
+          "label": "optionSelectedColor",
+          "description": "Text color when option is selected",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:37185",
+          "name": "AutoComplete/optionSelectedFontWeight",
+          "label": "optionSelectedFontWeight",
+          "description": "Font weight when option is selected",
+          "values": {
+            "Light": "fontWeightStrong",
+            "Dark": "fontWeightStrong"
+          }
+        },
+        {
+          "id": "2:37200",
+          "name": "AutoComplete/selectorBg",
+          "label": "selectorBg",
+          "description": "Background color of selector",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:37224",
+          "name": "AutoComplete/showArrowPaddingInlineEnd",
+          "label": "showArrowPaddingInlineEnd",
+          "description": "Inline end padding of arrow",
+          "values": {
+            "Light": "18",
+            "Dark": "18"
+          }
+        },
+        {
+          "id": "2:37237",
+          "name": "AutoComplete/singleItemHeightLG",
+          "label": "singleItemHeightLG",
+          "description": "Height of single selected item with large size",
+          "values": {
+            "Light": "controlHeightLG",
+            "Dark": "controlHeightLG"
+          }
+        },
+        {
+          "id": "2:37252",
+          "name": "AutoComplete/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of dropdown",
+          "values": {
+            "Light": "1050",
+            "Dark": "1050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cascader",
+      "id": "2:37265",
+      "rows": [
+        {
+          "id": "2:37268",
+          "name": "Cascader/controlItemWidth",
+          "label": "controlItemWidth",
+          "description": "Width of item",
+          "values": {
+            "Light": "111",
+            "Dark": "111"
+          }
+        },
+        {
+          "id": "2:37281",
+          "name": "Cascader/controlWidth",
+          "label": "controlWidth",
+          "description": "Width of Cascader",
+          "values": {
+            "Light": "184",
+            "Dark": "184"
+          }
+        },
+        {
+          "id": "2:37294",
+          "name": "Cascader/dropdownHeight",
+          "label": "dropdownHeight",
+          "description": "Height of dropdown",
+          "values": {
+            "Light": "180",
+            "Dark": "180"
+          }
+        },
+        {
+          "id": "2:37307",
+          "name": "Cascader/menuPadding",
+          "label": "menuPadding",
+          "description": "Padding of menu item (single column)",
+          "values": {
+            "Light": "paddingXXS",
+            "Dark": "paddingXXS"
+          }
+        },
+        {
+          "id": "2:37322",
+          "name": "Cascader/optionPadding",
+          "label": "optionPadding",
+          "description": "Padding of menu item",
+          "values": {
+            "Light": "5px 12px",
+            "Dark": "5px 12px"
+          }
+        },
+        {
+          "id": "2:37335",
+          "name": "Cascader/optionSelectedBg",
+          "label": "optionSelectedBg",
+          "description": "Background color of selected item",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:37359",
+          "name": "Cascader/optionSelectedColor",
+          "label": "optionSelectedColor",
+          "description": "Text color when option is selected",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:37383",
+          "name": "Cascader/optionSelectedFontWeight",
+          "label": "optionSelectedFontWeight",
+          "description": "Font weight of selected item",
+          "values": {
+            "Light": "fontWeightStrong",
+            "Dark": "fontWeightStrong"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Input",
+      "id": "2:37398",
+      "rows": [
+        {
+          "id": "2:37401",
+          "name": "Input/activeBg",
+          "label": "activeBg",
+          "description": "Background color when the input box is activated",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:37425",
+          "name": "Input/activeBorderColor",
+          "label": "activeBorderColor",
+          "description": "Active border color",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:37449",
+          "name": "Input/activeShadow",
+          "label": "activeShadow",
+          "description": "Box-shadow when active",
+          "values": {
+            "Light": "0 0 0 2px rgba(5,145,255,0.1)",
+            "Dark": "0 0 0 2px rgba(5,145,255,0.1)"
+          }
+        },
+        {
+          "id": "2:37462",
+          "name": "Input/addonBg",
+          "label": "addonBg",
+          "description": "Background color of addon",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:37486",
+          "name": "Input/errorActiveShadow",
+          "label": "errorActiveShadow",
+          "description": "Box-shadow when active in error status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,38,5,0.06)",
+            "Dark": "0 0 0 2px rgba(255,38,5,0.06)"
+          }
+        },
+        {
+          "id": "2:37499",
+          "name": "Input/hoverBg",
+          "label": "hoverBg",
+          "description": "Background color when the input box hovers",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:37523",
+          "name": "Input/hoverBorderColor",
+          "label": "hoverBorderColor",
+          "description": "Hover border color",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:37547",
+          "name": "Input/inputFontSize",
+          "label": "inputFontSize",
+          "description": "Font size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:37562",
+          "name": "Input/inputFontSizeLG",
+          "label": "inputFontSizeLG",
+          "description": "Font size of large",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:37577",
+          "name": "Input/inputFontSizeSM",
+          "label": "inputFontSizeSM",
+          "description": "Font size of small",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:37592",
+          "name": "Input/paddingBlock",
+          "label": "paddingBlock",
+          "description": "Vertical padding of input",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:37605",
+          "name": "Input/paddingBlockLG",
+          "label": "paddingBlockLG",
+          "description": "Vertical padding of large input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:37618",
+          "name": "Input/paddingBlockSM",
+          "label": "paddingBlockSM",
+          "description": "Vertical padding of small input",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:37631",
+          "name": "Input/paddingInline",
+          "label": "paddingInline",
+          "description": "Horizontal padding of input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:37644",
+          "name": "Input/paddingInlineLG",
+          "label": "paddingInlineLG",
+          "description": "Horizontal padding of large input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:37657",
+          "name": "Input/paddingInlineSM",
+          "label": "paddingInlineSM",
+          "description": "Horizontal padding of small input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:37670",
+          "name": "Input/warningActiveShadow",
+          "label": "warningActiveShadow",
+          "description": "Box-shadow when active in warning status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,215,5,0.1)",
+            "Dark": "0 0 0 2px rgba(255,215,5,0.1)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DatePicker",
+      "id": "2:37683",
+      "rows": [
+        {
+          "id": "2:37686",
+          "name": "DatePicker/activeBg",
+          "label": "activeBg",
+          "description": "Background color when the input box is activated",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:37710",
+          "name": "DatePicker/activeBorderColor",
+          "label": "activeBorderColor",
+          "description": "Active border color",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:37734",
+          "name": "DatePicker/activeShadow",
+          "label": "activeShadow",
+          "description": "Box-shadow when active",
+          "values": {
+            "Light": "0 0 0 2px rgba(5,145,255,0.1)",
+            "Dark": "0 0 0 2px rgba(5,145,255,0.1)"
+          }
+        },
+        {
+          "id": "2:37747",
+          "name": "DatePicker/addonBg",
+          "label": "addonBg",
+          "description": "Background color of addon",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:37771",
+          "name": "DatePicker/cellActiveWithRangeBg",
+          "label": "cellActiveWithRangeBg",
+          "description": "Background color of cell in range",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:37795",
+          "name": "DatePicker/cellBgDisabled",
+          "label": "cellBgDisabled",
+          "description": "Background color of disabled cell",
+          "values": {
+            "Light": "colorBgContainerDisabled",
+            "Dark": "colorBgContainerDisabled"
+          }
+        },
+        {
+          "id": "2:37819",
+          "name": "DatePicker/cellHeight",
+          "label": "cellHeight",
+          "description": "Height of cell",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:37834",
+          "name": "DatePicker/cellHoverBg",
+          "label": "cellHoverBg",
+          "description": "Background color of cell hover state",
+          "values": {
+            "Light": "controlItemBgHover",
+            "Dark": "controlItemBgHover"
+          }
+        },
+        {
+          "id": "2:37858",
+          "name": "DatePicker/cellHoverWithRangeBg",
+          "label": "cellHoverWithRangeBg",
+          "description": "Background color of hovered cell in range",
+          "values": {
+            "Light": "#cbe0fd",
+            "Dark": "#cbe0fd"
+          }
+        },
+        {
+          "id": "2:37880",
+          "name": "DatePicker/cellRangeBorderColor",
+          "label": "cellRangeBorderColor",
+          "description": "Border color of cell in range when picking",
+          "values": {
+            "Light": "#82b4f9",
+            "Dark": "#82b4f9"
+          }
+        },
+        {
+          "id": "2:37902",
+          "name": "DatePicker/cellWidth",
+          "label": "cellWidth",
+          "description": "Width of cell",
+          "values": {
+            "Light": "36",
+            "Dark": "36"
+          }
+        },
+        {
+          "id": "2:37915",
+          "name": "DatePicker/errorActiveShadow",
+          "label": "errorActiveShadow",
+          "description": "Box-shadow when active in error status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,38,5,0.06)",
+            "Dark": "0 0 0 2px rgba(255,38,5,0.06)"
+          }
+        },
+        {
+          "id": "2:37928",
+          "name": "DatePicker/hoverBg",
+          "label": "hoverBg",
+          "description": "Background color when the input box hovers",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:37952",
+          "name": "DatePicker/hoverBorderColor",
+          "label": "hoverBorderColor",
+          "description": "Hover border color",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:37976",
+          "name": "DatePicker/inputFontSize",
+          "label": "inputFontSize",
+          "description": "Font size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:37991",
+          "name": "DatePicker/inputFontSizeLG",
+          "label": "inputFontSizeLG",
+          "description": "Font size of large",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:38006",
+          "name": "DatePicker/inputFontSizeSM",
+          "label": "inputFontSizeSM",
+          "description": "Font size of small",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:38021",
+          "name": "DatePicker/multipleItemBg",
+          "label": "multipleItemBg",
+          "description": "Background color of multiple tag",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        },
+        {
+          "id": "2:38045",
+          "name": "DatePicker/multipleItemBorderColor",
+          "label": "multipleItemBorderColor",
+          "description": "Border color of multiple tag",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:38069",
+          "name": "DatePicker/multipleItemBorderColorDisabled",
+          "label": "multipleItemBorderColorDisabled",
+          "description": "Border color of multiple tag when disabled",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:38093",
+          "name": "DatePicker/multipleItemColorDisabled",
+          "label": "multipleItemColorDisabled",
+          "description": "Text color of multiple tag when disabled",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:38117",
+          "name": "DatePicker/multipleItemHeight",
+          "label": "multipleItemHeight",
+          "description": "Height of multiple tag",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:38130",
+          "name": "DatePicker/multipleItemHeightLG",
+          "label": "multipleItemHeightLG",
+          "description": "Height of multiple tag with large size",
+          "values": {
+            "Light": "32",
+            "Dark": "32"
+          }
+        },
+        {
+          "id": "2:38143",
+          "name": "DatePicker/multipleItemHeightSM",
+          "label": "multipleItemHeightSM",
+          "description": "Height of multiple tag with small size",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:38156",
+          "name": "DatePicker/multipleSelectorBgDisabled",
+          "label": "multipleSelectorBgDisabled",
+          "description": "Background color of multiple selector when disabled",
+          "values": {
+            "Light": "colorBgContainerDisabled",
+            "Dark": "colorBgContainerDisabled"
+          }
+        },
+        {
+          "id": "2:38180",
+          "name": "DatePicker/paddingBlock",
+          "label": "paddingBlock",
+          "description": "Vertical padding of input",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:38193",
+          "name": "DatePicker/paddingBlockLG",
+          "label": "paddingBlockLG",
+          "description": "Vertical padding of large input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:38206",
+          "name": "DatePicker/paddingBlockSM",
+          "label": "paddingBlockSM",
+          "description": "Vertical padding of small input",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:38219",
+          "name": "DatePicker/paddingInline",
+          "label": "paddingInline",
+          "description": "Horizontal padding of input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:38232",
+          "name": "DatePicker/paddingInlineLG",
+          "label": "paddingInlineLG",
+          "description": "Horizontal padding of large input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:38245",
+          "name": "DatePicker/paddingInlineSM",
+          "label": "paddingInlineSM",
+          "description": "Horizontal padding of small input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:38258",
+          "name": "DatePicker/presetsMaxWidth",
+          "label": "presetsMaxWidth",
+          "description": "Max width of preset area",
+          "values": {
+            "Light": "200",
+            "Dark": "200"
+          }
+        },
+        {
+          "id": "2:38271",
+          "name": "DatePicker/presetsWidth",
+          "label": "presetsWidth",
+          "description": "Width of preset area",
+          "values": {
+            "Light": "120",
+            "Dark": "120"
+          }
+        },
+        {
+          "id": "2:38284",
+          "name": "DatePicker/textHeight",
+          "label": "textHeight",
+          "description": "Height of cell text",
+          "values": {
+            "Light": "controlHeightLG",
+            "Dark": "controlHeightLG"
+          }
+        },
+        {
+          "id": "2:38299",
+          "name": "DatePicker/timeCellHeight",
+          "label": "timeCellHeight",
+          "description": "Height of time cell",
+          "values": {
+            "Light": "28",
+            "Dark": "28"
+          }
+        },
+        {
+          "id": "2:38312",
+          "name": "DatePicker/timeColumnHeight",
+          "label": "timeColumnHeight",
+          "description": "Height of time column",
+          "values": {
+            "Light": "224",
+            "Dark": "224"
+          }
+        },
+        {
+          "id": "2:38325",
+          "name": "DatePicker/timeColumnWidth",
+          "label": "timeColumnWidth",
+          "description": "Width of time column",
+          "values": {
+            "Light": "56",
+            "Dark": "56"
+          }
+        },
+        {
+          "id": "2:38338",
+          "name": "DatePicker/warningActiveShadow",
+          "label": "warningActiveShadow",
+          "description": "Box-shadow when active in warning status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,215,5,0.1)",
+            "Dark": "0 0 0 2px rgba(255,215,5,0.1)"
+          }
+        },
+        {
+          "id": "2:38351",
+          "name": "DatePicker/withoutTimeCellHeight",
+          "label": "withoutTimeCellHeight",
+          "description": "Height of decade/year/quarter/month/week cell",
+          "values": {
+            "Light": "66",
+            "Dark": "66"
+          }
+        },
+        {
+          "id": "2:38364",
+          "name": "DatePicker/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of popup",
+          "values": {
+            "Light": "1050",
+            "Dark": "1050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Form",
+      "id": "2:38377",
+      "rows": [
+        {
+          "id": "2:38380",
+          "name": "Form/inlineItemMarginBottom",
+          "label": "inlineItemMarginBottom",
+          "description": "Inline layout form item margin bottom",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:38393",
+          "name": "Form/itemMarginBottom",
+          "label": "itemMarginBottom",
+          "description": "Form item margin bottom",
+          "values": {
+            "Light": "marginLG",
+            "Dark": "marginLG"
+          }
+        },
+        {
+          "id": "2:38408",
+          "name": "Form/labelColonMarginInlineEnd",
+          "label": "labelColonMarginInlineEnd",
+          "description": "Label colon margin-inline-end",
+          "values": {
+            "Light": "marginXS",
+            "Dark": "marginXS"
+          }
+        },
+        {
+          "id": "2:38423",
+          "name": "Form/labelColonMarginInlineStart",
+          "label": "labelColonMarginInlineStart",
+          "description": "Label colon margin-inline-start",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:38436",
+          "name": "Form/labelColor",
+          "label": "labelColor",
+          "description": "Label color",
+          "values": {
+            "Light": "colorTextHeading",
+            "Dark": "colorTextHeading"
+          }
+        },
+        {
+          "id": "2:38460",
+          "name": "Form/labelFontSize",
+          "label": "labelFontSize",
+          "description": "Label font size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:38475",
+          "name": "Form/labelHeight",
+          "label": "labelHeight",
+          "description": "Label height",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:38490",
+          "name": "Form/labelRequiredMarkColor",
+          "label": "labelRequiredMarkColor",
+          "description": "Required mark color",
+          "values": {
+            "Light": "colorError",
+            "Dark": "colorError"
+          }
+        },
+        {
+          "id": "2:38514",
+          "name": "Form/verticalLabelMargin",
+          "label": "verticalLabelMargin",
+          "description": "Vertical layout label margin",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:38527",
+          "name": "Form/verticalLabelPadding",
+          "label": "verticalLabelPadding",
+          "description": "Vertical layout label padding",
+          "values": {
+            "Light": "0 0 8px",
+            "Dark": "0 0 8px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "InputNumber",
+      "id": "2:38540",
+      "rows": [
+        {
+          "id": "2:38543",
+          "name": "InputNumber/activeBg",
+          "label": "activeBg",
+          "description": "Background color when the input box is activated",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:38567",
+          "name": "InputNumber/activeBorderColor",
+          "label": "activeBorderColor",
+          "description": "Active border color",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:38591",
+          "name": "InputNumber/activeShadow",
+          "label": "activeShadow",
+          "description": "Box-shadow when active",
+          "values": {
+            "Light": "0 0 0 2px rgba(5,145,255,0.1)",
+            "Dark": "0 0 0 2px rgba(5,145,255,0.1)"
+          }
+        },
+        {
+          "id": "2:38604",
+          "name": "InputNumber/addonBg",
+          "label": "addonBg",
+          "description": "Background color of addon",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:38628",
+          "name": "InputNumber/controlWidth",
+          "label": "controlWidth",
+          "description": "Width of input",
+          "values": {
+            "Light": "90",
+            "Dark": "90"
+          }
+        },
+        {
+          "id": "2:38641",
+          "name": "InputNumber/errorActiveShadow",
+          "label": "errorActiveShadow",
+          "description": "Box-shadow when active in error status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,38,5,0.06)",
+            "Dark": "0 0 0 2px rgba(255,38,5,0.06)"
+          }
+        },
+        {
+          "id": "2:38654",
+          "name": "InputNumber/filledHandleBg",
+          "label": "filledHandleBg",
+          "description": "Background color of handle in filled variant",
+          "values": {
+            "Light": "#f0f0f0",
+            "Dark": "#f0f0f0"
+          }
+        },
+        {
+          "id": "2:38676",
+          "name": "InputNumber/handleActiveBg",
+          "label": "handleActiveBg",
+          "description": "Active background color of handle",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:38700",
+          "name": "InputNumber/handleBg",
+          "label": "handleBg",
+          "description": "Background color of handle",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:38724",
+          "name": "InputNumber/handleBorderColor",
+          "label": "handleBorderColor",
+          "description": "Border color of handle",
+          "values": {
+            "Light": "colorBorder",
+            "Dark": "colorBorder"
+          }
+        },
+        {
+          "id": "2:38748",
+          "name": "InputNumber/handleFontSize",
+          "label": "handleFontSize",
+          "description": "Icon size of control button",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:38761",
+          "name": "InputNumber/handleHoverColor",
+          "label": "handleHoverColor",
+          "description": "Hover color of handle",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:38785",
+          "name": "InputNumber/handleVisible",
+          "label": "handleVisible",
+          "description": "Handle visible",
+          "values": {
+            "Light": "auto",
+            "Dark": "auto"
+          }
+        },
+        {
+          "id": "2:38798",
+          "name": "InputNumber/handleWidth",
+          "label": "handleWidth",
+          "description": "Width of control button",
+          "values": {
+            "Light": "22",
+            "Dark": "22"
+          }
+        },
+        {
+          "id": "2:38811",
+          "name": "InputNumber/hoverBg",
+          "label": "hoverBg",
+          "description": "Background color when the input box hovers",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:38835",
+          "name": "InputNumber/hoverBorderColor",
+          "label": "hoverBorderColor",
+          "description": "Hover border color",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:38859",
+          "name": "InputNumber/inputFontSize",
+          "label": "inputFontSize",
+          "description": "Font size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:38874",
+          "name": "InputNumber/inputFontSizeLG",
+          "label": "inputFontSizeLG",
+          "description": "Font size of large",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:38889",
+          "name": "InputNumber/inputFontSizeSM",
+          "label": "inputFontSizeSM",
+          "description": "Font size of small",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:38904",
+          "name": "InputNumber/paddingBlock",
+          "label": "paddingBlock",
+          "description": "Vertical padding of input",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:38917",
+          "name": "InputNumber/paddingBlockLG",
+          "label": "paddingBlockLG",
+          "description": "Vertical padding of large input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:38930",
+          "name": "InputNumber/paddingBlockSM",
+          "label": "paddingBlockSM",
+          "description": "Vertical padding of small input",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:38943",
+          "name": "InputNumber/paddingInline",
+          "label": "paddingInline",
+          "description": "Horizontal padding of input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:38956",
+          "name": "InputNumber/paddingInlineLG",
+          "label": "paddingInlineLG",
+          "description": "Horizontal padding of large input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:38969",
+          "name": "InputNumber/paddingInlineSM",
+          "label": "paddingInlineSM",
+          "description": "Horizontal padding of small input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:38982",
+          "name": "InputNumber/warningActiveShadow",
+          "label": "warningActiveShadow",
+          "description": "Box-shadow when active in warning status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,215,5,0.1)",
+            "Dark": "0 0 0 2px rgba(255,215,5,0.1)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mentions",
+      "id": "2:38995",
+      "rows": [
+        {
+          "id": "2:38998",
+          "name": "Mentions/activeBg",
+          "label": "activeBg",
+          "description": "Background color when the input box is activated",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:39022",
+          "name": "Mentions/activeBorderColor",
+          "label": "activeBorderColor",
+          "description": "Active border color",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:39046",
+          "name": "Mentions/activeShadow",
+          "label": "activeShadow",
+          "description": "Box-shadow when active",
+          "values": {
+            "Light": "0 0 0 2px rgba(5,145,255,0.1)",
+            "Dark": "0 0 0 2px rgba(5,145,255,0.1)"
+          }
+        },
+        {
+          "id": "2:39059",
+          "name": "Mentions/addonBg",
+          "label": "addonBg",
+          "description": "Background color of addon",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:39083",
+          "name": "Mentions/controlItemWidth",
+          "label": "controlItemWidth",
+          "description": "Height of menu item",
+          "values": {
+            "Light": "100",
+            "Dark": "100"
+          }
+        },
+        {
+          "id": "2:39096",
+          "name": "Mentions/dropdownHeight",
+          "label": "dropdownHeight",
+          "description": "Height of popup",
+          "values": {
+            "Light": "250",
+            "Dark": "250"
+          }
+        },
+        {
+          "id": "2:39109",
+          "name": "Mentions/errorActiveShadow",
+          "label": "errorActiveShadow",
+          "description": "Box-shadow when active in error status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,38,5,0.06)",
+            "Dark": "0 0 0 2px rgba(255,38,5,0.06)"
+          }
+        },
+        {
+          "id": "2:39122",
+          "name": "Mentions/hoverBg",
+          "label": "hoverBg",
+          "description": "Background color when the input box hovers",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:39146",
+          "name": "Mentions/hoverBorderColor",
+          "label": "hoverBorderColor",
+          "description": "Hover border color",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:39170",
+          "name": "Mentions/inputFontSize",
+          "label": "inputFontSize",
+          "description": "Font size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:39185",
+          "name": "Mentions/inputFontSizeLG",
+          "label": "inputFontSizeLG",
+          "description": "Font size of large",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:39200",
+          "name": "Mentions/inputFontSizeSM",
+          "label": "inputFontSizeSM",
+          "description": "Font size of small",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:39215",
+          "name": "Mentions/paddingBlock",
+          "label": "paddingBlock",
+          "description": "Vertical padding of input",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:39228",
+          "name": "Mentions/paddingBlockLG",
+          "label": "paddingBlockLG",
+          "description": "Vertical padding of large input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:39241",
+          "name": "Mentions/paddingBlockSM",
+          "label": "paddingBlockSM",
+          "description": "Vertical padding of small input",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:39254",
+          "name": "Mentions/paddingInline",
+          "label": "paddingInline",
+          "description": "Horizontal padding of input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:39267",
+          "name": "Mentions/paddingInlineLG",
+          "label": "paddingInlineLG",
+          "description": "Horizontal padding of large input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:39280",
+          "name": "Mentions/paddingInlineSM",
+          "label": "paddingInlineSM",
+          "description": "Horizontal padding of small input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:39293",
+          "name": "Mentions/warningActiveShadow",
+          "label": "warningActiveShadow",
+          "description": "Box-shadow when active in warning status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,215,5,0.1)",
+            "Dark": "0 0 0 2px rgba(255,215,5,0.1)"
+          }
+        },
+        {
+          "id": "2:39306",
+          "name": "Mentions/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of popup",
+          "values": {
+            "Light": "1050",
+            "Dark": "1050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Radio",
+      "id": "2:39319",
+      "rows": [
+        {
+          "id": "2:39322",
+          "name": "Radio/buttonBg",
+          "label": "buttonBg",
+          "description": "Background color of Radio button",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:39346",
+          "name": "Radio/buttonCheckedBg",
+          "label": "buttonCheckedBg",
+          "description": "Background color of checked Radio button",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:39370",
+          "name": "Radio/buttonCheckedBgDisabled",
+          "label": "buttonCheckedBgDisabled",
+          "description": "Background color of checked and disabled Radio button",
+          "values": {
+            "Light": "controlItemBgActiveDisabled",
+            "Dark": "controlItemBgActiveDisabled"
+          }
+        },
+        {
+          "id": "2:39394",
+          "name": "Radio/buttonCheckedColorDisabled",
+          "label": "buttonCheckedColorDisabled",
+          "description": "Color of checked and disabled Radio button text",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:39418",
+          "name": "Radio/buttonColor",
+          "label": "buttonColor",
+          "description": "Color of Radio button text",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:39442",
+          "name": "Radio/buttonPaddingInline",
+          "label": "buttonPaddingInline",
+          "description": "Horizontal padding of Radio button",
+          "values": {
+            "Light": "15",
+            "Dark": "15"
+          }
+        },
+        {
+          "id": "2:39455",
+          "name": "Radio/buttonSolidCheckedActiveBg",
+          "label": "buttonSolidCheckedActiveBg",
+          "description": "Background color of checked solid Radio button text when active",
+          "values": {
+            "Light": "colorPrimaryActive",
+            "Dark": "colorPrimaryActive"
+          }
+        },
+        {
+          "id": "2:39479",
+          "name": "Radio/buttonSolidCheckedBg",
+          "label": "buttonSolidCheckedBg",
+          "description": "Background color of checked solid Radio button text",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:39503",
+          "name": "Radio/buttonSolidCheckedColor",
+          "label": "buttonSolidCheckedColor",
+          "description": "Color of checked solid Radio button text",
+          "values": {
+            "Light": "colorTextLightSolid",
+            "Dark": "colorTextLightSolid"
+          }
+        },
+        {
+          "id": "2:39527",
+          "name": "Radio/buttonSolidCheckedHoverBg",
+          "label": "buttonSolidCheckedHoverBg",
+          "description": "Background color of checked solid Radio button text when hover",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:39551",
+          "name": "Radio/dotColorDisabled",
+          "label": "dotColorDisabled",
+          "description": "Color of disabled Radio dot",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:39575",
+          "name": "Radio/dotSize",
+          "label": "dotSize",
+          "description": "Size of Radio dot",
+          "values": {
+            "Light": "8",
+            "Dark": "8"
+          }
+        },
+        {
+          "id": "2:39588",
+          "name": "Radio/radioSize",
+          "label": "radioSize",
+          "description": "Radio size",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:39603",
+          "name": "Radio/wrapperMarginInlineEnd",
+          "label": "wrapperMarginInlineEnd",
+          "description": "Margin right of Radio button",
+          "values": {
+            "Light": "marginXS",
+            "Dark": "marginXS"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rate",
+      "id": "2:39618",
+      "rows": [
+        {
+          "id": "2:39621",
+          "name": "Rate/starBg",
+          "label": "starBg",
+          "description": "Star background color",
+          "values": {
+            "Light": "colorFillContent",
+            "Dark": "colorFillContent"
+          }
+        },
+        {
+          "id": "2:39645",
+          "name": "Rate/starColor",
+          "label": "starColor",
+          "description": "Star color",
+          "values": {
+            "Light": "yellow/6",
+            "Dark": "yellow/6"
+          }
+        },
+        {
+          "id": "2:39669",
+          "name": "Rate/starHoverScale",
+          "label": "starHoverScale",
+          "description": "Scale of star when hover",
+          "values": {
+            "Light": "scale(1.1)",
+            "Dark": "scale(1.1)"
+          }
+        },
+        {
+          "id": "2:39682",
+          "name": "Rate/starSize",
+          "label": "starSize",
+          "description": "Star size",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Select",
+      "id": "2:39695",
+      "rows": [
+        {
+          "id": "2:39698",
+          "name": "Select/activeBorderColor",
+          "label": "activeBorderColor",
+          "description": "Active border color",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:39722",
+          "name": "Select/activeOutlineColor",
+          "label": "activeOutlineColor",
+          "description": "Active outline color",
+          "values": {
+            "Light": "controlOutline",
+            "Dark": "controlOutline"
+          }
+        },
+        {
+          "id": "2:39746",
+          "name": "Select/clearBg",
+          "label": "clearBg",
+          "description": "Background color of clear button",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:39770",
+          "name": "Select/hoverBorderColor",
+          "label": "hoverBorderColor",
+          "description": "Hover border color",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:39794",
+          "name": "Select/multipleItemBg",
+          "label": "multipleItemBg",
+          "description": "Background color of multiple tag",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        },
+        {
+          "id": "2:39818",
+          "name": "Select/multipleItemBorderColor",
+          "label": "multipleItemBorderColor",
+          "description": "Border color of multiple tag",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:39842",
+          "name": "Select/multipleItemBorderColorDisabled",
+          "label": "multipleItemBorderColorDisabled",
+          "description": "Border color of multiple tag when disabled",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:39866",
+          "name": "Select/multipleItemColorDisabled",
+          "label": "multipleItemColorDisabled",
+          "description": "Text color of multiple tag when disabled",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:39890",
+          "name": "Select/multipleItemHeight",
+          "label": "multipleItemHeight",
+          "description": "Height of multiple tag",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:39903",
+          "name": "Select/multipleItemHeightLG",
+          "label": "multipleItemHeightLG",
+          "description": "Height of multiple tag with large size",
+          "values": {
+            "Light": "32",
+            "Dark": "32"
+          }
+        },
+        {
+          "id": "2:39916",
+          "name": "Select/multipleItemHeightSM",
+          "label": "multipleItemHeightSM",
+          "description": "Height of multiple tag with small size",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:39929",
+          "name": "Select/multipleSelectorBgDisabled",
+          "label": "multipleSelectorBgDisabled",
+          "description": "Background color of multiple selector when disabled",
+          "values": {
+            "Light": "colorBgContainerDisabled",
+            "Dark": "colorBgContainerDisabled"
+          }
+        },
+        {
+          "id": "2:39953",
+          "name": "Select/optionActiveBg",
+          "label": "optionActiveBg",
+          "description": "Background color when option is active",
+          "values": {
+            "Light": "controlItemBgHover",
+            "Dark": "controlItemBgHover"
+          }
+        },
+        {
+          "id": "2:39977",
+          "name": "Select/optionFontSize",
+          "label": "optionFontSize",
+          "description": "Font size of option",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:39992",
+          "name": "Select/optionHeight",
+          "label": "optionHeight",
+          "description": "Height of option",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:40007",
+          "name": "Select/optionLineHeight",
+          "label": "optionLineHeight",
+          "description": "Line height of option",
+          "values": {
+            "Light": "1.5714285373687744",
+            "Dark": "1.5700000524520874"
+          }
+        },
+        {
+          "id": "2:40020",
+          "name": "Select/optionPadding",
+          "label": "optionPadding",
+          "description": "Padding of option",
+          "values": {
+            "Light": "5px 12px",
+            "Dark": "5px 12px"
+          }
+        },
+        {
+          "id": "2:40033",
+          "name": "Select/optionSelectedBg",
+          "label": "optionSelectedBg",
+          "description": "Background color when option is selected",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:40057",
+          "name": "Select/optionSelectedColor",
+          "label": "optionSelectedColor",
+          "description": "Text color when option is selected",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:40081",
+          "name": "Select/optionSelectedFontWeight",
+          "label": "optionSelectedFontWeight",
+          "description": "Font weight when option is selected",
+          "values": {
+            "Light": "fontWeightStrong",
+            "Dark": "fontWeightStrong"
+          }
+        },
+        {
+          "id": "2:40096",
+          "name": "Select/selectorBg",
+          "label": "selectorBg",
+          "description": "Background color of selector",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:40120",
+          "name": "Select/showArrowPaddingInlineEnd",
+          "label": "showArrowPaddingInlineEnd",
+          "description": "Inline end padding of arrow",
+          "values": {
+            "Light": "18",
+            "Dark": "18"
+          }
+        },
+        {
+          "id": "2:40133",
+          "name": "Select/singleItemHeightLG",
+          "label": "singleItemHeightLG",
+          "description": "Height of single selected item with large size",
+          "values": {
+            "Light": "controlHeightLG",
+            "Dark": "controlHeightLG"
+          }
+        },
+        {
+          "id": "2:40148",
+          "name": "Select/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of dropdown",
+          "values": {
+            "Light": "1050",
+            "Dark": "1050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Slider",
+      "id": "2:40161",
+      "rows": [
+        {
+          "id": "2:40164",
+          "name": "Slider/controlSize",
+          "label": "controlSize",
+          "description": "Height of slider",
+          "values": {
+            "Light": "10",
+            "Dark": "10"
+          }
+        },
+        {
+          "id": "2:40177",
+          "name": "Slider/dotActiveBorderColor",
+          "label": "dotActiveBorderColor",
+          "description": "Border color of dot when active",
+          "values": {
+            "Light": "colorPrimaryBorder",
+            "Dark": "colorPrimaryBorder"
+          }
+        },
+        {
+          "id": "2:40201",
+          "name": "Slider/dotBorderColor",
+          "label": "dotBorderColor",
+          "description": "Border color of dot",
+          "values": {
+            "Light": "colorBorderSecondary",
+            "Dark": "colorBorderSecondary"
+          }
+        },
+        {
+          "id": "2:40225",
+          "name": "Slider/dotSize",
+          "label": "dotSize",
+          "description": "Size of dot",
+          "values": {
+            "Light": "8",
+            "Dark": "8"
+          }
+        },
+        {
+          "id": "2:40238",
+          "name": "Slider/handleActiveColor",
+          "label": "handleActiveColor",
+          "description": "Border color of handle when active",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:40262",
+          "name": "Slider/handleActiveOutlineColor",
+          "label": "handleActiveOutlineColor",
+          "description": "Outline color of handle when active",
+          "values": {
+            "Light": "colorPrimaryBgHover",
+            "Dark": "colorPrimaryBgHover"
+          }
+        },
+        {
+          "id": "2:40286",
+          "name": "Slider/handleColor",
+          "label": "handleColor",
+          "description": "Color of handle",
+          "values": {
+            "Light": "colorPrimaryBorder",
+            "Dark": "colorPrimaryBorder"
+          }
+        },
+        {
+          "id": "2:40310",
+          "name": "Slider/handleColorDisabled",
+          "label": "handleColorDisabled",
+          "description": "Color of handle when disabled",
+          "values": {
+            "Light": "#bfbfbf",
+            "Dark": "#414141"
+          }
+        },
+        {
+          "id": "2:40332",
+          "name": "Slider/handleLineWidth",
+          "label": "handleLineWidth",
+          "description": "Border width of handle",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:40345",
+          "name": "Slider/handleLineWidthHover",
+          "label": "handleLineWidthHover",
+          "description": "Border width of handle when hover",
+          "values": {
+            "Light": "2.5",
+            "Dark": "2.5"
+          }
+        },
+        {
+          "id": "2:40358",
+          "name": "Slider/handleSize",
+          "label": "handleSize",
+          "description": "Size of handle",
+          "values": {
+            "Light": "Slider/controlSize",
+            "Dark": "Slider/controlSize"
+          }
+        },
+        {
+          "id": "2:40373",
+          "name": "Slider/handleSizeHover",
+          "label": "handleSizeHover",
+          "description": "Size of handle when hover",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:40386",
+          "name": "Slider/railBg",
+          "label": "railBg",
+          "description": "Background color of rail",
+          "values": {
+            "Light": "colorFillTertiary",
+            "Dark": "colorFillTertiary"
+          }
+        },
+        {
+          "id": "2:40410",
+          "name": "Slider/railHoverBg",
+          "label": "railHoverBg",
+          "description": "Background color of rail when hover",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        },
+        {
+          "id": "2:40434",
+          "name": "Slider/railSize",
+          "label": "railSize",
+          "description": "Height of rail",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:40447",
+          "name": "Slider/trackBg",
+          "label": "trackBg",
+          "description": "Background color of track",
+          "values": {
+            "Light": "colorPrimaryBorder",
+            "Dark": "colorPrimaryBorder"
+          }
+        },
+        {
+          "id": "2:40471",
+          "name": "Slider/trackBgDisabled",
+          "label": "trackBgDisabled",
+          "description": "Background color of track when disabled",
+          "values": {
+            "Light": "colorBgContainerDisabled",
+            "Dark": "colorBgContainerDisabled"
+          }
+        },
+        {
+          "id": "2:40495",
+          "name": "Slider/trackHoverBg",
+          "label": "trackHoverBg",
+          "description": "Background color of track when hover",
+          "values": {
+            "Light": "colorPrimaryBorderHover",
+            "Dark": "colorPrimaryBorderHover"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Switch",
+      "id": "2:40519",
+      "rows": [
+        {
+          "id": "2:40522",
+          "name": "Switch/handleBg",
+          "label": "handleBg",
+          "description": "Background color of Switch handle",
+          "values": {
+            "Light": "colorWhite",
+            "Dark": "colorWhite"
+          }
+        },
+        {
+          "id": "2:40546",
+          "name": "Switch/handleShadow",
+          "label": "handleShadow",
+          "description": "Shadow of Switch handle",
+          "values": {
+            "Light": "0 2px 4px 0 rgba(0,35,11,0.2)",
+            "Dark": "0 2px 4px 0 rgba(0,35,11,0.2)"
+          }
+        },
+        {
+          "id": "2:40559",
+          "name": "Switch/handleSize",
+          "label": "handleSize",
+          "description": "Size of Switch handle",
+          "values": {
+            "Light": "18",
+            "Dark": "18"
+          }
+        },
+        {
+          "id": "2:40572",
+          "name": "Switch/handleSizeSM",
+          "label": "handleSizeSM",
+          "description": "Size of small Switch handle",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:40585",
+          "name": "Switch/innerMaxMargin",
+          "label": "innerMaxMargin",
+          "description": "Maximum margin of content area",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:40598",
+          "name": "Switch/innerMaxMarginSM",
+          "label": "innerMaxMarginSM",
+          "description": "Maximum margin of content area of small Switch",
+          "values": {
+            "Light": "18",
+            "Dark": "18"
+          }
+        },
+        {
+          "id": "2:40611",
+          "name": "Switch/innerMinMargin",
+          "label": "innerMinMargin",
+          "description": "Minimum margin of content area",
+          "values": {
+            "Light": "9",
+            "Dark": "9"
+          }
+        },
+        {
+          "id": "2:40624",
+          "name": "Switch/innerMinMarginSM",
+          "label": "innerMinMarginSM",
+          "description": "Minimum margin of content area of small Switch",
+          "values": {
+            "Light": "6",
+            "Dark": "6"
+          }
+        },
+        {
+          "id": "2:40637",
+          "name": "Switch/trackHeight",
+          "label": "trackHeight",
+          "description": "Height of Switch",
+          "values": {
+            "Light": "22",
+            "Dark": "22"
+          }
+        },
+        {
+          "id": "2:40650",
+          "name": "Switch/trackHeightSM",
+          "label": "trackHeightSM",
+          "description": "Height of small Switch",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:40663",
+          "name": "Switch/trackMinWidth",
+          "label": "trackMinWidth",
+          "description": "Minimum width of Switch",
+          "values": {
+            "Light": "44",
+            "Dark": "44"
+          }
+        },
+        {
+          "id": "2:40676",
+          "name": "Switch/trackMinWidthSM",
+          "label": "trackMinWidthSM",
+          "description": "Minimum width of small Switch",
+          "values": {
+            "Light": "28",
+            "Dark": "28"
+          }
+        },
+        {
+          "id": "2:40689",
+          "name": "Switch/trackPadding",
+          "label": "trackPadding",
+          "description": "Padding of Switch",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TimePicker",
+      "id": "2:40702",
+      "rows": [
+        {
+          "id": "2:40705",
+          "name": "TimePicker/activeBg",
+          "label": "activeBg",
+          "description": "Background color when the input box is activated",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:40729",
+          "name": "TimePicker/activeBorderColor",
+          "label": "activeBorderColor",
+          "description": "Active border color",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:40753",
+          "name": "TimePicker/activeShadow",
+          "label": "activeShadow",
+          "description": "Box-shadow when active",
+          "values": {
+            "Light": "0 0 0 2px rgba(5,145,255,0.1)",
+            "Dark": "0 0 0 2px rgba(5,145,255,0.1)"
+          }
+        },
+        {
+          "id": "2:40766",
+          "name": "TimePicker/addonBg",
+          "label": "addonBg",
+          "description": "Background color of addon",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:40790",
+          "name": "TimePicker/cellActiveWithRangeBg",
+          "label": "cellActiveWithRangeBg",
+          "description": "Background color of cell in range",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:40814",
+          "name": "TimePicker/cellBgDisabled",
+          "label": "cellBgDisabled",
+          "description": "Background color of disabled cell",
+          "values": {
+            "Light": "colorBgContainerDisabled",
+            "Dark": "colorBgContainerDisabled"
+          }
+        },
+        {
+          "id": "2:40838",
+          "name": "TimePicker/cellHeight",
+          "label": "cellHeight",
+          "description": "Height of cell",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:40853",
+          "name": "TimePicker/cellHoverBg",
+          "label": "cellHoverBg",
+          "description": "Background color of cell hover state",
+          "values": {
+            "Light": "controlItemBgHover",
+            "Dark": "controlItemBgHover"
+          }
+        },
+        {
+          "id": "2:40877",
+          "name": "TimePicker/cellHoverWithRangeBg",
+          "label": "cellHoverWithRangeBg",
+          "description": "Background color of hovered cell in range",
+          "values": {
+            "Light": "#cbe0fd",
+            "Dark": "#cbe0fd"
+          }
+        },
+        {
+          "id": "2:40899",
+          "name": "TimePicker/cellRangeBorderColor",
+          "label": "cellRangeBorderColor",
+          "description": "Border color of cell in range when picking",
+          "values": {
+            "Light": "#82b4f9",
+            "Dark": "#82b4f9"
+          }
+        },
+        {
+          "id": "2:40921",
+          "name": "TimePicker/cellWidth",
+          "label": "cellWidth",
+          "description": "Width of cell",
+          "values": {
+            "Light": "36",
+            "Dark": "36"
+          }
+        },
+        {
+          "id": "2:40934",
+          "name": "TimePicker/errorActiveShadow",
+          "label": "errorActiveShadow",
+          "description": "Box-shadow when active in error status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,38,5,0.06)",
+            "Dark": "0 0 0 2px rgba(255,38,5,0.06)"
+          }
+        },
+        {
+          "id": "2:40947",
+          "name": "TimePicker/hoverBg",
+          "label": "hoverBg",
+          "description": "Background color when the input box hovers",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:40971",
+          "name": "TimePicker/hoverBorderColor",
+          "label": "hoverBorderColor",
+          "description": "Hover border color",
+          "values": {
+            "Light": "colorPrimaryHover",
+            "Dark": "colorPrimaryHover"
+          }
+        },
+        {
+          "id": "2:40995",
+          "name": "TimePicker/inputFontSize",
+          "label": "inputFontSize",
+          "description": "Font size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:41010",
+          "name": "TimePicker/inputFontSizeLG",
+          "label": "inputFontSizeLG",
+          "description": "Font size of large",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:41025",
+          "name": "TimePicker/inputFontSizeSM",
+          "label": "inputFontSizeSM",
+          "description": "Font size of small",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:41040",
+          "name": "TimePicker/multipleItemBg",
+          "label": "multipleItemBg",
+          "description": "Background color of multiple tag",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        },
+        {
+          "id": "2:41064",
+          "name": "TimePicker/multipleItemBorderColor",
+          "label": "multipleItemBorderColor",
+          "description": "Border color of multiple tag",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:41088",
+          "name": "TimePicker/multipleItemBorderColorDisabled",
+          "label": "multipleItemBorderColorDisabled",
+          "description": "Border color of multiple tag when disabled",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:41112",
+          "name": "TimePicker/multipleItemColorDisabled",
+          "label": "multipleItemColorDisabled",
+          "description": "Text color of multiple tag when disabled",
+          "values": {
+            "Light": "colorTextDisabled",
+            "Dark": "colorTextDisabled"
+          }
+        },
+        {
+          "id": "2:41136",
+          "name": "TimePicker/multipleItemHeight",
+          "label": "multipleItemHeight",
+          "description": "Height of multiple tag",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:41149",
+          "name": "TimePicker/multipleItemHeightLG",
+          "label": "multipleItemHeightLG",
+          "description": "Height of multiple tag with large size",
+          "values": {
+            "Light": "32",
+            "Dark": "32"
+          }
+        },
+        {
+          "id": "2:41162",
+          "name": "TimePicker/multipleItemHeightSM",
+          "label": "multipleItemHeightSM",
+          "description": "Height of multiple tag with small size",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:41175",
+          "name": "TimePicker/multipleSelectorBgDisabled",
+          "label": "multipleSelectorBgDisabled",
+          "description": "Background color of multiple selector when disabled",
+          "values": {
+            "Light": "colorBgContainerDisabled",
+            "Dark": "colorBgContainerDisabled"
+          }
+        },
+        {
+          "id": "2:41199",
+          "name": "TimePicker/paddingBlock",
+          "label": "paddingBlock",
+          "description": "Vertical padding of input",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:41212",
+          "name": "TimePicker/paddingBlockLG",
+          "label": "paddingBlockLG",
+          "description": "Vertical padding of large input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:41225",
+          "name": "TimePicker/paddingBlockSM",
+          "label": "paddingBlockSM",
+          "description": "Vertical padding of small input",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:41238",
+          "name": "TimePicker/paddingInline",
+          "label": "paddingInline",
+          "description": "Horizontal padding of input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:41251",
+          "name": "TimePicker/paddingInlineLG",
+          "label": "paddingInlineLG",
+          "description": "Horizontal padding of large input",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:41264",
+          "name": "TimePicker/paddingInlineSM",
+          "label": "paddingInlineSM",
+          "description": "Horizontal padding of small input",
+          "values": {
+            "Light": "7",
+            "Dark": "7"
+          }
+        },
+        {
+          "id": "2:41277",
+          "name": "TimePicker/presetsMaxWidth",
+          "label": "presetsMaxWidth",
+          "description": "Max width of preset area",
+          "values": {
+            "Light": "200",
+            "Dark": "200"
+          }
+        },
+        {
+          "id": "2:41290",
+          "name": "TimePicker/presetsWidth",
+          "label": "presetsWidth",
+          "description": "Width of preset area",
+          "values": {
+            "Light": "120",
+            "Dark": "120"
+          }
+        },
+        {
+          "id": "2:41303",
+          "name": "TimePicker/textHeight",
+          "label": "textHeight",
+          "description": "Height of cell text",
+          "values": {
+            "Light": "controlHeightLG",
+            "Dark": "controlHeightLG"
+          }
+        },
+        {
+          "id": "2:41318",
+          "name": "TimePicker/timeCellHeight",
+          "label": "timeCellHeight",
+          "description": "Height of time cell",
+          "values": {
+            "Light": "28",
+            "Dark": "28"
+          }
+        },
+        {
+          "id": "2:41331",
+          "name": "TimePicker/timeColumnHeight",
+          "label": "timeColumnHeight",
+          "description": "Height of time column",
+          "values": {
+            "Light": "224",
+            "Dark": "224"
+          }
+        },
+        {
+          "id": "2:41344",
+          "name": "TimePicker/timeColumnWidth",
+          "label": "timeColumnWidth",
+          "description": "Width of time column",
+          "values": {
+            "Light": "56",
+            "Dark": "56"
+          }
+        },
+        {
+          "id": "2:41357",
+          "name": "TimePicker/warningActiveShadow",
+          "label": "warningActiveShadow",
+          "description": "Box-shadow when active in warning status",
+          "values": {
+            "Light": "0 0 0 2px rgba(255,215,5,0.1)",
+            "Dark": "0 0 0 2px rgba(255,215,5,0.1)"
+          }
+        },
+        {
+          "id": "2:41370",
+          "name": "TimePicker/withoutTimeCellHeight",
+          "label": "withoutTimeCellHeight",
+          "description": "Height of decade/year/quarter/month/week cell",
+          "values": {
+            "Light": "66",
+            "Dark": "66"
+          }
+        },
+        {
+          "id": "2:41383",
+          "name": "TimePicker/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of popup",
+          "values": {
+            "Light": "1050",
+            "Dark": "1050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Transfer",
+      "id": "2:41396",
+      "rows": [
+        {
+          "id": "2:41399",
+          "name": "Transfer/headerHeight",
+          "label": "headerHeight",
+          "description": "Height of header",
+          "values": {
+            "Light": "controlHeightLG",
+            "Dark": "controlHeightLG"
+          }
+        },
+        {
+          "id": "2:41414",
+          "name": "Transfer/itemHeight",
+          "label": "itemHeight",
+          "description": "Height of list item",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:41429",
+          "name": "Transfer/itemPaddingBlock",
+          "label": "itemPaddingBlock",
+          "description": "Vertical padding of list item",
+          "values": {
+            "Light": "5",
+            "Dark": "5"
+          }
+        },
+        {
+          "id": "2:41442",
+          "name": "Transfer/listHeight",
+          "label": "listHeight",
+          "description": "Height of list",
+          "values": {
+            "Light": "200",
+            "Dark": "200"
+          }
+        },
+        {
+          "id": "2:41455",
+          "name": "Transfer/listWidth",
+          "label": "listWidth",
+          "description": "Width of list",
+          "values": {
+            "Light": "180",
+            "Dark": "180"
+          }
+        },
+        {
+          "id": "2:41468",
+          "name": "Transfer/listWidthLG",
+          "label": "listWidthLG",
+          "description": "Width of large list",
+          "values": {
+            "Light": "250",
+            "Dark": "250"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TreeSelect",
+      "id": "2:41481",
+      "rows": [
+        {
+          "id": "2:41484",
+          "name": "TreeSelect/indentSize",
+          "label": "indentSize",
+          "description": "Indent width of tree",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:41499",
+          "name": "TreeSelect/nodeHoverBg",
+          "label": "nodeHoverBg",
+          "description": "Background color of hovered node",
+          "values": {
+            "Light": "controlItemBgHover",
+            "Dark": "controlItemBgHover"
+          }
+        },
+        {
+          "id": "2:41523",
+          "name": "TreeSelect/nodeHoverColor",
+          "label": "nodeHoverColor",
+          "description": "Text color of hovered node",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:41547",
+          "name": "TreeSelect/nodeSelectedBg",
+          "label": "nodeSelectedBg",
+          "description": "Background color of selected node",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:41571",
+          "name": "TreeSelect/nodeSelectedColor",
+          "label": "nodeSelectedColor",
+          "description": "Text color of selected node",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:41595",
+          "name": "TreeSelect/titleHeight",
+          "label": "titleHeight",
+          "description": "Node title height",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Upload",
+      "id": "2:41610",
+      "rows": [
+        {
+          "id": "2:41613",
+          "name": "Upload/actionsColor",
+          "label": "actionsColor",
+          "description": "Action button color",
+          "values": {
+            "Light": "colorIcon",
+            "Dark": "colorIcon"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Avatar",
+      "id": "2:41637",
+      "rows": [
+        {
+          "id": "2:41640",
+          "name": "Avatar/containerSize",
+          "label": "containerSize",
+          "description": "Size of Avatar",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:41655",
+          "name": "Avatar/containerSizeLG",
+          "label": "containerSizeLG",
+          "description": "Size of large Avatar",
+          "values": {
+            "Light": "controlHeightLG",
+            "Dark": "controlHeightLG"
+          }
+        },
+        {
+          "id": "2:41670",
+          "name": "Avatar/containerSizeSM",
+          "label": "containerSizeSM",
+          "description": "Size of small Avatar",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:41685",
+          "name": "Avatar/groupBorderColor",
+          "label": "groupBorderColor",
+          "description": "Border color of avatars in a group",
+          "values": {
+            "Light": "colorBorderBg",
+            "Dark": "colorBorderBg"
+          }
+        },
+        {
+          "id": "2:41709",
+          "name": "Avatar/groupOverlapping",
+          "label": "groupOverlapping",
+          "description": "Overlapping of avatars in a group",
+          "values": {
+            "Light": "-8",
+            "Dark": "-8"
+          }
+        },
+        {
+          "id": "2:41722",
+          "name": "Avatar/groupSpace",
+          "label": "groupSpace",
+          "description": "Spacing between avatars in a group",
+          "values": {
+            "Light": "marginXXS",
+            "Dark": "marginXXS"
+          }
+        },
+        {
+          "id": "2:41737",
+          "name": "Avatar/iconFontSize",
+          "label": "iconFontSize",
+          "description": "Font size of Avatar icon",
+          "values": {
+            "Light": "18",
+            "Dark": "18"
+          }
+        },
+        {
+          "id": "2:41750",
+          "name": "Avatar/iconFontSizeLG",
+          "label": "iconFontSizeLG",
+          "description": "Font size of large Avatar icon",
+          "values": {
+            "Light": "fontSizeHeading3",
+            "Dark": "fontSizeHeading3"
+          }
+        },
+        {
+          "id": "2:41765",
+          "name": "Avatar/iconFontSizeSM",
+          "label": "iconFontSizeSM",
+          "description": "Font size of small Avatar icon",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:41780",
+          "name": "Avatar/textFontSize",
+          "label": "textFontSize",
+          "description": "Font size of Avatar",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:41795",
+          "name": "Avatar/textFontSizeLG",
+          "label": "textFontSizeLG",
+          "description": "Font size of large Avatar",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:41810",
+          "name": "Avatar/textFontSizeSM",
+          "label": "textFontSizeSM",
+          "description": "Font size of small Avatar",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Badge",
+      "id": "2:41825",
+      "rows": [
+        {
+          "id": "2:41828",
+          "name": "Badge/dotSize",
+          "label": "dotSize",
+          "description": "Size of dot badge",
+          "values": {
+            "Light": "6",
+            "Dark": "6"
+          }
+        },
+        {
+          "id": "2:41841",
+          "name": "Badge/indicatorHeight",
+          "label": "indicatorHeight",
+          "description": "Height of badge",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:41854",
+          "name": "Badge/indicatorHeightSM",
+          "label": "indicatorHeightSM",
+          "description": "Height of small badge",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:41869",
+          "name": "Badge/indicatorZIndex",
+          "label": "indicatorZIndex",
+          "description": "z-index of badge",
+          "values": {
+            "Light": "auto",
+            "Dark": "auto"
+          }
+        },
+        {
+          "id": "2:41882",
+          "name": "Badge/statusSize",
+          "label": "statusSize",
+          "description": "Size of status badge",
+          "values": {
+            "Light": "6",
+            "Dark": "6"
+          }
+        },
+        {
+          "id": "2:41895",
+          "name": "Badge/textFontSize",
+          "label": "textFontSize",
+          "description": "Font size of badge text",
+          "values": {
+            "Light": "fontSizeSM",
+            "Dark": "fontSizeSM"
+          }
+        },
+        {
+          "id": "2:41910",
+          "name": "Badge/textFontSizeSM",
+          "label": "textFontSizeSM",
+          "description": "Font size of small badge text",
+          "values": {
+            "Light": "fontSizeSM",
+            "Dark": "fontSizeSM"
+          }
+        },
+        {
+          "id": "2:41925",
+          "name": "Badge/textFontWeight",
+          "label": "textFontWeight",
+          "values": {
+            "Light": "fontWeightNormal",
+            "Dark": "fontWeightNormal"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Calendar",
+      "id": "2:41938",
+      "rows": [
+        {
+          "id": "2:41941",
+          "name": "Calendar/fullBg",
+          "label": "fullBg",
+          "description": "Background color of full calendar",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:41965",
+          "name": "Calendar/fullPanelBg",
+          "label": "fullPanelBg",
+          "description": "Background color of full calendar panel",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:41989",
+          "name": "Calendar/itemActiveBg",
+          "label": "itemActiveBg",
+          "description": "Background color of selected date item",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:42013",
+          "name": "Calendar/miniContentHeight",
+          "label": "miniContentHeight",
+          "description": "Height of mini calendar content",
+          "values": {
+            "Light": "256",
+            "Dark": "256"
+          }
+        },
+        {
+          "id": "2:42026",
+          "name": "Calendar/monthControlWidth",
+          "label": "monthControlWidth",
+          "description": "Width of month select",
+          "values": {
+            "Light": "70",
+            "Dark": "70"
+          }
+        },
+        {
+          "id": "2:42039",
+          "name": "Calendar/yearControlWidth",
+          "label": "yearControlWidth",
+          "description": "Width of year select",
+          "values": {
+            "Light": "80",
+            "Dark": "80"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Card",
+      "id": "2:42052",
+      "rows": [
+        {
+          "id": "2:42055",
+          "name": "Card/actionsBg",
+          "label": "actionsBg",
+          "description": "Background color of card actions",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:42079",
+          "name": "Card/actionsLiMargin",
+          "label": "actionsLiMargin",
+          "description": "Margin of each item in card actions",
+          "values": {
+            "Light": "12px 0",
+            "Dark": "12px 0"
+          }
+        },
+        {
+          "id": "2:42092",
+          "name": "Card/bodyPadding",
+          "label": "bodyPadding",
+          "description": "Padding of card body",
+          "values": {
+            "Light": "paddingLG",
+            "Dark": "paddingLG"
+          }
+        },
+        {
+          "id": "2:42107",
+          "name": "Card/bodyPaddingSM",
+          "label": "bodyPaddingSM",
+          "description": "Padding of small card body",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:42120",
+          "name": "Card/extraColor",
+          "label": "extraColor",
+          "description": "Text color of extra area",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:42144",
+          "name": "Card/headerBg",
+          "label": "headerBg",
+          "description": "Background color of card header",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:42168",
+          "name": "Card/headerFontSize",
+          "label": "headerFontSize",
+          "description": "Font size of card header",
+          "values": {
+            "Light": "fontSizeLG",
+            "Dark": "fontSizeLG"
+          }
+        },
+        {
+          "id": "2:42183",
+          "name": "Card/headerFontSizeSM",
+          "label": "headerFontSizeSM",
+          "description": "Font size of small card header",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:42198",
+          "name": "Card/headerHeight",
+          "label": "headerHeight",
+          "description": "Height of card header",
+          "values": {
+            "Light": "56",
+            "Dark": "56"
+          }
+        },
+        {
+          "id": "2:42211",
+          "name": "Card/headerHeightSM",
+          "label": "headerHeightSM",
+          "description": "Height of small card header",
+          "values": {
+            "Light": "38",
+            "Dark": "38"
+          }
+        },
+        {
+          "id": "2:42224",
+          "name": "Card/headerPadding",
+          "label": "headerPadding",
+          "description": "Padding of card head",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:42237",
+          "name": "Card/headerPaddingSM",
+          "label": "headerPaddingSM",
+          "description": "Padding of small card head",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:42250",
+          "name": "Card/tabsMarginBottom",
+          "label": "tabsMarginBottom",
+          "description": "Margin bottom of tabs component",
+          "values": {
+            "Light": "-17",
+            "Dark": "-17"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Carousel",
+      "id": "2:42263",
+      "rows": [
+        {
+          "id": "2:42266",
+          "name": "Carousel/arrowOffset",
+          "label": "arrowOffset",
+          "description": "Arrows offset to Carousel edge",
+          "values": {
+            "Light": "marginXS",
+            "Dark": "marginXS"
+          }
+        },
+        {
+          "id": "2:42281",
+          "name": "Carousel/arrowSize",
+          "label": "arrowSize",
+          "description": "Size of arrows",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:42294",
+          "name": "Carousel/dotActiveWidth",
+          "label": "dotActiveWidth",
+          "description": "Width of active indicator",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:42307",
+          "name": "Carousel/dotGap",
+          "label": "dotGap",
+          "description": "Gap between indicator",
+          "values": {
+            "Light": "marginXXS",
+            "Dark": "marginXXS"
+          }
+        },
+        {
+          "id": "2:42322",
+          "name": "Carousel/dotHeight",
+          "label": "dotHeight",
+          "description": "Height of indicator",
+          "values": {
+            "Light": "3",
+            "Dark": "3"
+          }
+        },
+        {
+          "id": "2:42335",
+          "name": "Carousel/dotOffset",
+          "label": "dotOffset",
+          "description": "Dot offset to Carousel edge",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:42348",
+          "name": "Carousel/dotWidth",
+          "label": "dotWidth",
+          "description": "Width of indicator",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Descriptions",
+      "id": "2:42361",
+      "rows": [
+        {
+          "id": "2:42364",
+          "name": "Descriptions/colonMarginLeft",
+          "label": "colonMarginLeft",
+          "description": "Left margin of colon",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:42377",
+          "name": "Descriptions/colonMarginRight",
+          "label": "colonMarginRight",
+          "description": "Right margin of colon",
+          "values": {
+            "Light": "marginXS",
+            "Dark": "marginXS"
+          }
+        },
+        {
+          "id": "2:42392",
+          "name": "Descriptions/contentColor",
+          "label": "contentColor",
+          "description": "Text color of content",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:42416",
+          "name": "Descriptions/extraColor",
+          "label": "extraColor",
+          "description": "Text color of extra area",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:42440",
+          "name": "Descriptions/itemPaddingBottom",
+          "label": "itemPaddingBottom",
+          "description": "Bottom padding of item",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:42455",
+          "name": "Descriptions/itemPaddingEnd",
+          "label": "itemPaddingEnd",
+          "description": "End padding of item",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:42470",
+          "name": "Descriptions/labelBg",
+          "label": "labelBg",
+          "description": "Background color of label",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:42494",
+          "name": "Descriptions/labelColor",
+          "label": "labelColor",
+          "description": "Text color of label",
+          "values": {
+            "Light": "colorTextTertiary",
+            "Dark": "colorTextTertiary"
+          }
+        },
+        {
+          "id": "2:42518",
+          "name": "Descriptions/titleColor",
+          "label": "titleColor",
+          "description": "Text color of label",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:42542",
+          "name": "Descriptions/titleMarginBottom",
+          "label": "titleMarginBottom",
+          "description": "Bottom margin of title",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Image",
+      "id": "2:42555",
+      "rows": [
+        {
+          "id": "2:42558",
+          "name": "Image/previewOperationColor",
+          "label": "previewOperationColor",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "65%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "65%"
+            }
+          }
+        },
+        {
+          "id": "2:42580",
+          "name": "Image/previewOperationColorDisabled",
+          "label": "previewOperationColorDisabled",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "25%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "25%"
+            }
+          }
+        },
+        {
+          "id": "2:42602",
+          "name": "Image/previewOperationHoverColor",
+          "label": "previewOperationHoverColor",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "85%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "85%"
+            }
+          }
+        },
+        {
+          "id": "2:42624",
+          "name": "Image/previewOperationSize",
+          "label": "previewOperationSize",
+          "values": {
+            "Light": "18",
+            "Dark": "18"
+          }
+        },
+        {
+          "id": "2:42635",
+          "name": "Image/zIndexPopup",
+          "label": "zIndexPopup",
+          "values": {
+            "Light": "1080",
+            "Dark": "1080"
+          }
+        }
+      ]
+    },
+    {
+      "name": "List",
+      "id": "2:42646",
+      "rows": [
+        {
+          "id": "2:42649",
+          "name": "List/avatarMarginRight",
+          "label": "avatarMarginRight",
+          "description": "Right margin of avatar",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:42664",
+          "name": "List/contentWidth",
+          "label": "contentWidth",
+          "description": "Right margin of avatar",
+          "values": {
+            "Light": "220",
+            "Dark": "220"
+          }
+        },
+        {
+          "id": "2:42677",
+          "name": "List/descriptionFontSize",
+          "label": "descriptionFontSize",
+          "description": "Font size of description",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:42692",
+          "name": "List/emptyTextPadding",
+          "label": "emptyTextPadding",
+          "description": "Padding of empty text",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:42707",
+          "name": "List/footerBg",
+          "label": "footerBg",
+          "description": "Background color of footer",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:42731",
+          "name": "List/headerBg",
+          "label": "headerBg",
+          "description": "Background color of header",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:42755",
+          "name": "List/itemPadding",
+          "label": "itemPadding",
+          "description": "Padding of item",
+          "values": {
+            "Light": "12px 0",
+            "Dark": "12px 0"
+          }
+        },
+        {
+          "id": "2:42768",
+          "name": "List/itemPaddingLG",
+          "label": "itemPaddingLG",
+          "description": "Padding of large item",
+          "values": {
+            "Light": "16px 24px",
+            "Dark": "16px 24px"
+          }
+        },
+        {
+          "id": "2:42781",
+          "name": "List/itemPaddingSM",
+          "label": "itemPaddingSM",
+          "description": "Padding of small item",
+          "values": {
+            "Light": "8px 16px",
+            "Dark": "8px 16px"
+          }
+        },
+        {
+          "id": "2:42794",
+          "name": "List/metaMarginBottom",
+          "label": "metaMarginBottom",
+          "description": "Margin bottom of meta",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:42809",
+          "name": "List/titleMarginBottom",
+          "label": "titleMarginBottom",
+          "description": "Margin bottom of title",
+          "values": {
+            "Light": "paddingSM",
+            "Dark": "paddingSM"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Popover",
+      "id": "2:42824",
+      "rows": [
+        {
+          "id": "2:42827",
+          "name": "Popover/titleMinWidth",
+          "label": "titleMinWidth",
+          "description": "Min width of Popover title",
+          "values": {
+            "Light": "177",
+            "Dark": "177"
+          }
+        },
+        {
+          "id": "2:42840",
+          "name": "Popover/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of Popover",
+          "values": {
+            "Light": "1030",
+            "Dark": "1030"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Segmented",
+      "id": "2:42853",
+      "rows": [
+        {
+          "id": "2:42856",
+          "name": "Segmented/itemActiveBg",
+          "label": "itemActiveBg",
+          "description": "Background color of item when active",
+          "values": {
+            "Light": "colorFill",
+            "Dark": "colorFill"
+          }
+        },
+        {
+          "id": "2:42880",
+          "name": "Segmented/itemColor",
+          "label": "itemColor",
+          "description": "Text color of item",
+          "values": {
+            "Light": "colorTextLabel",
+            "Dark": "colorTextLabel"
+          }
+        },
+        {
+          "id": "2:42904",
+          "name": "Segmented/itemHoverBg",
+          "label": "itemHoverBg",
+          "description": "Background color of item when hover",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        },
+        {
+          "id": "2:42928",
+          "name": "Segmented/itemHoverColor",
+          "label": "itemHoverColor",
+          "description": "Text color of item when hover",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:42952",
+          "name": "Segmented/itemSelectedBg",
+          "label": "itemSelectedBg",
+          "description": "Background color of item when selected",
+          "values": {
+            "Light": "colorBgElevated",
+            "Dark": "colorBgElevated"
+          }
+        },
+        {
+          "id": "2:42976",
+          "name": "Segmented/itemSelectedColor",
+          "label": "itemSelectedColor",
+          "description": "Text color of item when selected",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:43000",
+          "name": "Segmented/trackBg",
+          "label": "trackBg",
+          "description": "Background of Segmented container",
+          "values": {
+            "Light": "colorBgLayout",
+            "Dark": "colorBgLayout"
+          }
+        },
+        {
+          "id": "2:43024",
+          "name": "Segmented/trackPadding",
+          "label": "trackPadding",
+          "description": "Padding of Segmented container",
+          "values": {
+            "Light": "lineWidthBold",
+            "Dark": "lineWidthBold"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Statistic",
+      "id": "2:43039",
+      "rows": [
+        {
+          "id": "2:43042",
+          "name": "Statistic/contentFontSize",
+          "label": "contentFontSize",
+          "description": "Content font size",
+          "values": {
+            "Light": "fontSizeHeading3",
+            "Dark": "fontSizeHeading3"
+          }
+        },
+        {
+          "id": "2:43057",
+          "name": "Statistic/titleFontSize",
+          "label": "titleFontSize",
+          "description": "Title font size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Table",
+      "id": "2:43072",
+      "rows": [
+        {
+          "id": "2:43075",
+          "name": "Table/bodySortBg",
+          "label": "bodySortBg",
+          "description": "Background color of table sorted column",
+          "values": {
+            "Light": "#fafafa",
+            "Dark": "#fafafa"
+          }
+        },
+        {
+          "id": "2:43097",
+          "name": "Table/borderColor",
+          "label": "borderColor",
+          "description": "Border color of table",
+          "values": {
+            "Light": "colorBorderSecondary",
+            "Dark": "colorBorderSecondary"
+          }
+        },
+        {
+          "id": "2:43121",
+          "name": "Table/cellFontSize",
+          "label": "cellFontSize",
+          "description": "Font size of table cell (large size by default)",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:43136",
+          "name": "Table/cellFontSizeMD",
+          "label": "cellFontSizeMD",
+          "description": "Font size of table cell (middle size)",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:43151",
+          "name": "Table/cellFontSizeSM",
+          "label": "cellFontSizeSM",
+          "description": "Font size of table cell (small size)",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:43166",
+          "name": "Table/cellPaddingBlock",
+          "label": "cellPaddingBlock",
+          "description": "Vertical padding of table cell",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:43181",
+          "name": "Table/cellPaddingBlockMD",
+          "label": "cellPaddingBlockMD",
+          "description": "Vertical padding of table cell (middle size)",
+          "values": {
+            "Light": "paddingSM",
+            "Dark": "paddingSM"
+          }
+        },
+        {
+          "id": "2:43196",
+          "name": "Table/cellPaddingBlockSM",
+          "label": "cellPaddingBlockSM",
+          "description": "Vertical padding of table cell (small size)",
+          "values": {
+            "Light": "paddingXS",
+            "Dark": "paddingXS"
+          }
+        },
+        {
+          "id": "2:43211",
+          "name": "Table/cellPaddingInline",
+          "label": "cellPaddingInline",
+          "description": "Horizontal padding of table cell (large size by default)",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:43226",
+          "name": "Table/cellPaddingInlineMD",
+          "label": "cellPaddingInlineMD",
+          "description": "Horizontal padding of table cell (middle size)",
+          "values": {
+            "Light": "paddingXS",
+            "Dark": "paddingXS"
+          }
+        },
+        {
+          "id": "2:43241",
+          "name": "Table/cellPaddingInlineSM",
+          "label": "cellPaddingInlineSM",
+          "description": "Horizontal padding of table cell (small size)",
+          "values": {
+            "Light": "paddingXS",
+            "Dark": "paddingXS"
+          }
+        },
+        {
+          "id": "2:43256",
+          "name": "Table/expandIconBg",
+          "label": "expandIconBg",
+          "description": "Background of expand button",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:43280",
+          "name": "Table/filterDropdownBg",
+          "label": "filterDropdownBg",
+          "description": "Color of filter dropdown",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:43304",
+          "name": "Table/filterDropdownMenuBg",
+          "label": "filterDropdownMenuBg",
+          "description": "Background of filter dropdown menu item",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:43328",
+          "name": "Table/fixedHeaderSortActiveBg",
+          "label": "fixedHeaderSortActiveBg",
+          "description": "Background color of fixed table header when sorted",
+          "values": {
+            "Light": "#f0f0f0",
+            "Dark": "#1c1c1c"
+          }
+        },
+        {
+          "id": "2:43350",
+          "name": "Table/footerBg",
+          "label": "footerBg",
+          "description": "Background of footer",
+          "values": {
+            "Light": "#fafafa",
+            "Dark": "#0d0d0d"
+          }
+        },
+        {
+          "id": "2:43372",
+          "name": "Table/footerColor",
+          "label": "footerColor",
+          "description": "Color of footer text",
+          "values": {
+            "Light": "colorTextHeading",
+            "Dark": "colorTextHeading"
+          }
+        },
+        {
+          "id": "2:43396",
+          "name": "Table/headerBg",
+          "label": "headerBg",
+          "description": "Background of table header",
+          "values": {
+            "Light": "#fafafa",
+            "Dark": "#0d0d0d"
+          }
+        },
+        {
+          "id": "2:43418",
+          "name": "Table/headerBorderRadius",
+          "label": "headerBorderRadius",
+          "description": "Border radius of table header",
+          "values": {
+            "Light": "borderRadiusLG",
+            "Dark": "borderRadiusLG"
+          }
+        },
+        {
+          "id": "2:43433",
+          "name": "Table/headerColor",
+          "label": "headerColor",
+          "description": "Color of table header text",
+          "values": {
+            "Light": "colorTextHeading",
+            "Dark": "colorTextHeading"
+          }
+        },
+        {
+          "id": "2:43457",
+          "name": "Table/headerFilterHoverBg",
+          "label": "headerFilterHoverBg",
+          "description": "Background color of table header filter button when hovered",
+          "values": {
+            "Light": "colorFillContent",
+            "Dark": "colorFillContent"
+          }
+        },
+        {
+          "id": "2:43481",
+          "name": "Table/headerSortActiveBg",
+          "label": "headerSortActiveBg",
+          "description": "Background color of table header when sorted",
+          "values": {
+            "Light": "#f0f0f0",
+            "Dark": "#1c1c1c"
+          }
+        },
+        {
+          "id": "2:43503",
+          "name": "Table/headerSortHoverBg",
+          "label": "headerSortHoverBg",
+          "description": "Background color of table header when sorted and hovered",
+          "values": {
+            "Light": "#f0f0f0",
+            "Dark": "#1c1c1c"
+          }
+        },
+        {
+          "id": "2:43525",
+          "name": "Table/headerSplitColor",
+          "label": "headerSplitColor",
+          "description": "Split border color of table header",
+          "values": {
+            "Light": "colorBorderSecondary",
+            "Dark": "colorBorderSecondary"
+          }
+        },
+        {
+          "id": "2:43549",
+          "name": "Table/rowExpandedBg",
+          "label": "rowExpandedBg",
+          "description": "Background color of table expanded row",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:43573",
+          "name": "Table/rowHoverBg",
+          "label": "rowHoverBg",
+          "description": "Background color of table hovered row",
+          "values": {
+            "Light": "#fafafa",
+            "Dark": "#0d0d0d"
+          }
+        },
+        {
+          "id": "2:43595",
+          "name": "Table/rowSelectedBg",
+          "label": "rowSelectedBg",
+          "description": "Background color of table selected row",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:43619",
+          "name": "Table/rowSelectedHoverBg",
+          "label": "rowSelectedHoverBg",
+          "description": "Background color of table selected row when hovered",
+          "values": {
+            "Light": "controlItemBgActiveHover",
+            "Dark": "controlItemBgActiveHover"
+          }
+        },
+        {
+          "id": "2:43643",
+          "name": "Table/selectionColumnWidth",
+          "label": "selectionColumnWidth",
+          "description": "Width of selection column",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:43658",
+          "name": "Table/stickyScrollBarBg",
+          "label": "stickyScrollBarBg",
+          "description": "Background of sticky scrollbar",
+          "values": {
+            "Light": "colorTextPlaceholder",
+            "Dark": "colorTextPlaceholder"
+          }
+        },
+        {
+          "id": "2:43682",
+          "name": "Table/stickyScrollBarBorderRadius",
+          "label": "stickyScrollBarBorderRadius",
+          "description": "Border radius of sticky scrollbar",
+          "values": {
+            "Light": "100",
+            "Dark": "100"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tag",
+      "id": "2:43695",
+      "rows": [
+        {
+          "id": "2:43698",
+          "name": "Tag/defaultBg",
+          "label": "defaultBg",
+          "description": "Default background color",
+          "values": {
+            "Light": "#fafafa",
+            "Dark": "#19191c"
+          }
+        },
+        {
+          "id": "2:43720",
+          "name": "Tag/defaultColor",
+          "label": "defaultColor",
+          "description": "Default text color",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Timeline",
+      "id": "2:43744",
+      "rows": [
+        {
+          "id": "2:43747",
+          "name": "Timeline/dotBg",
+          "label": "dotBg",
+          "description": "Background color of node",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:43771",
+          "name": "Timeline/dotBorderWidth",
+          "label": "dotBorderWidth",
+          "description": "Border width of node",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:43784",
+          "name": "Timeline/itemPaddingBottom",
+          "label": "itemPaddingBottom",
+          "description": "Bottom padding of item",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:43797",
+          "name": "Timeline/tailColor",
+          "label": "tailColor",
+          "description": "Line color",
+          "values": {
+            "Light": "colorSplit",
+            "Dark": "colorSplit"
+          }
+        },
+        {
+          "id": "2:43821",
+          "name": "Timeline/tailWidth",
+          "label": "tailWidth",
+          "description": "Line width",
+          "values": {
+            "Light": "lineWidthBold",
+            "Dark": "lineWidthBold"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tooltip",
+      "id": "2:43836",
+      "rows": [
+        {
+          "id": "2:43839",
+          "name": "Tooltip/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of tooltip",
+          "values": {
+            "Light": "1070",
+            "Dark": "1070"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tour",
+      "id": "2:43852",
+      "rows": [
+        {
+          "id": "2:43855",
+          "name": "Tour/closeBtnSize",
+          "label": "closeBtnSize",
+          "description": "Close button size",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
+          "id": "2:43868",
+          "name": "Tour/primaryNextBtnHoverBg",
+          "label": "primaryNextBtnHoverBg",
+          "description": "Hover background color of next button in primary type",
+          "values": {
+            "Light": "#f0f0f0",
+            "Dark": "#171717"
+          }
+        },
+        {
+          "id": "2:43890",
+          "name": "Tour/primaryPrevBtnBg",
+          "label": "primaryPrevBtnBg",
+          "description": "Background color of previous button in primary type",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "15%"
+            },
+            "Dark": {
+              "color": "#000000",
+              "opacity": "15%"
+            }
+          }
+        },
+        {
+          "id": "2:43914",
+          "name": "Tour/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "Tour popup z-index",
+          "values": {
+            "Light": "1070",
+            "Dark": "1070"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tree",
+      "id": "2:43927",
+      "rows": [
+        {
+          "id": "2:43930",
+          "name": "Tree/directoryNodeSelectedBg",
+          "label": "directoryNodeSelectedBg",
+          "description": "Background color of selected directory node",
+          "values": {
+            "Light": "colorPrimary",
+            "Dark": "colorPrimary"
+          }
+        },
+        {
+          "id": "2:43954",
+          "name": "Tree/directoryNodeSelectedColor",
+          "label": "directoryNodeSelectedColor",
+          "description": "Text color of selected directory node",
+          "values": {
+            "Light": "colorTextLightSolid",
+            "Dark": "colorTextLightSolid"
+          }
+        },
+        {
+          "id": "2:43978",
+          "name": "Tree/indentSize",
+          "label": "indentSize",
+          "description": "Indent width of tree",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        },
+        {
+          "id": "2:43993",
+          "name": "Tree/nodeHoverBg",
+          "label": "nodeHoverBg",
+          "description": "Background color of hovered node",
+          "values": {
+            "Light": "controlItemBgHover",
+            "Dark": "controlItemBgHover"
+          }
+        },
+        {
+          "id": "2:44017",
+          "name": "Tree/nodeHoverColor",
+          "label": "nodeHoverColor",
+          "description": "Text color of hovered node",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:44041",
+          "name": "Tree/nodeSelectedBg",
+          "label": "nodeSelectedBg",
+          "description": "Background color of selected node",
+          "values": {
+            "Light": "controlItemBgActive",
+            "Dark": "controlItemBgActive"
+          }
+        },
+        {
+          "id": "2:44065",
+          "name": "Tree/nodeSelectedColor",
+          "label": "nodeSelectedColor",
+          "description": "Text color of selected node",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:44089",
+          "name": "Tree/titleHeight",
+          "label": "titleHeight",
+          "description": "Node title height",
+          "values": {
+            "Light": "controlHeightSM",
+            "Dark": "controlHeightSM"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Alert",
+      "id": "2:44104",
+      "rows": [
+        {
+          "id": "2:44107",
+          "name": "Alert/defaultPadding",
+          "label": "defaultPadding",
+          "description": "Default padding",
+          "values": {
+            "Light": "8px 12px",
+            "Dark": "8px 12px"
+          }
+        },
+        {
+          "id": "2:44120",
+          "name": "Alert/withDescriptionIconSize",
+          "label": "withDescriptionIconSize",
+          "description": "Icon size with description",
+          "values": {
+            "Light": "fontSizeHeading3",
+            "Dark": "fontSizeHeading3"
+          }
+        },
+        {
+          "id": "2:44135",
+          "name": "Alert/withDescriptionPadding",
+          "label": "withDescriptionPadding",
+          "description": "Padding with description",
+          "values": {
+            "Light": "20px 24px",
+            "Dark": "20px 24px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Drawer",
+      "id": "2:44148",
+      "rows": [
+        {
+          "id": "2:44151",
+          "name": "Drawer/footerPaddingBlock",
+          "label": "footerPaddingBlock",
+          "description": "Vertical padding of footer",
+          "values": {
+            "Light": "paddingXS",
+            "Dark": "paddingXS"
+          }
+        },
+        {
+          "id": "2:44166",
+          "name": "Drawer/footerPaddingInline",
+          "label": "footerPaddingInline",
+          "description": "Horizontal padding of footer",
+          "values": {
+            "Light": "padding",
+            "Dark": "padding"
+          }
+        },
+        {
+          "id": "2:44181",
+          "name": "Drawer/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of drawer",
+          "values": {
+            "Light": "1000",
+            "Dark": "1000"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Message",
+      "id": "2:44194",
+      "rows": [
+        {
+          "id": "2:44197",
+          "name": "Message/contentBg",
+          "label": "contentBg",
+          "description": "Background color of Message",
+          "values": {
+            "Light": "colorBgElevated",
+            "Dark": "colorBgElevated"
+          }
+        },
+        {
+          "id": "2:44221",
+          "name": "Message/contentPadding",
+          "label": "contentPadding",
+          "description": "Padding of Message",
+          "values": {
+            "Light": "9px 12px",
+            "Dark": "9px 12px"
+          }
+        },
+        {
+          "id": "2:44234",
+          "name": "Message/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of Message",
+          "values": {
+            "Light": "2010",
+            "Dark": "2010"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Modal",
+      "id": "2:44247",
+      "rows": [
+        {
+          "id": "2:44250",
+          "name": "Modal/contentBg",
+          "label": "contentBg",
+          "description": "Background color of content",
+          "values": {
+            "Light": "colorBgElevated",
+            "Dark": "colorBgElevated"
+          }
+        },
+        {
+          "id": "2:44274",
+          "name": "Modal/footerBg",
+          "label": "footerBg",
+          "description": "Background color of footer",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:44298",
+          "name": "Modal/headerBg",
+          "label": "headerBg",
+          "description": "Background color of header",
+          "values": {
+            "Light": "colorBgElevated",
+            "Dark": "colorBgElevated"
+          }
+        },
+        {
+          "id": "2:44322",
+          "name": "Modal/titleColor",
+          "label": "titleColor",
+          "description": "Font color of title",
+          "values": {
+            "Light": "colorTextHeading",
+            "Dark": "colorTextHeading"
+          }
+        },
+        {
+          "id": "2:44346",
+          "name": "Modal/titleFontSize",
+          "label": "titleFontSize",
+          "description": "Font size of title",
+          "values": {
+            "Light": "fontSizeHeading5",
+            "Dark": "fontSizeHeading5"
+          }
+        },
+        {
+          "id": "2:44361",
+          "name": "Modal/titleLineHeight",
+          "label": "titleLineHeight",
+          "description": "Line height of title",
+          "values": {
+            "Light": "1.5",
+            "Dark": "1.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Notification",
+      "id": "2:44374",
+      "rows": [
+        {
+          "id": "2:44377",
+          "name": "Notification/width",
+          "label": "width",
+          "description": "Width of Notification",
+          "values": {
+            "Light": "384",
+            "Dark": "384"
+          }
+        },
+        {
+          "id": "2:44390",
+          "name": "Notification/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of Notification",
+          "values": {
+            "Light": "2050",
+            "Dark": "2050"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Progress",
+      "id": "2:44403",
+      "rows": [
+        {
+          "id": "2:44406",
+          "name": "Progress/circleTextFontSize 2",
+          "label": "circleTextFontSize 2",
+          "description": "Icon size of circular progress bar",
+          "values": {
+            "Light": "1.1666666666666667em",
+            "Dark": "1.1666666666666667em"
+          }
+        },
+        {
+          "id": "2:44419",
+          "name": "Progress/circleTextColor",
+          "label": "circleTextColor",
+          "description": "Text color of circular progress bar",
+          "values": {
+            "Light": "colorText",
+            "Dark": "colorText"
+          }
+        },
+        {
+          "id": "2:44443",
+          "name": "Progress/circleTextFontSize",
+          "label": "circleTextFontSize",
+          "description": "Text size of circular progress bar",
+          "values": {
+            "Light": "1em",
+            "Dark": "1em"
+          }
+        },
+        {
+          "id": "2:44456",
+          "name": "Progress/defaultColor",
+          "label": "defaultColor",
+          "description": "Default color of progress bar",
+          "values": {
+            "Light": "colorInfo",
+            "Dark": "colorInfo"
+          }
+        },
+        {
+          "id": "2:44480",
+          "name": "Progress/lineBorderRadius",
+          "label": "lineBorderRadius",
+          "description": "Border radius of line progress bar",
+          "values": {
+            "Light": "100",
+            "Dark": "100"
+          }
+        },
+        {
+          "id": "2:44493",
+          "name": "Progress/remainingColor",
+          "label": "remainingColor",
+          "description": "Color of remaining part of progress bar",
+          "values": {
+            "Light": "colorFillSecondary",
+            "Dark": "colorFillSecondary"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Popconfirm",
+      "id": "2:44517",
+      "rows": [
+        {
+          "id": "2:44520",
+          "name": "Popconfirm/zIndexPopup",
+          "label": "zIndexPopup",
+          "description": "z-index of Popconfirm",
+          "values": {
+            "Light": "1060",
+            "Dark": "1060"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Result",
+      "id": "2:44533",
+      "rows": [
+        {
+          "id": "2:44536",
+          "name": "Result/extraMargin",
+          "label": "extraMargin",
+          "description": "Margin of extra area",
+          "values": {
+            "Light": "24px 0 0 0",
+            "Dark": "24px 0 0 0"
+          }
+        },
+        {
+          "id": "2:44549",
+          "name": "Result/iconFontSize",
+          "label": "iconFontSize",
+          "description": "Icon size",
+          "values": {
+            "Light": "72",
+            "Dark": "72"
+          }
+        },
+        {
+          "id": "2:44562",
+          "name": "Result/subtitleFontSize",
+          "label": "subtitleFontSize",
+          "description": "Subtitle font size",
+          "values": {
+            "Light": "fontSize",
+            "Dark": "fontSize"
+          }
+        },
+        {
+          "id": "2:44577",
+          "name": "Result/titleFontSize",
+          "label": "titleFontSize",
+          "description": "Title font size",
+          "values": {
+            "Light": "fontSizeHeading3",
+            "Dark": "fontSizeHeading3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Skeleton",
+      "id": "2:44592",
+      "rows": [
+        {
+          "id": "2:44595",
+          "name": "Skeleton/blockRadius",
+          "label": "blockRadius",
+          "description": "Border radius of skeleton",
+          "values": {
+            "Light": "borderRadiusSM",
+            "Dark": "borderRadiusSM"
+          }
+        },
+        {
+          "id": "2:44610",
+          "name": "Skeleton/gradientFromColor",
+          "label": "gradientFromColor",
+          "description": "Start color of gradient",
+          "values": {
+            "Light": "colorFillContent",
+            "Dark": "colorFillContent"
+          }
+        },
+        {
+          "id": "2:44634",
+          "name": "Skeleton/gradientToColor",
+          "label": "gradientToColor",
+          "description": "End color of gradient",
+          "values": {
+            "Light": "colorFill",
+            "Dark": "colorFill"
+          }
+        },
+        {
+          "id": "2:44658",
+          "name": "Skeleton/paragraphLiHeight",
+          "label": "paragraphLiHeight",
+          "description": "Line height of paragraph skeleton",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:44671",
+          "name": "Skeleton/paragraphMarginTop",
+          "label": "paragraphMarginTop",
+          "description": "Margin top of paragraph skeleton",
+          "values": {
+            "Light": "28",
+            "Dark": "28"
+          }
+        },
+        {
+          "id": "2:44684",
+          "name": "Skeleton/titleHeight",
+          "label": "titleHeight",
+          "description": "Height of title skeleton",
+          "values": {
+            "Light": "28",
+            "Dark": "28"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Spin",
+      "id": "2:44697",
+      "rows": [
+        {
+          "id": "2:44700",
+          "name": "Spin/contentHeight",
+          "label": "contentHeight",
+          "description": "Height of content area",
+          "values": {
+            "Light": "400",
+            "Dark": "400"
+          }
+        },
+        {
+          "id": "2:44713",
+          "name": "Spin/dotSize",
+          "label": "dotSize",
+          "description": "Loading icon size",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:44726",
+          "name": "Spin/dotSizeLG",
+          "label": "dotSizeLG",
+          "description": "Large loading icon size",
+          "values": {
+            "Light": "controlHeight",
+            "Dark": "controlHeight"
+          }
+        },
+        {
+          "id": "2:44741",
+          "name": "Spin/dotSizeSM",
+          "label": "dotSizeSM",
+          "description": "Small loading icon size",
+          "values": {
+            "Light": "14",
+            "Dark": "14"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Collapse",
+      "id": "2:44754",
+      "rows": [
+        {
+          "id": "2:44757",
+          "name": "Collapse/borderlessContentBg",
+          "label": "borderlessContentBg",
+          "description": "Background of content in borderless style",
+          "values": {
+            "Light": "transparent",
+            "Dark": "transparent"
+          }
+        },
+        {
+          "id": "2:44781",
+          "name": "Collapse/borderlessContentPadding",
+          "label": "borderlessContentPadding",
+          "description": "Padding of content in borderless style",
+          "values": {
+            "Light": "4px 16px 16px",
+            "Dark": "4px 16px 16px"
+          }
+        },
+        {
+          "id": "2:44794",
+          "name": "Collapse/contentBg",
+          "label": "contentBg",
+          "description": "Background of content",
+          "values": {
+            "Light": "colorBgContainer",
+            "Dark": "colorBgContainer"
+          }
+        },
+        {
+          "id": "2:44818",
+          "name": "Collapse/contentPadding",
+          "label": "contentPadding",
+          "description": "Padding of content",
+          "values": {
+            "Light": "16px 16px",
+            "Dark": "16px 16px"
+          }
+        },
+        {
+          "id": "2:44831",
+          "name": "Collapse/headerBg",
+          "label": "headerBg",
+          "description": "Background of header",
+          "values": {
+            "Light": "colorFillAlter",
+            "Dark": "colorFillAlter"
+          }
+        },
+        {
+          "id": "2:44855",
+          "name": "Collapse/headerPadding",
+          "label": "headerPadding",
+          "description": "Padding of header",
+          "values": {
+            "Light": "12px 16px",
+            "Dark": "12px 16px"
+          }
+        }
+      ]
+    }
+  ]
+}

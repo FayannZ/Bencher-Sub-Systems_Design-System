@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "2:74431",
+    "name": "H1\n38 / 46",
+    "segments": [
+      {
+        "characters": "H0\n48 / 56",
+        "start": 0,
+        "end": 10,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Geist Mono",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.43529412150382996,
+              "g": 0.43921568989753723,
+              "b": 0.4156862795352936
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:269b072f2466e911a0498d86e9ef1b07abaeacfb/3:33"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:dcc3b4365f9e91e4c0f67f92a09cbd5e3c9dba2d,36:100"
+      }
+    ]
+  },
+  {
+    "id": "2:74433",
+    "name": "专业机会，清晰呈现",
+    "segments": [
+      {
+        "characters": "专业机会，清晰呈现",
+        "start": 0,
+        "end": 9,
+        "fontSize": 48,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 56
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:cd68c3d08a4bb16dbef01a7d89920d34643987da,"
+      }
+    ]
+  },
+  {
+    "id": "2:74434",
+    "name": "Clarity creates opportunity",
+    "segments": [
+      {
+        "characters": "Clarity creates opportunity",
+        "start": 0,
+        "end": 27,
+        "fontSize": 48,
+        "fontName": {
+          "family": "Geist",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 56
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:a5c6cfad0dce54b7337ee5f084a3de84069b0459,"
+      }
+    ]
+  },
+  {
+    "id": "2:74435",
+    "name": "页面主标题\nBold · 0 字距",
+    "segments": [
+      {
+        "characters": "展示型大标题\nBold · 0 字距",
+        "start": 0,
+        "end": 18,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.43529412150382996,
+              "g": 0.43921568989753723,
+              "b": 0.4156862795352936
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:269b072f2466e911a0498d86e9ef1b07abaeacfb/3:33"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      }
+    ]
+  },
+  {
+    "id": "2:74439",
+    "name": "展示标题 · H0",
+    "segments": [
+      {
+        "characters": "让机会清晰可见",
+        "start": 0,
+        "end": 7,
+        "fontSize": 48,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 56
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:cd68c3d08a4bb16dbef01a7d89920d34643987da,"
+      }
+    ]
+  },
+  {
+    "id": "2:74443",
+    "name": "引用正文",
+    "segments": [
+      {
+        "characters": "一份职位说明，从标题到申请条件，都是在回答同一个问题：这份机会适合我吗？好的排版不会替读者做决定，但会让他们在扫读时抓住重点，在细读时找到依据。读职位说明时，可以先了解团队正在解决什么问题，再判断这个岗位和自己的经历是否匹配。职责和申请条件应该容易找到，也要保留足够的背景，让读者明白为什么这些条件重要。最后，把需要准备的材料和提交后的下一步写清楚，让读者读完就知道可以做什么。 如果信息暂时不全，也可以明确说明哪些细节会在后续沟通，让读者知道自己现在需要判断什么、又有哪些问题可以稍后再问。",
+        "start": 0,
+        "end": 246,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      }
+    ]
+  },
+  {
+    "id": "2:74447",
+    "name": "章节标题 · H1",
+    "segments": [
+      {
+        "characters": "从标题开始读",
+        "start": 0,
+        "end": 6,
+        "fontSize": 38,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 46
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:77a3ab8abfa8910cf3da44ec10cc7aced522fb0b,36:15"
+      }
+    ]
+  },
+  {
+    "id": "2:74448",
+    "name": "章节正文",
+    "segments": [
+      {
+        "characters": "读者通常先找职位名称，再看职责与申请条件。把最重要的信息放在标题里，用第一段交代团队在解决什么问题、这个角色能带来什么改变。地点、合作方式等细节可以留给后续段落。",
+        "start": 0,
+        "end": 81,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      }
+    ]
+  },
+  {
+    "id": "2:74449",
+    "name": "英文正文 · Public",
+    "segments": [
+      {
+        "characters": "Start with the role and the problem it solves. Let the first paragraph explain the impact, then give readers the details they need to decide whether to apply.",
+        "start": 0,
+        "end": 158,
+        "fontSize": 16,
+        "fontName": {
+          "family": "Geist",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:830e2bbb5bedb51c7fa0a168914717e04be6e608,3:423"
+      }
+    ]
+  },
+  {
+    "id": "2:74457",
+    "name": "章节标题 · H2",
+    "segments": [
+      {
+        "characters": "把重点留给关键信息",
+        "start": 0,
+        "end": 9,
+        "fontSize": 30,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 38
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:f427aa863b49e3ffb7e4d9649862546eaaec58f2,36:31"
+      }
+    ]
+  },
+  {
+    "id": "2:74462",
+    "name": "引用正文",
+    "segments": [
+      {
+        "characters": "我们看重的是你如何理解问题、验证判断，以及把不同意见整理成一个团队可以执行的决定。 比起只看最终稿，我们更想了解当时有哪些限制、你比较过哪些方案，以及是什么证据让你改变了方向。",
+        "start": 0,
+        "end": 88,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      }
+    ]
+  },
+  {
+    "id": "2:74464",
+    "name": "中文段落 · Strong 与 Inline Code",
+    "segments": [
+      {
+        "characters": "申请前请确认作品集包含",
+        "start": 0,
+        "end": 11,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      },
+      {
+        "characters": "项目背景和你的实际贡献",
+        "start": 11,
+        "end": 22,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:81b92d4f046dd0892aad984d9059fc9fff16e4b2,36:94"
+      },
+      {
+        "characters": "。提交后，可以用 ",
+        "start": 22,
+        "end": 31,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      },
+      {
+        "characters": "application_id",
+        "start": 31,
+        "end": 45,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Geist Mono",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:dcc3b4365f9e91e4c0f67f92a09cbd5e3c9dba2d,36:100"
+      },
+      {
+        "characters": " 查询申请进度。 如果团队需要你补充材料，可以沿用这个编号，不必重新提交整份申请。",
+        "start": 45,
+        "end": 86,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      }
+    ]
+  },
+  {
+    "id": "2:74465",
+    "name": "英文段落 · Strong",
+    "segments": [
+      {
+        "characters": "Include ",
+        "start": 0,
+        "end": 8,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Geist",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:cee3639c5cc670d34a435e146b1eb9966b6242e4,3:417"
+      },
+      {
+        "characters": "what you owned",
+        "start": 8,
+        "end": 22,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Geist",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:424112d8774a5ca458f79d23eb805a24efc40160,36:87"
+      },
+      {
+        "characters": " in each project, not only what the team delivered.",
+        "start": 22,
+        "end": 73,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Geist",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:cee3639c5cc670d34a435e146b1eb9966b6242e4,3:417"
+      }
+    ]
+  },
+  {
+    "id": "2:74469",
+    "name": "章节标题 · H3",
+    "segments": [
+      {
+        "characters": "让申请条件一眼可扫",
+        "start": 0,
+        "end": 9,
+        "fontSize": 24,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:34fca5ed152967519f7dc8f504c279bc871e09c6,36:47"
+      }
+    ]
+  },
+  {
+    "id": "2:74470",
+    "name": "章节正文",
+    "segments": [
+      {
+        "characters": "把可以独立核对的条件写成列表。需要解释的细节放在对应条目下，不和主条件挤在同一行。 例如，先列出每个人都需要提交的材料，再在作品集下面说明需要讲清楚哪些内容。这样，第一次申请的人读完只需要做一次核对，也不必在段落之间来回寻找遗漏的要求。",
+        "start": 0,
+        "end": 118,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      }
+    ]
+  },
+  {
+    "id": "2:74472",
+    "name": "清单标题 · H4",
+    "segments": [
+      {
+        "characters": "申请前准备",
+        "start": 0,
+        "end": 5,
+        "fontSize": 20,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 28
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:fd064b5ebe8cba1e7ca72fa0d1437002e738c8e4,36:63"
+      }
+    ]
+  },
+  {
+    "id": "2:74473",
+    "name": "小节标题 · H5",
+    "segments": [
+      {
+        "characters": "需要提交的材料",
+        "start": 0,
+        "end": 7,
+        "fontSize": 16,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 24
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:5af887f33119abf0b1c3a8f743c507832865db37,36:79"
+      }
+    ]
+  },
+  {
+    "id": "2:74474",
+    "name": "嵌套无序列表",
+    "segments": [
+      {
+        "characters": "一份最新的个人简历\n一份能够说明设计过程的作品集\n项目背景与要解决的问题\n你的职责，以及最终结果\n关键取舍与判断依据\n验证方式与后续改进\n可用于后续联络的电子邮箱",
+        "start": 0,
+        "end": 81,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 22
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09019608050584793,
+              "g": 0.0941176488995552,
+              "b": 0.09019608050584793
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:e479065415d0bc6fb05b0daf10ffed21c7364a96/3:25"
+              }
+            }
+          }
+        ],
+        "textStyleId": "S:bacf890c1317a060b80ad007645d7bf4050d0004,3:429"
+      }
+    ]
+  },
+  {
+    "id": "2:75713",
+    "name": "Index",
+    "segments": [
+      {
+        "characters": "BENCHER DESIGN / DISPLAY TYPOGRAPHY",
+        "start": 0,
+        "end": 35,
+        "fontSize": 12,
+        "fontName": {
+          "family": "Geist Mono",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.2800000011920929,
+              "g": 0.2800000011920929,
+              "b": 0.2800000011920929
+            },
+            "boundVariables": {}
+          }
+        ],
+        "textStyleId": "S:8cbaffc39fe82854ac254e71e3d3d2ffa91404c3,"
+      }
+    ]
+  },
+  {
+    "id": "2:75714",
+    "name": "Title",
+    "segments": [
+      {
+        "characters": "H0 只用于品牌展示",
+        "start": 0,
+        "end": 10,
+        "fontSize": 48,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 56
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.08944936841726303,
+              "g": 0.08944936841726303,
+              "b": 0.08944936841726303
+            },
+            "boundVariables": {}
+          }
+        ],
+        "textStyleId": "S:cd68c3d08a4bb16dbef01a7d89920d34643987da,"
+      }
+    ]
+  },
+  {
+    "id": "2:75715",
+    "name": "Guidance",
+    "segments": [
+      {
+        "characters": "48 / 56 · Bold · 0 字距。中文使用 Noto Sans SC，拉丁使用 Geist；表单、列表及正文沿用 Ant。",
+        "start": 0,
+        "end": 66,
+        "fontSize": 14,
+        "fontName": {
+          "family": "Noto Sans SC",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 23
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.23999999463558197,
+              "g": 0.23999999463558197,
+              "b": 0.23999999463558197
+            },
+            "boundVariables": {}
+          }
+        ],
+        "textStyleId": "S:f72aa3196be341f7ab28a3e7f8b188638d5658c7,"
+      }
+    ]
+  },
+  {
+    "id": "2:75716",
+    "name": "Playground section label",
+    "segments": [
+      {
+        "characters": "02 / TYPOGRAPHY PLAYGROUND",
+        "start": 0,
+        "end": 26,
+        "fontSize": 12,
+        "fontName": {
+          "family": "Geist Mono",
+          "style": "Regular",
+          "variationSettings": {
+            "wght": 400
+          }
+        },
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 6
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0,
+              "g": 0,
+              "b": 0
+            },
+            "boundVariables": {}
+          }
+        ],
+        "textStyleId": "S:8cbaffc39fe82854ac254e71e3d3d2ffa91404c3,"
+      }
+    ]
+  }
+]

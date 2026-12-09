@@ -1,0 +1,33 @@
+<canvas id="2:75721" name="Ant v6 · Card" x="0" y="0" width="0" height="0">
+  <section id="2:79693" name="Card" x="0" y="0" width="2804" height="1190">
+    <instance id="2:79694" name=".Component Cover" x="20" y="20" width="2756" height="280" />
+    <frame id="2:79695" name=" " x="10" y="320" width="2784" height="860">
+      <frame id="2:79696" name="Card" x="80" y="80" width="1272" height="700">
+        <symbol id="2:79697" name="Small=False, Bordered=True, Hover=False" x="24" y="24" width="600" height="140" />
+        <symbol id="2:79702" name="Small=False, Bordered=True, Hover=True" x="24" y="370" width="600" height="140" />
+        <symbol id="2:79707" name="Small=False, Bordered=False, Hover=False" x="648" y="24" width="600" height="140" />
+        <symbol id="2:79712" name="Small=False, Bordered=False, Hover=True" x="648" y="370" width="600" height="140" />
+        <symbol id="2:79717" name="Small=True, Bordered=True, Hover=False" x="24" y="210" width="600" height="98" />
+        <symbol id="2:79722" name="Small=True, Bordered=True, Hover=True" x="24" y="556" width="600" height="98" />
+        <symbol id="2:79727" name="Small=True, Bordered=False, Hover=False" x="648" y="210" width="600" height="98" />
+        <symbol id="2:79732" name="Small=True, Bordered=False, Hover=True" x="648" y="556" width="600" height="98" />
+      </frame>
+      <frame id="2:79737" name="Card Inner" x="1432" y="80" width="1272" height="700">
+        <symbol id="2:79738" name="Small=False, Bordered=True, Hover=False" x="24" y="24" width="600" height="140" />
+        <symbol id="2:79743" name="Small=False, Bordered=True, Hover=True" x="24" y="370" width="600" height="140" />
+        <symbol id="2:79748" name="Small=False, Bordered=False, Hover=False" x="648" y="24" width="600" height="140" />
+        <symbol id="2:79753" name="Small=False, Bordered=False, Hover=True" x="648" y="370" width="600" height="140" />
+        <symbol id="2:79758" name="Small=True, Bordered=True, Hover=False" x="24" y="210" width="600" height="98" />
+        <symbol id="2:79763" name="Small=True, Bordered=True, Hover=True" x="24" y="556" width="600" height="98" />
+        <symbol id="2:79768" name="Small=True, Bordered=False, Hover=False" x="648" y="210" width="600" height="98" />
+        <symbol id="2:79773" name="Small=True, Bordered=False, Hover=True" x="648" y="556" width="600" height="98" />
+      </frame>
+    </frame>
+  </section>
+  <section id="2:79778" name="Sub components" x="3004" y="0" width="1860" height="1943" />
+  <section id="2:79868" name="Examples" x="-1840" y="0" width="1550" height="3098">
+    <instance id="2:79869" name=".Component Cover" x="20" y="20" width="1520" height="134" />
+    <instance id="2:79870" name=" " x="10" y="220" width="760" height="2868" />
+    <instance id="2:79944" name=" " x="780" y="220" width="760" height="2868" />
+  </section>
+</canvas>

@@ -1,0 +1,3879 @@
+{
+  "pageId": "2:10",
+  "pageName": "Ant v6 · Typography",
+  "components": [
+    {
+      "id": "2:70573",
+      "name": "Text",
+      "key": "0340f117886703238fda8e4b8f7301d749c9ed7e",
+      "type": "COMPONENT_SET",
+      "description": "The Typography component provides a consistent system for displaying text content. It includes elements like Title, Paragraph, Text, and Link, offering control over hierarchy, readability, and emphasis through various styles and presets.",
+      "properties": {
+        "Text#4717:0": {
+          "type": "TEXT",
+          "defaultValue": "Text"
+        },
+        "Shortcut#4717:38": {
+          "type": "TEXT",
+          "defaultValue": "⌘ P"
+        },
+        "Copyable Right#4717:57": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Editable Right#4717:76": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Copyable Left#9152:30": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Editable Left#9152:67": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "secondary",
+            "success",
+            "warning",
+            "danger"
+          ]
+        },
+        "Disabled": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Mark": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Code": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Keyboard": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Ellipsis": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Strong": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        }
+      },
+      "defaultVariantId": "2:70574",
+      "variants": [
+        {
+          "id": "2:70574",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False",
+          "key": "a23ad36fd71aafefe1630affc8c19d52c84c2b2a",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70580",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True",
+          "key": "557ced85e6b3fa05a4c7e02551caaad9c8d3873f",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70586",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False",
+          "key": "025a3589aed511b4da29c8f0501314e6f9654de3",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70592",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True",
+          "key": "c4786b351003bbcd9423fb347c2c6c972b59d573",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70598",
+          "name": "Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False",
+          "key": "cfcc3fb8b8675edefb3d6c80aef31c0c4c261f03",
+          "values": {
+            "Type": "secondary",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"secondary\"&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70604",
+          "name": "Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True",
+          "key": "337247d61df6985a18785986fdf756efc2e6f88e",
+          "values": {
+            "Type": "secondary",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"secondary\" strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70610",
+          "name": "Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False",
+          "key": "8e8ad4a75d55aea8b40b0919131c0ccf71800a6b",
+          "values": {
+            "Type": "secondary",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"secondary\" ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70616",
+          "name": "Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True",
+          "key": "a595667623b6e223fcdb1b545fdc76ecc2f39ed3",
+          "values": {
+            "Type": "secondary",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"secondary\" strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70622",
+          "name": "Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False",
+          "key": "b43290ff0f576c2def87d57486ef2c54ad61aa63",
+          "values": {
+            "Type": "success",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"success\"&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70628",
+          "name": "Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True",
+          "key": "d6b7298fee77d613e22f45589124e0df931bc5b3",
+          "values": {
+            "Type": "success",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"success\" strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70634",
+          "name": "Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False",
+          "key": "d23f1060ba9cb5b306c7e9e42ebbf4ea94127eae",
+          "values": {
+            "Type": "success",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"success\" ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70640",
+          "name": "Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True",
+          "key": "727694995f52ace8861d797eb86e7031d82ad02c",
+          "values": {
+            "Type": "success",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"success\" strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70646",
+          "name": "Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False",
+          "key": "2f7d498bc9fd564152bfa6f254e070e325ff7a3f",
+          "values": {
+            "Type": "warning",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"warning\"&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70652",
+          "name": "Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True",
+          "key": "98b9ecebdc741d820d446da257d080c008ca8094",
+          "values": {
+            "Type": "warning",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"warning\" strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70658",
+          "name": "Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False",
+          "key": "ecccd1a8e8be47fd99e841ca1a6487602ed04aed",
+          "values": {
+            "Type": "warning",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"warning\" ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70664",
+          "name": "Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True",
+          "key": "cf8a8422286abc0294d53ad781f25a7dc7f18dd1",
+          "values": {
+            "Type": "warning",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"warning\" strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70670",
+          "name": "Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False",
+          "key": "1a3c744021e31430ed49ebef5fa7fef74681151c",
+          "values": {
+            "Type": "danger",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"danger\"&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70676",
+          "name": "Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True",
+          "key": "93c235cee9c3e5e6520538645007d7b536c00ad7",
+          "values": {
+            "Type": "danger",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"danger\" strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70682",
+          "name": "Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False",
+          "key": "28f7622adaf720c5b002a4dd33234b9a230cbbe8",
+          "values": {
+            "Type": "danger",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"danger\" ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70688",
+          "name": "Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True",
+          "key": "f92aba25d85a2f7399062442f08ec31c3631b834",
+          "values": {
+            "Type": "danger",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text type=\"danger\" strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70694",
+          "name": "Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False",
+          "key": "6349be58a199bd5da52554aeb64c517bace56213",
+          "values": {
+            "Type": "default",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text disabled&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70700",
+          "name": "Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True",
+          "key": "48b9a270b273dc7263d94ec9f3c017152e10365b",
+          "values": {
+            "Type": "default",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text disabled strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70706",
+          "name": "Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False",
+          "key": "7f3ff99ef54741f248840788a7a338be22bd4482",
+          "values": {
+            "Type": "default",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text disabled ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70712",
+          "name": "Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True",
+          "key": "d78500706f9f9bcc614b0601c85fc6b1b61775c9",
+          "values": {
+            "Type": "default",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 460,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text disabled strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 0
+        },
+        {
+          "id": "2:70718",
+          "name": "Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False, Strong=False",
+          "key": "26f8f62b570686c4f9a6c0fe1ab93e3840e37f25",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 40,
+          "height": 25,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text code&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70730",
+          "name": "Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False, Strong=True",
+          "key": "e1eee1a3897bb9602f1190aeaf5d40bd59341f6f",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 42,
+          "height": 25,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text code strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70736",
+          "name": "Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True, Strong=False",
+          "key": "9275c971f0bf558e418150f64888ab0fd1452b3b",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 40,
+          "height": 25,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text code ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70742",
+          "name": "Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True, Strong=True",
+          "key": "a995ed921a84cdc2b15d75b9b6b00b0113cce16e",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 42,
+          "height": 25,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text code strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70748",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False, Strong=False",
+          "key": "dc23ccf8b17180a90a75f2744a524216a728d69a",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "True",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 39,
+          "height": 25,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text keyboard&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70754",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False, Strong=True",
+          "key": "b25e3db49f083f090e44a8535794d6034ef92324",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "True",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 39,
+          "height": 25,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text keyboard strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70760",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True, Strong=False",
+          "key": "a396055d12ca0e18657d9111758ba3e4dbedd939",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "True",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 39,
+          "height": 25,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text keyboard ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70766",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True, Strong=True",
+          "key": "e5f85e1a3de7b73a3edb0c85c6aefd838b906b0c",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "True",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 39,
+          "height": 25,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text keyboard strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70772",
+          "name": "Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False, Strong=False",
+          "key": "eb42333b6e299ef382b6f70e45b739b8ed0baae9",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "False"
+          },
+          "width": 28,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text mark&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70777",
+          "name": "Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False, Strong=True",
+          "key": "3ba3a7cec9245415422ca8efdcdf1e508478e892",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False",
+            "Strong": "True"
+          },
+          "width": 30,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text mark strong&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70782",
+          "name": "Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True, Strong=False",
+          "key": "3409102a973f624bf6ca2003a7889e03b315b49f",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "False"
+          },
+          "width": 28,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text mark ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        },
+        {
+          "id": "2:70787",
+          "name": "Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True, Strong=True",
+          "key": "93190f63c1bb3f776ef138103892a9b423af18d2",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True",
+            "Strong": "True"
+          },
+          "width": 30,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Text mark strong ellipsis&gt;Text&lt;/Typography.Text&gt;",
+          "style": 3
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:70574",
+        "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 460,
+        "height": 22,
+        "style": 0,
+        "children": [
+          {
+            "id": "2:70575",
+            "name": ".copyable",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 4,
+            "width": 18,
+            "height": 14,
+            "style": 1,
+            "source": {
+              "id": "2:71303",
+              "key": "e75f62da2caa543a75032a4a39b6b3e3453777e9",
+              "name": "State=default"
+            }
+          },
+          {
+            "id": "2:70576",
+            "name": ".editable",
+            "type": "INSTANCE",
+            "x": 18,
+            "y": 4,
+            "width": 18,
+            "height": 14,
+            "style": 1,
+            "source": {
+              "id": "2:71315",
+              "key": "b0035e30adb4b12d1e8ef1fe2b131497c6b528b7",
+              "name": "State=default"
+            }
+          },
+          {
+            "id": "2:70577",
+            "name": "Text",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 460,
+            "height": 22,
+            "style": 2,
+            "runs": [
+              {
+                "characters": "Text",
+                "start": 0,
+                "end": 4,
+                "fontSize": 14,
+                "fontName": {
+                  "family": "SF Pro",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400,
+                    "wdth": 100
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 0.8799999952316284,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+              }
+            ]
+          },
+          {
+            "id": "2:70578",
+            "name": ".copyable",
+            "type": "INSTANCE",
+            "x": 424,
+            "y": 4,
+            "width": 18,
+            "height": 14,
+            "style": 1,
+            "source": {
+              "id": "2:71303",
+              "key": "e75f62da2caa543a75032a4a39b6b3e3453777e9",
+              "name": "State=default"
+            }
+          },
+          {
+            "id": "2:70579",
+            "name": ".editable",
+            "type": "INSTANCE",
+            "x": 442,
+            "y": 4,
+            "width": 18,
+            "height": 14,
+            "style": 1,
+            "source": {
+              "id": "2:71315",
+              "key": "b0035e30adb4b12d1e8ef1fe2b131497c6b528b7",
+              "name": "State=default"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:70792",
+      "name": "Title",
+      "key": "e03d23c9befc2a8837348b642a47f3a1a74234dd",
+      "type": "COMPONENT_SET",
+      "description": "The Typography component provides a consistent system for displaying text content. It includes elements like Title, Paragraph, Text, and Link, offering control over hierarchy, readability, and emphasis through various styles and presets.",
+      "properties": {
+        "Title#214:95": {
+          "type": "TEXT",
+          "defaultValue": "Ant Design"
+        },
+        "Copyable#216:0": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Editable#216:41": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Level": {
+          "type": "VARIANT",
+          "defaultValue": "1",
+          "variantOptions": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "secondary",
+            "success",
+            "warning",
+            "danger"
+          ]
+        },
+        "Ellipsis": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Disabled": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Mark": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Code": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        }
+      },
+      "defaultVariantId": "2:70793",
+      "variants": [
+        {
+          "id": "2:70793",
+          "name": "Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "c312ce7809f19cdebda60b7a54e4830331f4a2a5",
+          "values": {
+            "Level": "1",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1}&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:70798",
+          "name": "Level=1, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False",
+          "key": "703183bbcbf322ebaafb1101ed8b6c0f28d6ecaa",
+          "values": {
+            "Level": "1",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} disabled&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:70803",
+          "name": "Level=1, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "d520b71a49c59ee4968b738ac308e495809d96ba",
+          "values": {
+            "Level": "1",
+            "Type": "secondary",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} type=\"secondary\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:70808",
+          "name": "Level=1, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "32bec853fea340478a89e7ef666ef10ee8a34cc8",
+          "values": {
+            "Level": "1",
+            "Type": "success",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} type=\"success\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:70813",
+          "name": "Level=1, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "4545f1f89945b2395edf3cb76dc05c3e0e03a278",
+          "values": {
+            "Level": "1",
+            "Type": "warning",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} type=\"warning\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:70818",
+          "name": "Level=1, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "1469d0f8240a1cfe0f8b4b25c673be25b0a92eef",
+          "values": {
+            "Level": "1",
+            "Type": "danger",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} type=\"danger\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:70823",
+          "name": "Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False",
+          "key": "0bcd4af891ed705ff341aace86454e1b92413a51",
+          "values": {
+            "Level": "1",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 181,
+          "height": 111,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} mark&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:70828",
+          "name": "Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True",
+          "key": "996ee86de1703dd2feaf2d5535a636f2757bb185",
+          "values": {
+            "Level": "1",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 193,
+          "height": 114,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} code&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:70834",
+          "name": "Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "6fe7af35253c2a74866b19d5654192b8443d2498",
+          "values": {
+            "Level": "2",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2}&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:70839",
+          "name": "Level=2, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False",
+          "key": "880c83e3cd82204fd091b95f721d909a2efe3c3c",
+          "values": {
+            "Level": "2",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} disabled&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:70844",
+          "name": "Level=2, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "b92ae850419fa61e7892be5c144b280defa1e23b",
+          "values": {
+            "Level": "2",
+            "Type": "secondary",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} type=\"secondary\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:70849",
+          "name": "Level=2, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "3e8837616bd0352425e10275259adb48bde2f756",
+          "values": {
+            "Level": "2",
+            "Type": "success",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} type=\"success\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:70854",
+          "name": "Level=2, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "47725a4c695faa71f72ffadc69420594ed61f2fb",
+          "values": {
+            "Level": "2",
+            "Type": "warning",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} type=\"warning\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:70859",
+          "name": "Level=2, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "a7afc9955a718e55b15deec91ae62e704c589625",
+          "values": {
+            "Level": "2",
+            "Type": "danger",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} type=\"danger\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:70864",
+          "name": "Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False",
+          "key": "18a8214128dda96862656976e771818f05064ccb",
+          "values": {
+            "Level": "2",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 143,
+          "height": 127,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} mark&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:70869",
+          "name": "Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True",
+          "key": "512a84e7083562ef600cde0c49cb12adb55e5175",
+          "values": {
+            "Level": "2",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 155,
+          "height": 130,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} code&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:70875",
+          "name": "Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "0766d26e4b102a0ef544b835f9d7e694292b38ad",
+          "values": {
+            "Level": "3",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3}&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:70880",
+          "name": "Level=3, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False",
+          "key": "7ab1876c89ea7abbd638222a6dfd0d9236b89dd3",
+          "values": {
+            "Level": "3",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} disabled&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:70885",
+          "name": "Level=3, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "eed0962701de6c6da4963688f4ea5c11bc8fcacb",
+          "values": {
+            "Level": "3",
+            "Type": "secondary",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} type=\"secondary\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:70890",
+          "name": "Level=3, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "013f0409f834731b0d055d988aac4927b9273b2e",
+          "values": {
+            "Level": "3",
+            "Type": "success",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} type=\"success\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:70895",
+          "name": "Level=3, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "0b81148266a4e037d7ef43e0e91f34e11ac29dfe",
+          "values": {
+            "Level": "3",
+            "Type": "warning",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} type=\"warning\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:70900",
+          "name": "Level=3, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "f5f8f662ffaf2937ef9b756a3a9f9539e087e87c",
+          "values": {
+            "Level": "3",
+            "Type": "danger",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} type=\"danger\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:70905",
+          "name": "Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False",
+          "key": "fe7b3ca4de9dc58d9ac43c5c033264bb4f5e556b",
+          "values": {
+            "Level": "3",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 117,
+          "height": 104,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} mark&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:70910",
+          "name": "Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True",
+          "key": "0c32ffcb60e259779f076264f68956dcc62cdfd5",
+          "values": {
+            "Level": "3",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 129,
+          "height": 107,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} code&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:70916",
+          "name": "Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "a5fb167b80a832f2ef949b48dadf8a690b825830",
+          "values": {
+            "Level": "4",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4}&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:70921",
+          "name": "Level=4, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False",
+          "key": "b6988bcf2f45eafe1a7268e9791e484ebb53ab8e",
+          "values": {
+            "Level": "4",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} disabled&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:70926",
+          "name": "Level=4, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "180a4e3f0cc06a401bd77a8cb60b9a171a172a27",
+          "values": {
+            "Level": "4",
+            "Type": "secondary",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} type=\"secondary\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:70931",
+          "name": "Level=4, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "7d2005fe9aff2424c850d293ad15ae47e004ba3d",
+          "values": {
+            "Level": "4",
+            "Type": "success",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} type=\"success\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:70936",
+          "name": "Level=4, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "3b66c3655383d528b13471929afc992ec0a6b3dd",
+          "values": {
+            "Level": "4",
+            "Type": "warning",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} type=\"warning\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:70941",
+          "name": "Level=4, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "086b0bf310336c330350eca75894d235cfc3e0f4",
+          "values": {
+            "Level": "4",
+            "Type": "danger",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} type=\"danger\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:70946",
+          "name": "Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False",
+          "key": "09f14395dafec5501c6974302a55b1f9948fdd8d",
+          "values": {
+            "Level": "4",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 104,
+          "height": 90,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} mark&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:70951",
+          "name": "Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True",
+          "key": "ee1099cbaa5c2cfa21be5560c9e3396b5b367402",
+          "values": {
+            "Level": "4",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 116,
+          "height": 93,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} code&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:70957",
+          "name": "Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "ca73cd8d3dc7091b3d4d9095c4023dae9383fafa",
+          "values": {
+            "Level": "5",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5}&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:70962",
+          "name": "Level=5, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False",
+          "key": "7452ceef154879eeb7cf4802e983c5bf28b56e15",
+          "values": {
+            "Level": "5",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} disabled&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:70967",
+          "name": "Level=5, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "d8ae901519ed44e916da30e5dfaab86bcdf7f314",
+          "values": {
+            "Level": "5",
+            "Type": "secondary",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} type=\"secondary\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:70972",
+          "name": "Level=5, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "646e7aaabf9a238b11610bf6a6488ad9c1f7a140",
+          "values": {
+            "Level": "5",
+            "Type": "success",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} type=\"success\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:70977",
+          "name": "Level=5, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "715aeeace87f28de4fa900a47fff4ac70df79c7a",
+          "values": {
+            "Level": "5",
+            "Type": "warning",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} type=\"warning\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:70982",
+          "name": "Level=5, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+          "key": "27daae2f6f5468c24bedf3aa54747dfc91af4595",
+          "values": {
+            "Level": "5",
+            "Type": "danger",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} type=\"danger\"&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:70987",
+          "name": "Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False",
+          "key": "af52eae9c215b7d91de5372adf0c1eca5ba5ada4",
+          "values": {
+            "Level": "5",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 85,
+          "height": 75,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} mark&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:70992",
+          "name": "Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True",
+          "key": "f9bd5de7a0f4881e3cdf7378bc130515c129e5fc",
+          "values": {
+            "Level": "5",
+            "Type": "default",
+            "Ellipsis": "False",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 97,
+          "height": 78,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} code&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:70998",
+          "name": "Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "e0464a962de0287b9e40c65a8b7c09dd2864805e",
+          "values": {
+            "Level": "1",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:71003",
+          "name": "Level=1, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False",
+          "key": "712944b3f2107f0d9daffab776f2bf0ae608c334",
+          "values": {
+            "Level": "1",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} disabled ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:71008",
+          "name": "Level=1, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "c0a5eb3962c393d596f880fc5150ab88711c9a46",
+          "values": {
+            "Level": "1",
+            "Type": "secondary",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} type=\"secondary\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:71013",
+          "name": "Level=1, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "b7bcc0fac8b2729e3b7d8377afc9d51e7b92738f",
+          "values": {
+            "Level": "1",
+            "Type": "success",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} type=\"success\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:71018",
+          "name": "Level=1, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "02c7b96ba7051cfe4453db2cfc853574f0e103a0",
+          "values": {
+            "Level": "1",
+            "Type": "warning",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} type=\"warning\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:71023",
+          "name": "Level=1, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "0262283eb4519dd661d0ab224ebe47e838782203",
+          "values": {
+            "Level": "1",
+            "Type": "danger",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} type=\"danger\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:71028",
+          "name": "Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False",
+          "key": "62abb97e73eaabc2fcf56d54c3bb31d9fb4b0b3c",
+          "values": {
+            "Level": "1",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 181,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} mark ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:71033",
+          "name": "Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True",
+          "key": "debdd3cdbc7067aa0d1b34ebbdf912b2f40484ca",
+          "values": {
+            "Level": "1",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 193,
+          "height": 68,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={1} code ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 4
+        },
+        {
+          "id": "2:71039",
+          "name": "Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "26df54eaa3e68664354d7b1e7e99142155578deb",
+          "values": {
+            "Level": "2",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:71044",
+          "name": "Level=2, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False",
+          "key": "7bd6d196c33a144c9b5e9aa09bb99ccb86dde8e1",
+          "values": {
+            "Level": "2",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} disabled ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:71049",
+          "name": "Level=2, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "7a725b49b9045ce3b9aa33374a3f5f1048dc5c96",
+          "values": {
+            "Level": "2",
+            "Type": "secondary",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} type=\"secondary\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:71054",
+          "name": "Level=2, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "a761a6faca35373f78f00a58de51c784fd54f024",
+          "values": {
+            "Level": "2",
+            "Type": "success",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} type=\"success\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:71059",
+          "name": "Level=2, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "dda7905e2b3ead02b26d29cedb12a83ced29467a",
+          "values": {
+            "Level": "2",
+            "Type": "warning",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} type=\"warning\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:71064",
+          "name": "Level=2, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "81c4f8e68d87a55d78f5679d2448672d2d37d33f",
+          "values": {
+            "Level": "2",
+            "Type": "danger",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} type=\"danger\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:71069",
+          "name": "Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False",
+          "key": "07007f7887510fd3311adf0b31bb2f41c8c6882f",
+          "values": {
+            "Level": "2",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 143,
+          "height": 89,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} mark ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:71074",
+          "name": "Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True",
+          "key": "f28b10b3ef91ff9ef5f4b756510bac83b16d7339",
+          "values": {
+            "Level": "2",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 155,
+          "height": 92,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={2} code ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 8
+        },
+        {
+          "id": "2:71080",
+          "name": "Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "22cfe75e17d00619dd71fec40421eb43a1d6e7ba",
+          "values": {
+            "Level": "3",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:71085",
+          "name": "Level=3, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False",
+          "key": "d90b4e6a53be58da15dabe5f85adfc097fee2656",
+          "values": {
+            "Level": "3",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} disabled ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:71090",
+          "name": "Level=3, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "34e927a964b8fda5e32b507e0e8bf65f597ec746",
+          "values": {
+            "Level": "3",
+            "Type": "secondary",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} type=\"secondary\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:71095",
+          "name": "Level=3, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "19cf97519f337d130369fc6ee5b6934172ccd7bc",
+          "values": {
+            "Level": "3",
+            "Type": "success",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} type=\"success\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:71100",
+          "name": "Level=3, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "2676cd5d62553c3de341ff6d30d06eacdc8967a6",
+          "values": {
+            "Level": "3",
+            "Type": "warning",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} type=\"warning\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:71105",
+          "name": "Level=3, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "5fddb837762c5d6e9981e80af68b3f218cdc3592",
+          "values": {
+            "Level": "3",
+            "Type": "danger",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} type=\"danger\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:71110",
+          "name": "Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False",
+          "key": "09f15074c8d87cd9d9bcf125c252dadd1e180416",
+          "values": {
+            "Level": "3",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 117,
+          "height": 72,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} mark ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:71115",
+          "name": "Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True",
+          "key": "51033527af697fe28c72f0d549fa4cc0169e9600",
+          "values": {
+            "Level": "3",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 129,
+          "height": 75,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={3} code ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 9
+        },
+        {
+          "id": "2:71121",
+          "name": "Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "ebddeba250f2e8d7187f65caf0cbf27a43a31bff",
+          "values": {
+            "Level": "4",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:71126",
+          "name": "Level=4, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False",
+          "key": "abe615e2a1d01fab3241774d65b63386f363afc7",
+          "values": {
+            "Level": "4",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} disabled ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:71131",
+          "name": "Level=4, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "83c06a8127d865438a0451659147009a3de631d2",
+          "values": {
+            "Level": "4",
+            "Type": "secondary",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} type=\"secondary\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:71136",
+          "name": "Level=4, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "8483c9395e74a30d781110073e6bb54f8cda038a",
+          "values": {
+            "Level": "4",
+            "Type": "success",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} type=\"success\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:71141",
+          "name": "Level=4, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "e7abaca451453f7f0bfff8e9c8cac90489840316",
+          "values": {
+            "Level": "4",
+            "Type": "warning",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} type=\"warning\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:71146",
+          "name": "Level=4, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "2f93ef5a186fa31120b00ef30f2defc30f8330e0",
+          "values": {
+            "Level": "4",
+            "Type": "danger",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} type=\"danger\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:71151",
+          "name": "Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False",
+          "key": "a4840d9fa38ee74ec551d967b4abc0b7720c1e83",
+          "values": {
+            "Level": "4",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 104,
+          "height": 62,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} mark ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:71156",
+          "name": "Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True",
+          "key": "b09a90f3f167a26a70c06da19620109eee06135c",
+          "values": {
+            "Level": "4",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 116,
+          "height": 65,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={4} code ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 10
+        },
+        {
+          "id": "2:71162",
+          "name": "Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "fb96b2459d8b5f95166f735a62d16c5fdc835946",
+          "values": {
+            "Level": "5",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:71167",
+          "name": "Level=5, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False",
+          "key": "52beabafc64670cb904ee9cbbfb06abfd65954ab",
+          "values": {
+            "Level": "5",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} disabled ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:71172",
+          "name": "Level=5, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "19151ac45834716943f3e9a32c5d5a3206eb10ea",
+          "values": {
+            "Level": "5",
+            "Type": "secondary",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} type=\"secondary\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:71177",
+          "name": "Level=5, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "120643853e6f23f39e1e639ce987b62511d1e4dc",
+          "values": {
+            "Level": "5",
+            "Type": "success",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} type=\"success\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:71182",
+          "name": "Level=5, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "274971bd2a045afaa2d5fd5d49738a62e1b43eb6",
+          "values": {
+            "Level": "5",
+            "Type": "warning",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} type=\"warning\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:71187",
+          "name": "Level=5, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False",
+          "key": "b28e7feca6907a9c3530a3de83f780b921722ac4",
+          "values": {
+            "Level": "5",
+            "Type": "danger",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False"
+          },
+          "width": 460,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} type=\"danger\" ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:71192",
+          "name": "Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False",
+          "key": "d1eeef8b0396abe815c498d36399d85024f6d155",
+          "values": {
+            "Level": "5",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False"
+          },
+          "width": 85,
+          "height": 51,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} mark ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        },
+        {
+          "id": "2:71197",
+          "name": "Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True",
+          "key": "f9b8a41a18607d30e03561b6f3f9b31a54034983",
+          "values": {
+            "Level": "5",
+            "Type": "default",
+            "Ellipsis": "True",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True"
+          },
+          "width": 97,
+          "height": 54,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Title level={5} code ellipsis&gt;Title&lt;/Typography.Title&gt;",
+          "style": 11
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:70793",
+        "name": "Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 460,
+        "height": 65,
+        "style": 4,
+        "children": [
+          {
+            "id": "2:70794",
+            "name": "title-container",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 460,
+            "height": 46,
+            "style": 5,
+            "children": [
+              {
+                "id": "2:70795",
+                "name": "Ant Design",
+                "type": "TEXT",
+                "x": 0,
+                "y": 0,
+                "width": 460,
+                "height": 46,
+                "style": 6,
+                "runs": [
+                  {
+                    "characters": "Ant Design",
+                    "start": 0,
+                    "end": 10,
+                    "fontSize": 38,
+                    "fontName": {
+                      "family": "SF Pro",
+                      "style": "Bold",
+                      "variationSettings": {
+                        "wght": 700,
+                        "wdth": 100
+                      }
+                    },
+                    "textDecoration": "NONE",
+                    "lineHeight": {
+                      "unit": "PIXELS",
+                      "value": 46
+                    },
+                    "letterSpacing": {
+                      "unit": "PERCENT",
+                      "value": 0
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 0.8799999952316284,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0,
+                          "g": 0,
+                          "b": 0
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+                          }
+                        }
+                      }
+                    ],
+                    "textStyleId": "S:4bfbd152eb3b28d738751e04e4e93e826a5dbe54,4723:31"
+                  }
+                ]
+              },
+              {
+                "id": "2:70796",
+                "name": ".copyable",
+                "type": "INSTANCE",
+                "x": 117,
+                "y": 16,
+                "width": 18,
+                "height": 14,
+                "style": 7,
+                "source": {
+                  "id": "2:71303",
+                  "key": "e75f62da2caa543a75032a4a39b6b3e3453777e9",
+                  "name": "State=default"
+                }
+              },
+              {
+                "id": "2:70797",
+                "name": ".editable",
+                "type": "INSTANCE",
+                "x": 117,
+                "y": 16,
+                "width": 18,
+                "height": 14,
+                "style": 7,
+                "source": {
+                  "id": "2:71315",
+                  "key": "b0035e30adb4b12d1e8ef1fe2b131497c6b528b7",
+                  "name": "State=default"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:71203",
+      "name": "Paragraph",
+      "key": "a5a7a2f5aace9a91d7148ea74365a8403a6e8264",
+      "type": "COMPONENT_SET",
+      "description": "The Typography component provides a consistent system for displaying text content. It includes elements like Title, Paragraph, Text, and Link, offering control over hierarchy, readability, and emphasis through various styles and presets.",
+      "properties": {
+        "Copyable#4717:95": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Editable#4717:114": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Paragraph#4717:133": {
+          "type": "TEXT",
+          "defaultValue": "Paragraph"
+        },
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "secondary",
+            "success",
+            "warning",
+            "danger"
+          ]
+        },
+        "Disabled": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Mark": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Code": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Keyboard": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        },
+        "Ellipsis": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        }
+      },
+      "defaultVariantId": "2:71204",
+      "variants": [
+        {
+          "id": "2:71204",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False",
+          "key": "7dd245e8586e3f4a53dd3d0d84e00e9e7e320259",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71208",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True",
+          "key": "ba14aa6c998537a17a624796f364ca5e99c5ce83",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71212",
+          "name": "Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=False",
+          "key": "16f8d3e2290049e8fcac68ec536f00438db3ef69",
+          "values": {
+            "Type": "default",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph disabled&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71216",
+          "name": "Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=True",
+          "key": "244f845725b73927c15d0ade4b68f49436ba0bae",
+          "values": {
+            "Type": "default",
+            "Disabled": "True",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph disabled ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71220",
+          "name": "Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False",
+          "key": "c290789c12f93739578c1c3f122d7d9c4945f971",
+          "values": {
+            "Type": "secondary",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph type=\"secondary\"&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71224",
+          "name": "Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True",
+          "key": "4dac8ff1857be003885d374131742638e5ac3572",
+          "values": {
+            "Type": "secondary",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph type=\"secondary\" ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71228",
+          "name": "Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False",
+          "key": "39c7676b0ba5814056ef962f5a094b39bd177b68",
+          "values": {
+            "Type": "success",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph type=\"success\"&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71232",
+          "name": "Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True",
+          "key": "56810b884697001013e24cb620ef7073e7c99e15",
+          "values": {
+            "Type": "success",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph type=\"success\" ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71236",
+          "name": "Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False",
+          "key": "60a7b8cba733e9aef78a30d126851882ef1bcf51",
+          "values": {
+            "Type": "warning",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph type=\"warning\"&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71240",
+          "name": "Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True",
+          "key": "413691ecbf1598ada36526dc5754aeec2af7d870",
+          "values": {
+            "Type": "warning",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph type=\"warning\" ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71244",
+          "name": "Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False",
+          "key": "ab3e14f447f8d17dbffc6217595aff3627a46b31",
+          "values": {
+            "Type": "danger",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph type=\"danger\"&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71248",
+          "name": "Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True",
+          "key": "4cacf6bb0334f445f9c92e6a8e391e8c90efbaa1",
+          "values": {
+            "Type": "danger",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True"
+          },
+          "width": 460,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph type=\"danger\" ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 12
+        },
+        {
+          "id": "2:71252",
+          "name": "Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False",
+          "key": "153a50439592976f3451b34628b2c6d2b6b6be7f",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True",
+            "Keyboard": "False",
+            "Ellipsis": "False"
+          },
+          "width": 99,
+          "height": 39,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph code&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 13
+        },
+        {
+          "id": "2:71258",
+          "name": "Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True",
+          "key": "ab3b20e5e2312a48d9bff40cc9983c257277cd81",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "True",
+            "Keyboard": "False",
+            "Ellipsis": "True"
+          },
+          "width": 99,
+          "height": 39,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph code ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 13
+        },
+        {
+          "id": "2:71264",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False",
+          "key": "009fb7b38bebf00aefa8f9b1e5de710cdb1ff314",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "True",
+            "Ellipsis": "False"
+          },
+          "width": 38,
+          "height": 39,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph keyboard&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 13
+        },
+        {
+          "id": "2:71270",
+          "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True",
+          "key": "3c1dbd8095273170a2b24e3c9bc461ee00f033da",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "False",
+            "Code": "False",
+            "Keyboard": "True",
+            "Ellipsis": "True"
+          },
+          "width": 38,
+          "height": 39,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph keyboard ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 13
+        },
+        {
+          "id": "2:71276",
+          "name": "Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False",
+          "key": "33fa34ccb97ebbac9cc28e6106b9b279c472c2bd",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "False"
+          },
+          "width": 68,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph mark&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 13
+        },
+        {
+          "id": "2:71281",
+          "name": "Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True",
+          "key": "f1c7b17d4c361257035dc1f547ffc19e80e3cc4f",
+          "values": {
+            "Type": "default",
+            "Disabled": "False",
+            "Mark": "True",
+            "Code": "False",
+            "Keyboard": "False",
+            "Ellipsis": "True"
+          },
+          "width": 68,
+          "height": 36,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Paragraph mark ellipsis&gt;Paragraph&lt;/Typography.Paragraph&gt;",
+          "style": 13
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:71204",
+        "name": "Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False",
+        "type": "COMPONENT",
+        "x": 24,
+        "y": 24,
+        "width": 460,
+        "height": 36,
+        "style": 12,
+        "children": [
+          {
+            "id": "2:71205",
+            "name": "Paragraph",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 460,
+            "height": 22,
+            "style": 2,
+            "runs": [
+              {
+                "characters": "Paragraph",
+                "start": 0,
+                "end": 9,
+                "fontSize": 14,
+                "fontName": {
+                  "family": "SF Pro",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400,
+                    "wdth": 100
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 0.8799999952316284,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+              }
+            ]
+          },
+          {
+            "id": "2:71206",
+            "name": ".copyable",
+            "type": "INSTANCE",
+            "x": 442,
+            "y": 4,
+            "width": 18,
+            "height": 14,
+            "style": 7,
+            "source": {
+              "id": "2:71303",
+              "key": "e75f62da2caa543a75032a4a39b6b3e3453777e9",
+              "name": "State=default"
+            }
+          },
+          {
+            "id": "2:71207",
+            "name": ".editable",
+            "type": "INSTANCE",
+            "x": 442,
+            "y": 4,
+            "width": 18,
+            "height": 14,
+            "style": 7,
+            "source": {
+              "id": "2:71315",
+              "key": "b0035e30adb4b12d1e8ef1fe2b131497c6b528b7",
+              "name": "State=default"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:71286",
+      "name": "Link",
+      "key": "620a981b8c04b516e2512ca84fb8bfd4ac3d93cd",
+      "type": "COMPONENT_SET",
+      "description": "The Typography component provides a consistent system for displaying text content. It includes elements like Title, Paragraph, Text, and Link, offering control over hierarchy, readability, and emphasis through various styles and presets.",
+      "properties": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "active"
+          ]
+        },
+        "Strong": {
+          "type": "VARIANT",
+          "defaultValue": "False",
+          "variantOptions": [
+            "False",
+            "True"
+          ]
+        }
+      },
+      "defaultVariantId": "2:71287",
+      "variants": [
+        {
+          "id": "2:71287",
+          "name": "State=default, Strong=False",
+          "key": "c468b99e8578aa3af7448171392f1844c4cb0c33",
+          "values": {
+            "State": "default",
+            "Strong": "False"
+          },
+          "width": 28,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Link href=\"#\"&gt;Link&lt;/Typography.Link&gt;",
+          "style": 14
+        },
+        {
+          "id": "2:71289",
+          "name": "State=hover, Strong=False",
+          "key": "a0b7496ac09f8f56251c3da306f86b882ade7b57",
+          "values": {
+            "State": "hover",
+            "Strong": "False"
+          },
+          "width": 28,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Link href=\"#\"&gt;Link&lt;/Typography.Link&gt;",
+          "style": 14
+        },
+        {
+          "id": "2:71291",
+          "name": "State=active, Strong=False",
+          "key": "eb56d8f316d0b41492125aa926416885322bc145",
+          "values": {
+            "State": "active",
+            "Strong": "False"
+          },
+          "width": 28,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Link href=\"#\"&gt;Link&lt;/Typography.Link&gt;",
+          "style": 14
+        },
+        {
+          "id": "2:71293",
+          "name": "State=default, Strong=True",
+          "key": "331d99c45ec4fed88b1f161c46edca7bee2080f8",
+          "values": {
+            "State": "default",
+            "Strong": "True"
+          },
+          "width": 30,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Link href=\"#\" strong&gt;Link&lt;/Typography.Link&gt;",
+          "style": 14
+        },
+        {
+          "id": "2:71295",
+          "name": "State=hover, Strong=True",
+          "key": "834767c86c2f5b39e75449d924a9306a937581c6",
+          "values": {
+            "State": "hover",
+            "Strong": "True"
+          },
+          "width": 30,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Link href=\"#\" strong&gt;Link&lt;/Typography.Link&gt;",
+          "style": 14
+        },
+        {
+          "id": "2:71297",
+          "name": "State=active, Strong=True",
+          "key": "6dc0f5758719090a0d92413fee1e60ea1d97aebd",
+          "values": {
+            "State": "active",
+            "Strong": "True"
+          },
+          "width": 30,
+          "height": 22,
+          "description": "import { Typography } from 'antd';\n\n&lt;Typography.Link href=\"#\" strong&gt;Link&lt;/Typography.Link&gt;",
+          "style": 14
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:71287",
+        "name": "State=default, Strong=False",
+        "type": "COMPONENT",
+        "x": 48,
+        "y": 24,
+        "width": 28,
+        "height": 22,
+        "style": 14,
+        "children": [
+          {
+            "id": "2:71288",
+            "name": "Link",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 28,
+            "height": 22,
+            "style": 15,
+            "runs": [
+              {
+                "characters": "Link",
+                "start": 0,
+                "end": 4,
+                "fontSize": 14,
+                "fontName": {
+                  "family": "SF Pro",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400,
+                    "wdth": 100
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 22
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.08627451211214066,
+                      "g": 0.46666666865348816,
+                      "b": 1
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:2d773f54beff85ecacf8543a93e4942d2ef10bad/4213:3"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:71302",
+      "name": ".copyable",
+      "key": "85d375ca3ba124436cbab1e747a1ac67554a3fcd",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "properties": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "active",
+            "pressed"
+          ]
+        }
+      },
+      "defaultVariantId": "2:71303",
+      "variants": [
+        {
+          "id": "2:71303",
+          "name": "State=default",
+          "key": "e75f62da2caa543a75032a4a39b6b3e3453777e9",
+          "values": {
+            "State": "default"
+          },
+          "width": 18,
+          "height": 14,
+          "style": 16
+        },
+        {
+          "id": "2:71305",
+          "name": "State=hover",
+          "key": "65616a911dd4b1c91e7daa3a5fc3dd045dd05fb7",
+          "values": {
+            "State": "hover"
+          },
+          "width": 18,
+          "height": 14,
+          "style": 16
+        },
+        {
+          "id": "2:71308",
+          "name": "State=active",
+          "key": "d6b8d19f946c666fad864c96cb0fcbec284438de",
+          "values": {
+            "State": "active"
+          },
+          "width": 18,
+          "height": 14,
+          "style": 16
+        },
+        {
+          "id": "2:71311",
+          "name": "State=pressed",
+          "key": "322f5cdd8bbe4d7df0feddd3c921a10c22cf648e",
+          "values": {
+            "State": "pressed"
+          },
+          "width": 18,
+          "height": 14,
+          "style": 16
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:71303",
+        "name": "State=default",
+        "type": "COMPONENT",
+        "x": 20,
+        "y": 20,
+        "width": 18,
+        "height": 14,
+        "style": 16,
+        "children": [
+          {
+            "id": "2:71304",
+            "name": "Icon",
+            "type": "INSTANCE",
+            "x": 4,
+            "y": 0,
+            "width": 14,
+            "height": 14,
+            "style": 17,
+            "source": {
+              "id": "2:60",
+              "key": "3a034b7d5c5332fbdaeb986b43c8732cb6f12434",
+              "name": "Size=14"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2:71314",
+      "name": ".editable",
+      "key": "b72cceec63c03ba674bd7d37df7dd391d32df0ca",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "properties": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "active"
+          ]
+        }
+      },
+      "defaultVariantId": "2:71315",
+      "variants": [
+        {
+          "id": "2:71315",
+          "name": "State=default",
+          "key": "b0035e30adb4b12d1e8ef1fe2b131497c6b528b7",
+          "values": {
+            "State": "default"
+          },
+          "width": 18,
+          "height": 14,
+          "style": 16
+        },
+        {
+          "id": "2:71317",
+          "name": "State=hover",
+          "key": "8fc990d0e153cabf3875d1670b4e474d735a22f4",
+          "values": {
+            "State": "hover"
+          },
+          "width": 18,
+          "height": 14,
+          "style": 16
+        },
+        {
+          "id": "2:71320",
+          "name": "State=active",
+          "key": "6fede5789c83b5be682d93e10e2a575723416f02",
+          "values": {
+            "State": "active"
+          },
+          "width": 18,
+          "height": 14,
+          "style": 16
+        }
+      ],
+      "defaultLayer": {
+        "id": "2:71315",
+        "name": "State=default",
+        "type": "COMPONENT",
+        "x": 20,
+        "y": 20,
+        "width": 18,
+        "height": 14,
+        "style": 16,
+        "children": [
+          {
+            "id": "2:71316",
+            "name": "Icon",
+            "type": "INSTANCE",
+            "x": 4,
+            "y": 0,
+            "width": 14,
+            "height": 14,
+            "style": 17,
+            "source": {
+              "id": "2:60",
+              "key": "3a034b7d5c5332fbdaeb986b43c8732cb6f12434",
+              "name": "Size=14"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "styles": [
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 4,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": false,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:c165d4ecb356f3cdbe86b747877caab66270384f/508:4876"
+        }
+      }
+    },
+    {
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.8799999952316284,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 19,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:4ed5849577b01d894aa6494e02ae17de6e3f88db/4219:80"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:d8f51d5580dc31e66cbe346c7e79e583236bf9b6/4219:79"
+        }
+      }
+    },
+    {
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.8799999952316284,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:4bfbd152eb3b28d738751e04e4e93e826a5dbe54,4723:31",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:861046b9bcb6dbc4ad64c02811abac3794d0b8b5/508:5401"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:c568ee993749e93df23428392c7ab50e7bb1a3be/4284:22"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 4,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": false,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:c165d4ecb356f3cdbe86b747877caab66270384f/508:4876"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 36,
+      "paddingRight": 0,
+      "paddingBottom": 15,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 28,
+      "paddingRight": 0,
+      "paddingBottom": 12,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 24,
+      "paddingRight": 0,
+      "paddingBottom": 10,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 19,
+      "paddingRight": 0,
+      "paddingBottom": 8,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 14,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 14,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 10,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.08627451211214066,
+            "g": 0.46666666865348816,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2d773f54beff85ecacf8543a93e4942d2ef10bad/4213:3"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2d773f54beff85ecacf8543a93e4942d2ef10bad/4213:3"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 4,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:c165d4ecb356f3cdbe86b747877caab66270384f/508:4876"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "width": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:def2b2b2ef5004d55a48ae87906b9604388a3006/4214:72"
+        }
+      }
+    }
+  ]
+}

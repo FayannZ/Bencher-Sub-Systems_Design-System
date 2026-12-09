@@ -1,0 +1,1220 @@
+{
+  "id": "2:27573",
+  "name": "Map",
+  "columns": [
+    "map",
+    "Light",
+    "Dark"
+  ],
+  "groups": [
+    {
+      "name": "default",
+      "id": "2:27581",
+      "rows": [
+        {
+          "id": "2:27583",
+          "name": "colorPrimaryBg",
+          "label": "colorPrimaryBg",
+          "description": "Light background color of primary color, usually used for weak visual level selection state",
+          "values": {
+            "Light": "#e6f4ff",
+            "Dark": "#15325b"
+          }
+        },
+        {
+          "id": "2:27605",
+          "name": "colorPrimaryBgHover",
+          "label": "colorPrimaryBgHover",
+          "description": "The hover state color corresponding to the light background color of the primary color.",
+          "values": {
+            "Light": "#bae0ff",
+            "Dark": "#15417e"
+          }
+        },
+        {
+          "id": "2:27627",
+          "name": "colorPrimaryBorder",
+          "label": "colorPrimaryBorder",
+          "description": "The stroke color under the main color gradient, used on the stroke of components such as Slider.",
+          "values": {
+            "Light": "#91caff",
+            "Dark": "#15325b"
+          }
+        },
+        {
+          "id": "2:27649",
+          "name": "colorPrimaryBorderHover",
+          "label": "colorPrimaryBorderHover",
+          "description": "The hover state of the stroke color under the main color gradient, which will be used when the stroke Hover of components such as Slider and Button.",
+          "values": {
+            "Light": "#69b1ff",
+            "Dark": "#15417e"
+          }
+        },
+        {
+          "id": "2:27671",
+          "name": "colorPrimaryHover",
+          "label": "colorPrimaryHover",
+          "description": "Hover state under the main color gradient.",
+          "values": {
+            "Light": "#4096ff",
+            "Dark": "#3c89e8"
+          }
+        },
+        {
+          "id": "2:27693",
+          "name": "colorPrimaryBase",
+          "label": "colorPrimaryBase",
+          "description": "The brand color is one of the most intuitive visual elements that reflects product characteristics and communication concepts, and is used for the main color tone, main buttons, main icons, main text, etc. of the product.",
+          "values": {
+            "Light": "#1677ff",
+            "Dark": "#1668dc"
+          }
+        },
+        {
+          "id": "2:27715",
+          "name": "colorPrimaryActive",
+          "label": "colorPrimaryActive",
+          "description": "Dark active state under the main color gradient.",
+          "values": {
+            "Light": "#0958d9",
+            "Dark": "#1554ad"
+          }
+        },
+        {
+          "id": "2:27737",
+          "name": "colorPrimaryTextHover",
+          "label": "colorPrimaryTextHover",
+          "description": "Hover state of text color under the main color gradient.",
+          "values": {
+            "Light": "#4096ff",
+            "Dark": "#3c89e8"
+          }
+        },
+        {
+          "id": "2:27759",
+          "name": "colorPrimaryText",
+          "label": "colorPrimaryText",
+          "description": "Text color under the main color gradient.",
+          "values": {
+            "Light": "#1677ff",
+            "Dark": "#1668dc"
+          }
+        },
+        {
+          "id": "2:27781",
+          "name": "colorPrimaryTextActive",
+          "label": "colorPrimaryTextActive",
+          "description": "Active state of text color under the main color gradient.",
+          "values": {
+            "Light": "#0958d9",
+            "Dark": "#1554ad"
+          }
+        },
+        {
+          "id": "2:27803",
+          "name": "colorSuccessBg",
+          "label": "colorSuccessBg",
+          "description": "Light background color of success color, used for Tag and Alert success state background color",
+          "values": {
+            "Light": "green/1",
+            "Dark": "green/1"
+          }
+        },
+        {
+          "id": "2:27827",
+          "name": "colorSuccessBgHover",
+          "label": "colorSuccessBgHover",
+          "description": "Light background color of success color, but antd does not use this token currently",
+          "values": {
+            "Light": "green/2",
+            "Dark": "green/2"
+          }
+        },
+        {
+          "id": "2:27851",
+          "name": "colorSuccessBorder",
+          "label": "colorSuccessBorder",
+          "description": "Border color of success color, used for Tag and Alert success state border color",
+          "values": {
+            "Light": "green/3",
+            "Dark": "green/3"
+          }
+        },
+        {
+          "id": "2:27875",
+          "name": "colorSuccessBorderHover",
+          "label": "colorSuccessBorderHover",
+          "description": "Hover state color of success color border",
+          "values": {
+            "Light": "green/4",
+            "Dark": "green/4"
+          }
+        },
+        {
+          "id": "2:27899",
+          "name": "colorSuccessHover",
+          "label": "colorSuccessHover",
+          "description": "Hover state color of dark success color",
+          "values": {
+            "Light": "green/4",
+            "Dark": "green/4"
+          }
+        },
+        {
+          "id": "2:27923",
+          "name": "colorSuccessBase",
+          "label": "colorSuccessBase",
+          "description": "Default success color, used in components such as Result and Progress",
+          "values": {
+            "Light": "green/6",
+            "Dark": "green/6"
+          }
+        },
+        {
+          "id": "2:27947",
+          "name": "colorSuccessActive",
+          "label": "colorSuccessActive",
+          "description": "Active state color of dark success color",
+          "values": {
+            "Light": "green/7",
+            "Dark": "green/7"
+          }
+        },
+        {
+          "id": "2:27971",
+          "name": "colorSuccessTextHover",
+          "label": "colorSuccessTextHover",
+          "description": "Hover state color of success color text",
+          "values": {
+            "Light": "green/5",
+            "Dark": "green/5"
+          }
+        },
+        {
+          "id": "2:27995",
+          "name": "colorSuccessText",
+          "label": "colorSuccessText",
+          "description": "Default state color of success color text",
+          "values": {
+            "Light": "green/6",
+            "Dark": "green/6"
+          }
+        },
+        {
+          "id": "2:28019",
+          "name": "colorSuccessTextActive",
+          "label": "colorSuccessTextActive",
+          "description": "Active state color of success color text",
+          "values": {
+            "Light": "green/7",
+            "Dark": "green/7"
+          }
+        },
+        {
+          "id": "2:28043",
+          "name": "colorWarningBg",
+          "label": "colorWarningBg",
+          "description": "The background color of the warning state.",
+          "values": {
+            "Light": "gold/1",
+            "Dark": "gold/1"
+          }
+        },
+        {
+          "id": "2:28067",
+          "name": "colorWarningBgHover",
+          "label": "colorWarningBgHover",
+          "description": "The hover state background color of the warning state.",
+          "values": {
+            "Light": "gold/2",
+            "Dark": "gold/2"
+          }
+        },
+        {
+          "id": "2:28091",
+          "name": "colorWarningBorder",
+          "label": "colorWarningBorder",
+          "description": "The border color of the warning state.",
+          "values": {
+            "Light": "gold/3",
+            "Dark": "gold/3"
+          }
+        },
+        {
+          "id": "2:28115",
+          "name": "colorWarningBorderHover",
+          "label": "colorWarningBorderHover",
+          "description": "The hover state border color of the warning state.",
+          "values": {
+            "Light": "gold/4",
+            "Dark": "gold/4"
+          }
+        },
+        {
+          "id": "2:28139",
+          "name": "colorWarningHover",
+          "label": "colorWarningHover",
+          "description": "The hover state of the warning color.",
+          "values": {
+            "Light": "gold/4",
+            "Dark": "gold/4"
+          }
+        },
+        {
+          "id": "2:28163",
+          "name": "colorWarningBase",
+          "label": "colorWarningBase",
+          "description": "The most commonly used warning color, used for warning components such as Notification, Alert, or input components.",
+          "values": {
+            "Light": "gold/6",
+            "Dark": "gold/6"
+          }
+        },
+        {
+          "id": "2:28187",
+          "name": "colorWarningActive",
+          "label": "colorWarningActive",
+          "description": "The active state of the warning color.",
+          "values": {
+            "Light": "gold/7",
+            "Dark": "gold/7"
+          }
+        },
+        {
+          "id": "2:28211",
+          "name": "colorWarningTextHover",
+          "label": "colorWarningTextHover",
+          "description": "The hover state of the text in the warning color.",
+          "values": {
+            "Light": "gold/5",
+            "Dark": "gold/5"
+          }
+        },
+        {
+          "id": "2:28235",
+          "name": "colorWarningText",
+          "label": "colorWarningText",
+          "description": "The default state of the text in the warning color.",
+          "values": {
+            "Light": "gold/6",
+            "Dark": "gold/6"
+          }
+        },
+        {
+          "id": "2:28259",
+          "name": "colorWarningTextActive",
+          "label": "colorWarningTextActive",
+          "description": "The active state of the text in the warning color.",
+          "values": {
+            "Light": "gold/7",
+            "Dark": "gold/7"
+          }
+        },
+        {
+          "id": "2:28283",
+          "name": "colorErrorBg",
+          "label": "colorErrorBg",
+          "description": "The background color of the error state.",
+          "values": {
+            "Light": "#fff2f0",
+            "Dark": "#2c1618"
+          }
+        },
+        {
+          "id": "2:28305",
+          "name": "colorErrorBgHover",
+          "label": "colorErrorBgHover",
+          "description": "The hover state background color of the error state.",
+          "values": {
+            "Light": "#fff1f0",
+            "Dark": "#451d1f"
+          }
+        },
+        {
+          "id": "2:28327",
+          "name": "colorErrorBorder",
+          "label": "colorErrorBorder",
+          "description": "The border color of the error state.",
+          "values": {
+            "Light": "#ffccc7",
+            "Dark": "#5b2526"
+          }
+        },
+        {
+          "id": "2:28349",
+          "name": "colorErrorBorderHover",
+          "label": "colorErrorBorderHover",
+          "description": "The hover state border color of the error state.",
+          "values": {
+            "Light": "#ffa39e",
+            "Dark": "#7e2e2f"
+          }
+        },
+        {
+          "id": "2:28371",
+          "name": "colorErrorHover",
+          "label": "colorErrorHover",
+          "description": "The hover state of the error color.",
+          "values": {
+            "Light": "#ff7875",
+            "Dark": "#e86e6b"
+          }
+        },
+        {
+          "id": "2:28393",
+          "name": "colorErrorBase",
+          "label": "colorErrorBase",
+          "description": "The color of the error state.",
+          "values": {
+            "Light": "#ff4d4f",
+            "Dark": "#dc4446"
+          }
+        },
+        {
+          "id": "2:28415",
+          "name": "colorErrorActive",
+          "label": "colorErrorActive",
+          "description": "The active state of the error color.",
+          "values": {
+            "Light": "#d9363e",
+            "Dark": "#ad393a"
+          }
+        },
+        {
+          "id": "2:28437",
+          "name": "colorErrorTextHover",
+          "label": "colorErrorTextHover",
+          "description": "The hover state of the text in the error color.",
+          "values": {
+            "Light": "#ff7875",
+            "Dark": "#e86e6b"
+          }
+        },
+        {
+          "id": "2:28459",
+          "name": "colorErrorText",
+          "label": "colorErrorText",
+          "description": "The default state of the text in the error color.",
+          "values": {
+            "Light": "#ff4d4f",
+            "Dark": "#dc4446"
+          }
+        },
+        {
+          "id": "2:28481",
+          "name": "colorErrorTextActive",
+          "label": "colorErrorTextActive",
+          "description": "The active state of the text in the error color.",
+          "values": {
+            "Light": "#d9363e",
+            "Dark": "#ad393a"
+          }
+        },
+        {
+          "id": "2:28503",
+          "name": "colorInfoBg",
+          "label": "colorInfoBg",
+          "description": "Light background color of information color.",
+          "values": {
+            "Light": "#f0faff",
+            "Dark": "#141e2c"
+          }
+        },
+        {
+          "id": "2:28525",
+          "name": "colorInfoBgHover",
+          "label": "colorInfoBgHover",
+          "description": "Hover state of light background color of information color.",
+          "values": {
+            "Light": "#d6efff",
+            "Dark": "#172c45"
+          }
+        },
+        {
+          "id": "2:28547",
+          "name": "colorInfoBorder",
+          "label": "colorInfoBorder",
+          "description": "Border color of information color.",
+          "values": {
+            "Light": "#adddff",
+            "Dark": "#1e3b5b"
+          }
+        },
+        {
+          "id": "2:28569",
+          "name": "colorInfoBorderHover",
+          "label": "colorInfoBorderHover",
+          "description": "Hover state of border color of information color.",
+          "values": {
+            "Light": "#85c8ff",
+            "Dark": "#224f7e"
+          }
+        },
+        {
+          "id": "2:28591",
+          "name": "colorInfoHover",
+          "label": "colorInfoHover",
+          "description": "Hover state of dark color of information color.",
+          "values": {
+            "Light": "#85c8ff",
+            "Dark": "#224f7e"
+          }
+        },
+        {
+          "id": "2:28613",
+          "name": "colorInfoBase",
+          "label": "colorInfoBase",
+          "description": "Information color",
+          "values": {
+            "Light": "#3496ff",
+            "Dark": "#2f83dc"
+          }
+        },
+        {
+          "id": "2:28635",
+          "name": "colorInfoActive",
+          "label": "colorInfoActive",
+          "description": "Active state of dark color of information color.",
+          "values": {
+            "Light": "#2173d9",
+            "Dark": "#2969ad"
+          }
+        },
+        {
+          "id": "2:28657",
+          "name": "colorInfoTextHover",
+          "label": "colorInfoTextHover",
+          "description": "Hover state of text color of information color.",
+          "values": {
+            "Light": "#5cb0ff",
+            "Dark": "#55a0e8"
+          }
+        },
+        {
+          "id": "2:28679",
+          "name": "colorInfoText",
+          "label": "colorInfoText",
+          "description": "Default state of text color of information color.",
+          "values": {
+            "Light": "#3496ff",
+            "Dark": "#2f83dc"
+          }
+        },
+        {
+          "id": "2:28701",
+          "name": "colorInfoTextActive",
+          "label": "colorInfoTextActive",
+          "description": "Active state of text color of information color.",
+          "values": {
+            "Light": "#2173d9",
+            "Dark": "#2969ad"
+          }
+        },
+        {
+          "id": "2:28723",
+          "name": "colorText",
+          "label": "colorText",
+          "description": "Default text color which comply with W3C standards, and this color is also the darkest neutral color.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "88%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "85%"
+            }
+          }
+        },
+        {
+          "id": "2:28747",
+          "name": "colorTextSecondary",
+          "label": "colorTextSecondary",
+          "description": "The second level of text color is generally used in scenarios where text color is not emphasized, such as label text, menu text selection state, etc.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "65%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "65%"
+            }
+          }
+        },
+        {
+          "id": "2:28771",
+          "name": "colorTextTertiary",
+          "label": "colorTextTertiary",
+          "description": "The third level of text color is generally used for descriptive text, such as form supplementary explanation text, list descriptive text, etc.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "45%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "45%"
+            }
+          }
+        },
+        {
+          "id": "2:28795",
+          "name": "colorTextQuaternary",
+          "label": "colorTextQuaternary",
+          "description": "The fourth level of text color is the lightest text color, such as form input prompt text, disabled color text, etc.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "25%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "25%"
+            }
+          }
+        },
+        {
+          "id": "2:28819",
+          "name": "colorBorder",
+          "label": "colorBorder",
+          "description": "Default border color, used to separate different elements, such as: form separator, card separator, etc.",
+          "values": {
+            "Light": "#d9d9d9",
+            "Dark": "#2e3137"
+          }
+        },
+        {
+          "id": "2:28841",
+          "name": "colorBorderSecondary",
+          "label": "colorBorderSecondary",
+          "description": "Slightly lighter than the default border color, this color is the same as `colorSplit`. Solid color is used.",
+          "values": {
+            "Light": "#f0f0f0",
+            "Dark": "#282b31"
+          }
+        },
+        {
+          "id": "2:28863",
+          "name": "colorFill",
+          "label": "colorFill",
+          "description": "The darkest fill color is used to distinguish between the second and third level of fill color, and is currently only used in the hover effect of Slider.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "15%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "18%"
+            }
+          }
+        },
+        {
+          "id": "2:28887",
+          "name": "colorFillSecondary",
+          "label": "colorFillSecondary",
+          "description": "The second level of fill color can outline the shape of the element more clearly, such as Rate, Skeleton, etc. It can also be used as the Hover state of the third level of fill color, such as Table, etc.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "6%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "12%"
+            }
+          }
+        },
+        {
+          "id": "2:28911",
+          "name": "colorFillTertiary",
+          "label": "colorFillTertiary",
+          "description": "The third level of fill color is used to outline the shape of the element, such as Slider, Segmented, etc. If there is no emphasis requirement, it is recommended to use the third level of fill color as the default fill color.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "4%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "8%"
+            }
+          }
+        },
+        {
+          "id": "2:28935",
+          "name": "colorFillQuaternary",
+          "label": "colorFillQuaternary",
+          "description": "The weakest level of fill color is suitable for color blocks that are not easy to attract attention, such as zebra stripes, color blocks that distinguish boundaries, etc.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "2%"
+            },
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "4%"
+            }
+          }
+        },
+        {
+          "id": "2:28959",
+          "name": "colorBgLayout",
+          "label": "colorBgLayout",
+          "description": "This color is used for the background color of the overall layout of the page. This token will only be used when it is necessary to be at the B1 visual level in the page. Other usages are wrong.",
+          "values": {
+            "Light": "#f5f5f5",
+            "Dark": "#000000"
+          }
+        },
+        {
+          "id": "2:28981",
+          "name": "colorBgContainer",
+          "label": "colorBgContainer",
+          "description": "Container background color, e.g: default button, input box, etc. Be sure not to confuse this with `colorBgElevated`.",
+          "values": {
+            "Light": "#ffffff",
+            "Dark": "#141414"
+          }
+        },
+        {
+          "id": "2:29003",
+          "name": "colorBgElevated",
+          "label": "colorBgElevated",
+          "description": "Container background color of the popup layer, in dark mode the color value of this token will be a little brighter than `colorBgContainer`. E.g: modal, pop-up, menu, etc.",
+          "values": {
+            "Light": "#ffffff",
+            "Dark": "#1f1f1f"
+          }
+        },
+        {
+          "id": "2:29025",
+          "name": "colorBgSpotlight",
+          "label": "colorBgSpotlight",
+          "description": "This color is used to draw the user's strong attention to the background color, and is currently only used in the background color of Tooltip.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "85%"
+            },
+            "Dark": "#424242"
+          }
+        },
+        {
+          "id": "2:29048",
+          "name": "colorBgMask",
+          "label": "colorBgMask",
+          "description": "The background color of the mask, used to cover the content below the mask, Modal, Drawer and other components use this token",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "45%"
+            },
+            "Dark": {
+              "color": "#000000",
+              "opacity": "45%"
+            }
+          }
+        },
+        {
+          "id": "2:29072",
+          "name": "sizeXXL",
+          "label": "sizeXXL",
+          "description": "-",
+          "values": {
+            "Light": "48",
+            "Dark": "48"
+          }
+        },
+        {
+          "id": "2:29085",
+          "name": "sizeXL",
+          "label": "sizeXL",
+          "values": {
+            "Light": "32",
+            "Dark": "32"
+          }
+        },
+        {
+          "id": "2:29096",
+          "name": "sizeLG",
+          "label": "sizeLG",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:29107",
+          "name": "sizeMD",
+          "label": "sizeMD",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:29118",
+          "name": "sizeMS",
+          "label": "sizeMS",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:29129",
+          "name": "size",
+          "label": "size",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:29140",
+          "name": "sizeSM",
+          "label": "sizeSM",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:29151",
+          "name": "sizeXS",
+          "label": "sizeXS",
+          "values": {
+            "Light": "8",
+            "Dark": "8"
+          }
+        },
+        {
+          "id": "2:29162",
+          "name": "sizeXXS",
+          "label": "sizeXXS",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:29173",
+          "name": "controlHeightLG",
+          "label": "controlHeightLG",
+          "description": "LG component height",
+          "values": {
+            "Light": "40",
+            "Dark": "40"
+          }
+        },
+        {
+          "id": "2:29186",
+          "name": "controlHeightSM",
+          "label": "controlHeightSM",
+          "description": "SM component height",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:29199",
+          "name": "controlHeightXS",
+          "label": "controlHeightXS",
+          "description": "XS component height",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:29212",
+          "name": "borderRadiusXS",
+          "label": "borderRadiusXS",
+          "description": "XS size border radius, used in some small border radius components, such as Segmented, Arrow and other components with small border radius.",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:29225",
+          "name": "borderRadiusSM",
+          "label": "borderRadiusSM",
+          "description": "SM size border radius, used in small size components, such as Button, Input, Select and other input components in small size",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:29238",
+          "name": "borderRadiusLG",
+          "label": "borderRadiusLG",
+          "description": "LG size border radius, used in some large border radius components, such as Card, Modal and other components.",
+          "values": {
+            "Light": "8",
+            "Dark": "8"
+          }
+        },
+        {
+          "id": "2:29251",
+          "name": "borderRadiusXL",
+          "label": "borderRadiusXL",
+          "description": "LG size border radius, used in some large border radius components, such as Card, Modal and other components.",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:29264",
+          "name": "borderRadiusXXL",
+          "label": "borderRadiusXXL",
+          "description": "LG size border radius, used in some large border radius components, such as Card, Modal and other components.",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:29277",
+          "name": "borderRadiusOuter",
+          "label": "borderRadiusOuter",
+          "description": "Outer border radius",
+          "values": {
+            "Light": "4",
+            "Dark": "4"
+          }
+        },
+        {
+          "id": "2:29290",
+          "name": "colorWhite",
+          "label": "colorWhite",
+          "description": "Pure white color don't changed by theme",
+          "values": {
+            "Light": "#ffffff",
+            "Dark": "#ffffff"
+          }
+        },
+        {
+          "id": "2:29312",
+          "name": "colorBlack",
+          "label": "colorBlack",
+          "values": {
+            "Light": "#000000",
+            "Dark": "#000000"
+          }
+        },
+        {
+          "id": "2:29332",
+          "name": "fontSizeXL",
+          "label": "fontSizeXL",
+          "description": "Super large font size",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:29345",
+          "name": "fontSizeLG",
+          "label": "fontSizeLG",
+          "description": "Large font size",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:29358",
+          "name": "fontSizeSM",
+          "label": "fontSizeSM",
+          "description": "Small font size",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
+          "id": "2:29371",
+          "name": "fontSizeXS",
+          "label": "fontSizeXS",
+          "description": "Small font size",
+          "values": {
+            "Light": "11",
+            "Dark": "11"
+          }
+        },
+        {
+          "id": "2:29384",
+          "name": "fontSizeXXS",
+          "label": "fontSizeXXS",
+          "description": "Small font size",
+          "values": {
+            "Light": "10",
+            "Dark": "10"
+          }
+        },
+        {
+          "id": "2:29397",
+          "name": "fontSizeHeading1",
+          "label": "fontSizeHeading1",
+          "description": "Font size of h1 tag.",
+          "values": {
+            "Light": "38",
+            "Dark": "38"
+          }
+        },
+        {
+          "id": "2:29410",
+          "name": "fontSizeHeading2",
+          "label": "fontSizeHeading2",
+          "description": "Font size of h2 tag.",
+          "values": {
+            "Light": "30",
+            "Dark": "30"
+          }
+        },
+        {
+          "id": "2:29423",
+          "name": "fontSizeHeading3",
+          "label": "fontSizeHeading3",
+          "description": "Font size of h3 tag.",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
+          "id": "2:29436",
+          "name": "fontSizeHeading4",
+          "label": "fontSizeHeading4",
+          "description": "Font size of h4 tag.",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:29449",
+          "name": "fontSizeHeading5",
+          "label": "fontSizeHeading5",
+          "description": "Font size of h5 tag.",
+          "values": {
+            "Light": "16",
+            "Dark": "16"
+          }
+        },
+        {
+          "id": "2:29462",
+          "name": "lineHeight",
+          "label": "lineHeight",
+          "description": "Line height of text.",
+          "values": {
+            "Light": "1.5709999799728394",
+            "Dark": "1.5709999799728394"
+          }
+        },
+        {
+          "id": "2:29475",
+          "name": "lineHeightLG",
+          "label": "lineHeightLG",
+          "description": "Line height of large text.",
+          "values": {
+            "Light": "1.5",
+            "Dark": "1.5"
+          }
+        },
+        {
+          "id": "2:29488",
+          "name": "lineHeightSM",
+          "label": "lineHeightSM",
+          "description": "Line height of small text.",
+          "values": {
+            "Light": "1.6666666269302368",
+            "Dark": "1.6666666269302368"
+          }
+        },
+        {
+          "id": "2:29501",
+          "name": "lineHeightHeading1",
+          "label": "lineHeightHeading1",
+          "description": "Line height of h1 tag.",
+          "values": {
+            "Light": "1.2109999656677246",
+            "Dark": "1.2109999656677246"
+          }
+        },
+        {
+          "id": "2:29514",
+          "name": "lineHeightHeading2",
+          "label": "lineHeightHeading2",
+          "description": "Line height of h2 tag.",
+          "values": {
+            "Light": "1.2669999599456787",
+            "Dark": "1.2669999599456787"
+          }
+        },
+        {
+          "id": "2:29527",
+          "name": "lineHeightHeading3",
+          "label": "lineHeightHeading3",
+          "description": "Line height of h3 tag.",
+          "values": {
+            "Light": "1.3329999446868896",
+            "Dark": "1.3329999446868896"
+          }
+        },
+        {
+          "id": "2:29540",
+          "name": "lineHeightHeading4",
+          "label": "lineHeightHeading4",
+          "description": "Line height of h4 tag.",
+          "values": {
+            "Light": "1.399999976158142",
+            "Dark": "1.399999976158142"
+          }
+        },
+        {
+          "id": "2:29553",
+          "name": "lineHeightHeading5",
+          "label": "lineHeightHeading5",
+          "description": "Line height of h5 tag.",
+          "values": {
+            "Light": "1.5",
+            "Dark": "1.5"
+          }
+        },
+        {
+          "id": "2:29566",
+          "name": "lineWidthBold",
+          "label": "lineWidthBold",
+          "values": {
+            "Light": "2",
+            "Dark": "2"
+          }
+        },
+        {
+          "id": "2:29577",
+          "name": "borderRadiusFull",
+          "label": "borderRadiusFull",
+          "values": {
+            "Light": "9999",
+            "Dark": "9999"
+          }
+        },
+        {
+          "id": "2:29588",
+          "name": "colorFillContrast",
+          "label": "colorFillContrast",
+          "description": "The darkest fill color is used to distinguish between the second and third level of fill color, and is currently only used in the hover effect of Slider.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "30%"
+            },
+            "Dark": {
+              "color": "#000000",
+              "opacity": "30%"
+            }
+          }
+        },
+        {
+          "id": "2:29612",
+          "name": "colorBgBlur",
+          "label": "colorBgBlur",
+          "description": "Control the background color of frosted glass container, usually transparent.",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "0%"
+            },
+            "Dark": {
+              "color": "#000000",
+              "opacity": "0%"
+            }
+          }
+        },
+        {
+          "id": "2:29636",
+          "name": "transparent",
+          "label": "transparent",
+          "values": {
+            "Light": {
+              "color": "#ffffff",
+              "opacity": "0%"
+            },
+            "Dark": {
+              "color": "#1b1d21",
+              "opacity": "0%"
+            }
+          }
+        },
+        {
+          "id": "2:29658",
+          "name": "colorBgSolid",
+          "label": "colorBgSolid",
+          "description": "Solid background color, currently only used for the default solid button background color.",
+          "values": {
+            "Light": "colorTextBase",
+            "Dark": {
+              "color": "#ffffff",
+              "opacity": "95%"
+            }
+          }
+        },
+        {
+          "id": "2:29682",
+          "name": "colorBgSolidHover",
+          "label": "colorBgSolidHover",
+          "description": "Solid background color hover state, currently only used in the hover effect of the default solid button.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "75%"
+            },
+            "Dark": "#ffffff"
+          }
+        },
+        {
+          "id": "2:29705",
+          "name": "colorBgSolidActive",
+          "label": "colorBgSolidActive",
+          "description": "Solid background color active state, currently only used in the active effect of the default solid button.",
+          "values": {
+            "Light": {
+              "color": "#000000",
+              "opacity": "95%"
+            },
+            "Dark": {
+              "color": "#ebebeb",
+              "opacity": "90%"
+            }
+          }
+        },
+        {
+          "id": "2:29729",
+          "name": "colorErrorBgFilledHover",
+          "label": "colorErrorBgFilledHover",
+          "values": {
+            "Light": "#ffdfdc",
+            "Dark": "#441e1f"
+          }
+        },
+        {
+          "id": "2:29749",
+          "name": "colorErrorBgActive",
+          "label": "colorErrorBgActive",
+          "values": {
+            "Light": "#ffccc7",
+            "Dark": "#5b2526"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+<canvas id="2:75728" name="Ant v6 · DatePicker" x="0" y="0" width="0" height="0">
+  <section id="2:83695" name="DatePicker" x="0" y="-4.547473508864641e-13" width="3228" height="1486">
+    <instance id="2:83696" name=".Component Cover" x="20" y="20" width="3185" height="280" />
+    <frame id="2:83697" name=" " x="10" y="320" width="3208" height="1156">
+      <frame id="2:83698" name="DatePicker" x="80" y="80" width="680" height="996">
+        <symbol id="2:83699" name="Variant=outlined, Size=default, State=default, Status=default, Disabled=False" x="20" y="20" width="200" height="32" />
+        <symbol id="2:83702" name="Variant=outlined, Size=small, State=default, Status=default, Disabled=False" x="240" y="20" width="200" height="24" />
+        <symbol id="2:83705" name="Variant=outlined, Size=large, State=default, Status=default, Disabled=False" x="460" y="20" width="200" height="40" />
+        <symbol id="2:83708" name="Variant=outlined, Size=default, State=hover, Status=default, Disabled=False" x="20" y="80" width="200" height="32" />
+        <symbol id="2:83711" name="Variant=outlined, Size=small, State=hover, Status=default, Disabled=False" x="240" y="80" width="200" height="24" />
+        <symbol id="2:83714" name="Variant=outlined, Size=large, State=hover, Status=default, Disabled=False" x="460" y="80" width="200" height="40" />
+        <symbol id="2:83717" name="Variant=outlined, Size=default, State=active, Status=default, Disabled=False" x="20" y="140" width="200" height="32" />
+        <symbol id="2:83720" name="Variant=outlined, Size=small, State=active, Status=default, Disabled=False" x="240" y="140" width="200" height="24" />
+        <symbol id="2:83723" name="Variant=outlined, Size=large, State=active, Status=default, Disabled=False" x="460" y="140" width="200" height="40" />
+        <symbol id="2:83726" name="Variant=outlined, Size=default, State=default, Status=error, Disabled=False" x="20" y="200" width="200" height="32" />
+        <symbol id="2:83729" name="Variant=outlined, Size=small, State=default, Status=error, Disabled=False" x="240" y="200" width="200" height="24" />
+        <symbol id="2:83732" name="Variant=outlined, Size=large, State=default, Status=error, Disabled=False" x="460" y="200" width="200" height="40" />
+        <symbol id="2:83735" name="Variant=outlined, Size=default, State=hover, Status=error, Disabled=False" x="20" y="260" width="200" height="32" />
+        <symbol id="2:83738" name="Variant=outlined, Size=small, State=hover, Status=error, Disabled=False" x="240" y="260" width="200" height="24" />
+        <symbol id="2:83741" name="Variant=outlined, Size=large, State=hover, Status=error, Disabled=False" x="460" y="260" width="200" height="40" />
+        <symbol id="2:83744" name="Variant=outlined, Size=default, State=active, Status=error, Disabled=False" x="20" y="320" width="200" height="32" />
+        <symbol id="2:83747" name="Variant=outlined, Size=small, State=active, Status=error, Disabled=False" x="240" y="320" width="200" height="24" />
+        <symbol id="2:83750" name="Variant=outlined, Size=large, State=active, Status=error, Disabled=False" x="460" y="320" width="200" height="40" />
+        <symbol id="2:83753" name="Variant=outlined, Size=default, State=default, Status=warning, Disabled=False" x="20" y="380" width="200" height="32" />
+        <symbol id="2:83756" name="Variant=outlined, Size=small, State=default, Status=warning, Disabled=False" x="240" y="380" width="200" height="24" />
+        <symbol id="2:83759" name="Variant=outlined, Size=large, State=default, Status=warning, Disabled=False" x="460" y="380" width="200" height="40" />
+        <symbol id="2:83762" name="Variant=outlined, Size=default, State=hover, Status=warning, Disabled=False" x="20" y="440" width="200" height="32" />
+        <symbol id="2:83765" name="Variant=outlined, Size=small, State=hover, Status=warning, Disabled=False" x="240" y="440" width="200" height="24" />
+        <symbol id="2:83768" name="Variant=outlined, Size=large, State=hover, Status=warning, Disabled=False" x="460" y="440" width="200" height="40" />
+        <symbol id="2:83771" name="Variant=outlined, Size=default, State=active, Status=warning, Disabled=False" x="20" y="500" width="200" height="32" />
+        <symbol id="2:83774" name="Variant=outlined, Size=small, State=active, Status=warning, Disabled=False" x="240" y="500" width="200" height="24" />
+        <symbol id="2:83777" name="Variant=outlined, Size=large, State=active, Status=warning, Disabled=False" x="460" y="500" width="200" height="40" />
+        <symbol id="2:83780" name="Variant=outlined, Size=default, State=default, Status=default, Disabled=True" x="20" y="560" width="200" height="32" />
+        <symbol id="2:83783" name="Variant=outlined, Size=small, State=default, Status=default, Disabled=True" x="240" y="560" width="200" height="24" />
+        <symbol id="2:83786" name="Variant=outlined, Size=large, State=default, Status=default, Disabled=True" x="460" y="560" width="200" height="40" />
+        <symbol id="2:83789" name="Variant=borderless, Size=default, State=default, Status=default, Disabled=False" x="20" y="620" width="200" height="32" />
+        <symbol id="2:83792" name="Variant=filled, Size=default, State=default, Status=default, Disabled=False" x="20" y="680" width="200" height="32" />
+        <symbol id="2:83795" name="Variant=filled, Size=default, State=hover, Status=default, Disabled=False" x="20" y="740" width="200" height="32" />
+        <symbol id="2:83798" name="Variant=filled, Size=default, State=active, Status=default, Disabled=False" x="20" y="800" width="200" height="32" />
+        <symbol id="2:83801" name="Variant=underlined, Size=default, State=default, Status=default, Disabled=False" x="20" y="860" width="200" height="32" />
+        <symbol id="2:83804" name="Variant=underlined, Size=default, State=active, Status=default, Disabled=False" x="20" y="936" width="200" height="32" />
+        <symbol id="2:83807" name="Variant=borderless, Size=small, State=default, Status=default, Disabled=False" x="240" y="620" width="200" height="24" />
+        <symbol id="2:83810" name="Variant=filled, Size=small, State=default, Status=default, Disabled=False" x="240" y="680" width="200" height="24" />
+        <symbol id="2:83813" name="Variant=filled, Size=small, State=hover, Status=default, Disabled=False" x="240" y="740" width="200" height="24" />
+        <symbol id="2:83816" name="Variant=filled, Size=small, State=active, Status=default, Disabled=False" x="240" y="800" width="200" height="24" />
+        <symbol id="2:83819" name="Variant=underlined, Size=small, State=default, Status=default, Disabled=False" x="240" y="860" width="200" height="24" />
+        <symbol id="2:83822" name="Variant=underlined, Size=small, State=active, Status=default, Disabled=False" x="240" y="936" width="200" height="24" />
+        <symbol id="2:83825" name="Variant=borderless, Size=large, State=default, Status=default, Disabled=False" x="460" y="620" width="200" height="40" />
+        <symbol id="2:83828" name="Variant=filled, Size=large, State=default, Status=default, Disabled=False" x="460" y="680" width="200" height="40" />
+        <symbol id="2:83831" name="Variant=filled, Size=large, State=hover, Status=default, Disabled=False" x="460" y="740" width="200" height="40" />
+        <symbol id="2:83834" name="Variant=filled, Size=large, State=active, Status=default, Disabled=False" x="460" y="800" width="200" height="40" />
+        <symbol id="2:83837" name="Variant=underlined, Size=large, State=default, Status=default, Disabled=False" x="460" y="860" width="200" height="40" />
+        <symbol id="2:83840" name="Variant=underlined, Size=large, State=active, Status=default, Disabled=False" x="460" y="936" width="200" height="40" />
+      </frame>
+      <frame id="2:83843" name="Range Picker" x="840" y="80" width="1280" height="980">
+        <symbol id="2:83844" name="Variant=outlined, Size=default, State=default, Status=default, Disabled=False" x="20" y="20" width="400" height="32" />
+        <symbol id="2:83847" name="Variant=outlined, Size=small, State=default, Status=default, Disabled=False" x="440" y="20" width="400" height="24" />
+        <symbol id="2:83850" name="Variant=outlined, Size=large, State=default, Status=default, Disabled=False" x="860" y="20" width="400" height="40" />
+        <symbol id="2:83853" name="Variant=outlined, Size=default, State=hover, Status=default, Disabled=False" x="20" y="80" width="400" height="32" />
+        <symbol id="2:83856" name="Variant=outlined, Size=small, State=hover, Status=default, Disabled=False" x="440" y="80" width="400" height="24" />
+        <symbol id="2:83859" name="Variant=outlined, Size=large, State=hover, Status=default, Disabled=False" x="860" y="80" width="400" height="40" />
+        <symbol id="2:83862" name="Variant=outlined, Size=default, State=active, Status=default, Disabled=False" x="20" y="140" width="400" height="32" />
+        <symbol id="2:83865" name="Variant=outlined, Size=small, State=active, Status=default, Disabled=False" x="440" y="140" width="400" height="24" />
+        <symbol id="2:83868" name="Variant=outlined, Size=large, State=active, Status=default, Disabled=False" x="860" y="140" width="400" height="40" />
+        <symbol id="2:83871" name="Variant=outlined, Size=default, State=default, Status=error, Disabled=False" x="20" y="200" width="400" height="32" />
+        <symbol id="2:83874" name="Variant=outlined, Size=small, State=default, Status=error, Disabled=False" x="440" y="200" width="400" height="24" />
+        <symbol id="2:83877" name="Variant=outlined, Size=large, State=default, Status=error, Disabled=False" x="860" y="200" width="400" height="40" />
+        <symbol id="2:83880" name="Variant=outlined, Size=default, State=hover, Status=error, Disabled=False" x="20" y="260" width="400" height="32" />
+        <symbol id="2:83883" name="Variant=outlined, Size=small, State=hover, Status=error, Disabled=False" x="440" y="260" width="400" height="24" />
+        <symbol id="2:83886" name="Variant=outlined, Size=large, State=hover, Status=error, Disabled=False" x="860" y="260" width="400" height="40" />
+        <symbol id="2:83889" name="Variant=outlined, Size=default, State=active, Status=error, Disabled=False" x="20" y="320" width="400" height="32" />
+        <symbol id="2:83892" name="Variant=outlined, Size=small, State=active, Status=error, Disabled=False" x="440" y="320" width="400" height="24" />
+        <symbol id="2:83895" name="Variant=outlined, Size=large, State=active, Status=error, Disabled=False" x="860" y="320" width="400" height="40" />
+        <symbol id="2:83898" name="Variant=outlined, Size=default, State=default, Status=warning, Disabled=False" x="20" y="380" width="400" height="32" />
+        <symbol id="2:83901" name="Variant=outlined, Size=small, State=default, Status=warning, Disabled=False" x="440" y="380" width="400" height="24" />
+        <symbol id="2:83904" name="Variant=outlined, Size=large, State=default, Status=warning, Disabled=False" x="860" y="380" width="400" height="40" />
+        <symbol id="2:83907" name="Variant=outlined, Size=default, State=hover, Status=warning, Disabled=False" x="20" y="440" width="400" height="32" />
+        <symbol id="2:83910" name="Variant=outlined, Size=small, State=hover, Status=warning, Disabled=False" x="440" y="440" width="400" height="24" />
+        <symbol id="2:83913" name="Variant=outlined, Size=large, State=hover, Status=warning, Disabled=False" x="860" y="440" width="400" height="40" />
+        <symbol id="2:83916" name="Variant=outlined, Size=default, State=active, Status=warning, Disabled=False" x="20" y="500" width="400" height="32" />
+        <symbol id="2:83919" name="Variant=outlined, Size=small, State=active, Status=warning, Disabled=False" x="440" y="500" width="400" height="24" />
+        <symbol id="2:83922" name="Variant=outlined, Size=large, State=active, Status=warning, Disabled=False" x="860" y="500" width="400" height="40" />
+        <symbol id="2:83925" name="Variant=outlined, Size=default, State=default, Status=default, Disabled=True" x="20" y="560" width="400" height="32" />
+        <symbol id="2:83928" name="Variant=outlined, Size=small, State=default, Status=default, Disabled=True" x="440" y="560" width="400" height="24" />
+        <symbol id="2:83931" name="Variant=outlined, Size=large, State=default, Status=default, Disabled=True" x="860" y="560" width="400" height="40" />
+        <symbol id="2:83934" name="Variant=borderless, Size=default, State=default, Status=default, Disabled=False" x="20" y="620" width="400" height="32" />
+        <symbol id="2:83937" name="Variant=borderless, Size=small, State=default, Status=default, Disabled=False" x="440" y="620" width="400" height="24" />
+        <symbol id="2:83940" name="Variant=borderless, Size=large, State=default, Status=default, Disabled=False" x="860" y="620" width="400" height="40" />
+        <symbol id="2:83943" name="Variant=filled, Size=default, State=default, Status=default, Disabled=False" x="20" y="680" width="400" height="32" />
+        <symbol id="2:83946" name="Variant=filled, Size=default, State=hover, Status=default, Disabled=False" x="20" y="740" width="400" height="32" />
+        <symbol id="2:83949" name="Variant=filled, Size=default, State=active, Status=default, Disabled=False" x="20" y="800" width="400" height="32" />
+        <symbol id="2:83952" name="Variant=filled, Size=small, State=default, Status=default, Disabled=False" x="440" y="680" width="400" height="24" />
+        <symbol id="2:83955" name="Variant=filled, Size=small, State=hover, Status=default, Disabled=False" x="440" y="740" width="400" height="24" />
+        <symbol id="2:83958" name="Variant=filled, Size=small, State=active, Status=default, Disabled=False" x="440" y="800" width="400" height="24" />
+        <symbol id="2:83961" name="Variant=filled, Size=large, State=default, Status=default, Disabled=False" x="860" y="680" width="400" height="40" />
+        <symbol id="2:83964" name="Variant=filled, Size=large, State=hover, Status=default, Disabled=False" x="860" y="740" width="400" height="40" />
+        <symbol id="2:83967" name="Variant=filled, Size=large, State=active, Status=default, Disabled=False" x="860" y="800" width="400" height="40" />
+        <symbol id="2:83970" name="Variant=underlined, Size=default, State=default, Status=default, Disabled=False" x="20" y="860" width="400" height="32" />
+        <symbol id="2:83973" name="Variant=underlined, Size=default, State=active, Status=default, Disabled=False" x="20" y="920" width="400" height="32" />
+        <symbol id="2:83976" name="Variant=underlined, Size=small, State=default, Status=default, Disabled=False" x="440" y="860" width="400" height="24" />
+        <symbol id="2:83979" name="Variant=underlined, Size=small, State=active, Status=default, Disabled=False" x="440" y="920" width="400" height="24" />
+        <symbol id="2:83982" name="Variant=underlined, Size=large, State=default, Status=default, Disabled=False" x="860" y="860" width="400" height="40" />
+        <symbol id="2:83985" name="Variant=underlined, Size=large, State=active, Status=default, Disabled=False" x="860" y="920" width="400" height="40" />
+      </frame>
+      <frame id="2:83988" name="Date Picker Panel" x="2200" y="80" width="928" height="387">
+        <symbol id="2:83989" name="Column=Default" x="20" y="20" width="288" height="346.5" />
+        <symbol id="2:84060" name="Column=Two" x="332" y="20" width="576" height="346.5" />
+      </frame>
+    </frame>
+  </section>
+  <section id="2:84192" name="Sub components" x="3428" y="-4.547473508864641e-13" width="2094" height="1169" />
+</canvas>

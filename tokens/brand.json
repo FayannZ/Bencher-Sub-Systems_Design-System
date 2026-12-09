@@ -1,0 +1,289 @@
+{
+  "collection": {
+    "id": "VariableCollectionId:2:74476",
+    "key": "cb20ed868942644feea61739a456f5d27d3cda16",
+    "name": "Bencher · Brand",
+    "modes": [
+      {
+        "name": "Brand",
+        "modeId": "2:0"
+      }
+    ],
+    "defaultModeId": "2:0",
+    "variableIds": [
+      "VariableID:2:74477",
+      "VariableID:2:74478",
+      "VariableID:2:74479",
+      "VariableID:2:74480",
+      "VariableID:2:74481",
+      "VariableID:2:74482",
+      "VariableID:2:74483",
+      "VariableID:2:74484",
+      "VariableID:2:74485",
+      "VariableID:2:74486",
+      "VariableID:2:74487",
+      "VariableID:2:74488",
+      "VariableID:2:74489",
+      "VariableID:2:74490",
+      "VariableID:2:74491"
+    ]
+  },
+  "variables": [
+    {
+      "id": "VariableID:2:74477",
+      "key": "87b979ed56b1459e5792b68c1428689a48537bad",
+      "name": "identity/blue",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.12156862765550613,
+          "g": 0.43529412150382996,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74478",
+      "key": "f1788286e5ff89af84188007df4a29a84b9d4c64",
+      "name": "identity/navy",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.08235294371843338,
+          "g": 0.22745098173618317,
+          "b": 0.47058823704719543,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74479",
+      "key": "dbd2e4984af01124023cc56fcfbec3280f32c6a7",
+      "name": "identity/cream",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.95686274766922,
+          "g": 0.9176470637321472,
+          "b": 0.8352941274642944,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74480",
+      "key": "9d6e86b017c02645b8ecebbd87ce11f362943b56",
+      "name": "hero/surface",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.09019608050584793,
+          "g": 0.09019608050584793,
+          "b": 0.09019608050584793,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74481",
+      "key": "ab6701f30052dc6cd3750de2c672afd9a28d94ba",
+      "name": "hero/grid-line",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2549019753932953,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74482",
+      "key": "6b2e41b04c58fa4059a2bdf462ace33ce173485f",
+      "name": "hero/highlight",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.09019608050584793,
+          "g": 0.4117647111415863,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74483",
+      "key": "50a1b0655f664841845b7d92b96e01be3ab6e984",
+      "name": "hero/content",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74484",
+      "key": "97ccb6d4d43bdee3d3f9c46d031ea355b91cc107",
+      "name": "hero/content-secondary",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.7607843279838562,
+          "g": 0.7607843279838562,
+          "b": 0.7411764860153198,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74485",
+      "key": "d0f599b30623d3c3ba7a10e361de793a5a98e174",
+      "name": "hero/cell-px",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 48
+      }
+    },
+    {
+      "id": "VariableID:2:74486",
+      "key": "ebf7c5684f04d73cb88f67767cdb667650e943ef",
+      "name": "hero/line-px",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 1
+      }
+    },
+    {
+      "id": "VariableID:2:74487",
+      "key": "4e089926c0abcea2856fa7aed48cbfda14133a66",
+      "name": "hero/follow-ms",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 60
+      }
+    },
+    {
+      "id": "VariableID:2:74488",
+      "key": "e26204499b09b210bfe29ecd35eafa4290132176",
+      "name": "hero/trail-ms",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 920
+      }
+    },
+    {
+      "id": "VariableID:2:74489",
+      "key": "67ec819c818219f5447cb9932a769df7b792771a",
+      "name": "hero/trail-limit",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 12
+      }
+    },
+    {
+      "id": "VariableID:2:74490",
+      "key": "0894f3df5704e4bc41e69ce0eccd7b0bb4edbf25",
+      "name": "hero/symbol",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:2:74480"
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:74491",
+      "key": "1178486952b53fccdf0fc20e97a460c31b3a7512",
+      "name": "action/primary",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:2:74482"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<canvas id="2:75729" name="Ant v6 · Switch" x="0" y="0" width="0" height="0">
+  <section id="2:86513" name="Switch" x="0" y="0" width="1440" height="758">
+    <instance id="2:86514" name=".Component Cover" x="20" y="20" width="1400" height="280" />
+    <frame id="2:86515" name=" " x="10" y="320" width="1420" height="428">
+      <frame id="2:86516" name="Switch" x="80" y="80" width="456" height="268">
+        <symbol id="2:86517" name="Size=medium, State=default, Checked=False, Disabled=False, Loading=False" x="24" y="24" width="44" height="22" />
+        <symbol id="2:86519" name="Size=medium, State=default, Checked=False, Disabled=True, Loading=False" x="303" y="24" width="44" height="22" />
+        <symbol id="2:86521" name="Size=medium, State=default, Checked=False, Disabled=True, Loading=True" x="388" y="24" width="44" height="22" />
+        <symbol id="2:86524" name="Size=medium, State=default, Checked=True, Disabled=False, Loading=False" x="24" y="158" width="44" height="22" />
+        <symbol id="2:86526" name="Size=medium, State=default, Checked=True, Disabled=True, Loading=False" x="303" y="158" width="44" height="22" />
+        <symbol id="2:86528" name="Size=medium, State=default, Checked=True, Disabled=True, Loading=True" x="388" y="158" width="44" height="22" />
+        <symbol id="2:86531" name="Size=medium, State=hover, Checked=False, Disabled=False, Loading=False" x="116" y="24" width="44" height="22" />
+        <symbol id="2:86533" name="Size=medium, State=hover, Checked=True, Disabled=False, Loading=False" x="116" y="158" width="44" height="22" />
+        <symbol id="2:86535" name="Size=medium, State=active, Checked=False, Disabled=False, Loading=False" x="209.5" y="24" width="44" height="22" />
+        <symbol id="2:86537" name="Size=medium, State=active, Checked=True, Disabled=False, Loading=False" x="209.5" y="158" width="44" height="22" />
+        <symbol id="2:86539" name="Size=small, State=default, Checked=False, Disabled=False, Loading=False" x="32" y="94" width="28" height="16" />
+        <symbol id="2:86541" name="Size=small, State=default, Checked=False, Disabled=True, Loading=False" x="311" y="94" width="28" height="16" />
+        <symbol id="2:86543" name="Size=small, State=default, Checked=False, Disabled=True, Loading=True" x="396" y="94" width="28" height="16" />
+        <symbol id="2:86546" name="Size=small, State=default, Checked=True, Disabled=False, Loading=False" x="32" y="228" width="28" height="16" />
+        <symbol id="2:86548" name="Size=small, State=default, Checked=True, Disabled=True, Loading=False" x="311" y="228" width="28" height="16" />
+        <symbol id="2:86550" name="Size=small, State=default, Checked=True, Disabled=True, Loading=True" x="396" y="228" width="28" height="16" />
+        <symbol id="2:86553" name="Size=small, State=hover, Checked=False, Disabled=False, Loading=False" x="124" y="94" width="28" height="16" />
+        <symbol id="2:86555" name="Size=small, State=hover, Checked=True, Disabled=False, Loading=False" x="124" y="228" width="28" height="16" />
+        <symbol id="2:86557" name="Size=small, State=active, Checked=False, Disabled=False, Loading=False" x="217.5" y="94" width="28" height="16" />
+        <symbol id="2:86559" name="Size=small, State=active, Checked=True, Disabled=False, Loading=False" x="217.5" y="228" width="28" height="16" />
+      </frame>
+      <frame id="2:86561" name="Switch Text &amp; Icon" x="616" y="80" width="466" height="268">
+        <symbol id="2:86562" name="Size=medium, State=default, Checked=False, Disabled=False, Loading=False" x="24" y="24" width="44" height="22" />
+        <symbol id="2:86566" name="Size=medium, State=default, Checked=False, Disabled=True, Loading=False" x="305" y="24" width="44" height="22" />
+        <symbol id="2:86570" name="Size=medium, State=default, Checked=False, Disabled=True, Loading=True" x="398" y="24" width="44" height="22" />
+        <symbol id="2:86575" name="Size=medium, State=default, Checked=True, Disabled=False, Loading=False" x="24" y="158" width="44" height="22" />
+        <symbol id="2:86579" name="Size=medium, State=default, Checked=True, Disabled=True, Loading=False" x="305" y="158" width="44" height="22" />
+        <symbol id="2:86583" name="Size=medium, State=default, Checked=True, Disabled=True, Loading=True" x="398" y="158" width="44" height="22" />
+        <symbol id="2:86588" name="Size=medium, State=hover, Checked=False, Disabled=False, Loading=False" x="117" y="24" width="44" height="22" />
+        <symbol id="2:86592" name="Size=medium, State=hover, Checked=True, Disabled=False, Loading=False" x="117" y="158" width="44" height="22" />
+        <symbol id="2:86596" name="Size=medium, State=active, Checked=False, Disabled=False, Loading=False" x="211" y="24" width="44" height="22" />
+        <symbol id="2:86600" name="Size=medium, State=active, Checked=True, Disabled=False, Loading=False" x="211" y="158" width="44" height="22" />
+        <symbol id="2:86604" name="Size=small, State=default, Checked=False, Disabled=False, Loading=False" x="28.5" y="94" width="36" height="16" />
+        <symbol id="2:86608" name="Size=small, State=default, Checked=False, Disabled=True, Loading=False" x="309.5" y="94" width="36" height="16" />
+        <symbol id="2:86612" name="Size=small, State=default, Checked=False, Disabled=True, Loading=True" x="402.5" y="94" width="36" height="16" />
+        <symbol id="2:86617" name="Size=small, State=default, Checked=True, Disabled=False, Loading=False" x="28.5" y="228" width="36" height="16" />
+        <symbol id="2:86621" name="Size=small, State=default, Checked=True, Disabled=True, Loading=False" x="309.5" y="228" width="36" height="16" />
+        <symbol id="2:86625" name="Size=small, State=default, Checked=True, Disabled=True, Loading=True" x="402.5" y="228" width="36" height="16" />
+        <symbol id="2:86630" name="Size=small, State=hover, Checked=False, Disabled=False, Loading=False" x="121.5" y="94" width="36" height="16" />
+        <symbol id="2:86634" name="Size=small, State=hover, Checked=True, Disabled=False, Loading=False" x="121.5" y="228" width="36" height="16" />
+        <symbol id="2:86638" name="Size=small, State=active, Checked=False, Disabled=False, Loading=False" x="215.5" y="94" width="36" height="16" />
+        <symbol id="2:86642" name="Size=small, State=active, Checked=True, Disabled=False, Loading=False" x="215.5" y="228" width="36" height="16" />
+      </frame>
+    </frame>
+  </section>
+  <section id="2:86646" name="Sub components" x="1640" y="0" width="1440" height="440" />
+</canvas>
