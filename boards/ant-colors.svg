@@ -6,8 +6,8 @@
 <path d="M52.3449 44.3432C52.3449 45.4999 51.4072 46.4376 50.2505 46.4376C49.0938 46.4376 48.1561 45.4999 48.1561 44.3432C48.1561 43.1865 49.0938 42.2488 50.2505 42.2488C51.4072 42.2488 52.3449 43.1865 52.3449 44.3432Z" fill="white"/>
 <path d="M57.9722 48.9691C57.9722 50.1258 57.0345 51.0635 55.8778 51.0635C54.7211 51.0635 53.7834 50.1258 53.7834 48.9691C53.7834 47.8124 54.7211 46.8747 55.8778 46.8747C57.0345 46.8747 57.9722 47.8124 57.9722 48.9691Z" fill="white"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="76" y="57.6875">antuikit.com</tspan></text>
-<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="38" font-weight="bold" letter-spacing="0em"><tspan x="40" y="124.508">Colors</tspan></text>
-<text fill="#EBEBEB" fill-opacity="0.9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="40" y="173.977">The color system defines Ant Design&#x2019;s visual foundation, providing a balanced palette for themes, states, and </tspan><tspan x="40" y="195.977">components. It includes primary, success, warning, error, and neutral tones with 10 graded steps each, ensuring </tspan><tspan x="40" y="217.977">consistency, accessibility, and visual harmony across light and dark themes.</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="40" y="119.375">Colors</tspan></text>
+<text fill="#EBEBEB" fill-opacity="0.9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="40" y="167.977">The color system defines Ant Design&#x2019;s visual foundation, providing a balanced palette for themes, states, and </tspan><tspan x="40" y="189.977">components. It includes primary, success, warning, error, and neutral tones with 10 graded steps each, ensuring </tspan><tspan x="40" y="211.977">consistency, accessibility, and visual harmony across light and dark themes.</tspan></text>
 </g>
 <path d="M20 272C20 267.582 23.5817 264 28 264H1032C1036.42 264 1040 267.582 1040 272V1144C1040 1148.42 1036.42 1152 1032 1152H28C23.5817 1152 20 1148.42 20 1144V272Z" fill="white"/>
 <g clip-path="url(#clip1_2_75718)">
@@ -1419,7 +1419,7 @@
 </g>
 <defs>
 <clipPath id="clip0_2_75718">
-<rect width="2020" height="184" fill="white" transform="translate(40 40)"/>
+<rect width="2020" height="178" fill="white" transform="translate(40 40)"/>
 </clipPath>
 <clipPath id="clip1_2_75718">
 <path d="M100 312C100 307.582 103.582 304 108 304H952C956.418 304 960 307.582 960 312V1064C960 1068.42 956.418 1072 952 1072H108C103.582 1072 100 1068.42 100 1064V312Z" fill="white"/>

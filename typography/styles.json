@@ -157,5 +157,175 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {}
+  },
+  {
+    "id": "S:b25af4aaa64e46bedcf29d27c7b0eccfb0fc17d3,",
+    "key": "b25af4aaa64e46bedcf29d27c7b0eccfb0fc17d3",
+    "name": "Brand/Heading/H1 · Latin",
+    "description": "",
+    "fontName": {
+      "family": "SF Pro",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700,
+        "wdth": 100
+      }
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:36:672"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:36:673"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:318d5db3810ebdf70ffbcd10cc72344728fc4481,",
+    "key": "318d5db3810ebdf70ffbcd10cc72344728fc4481",
+    "name": "Brand/Heading/H1 · CJK",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:36:672"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:36:673"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:9bce52b74c66139a027c4f2664560439726778d3,",
+    "key": "9bce52b74c66139a027c4f2664560439726778d3",
+    "name": "Brand/Heading/H2 · Latin",
+    "description": "",
+    "fontName": {
+      "family": "SF Pro",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700,
+        "wdth": 100
+      }
+    },
+    "fontSize": 28,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 36
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:36:676"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:36:677"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:d57de7c27522810a03563343bdeaa3df9797c87b,",
+    "key": "d57de7c27522810a03563343bdeaa3df9797c87b",
+    "name": "Brand/Heading/H2 · CJK",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 28,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 36
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:36:676"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:36:677"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
   }
 ]

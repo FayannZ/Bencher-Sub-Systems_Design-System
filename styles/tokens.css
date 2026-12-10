@@ -17,8 +17,8 @@
   --ws-font-size-sm: 12px;
   --ws-font-size: 14px;
   --ws-font-size-lg: 16px;
-  --ws-font-size-h1: 38px;
-  --ws-font-size-h2: 30px;
+  --ws-font-size-h1: 32px;
+  --ws-font-size-h2: 28px;
   --ws-font-size-h3: 24px;
   --ws-font-size-h4: 20px;
   --ws-font-size-h5: 16px;
@@ -45,6 +45,8 @@
   --ws-font-mono: "SFMono-Regular", ui-monospace, monospace;
   --ws-font-weight-strong: 700;
   --ws-line-height: 1.5709999799728394;
+  --ws-line-height-h1: 1.25;
+  --ws-line-height-h2: 1.285714286;
   --ws-shadow-elevated: 0px 9px 28px 8px rgba(0, 0, 0, 0.05), 0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 6px 16px 0px rgba(0, 0, 0, 0.08);
   --ws-shadow-button: 0 2px 0 rgba(0,0,0,0.02);
   --ws-shadow-button-primary: 0 2px 0 rgba(5,145,255,0.1);
@@ -67,4 +69,40 @@
   --ws-color-bg-elevated: #1f1f1f;
   --ws-color-border: #2e3137;
   --ws-color-border-secondary: #282b31;
+}
+
+/* Responsive layout presets from tokens/grid.json. */
+
+:root {
+  --ws-grid-columns: 6;
+  --ws-grid-gutter: 8px;
+  --ws-grid-page-margin: 16px;
+  --ws-grid-stretch-margin: 0px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --ws-grid-columns: 12;
+    --ws-grid-gutter: 12px;
+    --ws-grid-page-margin: 16px;
+    --ws-grid-stretch-margin: 0px;
+  }
+}
+
+@media (min-width: 992px) {
+  :root {
+    --ws-grid-columns: 12;
+    --ws-grid-gutter: 16px;
+    --ws-grid-page-margin: 24px;
+    --ws-grid-stretch-margin: 0px;
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --ws-grid-columns: 24;
+    --ws-grid-gutter: 16px;
+    --ws-grid-page-margin: 24px;
+    --ws-grid-stretch-margin: 0px;
+  }
 }

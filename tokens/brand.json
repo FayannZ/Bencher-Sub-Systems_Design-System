@@ -25,7 +25,11 @@
       "VariableID:2:74488",
       "VariableID:2:74489",
       "VariableID:2:74490",
-      "VariableID:2:74491"
+      "VariableID:2:74491",
+      "VariableID:36:672",
+      "VariableID:36:673",
+      "VariableID:36:676",
+      "VariableID:36:677"
     ]
   },
   "variables": [
@@ -283,6 +287,62 @@
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:2:74482"
         }
+      }
+    },
+    {
+      "id": "VariableID:36:672",
+      "key": "2d002dee1b482051a5c5ae3627aaf6551f5cc18a",
+      "name": "typography/h1-font-size",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 32
+      }
+    },
+    {
+      "id": "VariableID:36:673",
+      "key": "57d9eae6cd3a3cc94d994f6cfba2a13a1ce17f1c",
+      "name": "typography/h1-line-height",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 40
+      }
+    },
+    {
+      "id": "VariableID:36:676",
+      "key": "71f58cf1ed5262863c1744e6c15cf0ae31f646a3",
+      "name": "typography/h2-font-size",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 28
+      }
+    },
+    {
+      "id": "VariableID:36:677",
+      "key": "0c587deb5d332c34bcabf3c2701b91de74f757f4",
+      "name": "typography/h2-line-height",
+      "type": "FLOAT",
+      "description": "",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "2:0": 36
       }
     }
   ]

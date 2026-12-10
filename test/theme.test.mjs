@@ -24,6 +24,14 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
     assert.equal(variable("space-4"), theme.token.padding + "px");
     assert.equal(variable("radius"), theme.token.borderRadius + "px");
     assert.equal(variable("font-family"), theme.token.fontFamily);
+    for (const level of [1, 2]) {
+      const size = Number(value(`fontSizeHeading${level}`, mode));
+      const lineHeight = Number(value(`lineHeightHeading${level}`, mode));
+      assert.equal(variable(`font-size-h${level}`), size + "px");
+      assert.equal(variable(`line-height-h${level}`), String(lineHeight));
+      assert.equal(theme.token[`fontSizeHeading${level}`], size);
+      assert.equal(theme.token[`lineHeightHeading${level}`], lineHeight);
+    }
     assert.equal(variable("shadow-elevated"), theme.token.boxShadow);
     assert.equal(variable("shadow-button-primary"), theme.components.Button.primaryShadow);
     assert.equal(theme.components.Table.headerBg, value("Table/headerBg", mode));
@@ -34,3 +42,25 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
     }
   });
 }
+
+test("grid presets use viewport breakpoints and the matching Page and Stretch styles", () => {
+  const grid = JSON.parse(readFileSync(new URL("../tokens/grid.json", import.meta.url)));
+  const styles = new Map(grid.styles.map(style => [style.id, style.layoutGrids[0]]));
+  const runtime = antd.getDesignToken(bencherTheme);
+  const blocks = new Map();
+  for (const match of css.matchAll(/(?:@media \(min-width: (\d+)px\) \{\s*)?:root \{([^}]+)\}/g)) {
+    blocks.set(Number(match[1] ?? 0), match[2]);
+  }
+  for (const preset of grid.presets) {
+    const min = grid.breakpoints[preset.breakpoint];
+    if (min > 0) assert.equal(min, runtime["screen" + preset.breakpoint.toUpperCase()]);
+    const block = blocks.get(min);
+    assert.ok(block, "Missing grid CSS for " + preset.device);
+    const page = styles.get(preset.pageStyleId);
+    const stretch = styles.get(preset.stretchStyleId);
+    assert.equal(cssValue(block, "grid-columns"), String(page.count));
+    assert.equal(cssValue(block, "grid-gutter"), page.gutterSize + "px");
+    assert.equal(cssValue(block, "grid-page-margin"), page.offset + "px");
+    assert.equal(cssValue(block, "grid-stretch-margin"), stretch.offset + "px");
+  }
+});

@@ -289,7 +289,7 @@
         "characters": "从标题开始读",
         "start": 0,
         "end": 6,
-        "fontSize": 38,
+        "fontSize": 32,
         "fontName": {
           "family": "Noto Sans SC",
           "style": "Bold",
@@ -299,10 +299,10 @@
         },
         "lineHeight": {
           "unit": "PIXELS",
-          "value": 46
+          "value": 40
         },
         "letterSpacing": {
-          "unit": "PIXELS",
+          "unit": "PERCENT",
           "value": 0
         },
         "fills": [
@@ -324,7 +324,7 @@
             }
           }
         ],
-        "textStyleId": "S:77a3ab8abfa8910cf3da44ec10cc7aced522fb0b,36:15"
+        "textStyleId": "S:318d5db3810ebdf70ffbcd10cc72344728fc4481,"
       }
     ]
   },
@@ -430,7 +430,7 @@
         "characters": "把重点留给关键信息",
         "start": 0,
         "end": 9,
-        "fontSize": 30,
+        "fontSize": 28,
         "fontName": {
           "family": "Noto Sans SC",
           "style": "Bold",
@@ -440,10 +440,10 @@
         },
         "lineHeight": {
           "unit": "PIXELS",
-          "value": 38
+          "value": 36
         },
         "letterSpacing": {
-          "unit": "PIXELS",
+          "unit": "PERCENT",
           "value": 0
         },
         "fills": [
@@ -465,7 +465,7 @@
             }
           }
         ],
-        "textStyleId": "S:f427aa863b49e3ffb7e4d9649862546eaaec58f2,36:31"
+        "textStyleId": "S:d57de7c27522810a03563343bdeaa3df9797c87b,"
       }
     ]
   },

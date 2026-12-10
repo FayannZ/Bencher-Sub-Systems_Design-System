@@ -1,6 +1,6 @@
 import { createRef } from "react";
 import { ConfigProvider, type ThemeConfig } from "antd";
-import { Button, DataTable, PageLayout, type DataTableColumns } from "@bencher/design-system";
+import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
 
@@ -14,8 +14,14 @@ const themes: ThemeConfig[] = [bencherTheme, bencherDarkTheme];
 export const screen = (
   <ConfigProvider theme={themes[0]}>
     <PageLayout header="任务管理" sidebar="项目" siderProps={{ width: 224 }}>
-      <Button type="primary" size="small" ref={createRef<HTMLButtonElement>()}>新建</Button>
-      <DataTable<Task> columns={columns} dataSource={rows} rowKey={task => task.id} />
+      <Row gutter="var(--ws-grid-gutter)">
+        <Col xs={24} md={12} lg={16}>
+          <DataTable<Task> columns={columns} dataSource={rows} rowKey={task => task.id} />
+        </Col>
+        <Col xs={24} md={12} lg={8}>
+          <Button type="primary" size="small" ref={createRef<HTMLButtonElement>()}>新建</Button>
+        </Col>
+      </Row>
     </PageLayout>
   </ConfigProvider>
 );

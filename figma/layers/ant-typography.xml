@@ -1,7 +1,7 @@
 <canvas id="2:10" name="Ant v6 · Typography" x="0" y="0" width="0" height="0">
-  <section id="2:70570" name="Typography" x="0" y="0" width="3530" height="2406">
-    <instance id="2:70571" name=".Component Cover" x="20" y="20" width="3483" height="280" />
-    <frame id="2:70572" name=" " x="10" y="320" width="3510" height="2076">
+  <section id="2:70570" name="Typography" x="0" y="0" width="3611" height="4517">
+    <instance id="2:70571" name=".Component Cover" x="20" y="20" width="3483" height="274" />
+    <frame id="2:70572" name=" " x="10" y="320" width="3591" height="4187">
       <frame id="2:70573" name="Text" x="80" y="80" width="994" height="864">
         <symbol id="2:70574" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="24" width="460" height="22" />
         <symbol id="2:70580" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="510" y="24" width="460" height="22" />
@@ -27,100 +27,100 @@
         <symbol id="2:70700" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="510" y="484" width="460" height="22" />
         <symbol id="2:70706" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="530" width="460" height="22" />
         <symbol id="2:70712" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="510" y="530" width="460" height="22" />
-        <symbol id="2:70718" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="576" width="40" height="25" />
-        <symbol id="2:70730" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False, Strong=True" x="510" y="576" width="42" height="25" />
-        <symbol id="2:70736" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="625" width="40" height="25" />
-        <symbol id="2:70742" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True, Strong=True" x="510" y="625" width="42" height="25" />
+        <symbol id="2:70718" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="576" width="96" height="25" />
+        <symbol id="2:70730" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False, Strong=True" x="510" y="576" width="101" height="25" />
+        <symbol id="2:70736" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="625" width="96" height="25" />
+        <symbol id="2:70742" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True, Strong=True" x="510" y="625" width="101" height="25" />
         <symbol id="2:70748" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False, Strong=False" x="24" y="674" width="39" height="25" />
         <symbol id="2:70754" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False, Strong=True" x="510" y="674" width="39" height="25" />
         <symbol id="2:70760" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True, Strong=False" x="24" y="723" width="39" height="25" />
         <symbol id="2:70766" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True, Strong=True" x="510" y="723" width="39" height="25" />
-        <symbol id="2:70772" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="772" width="28" height="22" />
-        <symbol id="2:70777" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="510" y="772" width="30" height="22" />
-        <symbol id="2:70782" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="818" width="28" height="22" />
-        <symbol id="2:70787" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="510" y="818" width="30" height="22" />
+        <symbol id="2:70772" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="772" width="84" height="22" />
+        <symbol id="2:70777" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="510" y="772" width="89" height="22" />
+        <symbol id="2:70782" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="818" width="84" height="22" />
+        <symbol id="2:70787" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="510" y="818" width="89" height="22" />
       </frame>
-      <frame id="2:70792" name="Title" x="80" y="1024" width="3350" height="972">
-        <symbol id="2:70793" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="24" width="460" height="65" />
-        <symbol id="2:70798" name="Level=1, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="24" width="460" height="65" />
-        <symbol id="2:70803" name="Level=1, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="24" width="460" height="65" />
-        <symbol id="2:70808" name="Level=1, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="24" width="460" height="65" />
-        <symbol id="2:70813" name="Level=1, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="24" width="460" height="65" />
-        <symbol id="2:70818" name="Level=1, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="24" width="460" height="65" />
-        <symbol id="2:70823" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="24" width="181" height="111" />
-        <symbol id="2:70828" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="24" width="193" height="114" />
-        <symbol id="2:70834" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="116" width="460" height="89" />
-        <symbol id="2:70839" name="Level=2, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="116" width="460" height="89" />
-        <symbol id="2:70844" name="Level=2, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="116" width="460" height="89" />
-        <symbol id="2:70849" name="Level=2, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="116" width="460" height="89" />
-        <symbol id="2:70854" name="Level=2, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="116" width="460" height="89" />
-        <symbol id="2:70859" name="Level=2, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="116" width="460" height="89" />
-        <symbol id="2:70864" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="116" width="143" height="127" />
-        <symbol id="2:70869" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="116" width="155" height="130" />
+      <frame id="2:70792" name="Title" x="80" y="1024" width="3441" height="972">
+        <symbol id="2:70793" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="24" width="460" height="59" />
+        <symbol id="2:70798" name="Level=1, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="24" width="460" height="59" />
+        <symbol id="2:70803" name="Level=1, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="24" width="460" height="59" />
+        <symbol id="2:70808" name="Level=1, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="24" width="460" height="59" />
+        <symbol id="2:70813" name="Level=1, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="24" width="460" height="59" />
+        <symbol id="2:70818" name="Level=1, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="24" width="460" height="59" />
+        <symbol id="2:70823" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="24" width="215" height="59" />
+        <symbol id="2:70828" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3190" y="24" width="227" height="62" />
+        <symbol id="2:70834" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="116" width="460" height="87" />
+        <symbol id="2:70839" name="Level=2, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="116" width="460" height="87" />
+        <symbol id="2:70844" name="Level=2, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="116" width="460" height="87" />
+        <symbol id="2:70849" name="Level=2, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="116" width="460" height="87" />
+        <symbol id="2:70854" name="Level=2, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="116" width="460" height="87" />
+        <symbol id="2:70859" name="Level=2, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="116" width="460" height="87" />
+        <symbol id="2:70864" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="116" width="171" height="87" />
+        <symbol id="2:70869" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3190" y="116" width="183" height="90" />
         <symbol id="2:70875" name="Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="232" width="460" height="72" />
         <symbol id="2:70880" name="Level=3, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="232" width="460" height="72" />
         <symbol id="2:70885" name="Level=3, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="232" width="460" height="72" />
         <symbol id="2:70890" name="Level=3, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="232" width="460" height="72" />
         <symbol id="2:70895" name="Level=3, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="232" width="460" height="72" />
         <symbol id="2:70900" name="Level=3, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="232" width="460" height="72" />
-        <symbol id="2:70905" name="Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="232" width="117" height="104" />
-        <symbol id="2:70910" name="Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="232" width="129" height="107" />
+        <symbol id="2:70905" name="Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="232" width="140" height="72" />
+        <symbol id="2:70910" name="Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3190" y="232" width="152" height="75" />
         <symbol id="2:70916" name="Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="331" width="460" height="62" />
         <symbol id="2:70921" name="Level=4, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="331" width="460" height="62" />
         <symbol id="2:70926" name="Level=4, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="331" width="460" height="62" />
         <symbol id="2:70931" name="Level=4, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="331" width="460" height="62" />
         <symbol id="2:70936" name="Level=4, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="331" width="460" height="62" />
         <symbol id="2:70941" name="Level=4, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="331" width="460" height="62" />
-        <symbol id="2:70946" name="Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="331" width="104" height="90" />
-        <symbol id="2:70951" name="Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="331" width="116" height="93" />
+        <symbol id="2:70946" name="Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="331" width="124" height="62" />
+        <symbol id="2:70951" name="Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3190" y="331" width="136" height="65" />
         <symbol id="2:70957" name="Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="420" width="460" height="51" />
         <symbol id="2:70962" name="Level=5, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="420" width="460" height="51" />
         <symbol id="2:70967" name="Level=5, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="420" width="460" height="51" />
         <symbol id="2:70972" name="Level=5, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="420" width="460" height="51" />
         <symbol id="2:70977" name="Level=5, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="420" width="460" height="51" />
         <symbol id="2:70982" name="Level=5, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="420" width="460" height="51" />
-        <symbol id="2:70987" name="Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="420" width="85" height="75" />
-        <symbol id="2:70992" name="Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="420" width="97" height="78" />
-        <symbol id="2:70998" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="498" width="460" height="65" />
-        <symbol id="2:71003" name="Level=1, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="498" width="460" height="65" />
-        <symbol id="2:71008" name="Level=1, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="498" width="460" height="65" />
-        <symbol id="2:71013" name="Level=1, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="498" width="460" height="65" />
-        <symbol id="2:71018" name="Level=1, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="498" width="460" height="65" />
-        <symbol id="2:71023" name="Level=1, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="498" width="460" height="65" />
-        <symbol id="2:71028" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="498" width="181" height="65" />
-        <symbol id="2:71033" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="498" width="193" height="68" />
-        <symbol id="2:71039" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="590" width="460" height="89" />
-        <symbol id="2:71044" name="Level=2, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="590" width="460" height="89" />
-        <symbol id="2:71049" name="Level=2, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="590" width="460" height="89" />
-        <symbol id="2:71054" name="Level=2, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="590" width="460" height="89" />
-        <symbol id="2:71059" name="Level=2, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="590" width="460" height="89" />
-        <symbol id="2:71064" name="Level=2, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="590" width="460" height="89" />
-        <symbol id="2:71069" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="590" width="143" height="89" />
-        <symbol id="2:71074" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="590" width="155" height="92" />
+        <symbol id="2:70987" name="Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="420" width="102" height="51" />
+        <symbol id="2:70992" name="Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="3190" y="420" width="114" height="54" />
+        <symbol id="2:70998" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="498" width="460" height="59" />
+        <symbol id="2:71003" name="Level=1, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="498" width="460" height="59" />
+        <symbol id="2:71008" name="Level=1, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="498" width="460" height="59" />
+        <symbol id="2:71013" name="Level=1, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="498" width="460" height="59" />
+        <symbol id="2:71018" name="Level=1, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="498" width="460" height="59" />
+        <symbol id="2:71023" name="Level=1, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="498" width="460" height="59" />
+        <symbol id="2:71028" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="498" width="215" height="59" />
+        <symbol id="2:71033" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3190" y="498" width="227" height="62" />
+        <symbol id="2:71039" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="590" width="460" height="87" />
+        <symbol id="2:71044" name="Level=2, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="590" width="460" height="87" />
+        <symbol id="2:71049" name="Level=2, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="590" width="460" height="87" />
+        <symbol id="2:71054" name="Level=2, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="590" width="460" height="87" />
+        <symbol id="2:71059" name="Level=2, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="590" width="460" height="87" />
+        <symbol id="2:71064" name="Level=2, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="590" width="460" height="87" />
+        <symbol id="2:71069" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="590" width="171" height="87" />
+        <symbol id="2:71074" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3190" y="590" width="183" height="90" />
         <symbol id="2:71080" name="Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="706" width="460" height="72" />
         <symbol id="2:71085" name="Level=3, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="706" width="460" height="72" />
         <symbol id="2:71090" name="Level=3, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="706" width="460" height="72" />
         <symbol id="2:71095" name="Level=3, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="706" width="460" height="72" />
         <symbol id="2:71100" name="Level=3, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="706" width="460" height="72" />
         <symbol id="2:71105" name="Level=3, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="706" width="460" height="72" />
-        <symbol id="2:71110" name="Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="706" width="117" height="72" />
-        <symbol id="2:71115" name="Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="706" width="129" height="75" />
+        <symbol id="2:71110" name="Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="706" width="140" height="72" />
+        <symbol id="2:71115" name="Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3190" y="706" width="152" height="75" />
         <symbol id="2:71121" name="Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="805" width="460" height="62" />
         <symbol id="2:71126" name="Level=4, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="805" width="460" height="62" />
         <symbol id="2:71131" name="Level=4, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="805" width="460" height="62" />
         <symbol id="2:71136" name="Level=4, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="805" width="460" height="62" />
         <symbol id="2:71141" name="Level=4, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="805" width="460" height="62" />
         <symbol id="2:71146" name="Level=4, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="805" width="460" height="62" />
-        <symbol id="2:71151" name="Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="805" width="104" height="62" />
-        <symbol id="2:71156" name="Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="805" width="116" height="65" />
+        <symbol id="2:71151" name="Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="805" width="124" height="62" />
+        <symbol id="2:71156" name="Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3190" y="805" width="136" height="65" />
         <symbol id="2:71162" name="Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="894" width="460" height="51" />
         <symbol id="2:71167" name="Level=5, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="508.0230712890625" y="894" width="460" height="51" />
         <symbol id="2:71172" name="Level=5, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="992.046142578125" y="894" width="460" height="51" />
         <symbol id="2:71177" name="Level=5, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1476.0692138671875" y="894" width="460" height="51" />
         <symbol id="2:71182" name="Level=5, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1960.09228515625" y="894" width="460" height="51" />
         <symbol id="2:71187" name="Level=5, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="2444.115478515625" y="894" width="460" height="51" />
-        <symbol id="2:71192" name="Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="894" width="85" height="51" />
-        <symbol id="2:71197" name="Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3133.138427734375" y="894" width="97" height="54" />
+        <symbol id="2:71192" name="Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2928.138427734375" y="894" width="102" height="51" />
+        <symbol id="2:71197" name="Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="3190" y="894" width="114" height="54" />
       </frame>
       <frame id="2:71203" name="Paragraph" x="1154" y="80" width="1005" height="564">
         <symbol id="2:71204" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False" x="24" y="24" width="460" height="36" />
@@ -139,16 +139,180 @@
         <symbol id="2:71258" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True" x="514.5" y="384" width="99" height="39" />
         <symbol id="2:71264" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False" x="24" y="444" width="38" height="39" />
         <symbol id="2:71270" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True" x="514.5" y="444" width="38" height="39" />
-        <symbol id="2:71276" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False" x="24" y="504" width="68" height="36" />
-        <symbol id="2:71281" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True" x="515" y="504" width="68" height="36" />
+        <symbol id="2:71276" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False" x="24" y="504" width="84" height="36" />
+        <symbol id="2:71281" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True" x="515" y="504" width="84" height="36" />
       </frame>
-      <frame id="2:71286" name="Link" x="1154" y="724" width="243" height="210">
-        <symbol id="2:71287" name="State=default, Strong=False" x="48" y="24" width="28" height="22" />
-        <symbol id="2:71289" name="State=hover, Strong=False" x="48" y="94" width="28" height="22" />
-        <symbol id="2:71291" name="State=active, Strong=False" x="48" y="164" width="28" height="22" />
-        <symbol id="2:71293" name="State=default, Strong=True" x="169.5" y="24" width="30" height="22" />
-        <symbol id="2:71295" name="State=hover, Strong=True" x="169.5" y="94" width="30" height="22" />
-        <symbol id="2:71297" name="State=active, Strong=True" x="169.5" y="164" width="30" height="22" />
+      <frame id="2:71286" name="Link" x="1154" y="724" width="300" height="210">
+        <symbol id="2:71287" name="State=default, Strong=False" x="24" y="24" width="72" height="22" />
+        <symbol id="2:71289" name="State=hover, Strong=False" x="24" y="94" width="72" height="22" />
+        <symbol id="2:71291" name="State=active, Strong=False" x="24" y="164" width="72" height="22" />
+        <symbol id="2:71293" name="State=default, Strong=True" x="163" y="24" width="77" height="22" />
+        <symbol id="2:71295" name="State=hover, Strong=True" x="163" y="94" width="77" height="22" />
+        <symbol id="2:71297" name="State=active, Strong=True" x="163" y="164" width="77" height="22" />
+      </frame>
+      <frame id="30:106" name="中文样例 / Chinese specimens" x="80" y="2090" width="2900" height="2017">
+        <text id="30:107" name="中文样例" x="0" y="0" width="128" height="38" />
+        <text id="30:108" name="CHINESE SPECIMENS  /  ZH-CN" x="0" y="48" width="211" height="17" />
+        <frame id="30:109" name="Text / 中文" x="0" y="100" width="560" height="904">
+          <text id="30:110" name="Text" x="0" y="0" width="44" height="25" />
+          <frame id="30:111" name="Text · 中文样例" x="0" y="40" width="560" height="864">
+            <instance id="34:935" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="24" width="108" height="22" />
+            <instance id="34:953" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="24" width="108" height="22" />
+            <instance id="34:971" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="70" width="108" height="22" />
+            <instance id="34:989" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="294" y="70" width="108" height="22" />
+            <instance id="34:1007" name="Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="116" width="108" height="22" />
+            <instance id="34:1025" name="Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="116" width="108" height="22" />
+            <instance id="34:1043" name="Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="162" width="108" height="22" />
+            <instance id="34:1061" name="Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="294" y="162" width="108" height="22" />
+            <instance id="34:1079" name="Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="208" width="108" height="22" />
+            <instance id="34:1097" name="Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="208" width="108" height="22" />
+            <instance id="34:1115" name="Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="254" width="108" height="22" />
+            <instance id="34:1133" name="Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="294" y="254" width="108" height="22" />
+            <instance id="34:1151" name="Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="300" width="108" height="22" />
+            <instance id="34:1169" name="Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="300" width="108" height="22" />
+            <instance id="34:1187" name="Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="346" width="108" height="22" />
+            <instance id="34:1205" name="Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="294" y="346" width="108" height="22" />
+            <instance id="34:1223" name="Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="392" width="108" height="22" />
+            <instance id="34:1241" name="Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="392" width="108" height="22" />
+            <instance id="34:1259" name="Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="438" width="108" height="22" />
+            <instance id="34:1277" name="Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="294" y="438" width="108" height="22" />
+            <instance id="34:1295" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="484" width="108" height="22" />
+            <instance id="34:1313" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="484" width="108" height="22" />
+            <instance id="34:1331" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="530" width="108" height="22" />
+            <instance id="34:1349" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="294" y="530" width="108" height="22" />
+            <instance id="34:1367" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="576" width="101" height="25" />
+            <instance id="34:1379" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="576" width="101" height="25" />
+            <instance id="34:1391" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="625" width="101" height="25" />
+            <instance id="34:1403" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True, Strong=True" x="294" y="625" width="101" height="25" />
+            <instance id="34:1415" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False, Strong=False" x="24" y="674" width="101" height="25" />
+            <instance id="34:1427" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False, Strong=True" x="294" y="674" width="101" height="25" />
+            <instance id="34:1445" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True, Strong=False" x="24" y="723" width="101" height="25" />
+            <instance id="34:1463" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True, Strong=True" x="294" y="723" width="101" height="25" />
+            <instance id="34:1481" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="772" width="89" height="22" />
+            <instance id="34:1498" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="772" width="89" height="22" />
+            <instance id="34:1515" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True, Strong=False" x="24" y="818" width="89" height="22" />
+            <instance id="34:1532" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True, Strong=True" x="294" y="818" width="89" height="22" />
+          </frame>
+        </frame>
+        <frame id="30:204" name="Title / 中文" x="0" y="1030" width="2900" height="987">
+          <text id="30:205" name="Title" x="0" y="0" width="45" height="25" />
+          <frame id="30:206" name="Title · 中文样例" x="0" y="40" width="2900" height="947">
+            <instance id="34:1549" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="24" width="258" height="59" />
+            <instance id="34:1566" name="Level=1, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="384" y="24" width="258" height="59" />
+            <instance id="34:1583" name="Level=1, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="744" y="24" width="258" height="59" />
+            <instance id="34:1600" name="Level=1, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1104" y="24" width="258" height="59" />
+            <instance id="34:1617" name="Level=1, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1464" y="24" width="258" height="59" />
+            <instance id="34:1634" name="Level=1, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1824" y="24" width="258" height="59" />
+            <instance id="34:1651" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2184" y="24" width="233" height="59" />
+            <instance id="34:1668" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="2544" y="24" width="245" height="62" />
+            <instance id="34:1686" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="116" width="210" height="87" />
+            <instance id="34:1703" name="Level=2, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="384" y="116" width="210" height="87" />
+            <instance id="34:1720" name="Level=2, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="744" y="116" width="210" height="87" />
+            <instance id="34:1737" name="Level=2, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1104" y="116" width="210" height="87" />
+            <instance id="34:1754" name="Level=2, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1464" y="116" width="210" height="87" />
+            <instance id="34:1771" name="Level=2, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1824" y="116" width="210" height="87" />
+            <instance id="34:1788" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2184" y="116" width="185" height="87" />
+            <instance id="34:1805" name="Level=2, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="2544" y="116" width="197" height="90" />
+            <instance id="34:1823" name="Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="232" width="174" height="72" />
+            <instance id="34:1840" name="Level=3, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="384" y="232" width="174" height="72" />
+            <instance id="34:1857" name="Level=3, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="744" y="232" width="174" height="72" />
+            <instance id="34:1874" name="Level=3, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1104" y="232" width="174" height="72" />
+            <instance id="34:1891" name="Level=3, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1464" y="232" width="174" height="72" />
+            <instance id="34:1908" name="Level=3, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1824" y="232" width="174" height="72" />
+            <instance id="34:1925" name="Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2184" y="232" width="149" height="72" />
+            <instance id="34:1942" name="Level=3, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="2544" y="232" width="161" height="75" />
+            <instance id="34:1960" name="Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="331" width="150" height="62" />
+            <instance id="34:1977" name="Level=4, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="384" y="331" width="150" height="62" />
+            <instance id="34:1994" name="Level=4, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="744" y="331" width="150" height="62" />
+            <instance id="34:2011" name="Level=4, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1104" y="331" width="150" height="62" />
+            <instance id="34:2028" name="Level=4, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1464" y="331" width="150" height="62" />
+            <instance id="34:2045" name="Level=4, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1824" y="331" width="150" height="62" />
+            <instance id="34:2062" name="Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2184" y="331" width="125" height="62" />
+            <instance id="34:2079" name="Level=4, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="2544" y="331" width="137" height="65" />
+            <instance id="34:2097" name="Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="420" width="126" height="51" />
+            <instance id="34:2114" name="Level=5, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="384" y="420" width="126" height="51" />
+            <instance id="34:2131" name="Level=5, Type=secondary, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="744" y="420" width="126" height="51" />
+            <instance id="34:2148" name="Level=5, Type=success, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1104" y="420" width="126" height="51" />
+            <instance id="34:2165" name="Level=5, Type=warning, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1464" y="420" width="126" height="51" />
+            <instance id="34:2182" name="Level=5, Type=danger, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="1824" y="420" width="126" height="51" />
+            <instance id="34:2199" name="Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=True, Code=False" x="2184" y="420" width="102" height="51" />
+            <instance id="34:2216" name="Level=5, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=True" x="2544" y="420" width="114" height="54" />
+            <instance id="34:2234" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="498" width="258" height="59" />
+            <instance id="34:2251" name="Level=1, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="384" y="498" width="258" height="59" />
+            <instance id="34:2268" name="Level=1, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="744" y="498" width="258" height="59" />
+            <instance id="34:2285" name="Level=1, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1104" y="498" width="258" height="59" />
+            <instance id="34:2302" name="Level=1, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1464" y="498" width="258" height="59" />
+            <instance id="34:2319" name="Level=1, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1824" y="498" width="258" height="59" />
+            <instance id="34:2336" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2184" y="498" width="233" height="59" />
+            <instance id="34:2353" name="Level=1, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="2544" y="498" width="245" height="62" />
+            <instance id="34:2371" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="590" width="210" height="87" />
+            <instance id="34:2388" name="Level=2, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="384" y="590" width="210" height="87" />
+            <instance id="34:2405" name="Level=2, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="744" y="590" width="210" height="87" />
+            <instance id="34:2422" name="Level=2, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1104" y="590" width="210" height="87" />
+            <instance id="34:2439" name="Level=2, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1464" y="590" width="210" height="87" />
+            <instance id="34:2456" name="Level=2, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1824" y="590" width="210" height="87" />
+            <instance id="34:2473" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2184" y="590" width="185" height="87" />
+            <instance id="34:2490" name="Level=2, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="2544" y="590" width="197" height="90" />
+            <instance id="34:2508" name="Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="706" width="174" height="72" />
+            <instance id="34:2525" name="Level=3, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="384" y="706" width="174" height="72" />
+            <instance id="34:2542" name="Level=3, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="744" y="706" width="174" height="72" />
+            <instance id="34:2559" name="Level=3, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1104" y="706" width="174" height="72" />
+            <instance id="34:2576" name="Level=3, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1464" y="706" width="174" height="72" />
+            <instance id="34:2593" name="Level=3, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1824" y="706" width="174" height="72" />
+            <instance id="34:2610" name="Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2184" y="706" width="149" height="72" />
+            <instance id="34:2627" name="Level=3, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="2544" y="706" width="161" height="75" />
+            <instance id="34:2645" name="Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="805" width="150" height="62" />
+            <instance id="34:2662" name="Level=4, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="384" y="805" width="150" height="62" />
+            <instance id="34:2679" name="Level=4, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="744" y="805" width="150" height="62" />
+            <instance id="34:2696" name="Level=4, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1104" y="805" width="150" height="62" />
+            <instance id="34:2713" name="Level=4, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1464" y="805" width="150" height="62" />
+            <instance id="34:2730" name="Level=4, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1824" y="805" width="150" height="62" />
+            <instance id="34:2747" name="Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2184" y="805" width="125" height="62" />
+            <instance id="34:2764" name="Level=4, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="2544" y="805" width="137" height="65" />
+            <instance id="34:2782" name="Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="24" y="894" width="126" height="51" />
+            <instance id="34:2799" name="Level=5, Type=default, Ellipsis=True, Disabled=True, Mark=False, Code=False" x="384" y="894" width="126" height="51" />
+            <instance id="34:2816" name="Level=5, Type=secondary, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="744" y="894" width="126" height="51" />
+            <instance id="34:2833" name="Level=5, Type=success, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1104" y="894" width="126" height="51" />
+            <instance id="34:2850" name="Level=5, Type=warning, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1464" y="894" width="126" height="51" />
+            <instance id="34:2867" name="Level=5, Type=danger, Ellipsis=True, Disabled=False, Mark=False, Code=False" x="1824" y="894" width="126" height="51" />
+            <instance id="34:2884" name="Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=True, Code=False" x="2184" y="894" width="102" height="51" />
+            <instance id="34:2901" name="Level=5, Type=default, Ellipsis=True, Disabled=False, Mark=False, Code=True" x="2544" y="894" width="114" height="54" />
+          </frame>
+        </frame>
+        <frame id="30:457" name="Paragraph / 中文" x="650" y="100" width="560" height="590">
+          <text id="30:458" name="Paragraph" x="0" y="0" width="106" height="25" />
+          <frame id="30:459" name="Paragraph · 中文样例" x="0" y="40" width="560" height="550">
+            <instance id="34:2919" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False" x="24" y="24" width="108" height="36" />
+            <instance id="34:2935" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True" x="294" y="24" width="108" height="36" />
+            <instance id="34:2951" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=False" x="24" y="84" width="108" height="36" />
+            <instance id="34:2967" name="Type=default, Disabled=True, Mark=False, Code=False, Keyboard=False, Ellipsis=True" x="294" y="84" width="108" height="36" />
+            <instance id="34:2983" name="Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False" x="24" y="144" width="108" height="36" />
+            <instance id="34:2999" name="Type=secondary, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True" x="294" y="144" width="108" height="36" />
+            <instance id="34:3015" name="Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False" x="24" y="204" width="108" height="36" />
+            <instance id="34:3031" name="Type=success, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True" x="294" y="204" width="108" height="36" />
+            <instance id="34:3047" name="Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False" x="24" y="264" width="108" height="36" />
+            <instance id="34:3063" name="Type=warning, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True" x="294" y="264" width="108" height="36" />
+            <instance id="34:3079" name="Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False" x="24" y="324" width="108" height="36" />
+            <instance id="34:3095" name="Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True" x="294" y="324" width="108" height="36" />
+            <instance id="34:3111" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False" x="24" y="384" width="101" height="39" />
+            <instance id="34:3117" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True" x="294" y="384" width="101" height="39" />
+            <instance id="34:3123" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False" x="24" y="444" width="101" height="39" />
+            <instance id="34:3129" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True" x="294" y="444" width="101" height="39" />
+            <instance id="34:3135" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False" x="24" y="504" width="89" height="36" />
+            <instance id="34:3140" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True" x="294" y="504" width="89" height="36" />
+          </frame>
+        </frame>
+        <frame id="30:506" name="Link / 中文" x="1300" y="100" width="305" height="250">
+          <text id="30:507" name="Link" x="0" y="0" width="43" height="25" />
+          <frame id="30:508" name="Link · 中文样例" x="0" y="40" width="305" height="210">
+            <instance id="34:3145" name="State=default, Strong=False" x="24" y="24" width="84" height="22" />
+            <instance id="34:3147" name="State=hover, Strong=False" x="24" y="94" width="84" height="22" />
+            <instance id="34:3149" name="State=active, Strong=False" x="24" y="164" width="84" height="22" />
+            <instance id="34:3151" name="State=default, Strong=True" x="164" y="24" width="84" height="22" />
+            <instance id="34:3153" name="State=hover, Strong=True" x="164" y="94" width="84" height="22" />
+            <instance id="34:3155" name="State=active, Strong=True" x="164" y="164" width="84" height="22" />
+          </frame>
+        </frame>
       </frame>
     </frame>
   </section>

@@ -234,8 +234,8 @@
           "values": {
             "font-family": "fontFamily",
             "font-style": "fontWeightStrong",
-            "font-size": "fontSizeHeading1",
-            "line-height": "46 px",
+            "font-size": "typography/h1-font-size · 32 px",
+            "line-height": "40 px",
             "letter-spacing": "0 %",
             "paragraph-spacing": "0",
             "paragraph-indent": "0"
@@ -249,8 +249,8 @@
           "values": {
             "font-family": "fontFamily",
             "font-style": "fontWeightStrong",
-            "font-size": "fontSizeHeading2",
-            "line-height": "38 px",
+            "font-size": "typography/h2-font-size · 28 px",
+            "line-height": "36 px",
             "letter-spacing": "0 %",
             "paragraph-spacing": "0",
             "paragraph-indent": "0"

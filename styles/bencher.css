@@ -15,6 +15,10 @@
   --bencher-hero-trail-limit: 12;
   --bencher-hero-symbol: var(--bencher-hero-surface);
   --bencher-action-primary: var(--bencher-hero-highlight);
+  --bencher-typography-h1-font-size: 32px;
+  --bencher-typography-h1-line-height: 40px;
+  --bencher-typography-h2-font-size: 28px;
+  --bencher-typography-h2-line-height: 36px;
 }
 
 .bencher-display-h0-latin {
@@ -63,4 +67,36 @@
   font-size: 24px;
   line-height: 28px;
   letter-spacing: -0.08em;
+}
+
+.bencher-heading-h1-latin {
+  font-family: "SF Pro", sans-serif;
+  font-weight: 700;
+  font-size: var(--bencher-typography-h1-font-size);
+  line-height: var(--bencher-typography-h1-line-height);
+  letter-spacing: 0em;
+}
+
+.bencher-heading-h1-cjk {
+  font-family: "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: var(--bencher-typography-h1-font-size);
+  line-height: var(--bencher-typography-h1-line-height);
+  letter-spacing: 0em;
+}
+
+.bencher-heading-h2-latin {
+  font-family: "SF Pro", sans-serif;
+  font-weight: 700;
+  font-size: var(--bencher-typography-h2-font-size);
+  line-height: var(--bencher-typography-h2-line-height);
+  letter-spacing: 0em;
+}
+
+.bencher-heading-h2-cjk {
+  font-family: "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: var(--bencher-typography-h2-font-size);
+  line-height: var(--bencher-typography-h2-line-height);
+  letter-spacing: 0em;
 }

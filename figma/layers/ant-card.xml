@@ -1,6 +1,6 @@
 <canvas id="2:75721" name="Ant v6 · Card" x="0" y="0" width="0" height="0">
   <section id="2:79693" name="Card" x="0" y="0" width="2804" height="1190">
-    <instance id="2:79694" name=".Component Cover" x="20" y="20" width="2756" height="280" />
+    <instance id="2:79694" name=".Component Cover" x="20" y="20" width="2756" height="274" />
     <frame id="2:79695" name=" " x="10" y="320" width="2784" height="860">
       <frame id="2:79696" name="Card" x="80" y="80" width="1272" height="700">
         <symbol id="2:79697" name="Small=False, Bordered=True, Hover=False" x="24" y="24" width="600" height="140" />
@@ -26,7 +26,7 @@
   </section>
   <section id="2:79778" name="Sub components" x="3004" y="0" width="1860" height="1943" />
   <section id="2:79868" name="Examples" x="-1840" y="0" width="1550" height="3098">
-    <instance id="2:79869" name=".Component Cover" x="20" y="20" width="1520" height="134" />
+    <instance id="2:79869" name=".Component Cover" x="20" y="20" width="1520" height="128" />
     <instance id="2:79870" name=" " x="10" y="220" width="760" height="2868" />
     <instance id="2:79944" name=" " x="780" y="220" width="760" height="2868" />
   </section>

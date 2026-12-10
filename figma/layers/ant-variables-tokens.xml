@@ -1760,10 +1760,10 @@
           </frame>
         </frame>
         <frame id="2:29406" name="38" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
-          <text id="2:29407" name="38" x="16" y="12" width="18" height="20" />
+          <text id="2:29407" name="32" x="16" y="12" width="18" height="20" />
         </frame>
         <frame id="2:29408" name="38" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
-          <text id="2:29409" name="38" x="16" y="12" width="18" height="20" />
+          <text id="2:29409" name="32" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
       <frame id="2:29410" name="fontSizeHeading2" x="0" y="6525" width="1150" height="64">
@@ -1777,10 +1777,10 @@
           </frame>
         </frame>
         <frame id="2:29419" name="30" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
-          <text id="2:29420" name="30" x="16" y="12" width="18" height="20" />
+          <text id="2:29420" name="28" x="16" y="12" width="18" height="20" />
         </frame>
         <frame id="2:29421" name="30" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
-          <text id="2:29422" name="30" x="16" y="12" width="18" height="20" />
+          <text id="2:29422" name="28" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
       <frame id="2:29423" name="fontSizeHeading3" x="0" y="6589" width="1150" height="64">
@@ -1896,10 +1896,10 @@
           </frame>
         </frame>
         <frame id="2:29510" name="1.2109999656677246" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
-          <text id="2:29511" name="1.2109999656677246" x="16" y="12" width="147" height="20" />
+          <text id="2:29511" name="1.25" x="16" y="12" width="27" height="20" />
         </frame>
         <frame id="2:29512" name="1.2109999656677246" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
-          <text id="2:29513" name="1.2109999656677246" x="16" y="12" width="147" height="20" />
+          <text id="2:29513" name="1.25" x="16" y="12" width="27" height="20" />
         </frame>
       </frame>
       <frame id="2:29514" name="lineHeightHeading2" x="0" y="7037" width="1150" height="64">
@@ -1913,10 +1913,10 @@
           </frame>
         </frame>
         <frame id="2:29523" name="1.2669999599456787" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
-          <text id="2:29524" name="1.2669999599456787" x="16" y="12" width="149" height="20" />
+          <text id="2:29524" name="1.285714286" x="16" y="12" width="86" height="20" />
         </frame>
         <frame id="2:29525" name="1.2669999599456787" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
-          <text id="2:29526" name="1.2669999599456787" x="16" y="12" width="149" height="20" />
+          <text id="2:29526" name="1.285714286" x="16" y="12" width="86" height="20" />
         </frame>
       </frame>
       <frame id="2:29527" name="lineHeightHeading3" x="0" y="7101" width="1150" height="64">
@@ -5936,14 +5936,14 @@
           <frame id="2:33156" name="fontSize" x="16" y="60" width="381.33331298828125" height="20">
             <frame id="2:33157" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:33159" name="font-size:" x="28" y="0" width="64" height="20" />
-            <frame id="2:33160" name="fontSizeHeading1" x="104" y="0" width="129" height="20">
-              <text id="2:33161" name="fontSizeHeading1" x="6" y="0" width="117" height="20" />
+            <frame id="2:33160" name="fontSizeHeading1" x="104" y="0" width="223" height="20">
+              <text id="2:33161" name="typography/h1-font-size · 32 px" x="6" y="0" width="211" height="20" />
             </frame>
           </frame>
           <frame id="2:33162" name="lineHeight" x="16" y="84" width="381.33331298828125" height="20">
             <frame id="2:33163" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:33167" name="line-height:" x="28" y="0" width="76" height="20" />
-            <text id="2:33168" name="46 px" x="116" y="0" width="265.33331298828125" height="20" />
+            <text id="2:33168" name="40 px" x="116" y="0" width="265.33331298828125" height="20" />
           </frame>
           <frame id="2:33169" name="letterSpacing" x="16" y="108" width="381.33331298828125" height="20">
             <frame id="2:33170" name="Frame" x="0" y="2" width="16" height="16" />
@@ -5962,7 +5962,7 @@
           </frame>
         </frame>
         <frame id="2:33193" name="Heading/1 Preview" x="826.6666259765625" y="0" width="413.33331298828125" height="188">
-          <text id="2:33194" name="The quick brown fox jumps over the lazy dog" x="16" y="12" width="381.33331298828125" height="138" />
+          <text id="2:33194" name="The quick brown fox jumps over the lazy dog" x="16" y="12" width="381.33331298828125" height="80" />
         </frame>
       </frame>
       <frame id="2:33195" name="Heading/2" x="0" y="220" width="1240" height="188">
@@ -5990,14 +5990,14 @@
           <frame id="2:33215" name="fontSize" x="16" y="60" width="381.33331298828125" height="20">
             <frame id="2:33216" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:33218" name="font-size:" x="28" y="0" width="64" height="20" />
-            <frame id="2:33219" name="fontSizeHeading2" x="104" y="0" width="131" height="20">
-              <text id="2:33220" name="fontSizeHeading2" x="6" y="0" width="119" height="20" />
+            <frame id="2:33219" name="fontSizeHeading2" x="104" y="0" width="225" height="20">
+              <text id="2:33220" name="typography/h2-font-size · 28 px" x="6" y="0" width="213" height="20" />
             </frame>
           </frame>
           <frame id="2:33221" name="lineHeight" x="16" y="84" width="381.33331298828125" height="20">
             <frame id="2:33222" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:33226" name="line-height:" x="28" y="0" width="76" height="20" />
-            <text id="2:33227" name="38 px" x="116" y="0" width="265.33331298828125" height="20" />
+            <text id="2:33227" name="36 px" x="116" y="0" width="265.33331298828125" height="20" />
           </frame>
           <frame id="2:33228" name="letterSpacing" x="16" y="108" width="381.33331298828125" height="20">
             <frame id="2:33229" name="Frame" x="0" y="2" width="16" height="16" />
@@ -6016,7 +6016,7 @@
           </frame>
         </frame>
         <frame id="2:33252" name="Heading/2 Preview" x="826.6666259765625" y="0" width="413.33331298828125" height="188">
-          <text id="2:33253" name="The quick brown fox jumps over the lazy dog" x="16" y="12" width="381.33331298828125" height="76" />
+          <text id="2:33253" name="The quick brown fox jumps over the lazy dog" x="16" y="12" width="381.33331298828125" height="72" />
         </frame>
       </frame>
       <frame id="2:33254" name="Heading/3" x="0" y="408" width="1240" height="188">

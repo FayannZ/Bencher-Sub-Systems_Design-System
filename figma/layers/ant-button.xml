@@ -1,6 +1,6 @@
 <canvas id="2:7" name="Ant v6 · Button" x="0" y="0" width="0" height="0">
   <section id="2:49706" name="Primary Button" x="0" y="0" width="1828" height="3140">
-    <instance id="2:49707" name=".Component Cover" x="20" y="20" width="1788" height="280" />
+    <instance id="2:49707" name=".Component Cover" x="20" y="20" width="1788" height="274" />
     <frame id="2:49708" name=" " x="20" y="320" width="1788" height="2800">
       <frame id="2:49709" name="Button" x="80" y="80" width="1628" height="2640">
         <symbol id="2:49710" name="Variant=solid, Size=middle, State=default, Shape=default, Disabled=False, Icon Only=False" x="30.5" y="28" width="74" height="32" />
@@ -367,7 +367,7 @@
     </frame>
   </section>
   <section id="2:50718" name="Solid Button" x="2028" y="0" width="1828" height="3140">
-    <instance id="2:50719" name=".Component Cover" x="20" y="20" width="1788" height="280" />
+    <instance id="2:50719" name=".Component Cover" x="20" y="20" width="1788" height="274" />
     <frame id="2:50720" name=" " x="20" y="320" width="1788" height="2800">
       <frame id="2:50721" name="Default Button" x="80" y="80" width="1628" height="2640">
         <symbol id="2:50722" name="Variant=solid, Size=middle, State=default, Shape=default, Disabled=False, Icon Only=False" x="30.5" y="28" width="74" height="32" />
@@ -734,7 +734,7 @@
     </frame>
   </section>
   <section id="2:51730" name="Danger Button" x="4056" y="0" width="1828" height="3140">
-    <instance id="2:51731" name=".Component Cover" x="20" y="20" width="1788" height="280" />
+    <instance id="2:51731" name=".Component Cover" x="20" y="20" width="1788" height="274" />
     <frame id="2:51732" name=" " x="20" y="320" width="1788" height="2800">
       <frame id="2:51733" name="Danger Button" x="80" y="80" width="1628" height="2640">
         <symbol id="2:51734" name="Variant=solid, Size=middle, State=default, Shape=default, Disabled=False, Icon Only=False" x="30.5" y="28" width="74" height="32" />

@@ -45,6 +45,7 @@ const values = {
   "color-bg-layout": "colorBgLayout", "color-bg-container": "colorBgContainer", "color-bg-elevated": "colorBgElevated",
   "color-border": "colorBorder", "color-border-secondary": "colorBorderSecondary",
   "font-family": "fontFamily", "font-mono": "fontFamilyCode", "font-weight-strong": "fontWeightStrong", "line-height": "lineHeight",
+  "line-height-h1": "lineHeightHeading1", "line-height-h2": "lineHeightHeading2",
   "shadow-elevated": "boxShadow", "shadow-button": "Button/defaultShadow", "shadow-button-primary": "Button/primaryShadow",
   "shadow-button-danger": "Button/dangerShadow",
 };
@@ -116,11 +117,29 @@ function cssBlock(selector, entries) {
 }
 
 const banner = "Generated from tokens/ant-v6 by npm run build.";
+const grid = JSON.parse(readFileSync(new URL("tokens/grid.json", root), "utf8"));
+const gridStyles = new Map(grid.styles.map(style => [style.id, style.layoutGrids[0]]));
+const gridBlocks = [...grid.presets].sort((a, b) =>
+  grid.breakpoints[a.breakpoint] - grid.breakpoints[b.breakpoint]
+).map(preset => {
+  const page = gridStyles.get(preset.pageStyleId);
+  const stretch = gridStyles.get(preset.stretchStyleId);
+  const minWidth = grid.breakpoints[preset.breakpoint];
+  const block = cssBlock(":root", [
+    ["grid-columns", page.count],
+    ["grid-gutter", `${page.gutterSize}px`],
+    ["grid-page-margin", `${page.offset}px`],
+    ["grid-stretch-margin", `${stretch.offset}px`],
+  ]);
+  return minWidth === 0 ? block : `@media (min-width: ${minWidth}px) {\n${block.replace(/^/gm, "  ")}\n}`;
+});
 const changedInDark = Object.entries(dark).filter(([key, value]) => value !== light[key]);
 writeFileSync(new URL("styles/tokens.css", root), [
   `/* ${banner} */`,
   cssBlock(':root, [data-bencher-theme="light"]', Object.entries(light)),
   cssBlock('[data-bencher-theme="dark"]', changedInDark),
+  "/* Responsive layout presets from tokens/grid.json. */",
+  ...gridBlocks,
 ].join("\n\n") + "\n");
 
 mkdirSync(new URL("src/generated/", root), { recursive: true });

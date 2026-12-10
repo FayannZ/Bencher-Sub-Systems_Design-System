@@ -965,8 +965,8 @@
           "label": "fontSizeHeading1",
           "description": "Font size of h1 tag.",
           "values": {
-            "Light": "38",
-            "Dark": "38"
+            "Light": "32",
+            "Dark": "32"
           }
         },
         {
@@ -975,8 +975,8 @@
           "label": "fontSizeHeading2",
           "description": "Font size of h2 tag.",
           "values": {
-            "Light": "30",
-            "Dark": "30"
+            "Light": "28",
+            "Dark": "28"
           }
         },
         {
@@ -1045,8 +1045,8 @@
           "label": "lineHeightHeading1",
           "description": "Line height of h1 tag.",
           "values": {
-            "Light": "1.2109999656677246",
-            "Dark": "1.2109999656677246"
+            "Light": "1.25",
+            "Dark": "1.25"
           }
         },
         {
@@ -1055,8 +1055,8 @@
           "label": "lineHeightHeading2",
           "description": "Line height of h2 tag.",
           "values": {
-            "Light": "1.2669999599456787",
-            "Dark": "1.2669999599456787"
+            "Light": "1.285714286",
+            "Dark": "1.285714286"
           }
         },
         {

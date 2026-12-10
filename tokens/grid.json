@@ -1,0 +1,233 @@
+{
+  "pageId": "33:2117",
+  "logicalColumns": 24,
+  "breakpoints": {
+    "xs": 0,
+    "sm": 576,
+    "md": 768,
+    "lg": 992,
+    "xl": 1200,
+    "xxl": 1600,
+    "xxxl": 1920
+  },
+  "presets": [
+    {
+      "device": "Desktop",
+      "breakpoint": "xl",
+      "referenceWidth": 1440,
+      "exampleNodeId": "33:31409",
+      "pageStyleId": "S:44b7661587500be3d6f22622790bccb1e9ac94f3,",
+      "stretchStyleId": "S:c4e40db2782b49005cf6891dd38ec699cb1bf828,"
+    },
+    {
+      "device": "Desktop SM",
+      "breakpoint": "lg",
+      "referenceWidth": 1024,
+      "exampleNodeId": "33:31444",
+      "pageStyleId": "S:c1fe023a6033ab6399762df6f553b23ee8d806d0,",
+      "stretchStyleId": "S:659b635766fb65e97bdcbe96e224d3dfd14f5768,"
+    },
+    {
+      "device": "Tablet",
+      "breakpoint": "md",
+      "referenceWidth": 768,
+      "exampleNodeId": "33:31467",
+      "pageStyleId": "S:e9c9d6f0f19149134e0abbe86ebc86b1c59e0493,",
+      "stretchStyleId": "S:6c72270e46161ed81ce9758b224382b5f5e09e2c,"
+    },
+    {
+      "device": "Mobile",
+      "breakpoint": "xs",
+      "referenceWidth": 480,
+      "exampleNodeId": "33:31490",
+      "pageStyleId": "S:f9a1b84c0db0bd31fe9527762c8b078d94eb4aed,",
+      "stretchStyleId": "S:734f0d2d1197ff9ca3bc534d838143dcf99340d4,"
+    }
+  ],
+  "styles": [
+    {
+      "id": "S:44b7661587500be3d6f22622790bccb1e9ac94f3,",
+      "key": "44b7661587500be3d6f22622790bccb1e9ac94f3",
+      "name": "Ant v6 Grid/Page/Desktop · 24 col",
+      "description": "Ant Design System v6 Community Figma preset. 1440px reference frame · 24 visual columns · 16px gutter · 24px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.7098039388656616,
+            "g": 0.20392157137393951,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 16,
+          "alignment": "STRETCH",
+          "count": 24,
+          "offset": 24,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c4e40db2782b49005cf6891dd38ec699cb1bf828,",
+      "key": "c4e40db2782b49005cf6891dd38ec699cb1bf828",
+      "name": "Ant v6 Grid/Stretch/Desktop · 24 col",
+      "description": "Ant Design System v6 Community Figma preset. 1440px reference frame · 24 visual columns · 16px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.20392157137393951,
+            "g": 0.5764706134796143,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 16,
+          "alignment": "STRETCH",
+          "count": 24,
+          "offset": 0,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c1fe023a6033ab6399762df6f553b23ee8d806d0,",
+      "key": "c1fe023a6033ab6399762df6f553b23ee8d806d0",
+      "name": "Ant v6 Grid/Page/Desktop SM · 12 col",
+      "description": "Ant Design System v6 Community Figma preset. 1024px reference frame · 12 visual columns · 16px gutter · 24px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.7098039388656616,
+            "g": 0.20392157137393951,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 16,
+          "alignment": "STRETCH",
+          "count": 12,
+          "offset": 24,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:659b635766fb65e97bdcbe96e224d3dfd14f5768,",
+      "key": "659b635766fb65e97bdcbe96e224d3dfd14f5768",
+      "name": "Ant v6 Grid/Stretch/Desktop SM · 12 col",
+      "description": "Ant Design System v6 Community Figma preset. 1024px reference frame · 12 visual columns · 16px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.20392157137393951,
+            "g": 0.5764706134796143,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 16,
+          "alignment": "STRETCH",
+          "count": 12,
+          "offset": 0,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:e9c9d6f0f19149134e0abbe86ebc86b1c59e0493,",
+      "key": "e9c9d6f0f19149134e0abbe86ebc86b1c59e0493",
+      "name": "Ant v6 Grid/Page/Tablet · 12 col",
+      "description": "Ant Design System v6 Community Figma preset. 768px reference frame · 12 visual columns · 12px gutter · 16px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.7098039388656616,
+            "g": 0.20392157137393951,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 12,
+          "alignment": "STRETCH",
+          "count": 12,
+          "offset": 16,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:6c72270e46161ed81ce9758b224382b5f5e09e2c,",
+      "key": "6c72270e46161ed81ce9758b224382b5f5e09e2c",
+      "name": "Ant v6 Grid/Stretch/Tablet · 12 col",
+      "description": "Ant Design System v6 Community Figma preset. 768px reference frame · 12 visual columns · 12px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.20392157137393951,
+            "g": 0.5764706134796143,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 12,
+          "alignment": "STRETCH",
+          "count": 12,
+          "offset": 0,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f9a1b84c0db0bd31fe9527762c8b078d94eb4aed,",
+      "key": "f9a1b84c0db0bd31fe9527762c8b078d94eb4aed",
+      "name": "Ant v6 Grid/Page/Mobile · 6 col",
+      "description": "Ant Design System v6 Community Figma preset. 480px reference frame · 6 visual columns · 8px gutter · 16px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.7098039388656616,
+            "g": 0.20392157137393951,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 8,
+          "alignment": "STRETCH",
+          "count": 6,
+          "offset": 16,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:734f0d2d1197ff9ca3bc534d838143dcf99340d4,",
+      "key": "734f0d2d1197ff9ca3bc534d838143dcf99340d4",
+      "name": "Ant v6 Grid/Stretch/Mobile · 6 col",
+      "description": "Ant Design System v6 Community Figma preset. 480px reference frame · 6 visual columns · 8px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.20392157137393951,
+            "g": 0.5764706134796143,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 8,
+          "alignment": "STRETCH",
+          "count": 6,
+          "offset": 0,
+          "boundVariables": {}
+        }
+      ]
+    }
+  ]
+}

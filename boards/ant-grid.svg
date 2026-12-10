@@ -1,0 +1,400 @@
+<svg width="4132" height="4639" viewBox="0 0 4132 4639" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="4132" height="4639" fill="#2F2F2F"/>
+<path d="M0 2015C0 2006.16 7.16344 1999 16 1999H4116C4124.84 1999 4132 2006.16 4132 2015V4623C4132 4631.84 4124.84 4639 4116 4639H16C7.16344 4639 0 4631.84 0 4623V2015Z" fill="#222529"/>
+<g clip-path="url(#clip0_33_2117)">
+<path d="M49.3784 2043.29C49.572 2043.03 49.9326 2042.99 50.1839 2043.18C50.4352 2043.38 50.4819 2043.74 50.2882 2043.99C48.158 2046.75 47.3429 2049.98 47.2002 2052.93C47.0573 2055.88 47.5913 2058.5 48.1164 2059.99C48.2219 2060.28 48.0651 2060.61 47.766 2060.72C47.4668 2060.82 47.1386 2060.67 47.033 2060.37C46.4601 2058.74 45.9023 2055.98 46.0527 2052.87C46.2032 2049.77 47.0663 2046.29 49.3784 2043.29ZM54.3009 2049.39C54.4957 2049.14 54.8566 2049.1 55.107 2049.29C55.3574 2049.49 55.4025 2049.85 55.2078 2050.1C54.5123 2050.99 53.9598 2052.39 53.6455 2053.99C53.333 2055.58 53.2669 2057.32 53.4999 2058.88C53.5467 2059.2 53.3303 2059.49 53.0165 2059.53C52.7028 2059.58 52.4104 2059.36 52.3636 2059.05C52.1091 2057.35 52.1833 2055.47 52.5184 2053.76C52.8518 2052.07 53.4544 2050.48 54.3009 2049.39Z" fill="white"/>
+<path d="M52.3449 2043.34C52.3449 2044.5 51.4072 2045.44 50.2505 2045.44C49.0938 2045.44 48.1561 2044.5 48.1561 2043.34C48.1561 2042.19 49.0938 2041.25 50.2505 2041.25C51.4072 2041.25 52.3449 2042.19 52.3449 2043.34Z" fill="white"/>
+<path d="M57.9722 2047.97C57.9722 2049.13 57.0345 2050.06 55.8778 2050.06C54.7211 2050.06 53.7834 2049.13 53.7834 2047.97C53.7834 2046.81 54.7211 2045.87 55.8778 2045.87C57.0345 2045.87 57.9722 2046.81 57.9722 2047.97Z" fill="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="76" y="2056.69">antuikit.com</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="40" y="2118.38">Grid</tspan></text>
+<text fill="#EBEBEB" fill-opacity="0.9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="40" y="2166.98">The Grid component provides a responsive, 24-column layout system for building structured interfaces. It uses Row and </tspan><tspan x="40" y="2188.98">Col elements to create flexible layouts that adapt to different screen sizes and maintain consistent alignment and </tspan><tspan x="40" y="2210.98">spacing.</tspan></text>
+<path d="M40 2273C40 2268.58 43.5817 2265 48 2265H205C209.418 2265 213 2268.58 213 2273V2287C213 2291.42 209.418 2295 205 2295H48C43.5817 2295 40 2291.42 40 2287V2273Z" fill="white" fill-opacity="0.12"/>
+<g clip-path="url(#clip1_33_2117)">
+<path d="M56.992 2271.25C52.0239 2271.25 48 2275.27 48 2280.23C48 2284.16 50.5172 2287.49 54.0228 2288.72C54.4949 2288.84 54.4225 2288.5 54.4225 2288.27V2286.72C51.6964 2287.04 51.5859 2285.23 51.4031 2284.93C51.0335 2284.3 50.1596 2284.14 50.4208 2283.84C51.0415 2283.52 51.6743 2283.92 52.4076 2285C52.9379 2285.79 53.9725 2285.65 54.4969 2285.52C54.6114 2285.05 54.8565 2284.63 55.194 2284.3C52.3694 2283.79 51.1922 2282.07 51.1922 2280.02C51.1922 2279.03 51.5196 2278.11 52.1625 2277.38C51.7527 2276.16 52.2007 2275.12 52.2609 2274.97C53.4281 2274.86 54.6415 2275.8 54.7359 2275.88C55.3989 2275.7 56.1563 2275.6 57.004 2275.6C57.8558 2275.6 58.6152 2275.7 59.2842 2275.88C59.5112 2275.71 60.6362 2274.9 61.721 2275C61.7792 2275.15 62.2172 2276.17 61.8315 2277.37C62.4824 2278.11 62.8138 2279.03 62.8138 2280.03C62.8138 2282.08 61.6286 2283.81 58.796 2284.31C59.0386 2284.54 59.2312 2284.83 59.3627 2285.14C59.4941 2285.46 59.5616 2285.79 59.5614 2286.13V2288.39C59.5775 2288.57 59.5614 2288.75 59.8627 2288.75C63.4205 2287.55 65.9819 2284.19 65.9819 2280.23C65.9819 2275.27 61.956 2271.25 56.992 2271.25Z" fill="white"/>
+</g>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em" text-decoration="underline"><tspan x="74" y="2284.98"><a href="https://github.com/ant-design/ant-design/blob/master/components/grid">components/grid</a></tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="194" y="2284.98">&#x2197;</tspan></text>
+<path d="M237 2273C237 2268.58 240.582 2265 245 2265H365C369.418 2265 373 2268.58 373 2273V2287C373 2291.42 369.418 2295 365 2295H245C240.582 2295 237 2291.42 237 2287V2273Z" fill="white" fill-opacity="0.12"/>
+<path d="M252.317 2272.28L245.284 2279.32C244.905 2279.7 244.905 2280.31 245.284 2280.68L252.317 2287.72C252.696 2288.09 253.306 2288.09 253.685 2287.72L256.634 2284.77C256.972 2284.43 256.972 2283.88 256.634 2283.54C256.295 2283.2 255.746 2283.2 255.407 2283.54L253.172 2285.78C253.077 2285.87 252.935 2285.87 252.84 2285.78L247.223 2280.16C247.129 2280.07 247.129 2279.92 247.223 2279.83L252.84 2274.21C252.935 2274.12 253.077 2274.12 253.172 2274.21L255.407 2276.45C255.746 2276.79 256.295 2276.79 256.634 2276.45C256.972 2276.11 256.972 2275.56 256.634 2275.22L253.685 2272.28C253.305 2271.91 252.694 2271.91 252.317 2272.28Z" fill="#EBEBEB" fill-opacity="0.9"/>
+<path d="M252.317 2272.28L245.284 2279.32C244.905 2279.7 244.905 2280.31 245.284 2280.68L252.317 2287.72C252.696 2288.09 253.306 2288.09 253.685 2287.72L256.634 2284.77C256.972 2284.43 256.972 2283.88 256.634 2283.54C256.295 2283.2 255.746 2283.2 255.407 2283.54L253.172 2285.78C253.077 2285.87 252.935 2285.87 252.84 2285.78L247.223 2280.16C247.129 2280.07 247.129 2279.92 247.223 2279.83L252.84 2274.21C253.075 2274.01 253.457 2273.6 254.019 2273.51C254.436 2273.44 254.892 2273.59 255.387 2273.98C255.056 2273.65 254.489 2273.08 253.685 2272.28C253.305 2271.91 252.694 2271.91 252.317 2272.28Z" fill="white"/>
+<path d="M257.315 2282.89C257.653 2283.23 258.202 2283.23 258.541 2282.89L260.716 2280.71C261.095 2280.33 261.095 2279.72 260.716 2279.35L258.522 2277.16C258.183 2276.82 257.633 2276.82 257.294 2277.16C256.956 2277.5 256.956 2278.05 257.294 2278.39L258.777 2279.87C258.871 2279.96 258.871 2280.11 258.777 2280.2L257.315 2281.66C256.976 2282 256.976 2282.55 257.315 2282.89Z" fill="white"/>
+<path d="M253.036 2281.93C254.085 2281.93 254.935 2281.08 254.935 2280.04C254.935 2278.99 254.085 2278.14 253.036 2278.14C251.987 2278.14 251.137 2278.99 251.137 2280.04C251.137 2281.08 251.987 2281.93 253.036 2281.93Z" fill="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em" text-decoration="underline"><tspan x="269" y="2284.98"><a href="https://ant.design/components/grid">Component</a></tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="354" y="2284.98">&#x2197;</tspan></text>
+<path d="M397 2273C397 2268.58 400.582 2265 405 2265H525C529.418 2265 533 2268.58 533 2273V2287C533 2291.42 529.418 2295 525 2295H405C400.582 2295 397 2291.42 397 2287V2273Z" fill="white" fill-opacity="0.12"/>
+<g clip-path="url(#clip2_33_2117)">
+<path d="M410.344 2275.92H411.328C411.405 2275.92 411.469 2275.86 411.469 2275.78C411.469 2275.28 411.572 2274.85 411.769 2274.49C411.956 2274.15 412.226 2273.88 412.567 2273.69C412.926 2273.5 413.362 2273.39 413.859 2273.39H414.141C414.638 2273.39 415.076 2273.49 415.433 2273.69C415.774 2273.88 416.044 2274.15 416.231 2274.49C416.426 2274.85 416.531 2275.28 416.531 2275.78C416.531 2275.86 416.594 2275.92 416.672 2275.92H417.656C417.734 2275.92 417.797 2275.86 417.797 2275.78C417.797 2275.08 417.642 2274.43 417.342 2273.88C417.039 2273.33 416.594 2272.88 416.041 2272.58C415.489 2272.28 414.844 2272.13 414.141 2272.13H413.859C413.156 2272.13 412.511 2272.28 411.959 2272.58C411.405 2272.88 410.961 2273.33 410.658 2273.88C410.358 2274.43 410.203 2275.08 410.203 2275.78C410.203 2275.86 410.266 2275.92 410.344 2275.92Z" fill="white"/>
+<path d="M421.523 2280H418.922V2278.24C420.272 2278.24 421.365 2277.15 421.365 2275.8C421.365 2275.72 421.302 2275.66 421.225 2275.66H420.17C420.092 2275.66 420.029 2275.72 420.029 2275.8C420.029 2276.41 419.534 2276.91 418.922 2276.91H409.078C408.466 2276.91 407.971 2276.41 407.971 2275.8C407.971 2275.72 407.907 2275.66 407.83 2275.66H406.775C406.698 2275.66 406.635 2275.72 406.635 2275.8C406.635 2277.15 407.728 2278.24 409.078 2278.24V2280H406.476C406.399 2280 406.336 2280.06 406.336 2280.14V2281.13C406.336 2281.2 406.399 2281.27 406.476 2281.27H409.078V2282.95C409.078 2283.07 409.082 2283.18 409.09 2283.29C407.884 2283.81 407.039 2285 407.039 2286.4C407.039 2286.48 407.102 2286.54 407.18 2286.54H408.164C408.241 2286.54 408.305 2286.48 408.305 2286.4C408.305 2285.62 408.725 2284.94 409.352 2284.58C409.458 2284.88 409.591 2285.17 409.751 2285.44C410.178 2286.17 410.788 2286.78 411.518 2287.2C412.247 2287.63 413.095 2287.88 414 2287.88C414.905 2287.88 415.754 2287.63 416.484 2287.2C417.213 2286.78 417.823 2286.17 418.25 2285.44C418.41 2285.16 418.544 2284.88 418.649 2284.58C419.275 2284.94 419.695 2285.62 419.695 2286.4C419.695 2286.48 419.759 2286.54 419.836 2286.54H420.82C420.898 2286.54 420.961 2286.48 420.961 2286.4C420.961 2285 420.115 2283.81 418.909 2283.29C418.917 2283.18 418.922 2283.07 418.922 2282.95V2281.27H421.523C421.601 2281.27 421.664 2281.2 421.664 2281.13V2280.14C421.664 2280.06 421.601 2280 421.523 2280ZM417.586 2282.95C417.586 2283.6 417.415 2284.22 417.097 2284.76C416.786 2285.29 416.341 2285.74 415.809 2286.05C415.266 2286.37 414.647 2286.54 414 2286.54C413.353 2286.54 412.734 2286.37 412.191 2286.05C411.659 2285.74 411.214 2285.29 410.903 2284.76C410.584 2284.22 410.414 2283.6 410.414 2282.95V2278.24H417.586V2282.95Z" fill="white"/>
+</g>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em" text-decoration="underline"><tspan x="431" y="2284.98"><a href="mailto:support@antuikit.com">Report Bug</a></tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="514" y="2284.98">&#x2197;</tspan></text>
+</g>
+<path d="M10 2349C10 2344.58 13.5817 2341 18 2341H4114C4118.42 2341 4122 2344.58 4122 2349V4621C4122 4625.42 4118.42 4629 4114 4629H17.9999C13.5816 4629 10 4625.42 10 4621V2349Z" fill="white"/>
+<rect width="1440" height="1024" transform="translate(90 2421)" fill="#F5F5F5"/>
+<rect width="1440" height="1024" transform="translate(90 3524.54)" fill="#F5F5F5"/>
+<rect width="1024" height="1024" transform="translate(1610.12 2421)" fill="#F5F5F5"/>
+<rect width="1024" height="1024" transform="translate(1610.12 3524.54)" fill="#F5F5F5"/>
+<rect width="768" height="1024" transform="translate(2714.24 2421)" fill="#F5F5F5"/>
+<rect width="768" height="1024" transform="translate(2714.24 3524.54)" fill="#F5F5F5"/>
+<rect width="480" height="1024" transform="translate(3562.37 2421)" fill="#F5F5F5"/>
+<rect width="480" height="1024" transform="translate(3562.37 3524.54)" fill="#F5F5F5"/>
+<rect width="1536" height="1137" fill="#F7F7F4"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="48" y="53.26">BENCHER DESIGN   /   FOUNDATIONS   /   ANT DESIGN v6</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="48" font-weight="bold" letter-spacing="0em"><tspan x="48" y="113.2">&#x5e03;&#x5c40;&#x6805;&#x683c;&#x89c4;&#x8303;</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="48" y="147.1">&#x7528;&#x7edf;&#x4e00;&#x7684;&#x680f;&#x3001;&#x680f;&#x95f4;&#x8ddd;&#x548c;&#x9875;&#x8fb9;&#x8ddd;&#x5bf9;&#x9f50;&#x5185;&#x5bb9;&#x3002;Ant Row / Col &#x59cb;&#x7ec8;&#x6309; 24 &#x4e2a;&#x903b;&#x8f91;&#x5355;&#x4f4d;&#x8ba1;&#x7b97;&#xff1b;Hero &#x7684; 48 px &#x7f51;&#x683c;&#x53ea;&#x7528;&#x4e8e;&#x54c1;&#x724c;&#x88c5;&#x9970;&#x3002;</tspan></text>
+<rect width="1440" height="398" transform="translate(48 177)" fill="white"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="72" y="210.26">01 / FIGMA PRESETS</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="72" y="244.1">&#x8bbe;&#x8ba1;&#x6863;&#x4f4d; &#xb7; &#x9009;&#x62e9;&#x4e0e;&#x5957;&#x7528;</tspan></text>
+<rect width="1392" height="35" transform="translate(72 262)" fill="#EAF1FC"/>
+<g clip-path="url(#clip3_33_2117)">
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="80" y="285.1">&#x8bbe;&#x8ba1;&#x6863;&#x4f4d;</tspan></text>
+</g>
+<g clip-path="url(#clip4_33_2117)">
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="330" y="285.1">&#x6837;&#x4f8b;&#x5bbd;&#x5ea6;</tspan></text>
+</g>
+<g clip-path="url(#clip5_33_2117)">
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="515" y="285.1">&#x89c6;&#x89c9;&#x680f;&#x6570;</tspan></text>
+</g>
+<g clip-path="url(#clip6_33_2117)">
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="690" y="285.1">&#x680f;&#x95f4;&#x8ddd;</tspan></text>
+</g>
+<g clip-path="url(#clip7_33_2117)">
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="870" y="285.1">Page &#x9875;&#x8fb9;&#x8ddd;</tspan></text>
+</g>
+<g clip-path="url(#clip8_33_2117)">
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1050" y="285.1">&#x5bf9;&#x5e94;&#x65ad;&#x70b9; &#xb7; &#x53c2;&#x8003;</tspan></text>
+</g>
+<g clip-path="url(#clip9_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="80" y="332.1">Desktop</tspan></text>
+</g>
+<g clip-path="url(#clip10_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="330" y="328.26">1440 px</tspan></text>
+</g>
+<g clip-path="url(#clip11_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="515" y="328.26">24 col</tspan></text>
+</g>
+<g clip-path="url(#clip12_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="690" y="328.26">16 px</tspan></text>
+</g>
+<g clip-path="url(#clip13_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="870" y="328.26">24 px / side</tspan></text>
+</g>
+<g clip-path="url(#clip14_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1050" y="332.1">xl &#x6863;&#x4ee3;&#x8868;&#x5bbd;&#x5ea6;</tspan></text>
+</g>
+<g clip-path="url(#clip15_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="80" y="379.1">Desktop SM</tspan></text>
+</g>
+<g clip-path="url(#clip16_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="330" y="375.26">1024 px</tspan></text>
+</g>
+<g clip-path="url(#clip17_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="515" y="375.26">12 col</tspan></text>
+</g>
+<g clip-path="url(#clip18_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="690" y="375.26">16 px</tspan></text>
+</g>
+<g clip-path="url(#clip19_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="870" y="375.26">24 px / side</tspan></text>
+</g>
+<g clip-path="url(#clip20_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1050" y="379.1">lg &#x6863;&#x4ee3;&#x8868;&#x5bbd;&#x5ea6;</tspan></text>
+</g>
+<g clip-path="url(#clip21_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="80" y="426.1">Tablet</tspan></text>
+</g>
+<g clip-path="url(#clip22_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="330" y="422.26">768 px</tspan></text>
+</g>
+<g clip-path="url(#clip23_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="515" y="422.26">12 col</tspan></text>
+</g>
+<g clip-path="url(#clip24_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="690" y="422.26">12 px</tspan></text>
+</g>
+<g clip-path="url(#clip25_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="870" y="422.26">16 px / side</tspan></text>
+</g>
+<g clip-path="url(#clip26_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1050" y="426.1">md &#x6863;&#x4ee3;&#x8868;&#x5bbd;&#x5ea6;</tspan></text>
+</g>
+<g clip-path="url(#clip27_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="80" y="473.1">Mobile</tspan></text>
+</g>
+<g clip-path="url(#clip28_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="330" y="469.26">480 px</tspan></text>
+</g>
+<g clip-path="url(#clip29_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="515" y="469.26">6 col</tspan></text>
+</g>
+<g clip-path="url(#clip30_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="690" y="469.26">8 px</tspan></text>
+</g>
+<g clip-path="url(#clip31_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="870" y="469.26">16 px / side</tspan></text>
+</g>
+<g clip-path="url(#clip32_33_2117)">
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1050" y="473.1">xs &#x6863;&#x4ee3;&#x8868;&#x5bbd;&#x5ea6;</tspan></text>
+</g>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="72" y="514.1">&#x5957;&#x7528;&#x65b9;&#x6cd5;&#xff1a;&#x9009;&#x4e2d; Frame &#x2192; &#x5e03;&#x5c40;&#x53c2;&#x8003;&#x7ebf; &#x2192; &#x6837;&#x5f0f; &#x2192; Ant v6 Grid&#x3002;&#x9875;&#x9762;&#x9009; Page&#xff08;&#x542b;&#x9875;&#x8fb9;&#x8ddd;&#xff09;&#xff0c;&#x5185;&#x5c42;&#x5185;&#x5bb9;&#x533a;&#x9009; Stretch&#xff08;&#x96f6;&#x9875;&#x8fb9;&#x8ddd;&#xff09;&#x3002;</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="72" y="549.1">&#x680f;&#x5bbd;&#x968f; Frame &#x62c9;&#x4f38;&#xff1b;&#x8bbe;&#x5907;&#x6863;&#x4f4d;&#x4e0d;&#x968f;&#x5bbd;&#x5ea6;&#x81ea;&#x52a8;&#x5207;&#x6362;&#x3002;&#x7f29;&#x653e;&#x5230;&#x4e0d;&#x540c;&#x8bbe;&#x5907;&#x65f6;&#xff0c;&#x624b;&#x52a8;&#x6362;&#x7528;&#x5bf9;&#x5e94;&#x9884;&#x8bbe;&#x3002;</tspan></text>
+<rect width="1440" height="196" transform="translate(48 599)" fill="white"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="72" y="632.26">02 / RUNTIME BREAKPOINTS</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="72" y="666.1">&#x4ee3;&#x7801;&#x65ad;&#x70b9; &#xb7; &#x6309;&#x5b9e;&#x9645;&#x89c6;&#x53e3;&#x751f;&#x6548;</tspan></text>
+<g clip-path="url(#clip33_33_2117)">
+<rect width="192" height="56" transform="translate(72 684)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="84" y="705.26">xs</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="84" y="727.26">&#60; 576 px</tspan></text>
+<rect width="192" height="56" transform="translate(272 684)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="284" y="705.26">sm</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="284" y="727.26">&#x2265; 576 px</tspan></text>
+<rect width="192" height="56" transform="translate(472 684)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="484" y="705.26">md</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="484" y="727.26">&#x2265; 768 px</tspan></text>
+<rect width="192" height="56" transform="translate(672 684)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="684" y="705.26">lg</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="684" y="727.26">&#x2265; 992 px</tspan></text>
+<rect width="192" height="56" transform="translate(872 684)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="884" y="705.26">xl</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="884" y="727.26">&#x2265; 1200 px</tspan></text>
+<rect width="192" height="56" transform="translate(1072 684)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="1084" y="705.26">xxl</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="1084" y="727.26">&#x2265; 1600 px</tspan></text>
+<rect width="192" height="56" transform="translate(1272 684)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="1284" y="705.26">xxxl</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="1284" y="727.26">&#x2265; 1920 px</tspan></text>
+</g>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="72" y="769.1">xs &#x662f;&#x9ed8;&#x8ba4;&#x5c0f;&#x5c4f;&#x8bbe;&#x7f6e;&#xff1b;&#x4ece; sm &#x8d77;&#x6309;&#x6700;&#x5c0f;&#x89c6;&#x53e3;&#x5bbd;&#x5ea6;&#x751f;&#x6548;&#x3002;Figma &#x7684; 480 / 768 / 1024 / 1440 &#x53ea;&#x662f;&#x4ee3;&#x8868;&#x753b;&#x5e03;&#x5bbd;&#x5ea6;&#xff0c;&#x4e0d;&#x662f;&#x4ee3;&#x7801;&#x65ad;&#x70b9;&#x3002;</tspan></text>
+<rect width="1440" height="231" transform="translate(48 819)" fill="white"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="72" y="852.26">03 / SPAN, OFFSET &#38; GUTTER</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="72" y="886.1">&#x8de8;&#x680f;&#x4e0e;&#x95f4;&#x8ddd; &#xb7; &#x4ece;&#x8bbe;&#x8ba1;&#x4ea4;&#x4ed8;&#x5230;&#x5b9e;&#x73b0;</tspan></text>
+<g clip-path="url(#clip34_33_2117)">
+<rect width="453.333" height="91" transform="translate(72 904)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="86" y="927.26">SPAN / OFFSET</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="86" y="956.1">&#x4e00;&#x884c;&#x5408;&#x8ba1; 24&#xff1b;span &#x8868;&#x793a;&#x5360;&#x7528;&#x5355;&#x4f4d;&#xff0c;offset &#x8868;&#x793a;&#x524d;&#x7f6e;&#x7a7a;&#x4f4d;&#x3002;&#x5408;&#x8ba1;&#x8d85;&#x8fc7; </tspan><tspan x="86" y="979.1">24 &#x65f6;&#x6362;&#x884c;&#x3002;</tspan></text>
+<rect width="453.333" height="91" transform="translate(541.333 904)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="555.333" y="927.26">GUTTER / MARGIN</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="555.333" y="956.1">gutter &#x662f;&#x5217;&#x4e0e;&#x5217;&#x4e4b;&#x95f4;&#x7684;&#x8ddd;&#x79bb;&#xff1b;&#x9875;&#x8fb9;&#x8ddd;&#x53e6;&#x7b97;&#x3002;&#x65b0;&#x9875;&#x9762;&#x4ee5;&#x672c;&#x9875;&#x9884;&#x8bbe;&#x4e3a;&#x8d77;</tspan><tspan x="555.333" y="979.1">&#x70b9;&#xff0c;&#x5de5;&#x4f5c;&#x533a;&#x53ef;&#x6309;&#x5bc6;&#x5ea6;&#x53e6;&#x8bbe;&#x3002;</tspan></text>
+<rect width="453.333" height="91" transform="translate(1010.67 904)" fill="#EAF1FC"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="1024.67" y="927.26">FIGMA &#x2192; ROW / COL</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1024.67" y="956.1">&#x6309; 24 / &#x89c6;&#x89c9;&#x680f;&#x6570;&#x6362;&#x7b97;&#xff1a;24 &#x680f;&#x65f6; 1 &#x5bf9; 1&#x3001;12 &#x680f;&#x65f6; 1 &#x5bf9; 2&#x3001;6 &#x680f;&#x65f6; 1 &#x5bf9; </tspan><tspan x="1024.67" y="979.1">4&#x3002;</tspan></text>
+</g>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="72" y="1024.1">&#x4ea4;&#x4ed8;&#x793a;&#x4f8b;&#xff1a;&#x4e3b;&#x533a; / &#x8f85;&#x533a;&#x5728; lg &#x8d77;&#x53d6; 16 / 8&#xff0c;md &#x53d6; 12 / 12&#xff0c;xs &#x5404;&#x53d6; 24 &#x5e76;&#x5806;&#x53e0;&#x3002;&#x4e0b;&#x65b9;&#x6837;&#x4f8b;&#x5c55;&#x793a;&#x540c;&#x4e00;&#x5185;&#x5bb9;&#x5982;&#x4f55;&#x8de8;&#x680f;&#x3002;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="48" y="1091.1">&#x6765;&#x6e90;&#xff1a;Ant Design System v6 Community &#xb7; Grid&#xff08;&#x4e0b;&#x65b9;&#x4fdd;&#x7559;&#x539f;&#x7248;&#x793a;&#x4f8b;&#xff09;&#xff1b;ant.design/components/grid&#xff08;&#x8fd0;&#x884c;&#x65f6;&#x89c4;&#x5219;&#xff09;&#x3002;</tspan></text>
+<rect width="1536" height="766" transform="translate(0 1185)" fill="#F7F7F4"/>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="48" y="1222.26">04 / RESPONSIVE SPAN EXAMPLES</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="48" y="1254.1">&#x540c;&#x4e00;&#x7ec4;&#x4e3b;&#x533a;&#x4e0e;&#x8f85;&#x533a;&#xff1a;&#x684c;&#x9762; 16 / 8&#xff0c;&#x5e73;&#x677f; 12 / 12&#xff0c;&#x79fb;&#x52a8;&#x7aef; 24 / 24 &#x5806;&#x53e0;&#x3002;&#x84dd;&#x6761;&#x663e;&#x793a;&#x89c6;&#x89c9;&#x680f;&#xff1b;&#x84dd;&#x8272;&#x5185;&#x5bb9;&#x5757;&#x6807;&#x6ce8; Ant &#x903b;&#x8f91;&#x8de8;&#x680f;&#x3002;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="48" y="1289.26">DESKTOP   /   1440 PX   /   24 COL</tspan></text>
+<rect width="1440" height="130" transform="translate(48 1301)" fill="white"/>
+<rect opacity="0.24" x="72" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="130.667" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="189.333" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="248" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="306.667" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="365.333" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="424" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="482.667" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="541.333" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="600" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="658.667" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="717.333" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="776" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="834.667" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="893.333" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="952" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1010.67" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1069.33" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1128" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1186.67" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1245.33" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1304" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1362.67" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1421.33" y="1312" width="42.6667" height="32" fill="#1F6FFF"/>
+<rect width="922.667" height="52" transform="translate(72 1359)" fill="#D7E6FF"/>
+<rect x="72" y="1359" width="3" height="52" fill="#1F6FFF"/>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="85" y="1381.1">&#x4e3b;&#x8981;&#x533a;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="85" y="1400.26">SPAN 16  /  16 VISUAL COL</tspan></text>
+<g clip-path="url(#clip35_33_2117)">
+<rect width="453.333" height="52" transform="translate(1010.67 1359)" fill="#EAF1FC"/>
+<rect x="1010.67" y="1359" width="3" height="52" fill="#1F6FFF"/>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1023.67" y="1381.1">&#x8f85;&#x52a9;&#x533a;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="1023.67" y="1400.26">SPAN 8  /  8 VISUAL COL</tspan></text>
+</g>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="48" y="1479.26">DESKTOP SM   /   1024 PX   /   12 COL</tspan></text>
+<rect width="1024" height="130" transform="translate(48 1491)" fill="white"/>
+<rect opacity="0.24" x="72" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="154.667" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="237.333" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="320" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="402.667" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="485.333" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="568" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="650.667" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="733.333" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="816" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="898.667" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="981.333" y="1502" width="66.6667" height="32" fill="#1F6FFF"/>
+<rect width="645.333" height="52" transform="translate(72 1549)" fill="#D7E6FF"/>
+<rect x="72" y="1549" width="3" height="52" fill="#1F6FFF"/>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="85" y="1571.1">&#x4e3b;&#x8981;&#x533a;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="85" y="1590.26">SPAN 16  /  8 VISUAL COL</tspan></text>
+<g clip-path="url(#clip36_33_2117)">
+<rect width="314.667" height="52" transform="translate(733.333 1549)" fill="#EAF1FC"/>
+<rect x="733.333" y="1549" width="3" height="52" fill="#1F6FFF"/>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="746.333" y="1571.1">&#x8f85;&#x52a9;&#x533a;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="746.333" y="1590.26">SPAN 8  /  4 VISUAL COL</tspan></text>
+</g>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="48" y="1669.26">TABLET   /   768 PX   /   12 COL</tspan></text>
+<rect width="768" height="130" transform="translate(48 1681)" fill="white"/>
+<rect opacity="0.24" x="64" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="126.333" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="188.667" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="251" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="313.333" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="375.667" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="438" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="500.333" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="562.667" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="625" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="687.333" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="749.667" y="1692" width="50.3333" height="32" fill="#1F6FFF"/>
+<rect width="362" height="52" transform="translate(64 1739)" fill="#D7E6FF"/>
+<rect x="64" y="1739" width="3" height="52" fill="#1F6FFF"/>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="77" y="1761.1">&#x4e3b;&#x8981;&#x533a;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="77" y="1780.26">SPAN 12  /  6 VISUAL COL</tspan></text>
+<rect width="362" height="52" transform="translate(438 1739)" fill="#EAF1FC"/>
+<rect x="438" y="1739" width="3" height="52" fill="#1F6FFF"/>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="451" y="1761.1">&#x8f85;&#x52a9;&#x533a;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="451" y="1780.26">SPAN 12  /  6 VISUAL COL</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="840" y="1669.26">MOBILE   /   480 PX   /   6 COL</tspan></text>
+<rect width="480" height="216" transform="translate(840 1681)" fill="white"/>
+<rect opacity="0.24" x="856" y="1692" width="68" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="932" y="1692" width="68" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1008" y="1692" width="68" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1084" y="1692" width="68" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1160" y="1692" width="68" height="32" fill="#1F6FFF"/>
+<rect opacity="0.24" x="1236" y="1692" width="68" height="32" fill="#1F6FFF"/>
+<rect width="448" height="52" transform="translate(856 1739)" fill="#D7E6FF"/>
+<rect x="856" y="1739" width="3" height="52" fill="#1F6FFF"/>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="869" y="1761.1">&#x4e3b;&#x8981;&#x533a;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="869" y="1780.26">SPAN 24  /  6 VISUAL COL</tspan></text>
+<rect width="448" height="52" transform="translate(856 1803)" fill="#EAF1FC"/>
+<rect x="856" y="1803" width="3" height="52" fill="#1F6FFF"/>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="869" y="1825.1">&#x8f85;&#x52a9;&#x533a;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="869" y="1844.26">SPAN 24  /  6 VISUAL COL</tspan></text>
+<text fill="#171717" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="856" y="1881.1">&#x7a84;&#x5c4f;&#x6362;&#x884c;&#xff1b;&#x6bcf;&#x4e2a;&#x533a;&#x5757;&#x5404;&#x5360;&#x4e00;&#x6574;&#x884c;&#x3002;</tspan></text>
+<text fill="#153A78" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="48" y="1932.1">&#x4e0b;&#x4e00;&#x7ec4;&#xff1a;Ant v6 Figma &#x539f;&#x59cb;&#x793a;&#x4f8b;&#xff08;&#x542b; Page &#x4e0e; Stretch&#xff09;&#x3002;</tspan></text>
+<defs>
+<clipPath id="clip0_33_2117">
+<rect width="1742" height="256" fill="white" transform="translate(40 2039)"/>
+</clipPath>
+<clipPath id="clip1_33_2117">
+<rect width="18" height="18" fill="white" transform="translate(48 2271)"/>
+</clipPath>
+<clipPath id="clip2_33_2117">
+<rect width="18" height="18" fill="white" transform="translate(405 2271)"/>
+</clipPath>
+<clipPath id="clip3_33_2117">
+<rect width="250" height="23" fill="white" transform="translate(80 268)"/>
+</clipPath>
+<clipPath id="clip4_33_2117">
+<rect width="185" height="23" fill="white" transform="translate(330 268)"/>
+</clipPath>
+<clipPath id="clip5_33_2117">
+<rect width="175" height="23" fill="white" transform="translate(515 268)"/>
+</clipPath>
+<clipPath id="clip6_33_2117">
+<rect width="180" height="23" fill="white" transform="translate(690 268)"/>
+</clipPath>
+<clipPath id="clip7_33_2117">
+<rect width="180" height="23" fill="white" transform="translate(870 268)"/>
+</clipPath>
+<clipPath id="clip8_33_2117">
+<rect width="381" height="23" fill="white" transform="translate(1050 268)"/>
+</clipPath>
+<clipPath id="clip9_33_2117">
+<rect width="250" height="23" fill="white" transform="translate(80 315)"/>
+</clipPath>
+<clipPath id="clip10_33_2117">
+<rect width="185" height="18" fill="white" transform="translate(330 315)"/>
+</clipPath>
+<clipPath id="clip11_33_2117">
+<rect width="175" height="18" fill="white" transform="translate(515 315)"/>
+</clipPath>
+<clipPath id="clip12_33_2117">
+<rect width="180" height="18" fill="white" transform="translate(690 315)"/>
+</clipPath>
+<clipPath id="clip13_33_2117">
+<rect width="180" height="18" fill="white" transform="translate(870 315)"/>
+</clipPath>
+<clipPath id="clip14_33_2117">
+<rect width="381" height="23" fill="white" transform="translate(1050 315)"/>
+</clipPath>
+<clipPath id="clip15_33_2117">
+<rect width="250" height="23" fill="white" transform="translate(80 362)"/>
+</clipPath>
+<clipPath id="clip16_33_2117">
+<rect width="185" height="18" fill="white" transform="translate(330 362)"/>
+</clipPath>
+<clipPath id="clip17_33_2117">
+<rect width="175" height="18" fill="white" transform="translate(515 362)"/>
+</clipPath>
+<clipPath id="clip18_33_2117">
+<rect width="180" height="18" fill="white" transform="translate(690 362)"/>
+</clipPath>
+<clipPath id="clip19_33_2117">
+<rect width="180" height="18" fill="white" transform="translate(870 362)"/>
+</clipPath>
+<clipPath id="clip20_33_2117">
+<rect width="381" height="23" fill="white" transform="translate(1050 362)"/>
+</clipPath>
+<clipPath id="clip21_33_2117">
+<rect width="250" height="23" fill="white" transform="translate(80 409)"/>
+</clipPath>
+<clipPath id="clip22_33_2117">
+<rect width="185" height="18" fill="white" transform="translate(330 409)"/>
+</clipPath>
+<clipPath id="clip23_33_2117">
+<rect width="175" height="18" fill="white" transform="translate(515 409)"/>
+</clipPath>
+<clipPath id="clip24_33_2117">
+<rect width="180" height="18" fill="white" transform="translate(690 409)"/>
+</clipPath>
+<clipPath id="clip25_33_2117">
+<rect width="180" height="18" fill="white" transform="translate(870 409)"/>
+</clipPath>
+<clipPath id="clip26_33_2117">
+<rect width="381" height="23" fill="white" transform="translate(1050 409)"/>
+</clipPath>
+<clipPath id="clip27_33_2117">
+<rect width="250" height="23" fill="white" transform="translate(80 456)"/>
+</clipPath>
+<clipPath id="clip28_33_2117">
+<rect width="185" height="18" fill="white" transform="translate(330 456)"/>
+</clipPath>
+<clipPath id="clip29_33_2117">
+<rect width="175" height="18" fill="white" transform="translate(515 456)"/>
+</clipPath>
+<clipPath id="clip30_33_2117">
+<rect width="180" height="18" fill="white" transform="translate(690 456)"/>
+</clipPath>
+<clipPath id="clip31_33_2117">
+<rect width="180" height="18" fill="white" transform="translate(870 456)"/>
+</clipPath>
+<clipPath id="clip32_33_2117">
+<rect width="381" height="23" fill="white" transform="translate(1050 456)"/>
+</clipPath>
+<clipPath id="clip33_33_2117">
+<rect width="1392" height="56" fill="white" transform="translate(72 684)"/>
+</clipPath>
+<clipPath id="clip34_33_2117">
+<rect width="1392" height="91" fill="white" transform="translate(72 904)"/>
+</clipPath>
+<clipPath id="clip35_33_2117">
+<rect width="453.333" height="52" fill="white" transform="translate(1010.67 1359)"/>
+</clipPath>
+<clipPath id="clip36_33_2117">
+<rect width="314.667" height="52" fill="white" transform="translate(733.333 1549)"/>
+</clipPath>
+</defs>
+</svg>
