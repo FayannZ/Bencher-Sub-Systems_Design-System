@@ -11,7 +11,7 @@
       "properties": {
         "Action#150:6": {
           "type": "BOOLEAN",
-          "defaultValue": false
+          "defaultValue": true
         },
         "Closable#150:7": {
           "type": "BOOLEAN",
@@ -69,7 +69,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"success\" variant=\"outlined\" showIcon /&gt;",
           "style": 0
         },
@@ -84,7 +84,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"success\" showIcon /&gt;",
           "style": 6
         },
@@ -99,7 +99,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"info\" variant=\"outlined\" showIcon /&gt;",
           "style": 7
         },
@@ -114,7 +114,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"info\" showIcon /&gt;",
           "style": 8
         },
@@ -129,7 +129,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"warning\" variant=\"outlined\" showIcon /&gt;",
           "style": 9
         },
@@ -144,7 +144,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"warning\" showIcon /&gt;",
           "style": 10
         },
@@ -159,7 +159,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"error\" variant=\"outlined\" showIcon /&gt;",
           "style": 11
         },
@@ -174,7 +174,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"error\" showIcon /&gt;",
           "style": 12
         },
@@ -189,7 +189,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"success\" banner variant=\"outlined\" showIcon /&gt;",
           "style": 13
         },
@@ -204,7 +204,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"info\" banner variant=\"outlined\" showIcon /&gt;",
           "style": 14
         },
@@ -219,7 +219,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"warning\" banner variant=\"outlined\" showIcon /&gt;",
           "style": 15
         },
@@ -234,7 +234,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 38,
+          "height": 40,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"error\" banner variant=\"outlined\" showIcon /&gt;",
           "style": 16
         },
@@ -249,7 +249,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"success\" description=\"Detailed description and advice.\" variant=\"outlined\" showIcon /&gt;",
           "style": 17
         },
@@ -264,7 +264,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"success\" description=\"Detailed description and advice.\" showIcon /&gt;",
           "style": 18
         },
@@ -279,7 +279,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"info\" description=\"Detailed description and advice.\" variant=\"outlined\" showIcon /&gt;",
           "style": 19
         },
@@ -294,7 +294,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"info\" description=\"Detailed description and advice.\" showIcon /&gt;",
           "style": 20
         },
@@ -309,7 +309,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"warning\" description=\"Detailed description and advice.\" variant=\"outlined\" showIcon /&gt;",
           "style": 21
         },
@@ -324,7 +324,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"warning\" description=\"Detailed description and advice.\" showIcon /&gt;",
           "style": 22
         },
@@ -339,7 +339,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"error\" description=\"Detailed description and advice.\" variant=\"outlined\" showIcon /&gt;",
           "style": 23
         },
@@ -354,7 +354,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"error\" description=\"Detailed description and advice.\" showIcon /&gt;",
           "style": 24
         },
@@ -369,7 +369,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"success\" description=\"Detailed description and advice.\" banner variant=\"outlined\" showIcon /&gt;",
           "style": 25
         },
@@ -384,7 +384,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"info\" description=\"Detailed description and advice.\" banner variant=\"outlined\" showIcon /&gt;",
           "style": 26
         },
@@ -399,7 +399,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"warning\" description=\"Detailed description and advice.\" banner variant=\"outlined\" showIcon /&gt;",
           "style": 27
         },
@@ -414,7 +414,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 138,
+          "height": 162,
           "description": "import { Alert } from 'antd';\n\n&lt;Alert message=\"Message\" type=\"error\" description=\"Detailed description and advice.\" banner variant=\"outlined\" showIcon /&gt;",
           "style": 28
         }
@@ -426,7 +426,7 @@
         "x": 24,
         "y": 74,
         "width": 360,
-        "height": 38,
+        "height": 40,
         "style": 0,
         "children": [
           {
@@ -434,7 +434,7 @@
             "name": "alert-icon",
             "type": "FRAME",
             "x": 12,
-            "y": 11,
+            "y": 12,
             "width": 24,
             "height": 16,
             "style": 1,
@@ -461,8 +461,8 @@
             "name": "alert-content",
             "type": "FRAME",
             "x": 36,
-            "y": 8,
-            "width": 312,
+            "y": 9,
+            "width": 256,
             "height": 22,
             "style": 3,
             "children": [
@@ -472,7 +472,7 @@
                 "type": "INSTANCE",
                 "x": 0,
                 "y": 0,
-                "width": 312,
+                "width": 256,
                 "height": 22,
                 "style": 4,
                 "source": {
@@ -491,7 +491,7 @@
             "y": 8,
             "width": 56,
             "height": 24,
-            "style": 5,
+            "style": 29,
             "source": {
               "id": "2:82379",
               "key": "cfeb291eb58dceab74df7b9f5fa10d9ae07c9541",
