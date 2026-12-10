@@ -4,6 +4,7 @@ Bencher 子系统设计规范。此版本由 Figma MCP 从 2026-12-09 的设计�
 
 ## 在项目中使用
 
+- WorkSpace 使用 React 组件、Ant Design 6 主题和公共 CSS 的方式见下节。
 - 引入 [bencher.css](styles/bencher.css) 即可使用 15 个品牌 CSS 变量和 6 个字阶类。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
 - 从 [图标索引](assets/icons/index.json) 按名称、类别和风格查找 825 个原始 SVG。品牌标志和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
 - 查阅 [Ant v6 规范表](tokens/ant-v6/) 中的 Seed、Map、Alias、Components、Colors、Responsive 和 Text Styles。JSON 保留原表中的明暗值、响应式列和别名，颜色透明度独立记录。
@@ -17,6 +18,59 @@ Bencher 子系统设计规范。此版本由 Figma MCP 从 2026-12-09 的设计�
 ```
 
 字阶类使用 Figma 指定的 Geist、Geist Mono、Noto Sans SC 和 Share Tech Mono。使用方加载字体后即可获得对应字形。[文字样式定义](typography/styles.json) · [双语字阶样张](typography/specimens.json)
+
+## WorkSpace 接入
+
+在已有 React、React DOM 和 Ant Design 6 的前端安装 Git 依赖。私有仓库使用团队现有的 GitHub 凭据。锁文件会记录此次安装的具体提交。
+
+```sh
+npm install 'git+https://github.com/FayannZ/Bencher-Sub-Systems_Design-System.git#main'
+```
+
+组件从 `@bencher/design-system` 导入，主题从 `@bencher/design-system/theme` 导入。在应用入口引入一次 `@bencher/design-system/styles.css`，即可同时使用品牌样式与公共变量。
+
+```tsx
+import { ConfigProvider } from "antd";
+import { Button, DataTable, PageLayout, type DataTableColumns } from "@bencher/design-system";
+import { bencherTheme } from "@bencher/design-system/theme";
+import "@bencher/design-system/styles.css";
+
+type Task = { id: string; name: string };
+const columns: DataTableColumns<Task> = [{ title: "任务", dataIndex: "name" }];
+
+export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }) {
+  return (
+    <ConfigProvider theme={bencherTheme}>
+      <PageLayout header="任务管理">
+        <Button type="primary" onClick={onCreate}>新建任务</Button>
+        <DataTable<Task> rowKey="id" columns={columns} dataSource={rows} />
+      </PageLayout>
+    </ConfigProvider>
+  );
+}
+```
+
+`Button` 和 `DataTable` 直接复用同一份 AntD Button 和 Table，保留尺寸、状态、ref、表格行类型以及排序、分页和选择事件。`PageLayout` 用 AntD Layout 组合可选的 `header`、`sidebar`、`footer` 和主内容，默认使用浅色布局变体。通过 `headerProps` 和 `siderProps` 可配置页头和侧栏。在已有页面外壳中可单独导入按钮和表格。
+
+| 公共 CSS 变量示例 | 用途 |
+| --- | --- |
+| `--ws-color-primary`、`--ws-color-bg-container` | 工作台操作和容器的语义色 |
+| `--ws-font-family`、`--ws-font-size`、`--ws-line-height` | 正文字体、字号和行高 |
+| `--ws-space-4`、`--ws-radius` | 通用间距和圆角 |
+| `--ws-control-height-sm`、`--ws-control-height` | 小号和常规控件高度 |
+| `--ws-shadow-elevated`、`--ws-shadow-button-primary` | 浮层和主按钮阴影 |
+
+默认使用亮色。暗色时向 `ConfigProvider` 传入同一主题入口导出的 `bencherDarkTheme`，同时在 `<html>` 设置 `data-bencher-theme="dark"`，使自定义 CSS 和弹层使用一致的模式。品牌 Hero 使用独立的 `--bencher-*` 变量。[全部公共变量](styles/tokens.css)
+
+### 已有页面迁移
+
+把 WorkSpace 外层 `ConfigProvider` 接到 DS 主题后，直接从 `antd` 导入的已有组件也会继承该配置。管理布局的内层 `ConfigProvider` 及页面 CSS 仍可覆盖它。例如，要让管理页小按钮跟随 DS 的高度，需一并检查外层和内层的 `token.controlHeightSM`、`components.Button.controlHeightSM` 以及显式的 CSS 高度。
+
+### 同步设计改动
+
+公共 CSS 和主题在构建时读取同一份 Figma 快照。常规控件高度取自 [Seed](tokens/ant-v6/seed.json) 的 `controlHeight`，小号和大号取自 [Map](tokens/ant-v6/map.json) 的 `controlHeightSM/LG`；按钮、表格和布局的专属参数来自 [Components](tokens/ant-v6/components.json)。浮层阴影取自 [Modal 默认图层](components/ant-modal.json) 的叠加阴影。
+
+同步快照后运行 `npm ci` 和 `npm test`，将有差异的 `styles/tokens.css` 与 `dist/` 一起提交。Git 包自带 ESM 和类型声明。只在业务 CSS 中覆写变量会影响引用该变量的元素；需要同时调整现有 AntD 组件时，更新源 token 并重新构建，或在消费端显式覆盖主题。
 
 ## 设计资源索引
 

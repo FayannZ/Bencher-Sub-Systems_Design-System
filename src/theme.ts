@@ -1,0 +1,20 @@
+import { theme, type ThemeConfig } from "antd";
+import { light, dark } from "./generated/theme-values.js";
+
+export const bencherTheme: ThemeConfig = light;
+export const bencherDarkTheme: ThemeConfig = {
+  ...dark,
+  algorithm(seed) {
+    // Figma already supplies the final dark semantic colors. Preserve them after
+    // AntD derives its other dark tokens, including in nested ConfigProviders.
+    return {
+      ...theme.darkAlgorithm(seed),
+      colorPrimary: seed.colorPrimary,
+      colorSuccess: seed.colorSuccess,
+      colorWarning: seed.colorWarning,
+      colorError: seed.colorError,
+      colorInfo: seed.colorInfo,
+      colorLink: seed.colorLink,
+    };
+  },
+};

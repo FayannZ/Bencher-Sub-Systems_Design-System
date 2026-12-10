@@ -1,0 +1,27 @@
+import { createRef } from "react";
+import { ConfigProvider, type ThemeConfig } from "antd";
+import { Button, DataTable, PageLayout, type DataTableColumns } from "@bencher/design-system";
+import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
+import "@bencher/design-system/styles.css";
+
+type Task = { id: number; title: string };
+const rows: Task[] = [{ id: 1, title: "任务" }];
+const columns: DataTableColumns<Task> = [
+  { title: "任务", render: (_, task) => task.title.toUpperCase() },
+];
+const themes: ThemeConfig[] = [bencherTheme, bencherDarkTheme];
+
+export const screen = (
+  <ConfigProvider theme={themes[0]}>
+    <PageLayout header="任务管理" sidebar="项目" siderProps={{ width: 224 }}>
+      <Button type="primary" size="small" ref={createRef<HTMLButtonElement>()}>新建</Button>
+      <DataTable<Task> columns={columns} dataSource={rows} rowKey={task => task.id} />
+    </PageLayout>
+  </ConfigProvider>
+);
+
+// The public component must continue to infer row types without an explicit generic.
+export const inferred = <DataTable dataSource={rows} rowKey={task => {
+  // @ts-expect-error A missing field must not be accepted as an untyped row.
+  return task.missing;
+}} />;

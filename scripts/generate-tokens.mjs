@@ -1,0 +1,131 @@
+// Emit both public surfaces from the checked-in Figma export. No Figma access is needed to build.
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+
+const root = new URL("../", import.meta.url);
+function readRows(table) {
+  const file = new URL(`tokens/ant-v6/${table}.json`, root);
+  return JSON.parse(readFileSync(file, "utf8")).groups.flatMap(group => group.rows);
+}
+
+const globals = ["colors", "seed", "map", "alias"].flatMap(readRows);
+// Button/groupBorderColor belongs to AntD's internal deprecated Button.Group implementation.
+const componentRows = readRows("components").filter(row =>
+  /^(Button|Table|Layout)\//.test(row.name) && row.name !== "Button/groupBorderColor"
+);
+const definitions = new Map([...globals, ...componentRows].map(row => [row.name, row.values]));
+
+// The export stores surface elevation on the modal's default layer rather than in the token table.
+const modals = JSON.parse(readFileSync(new URL("components/ant-modal.json", root), "utf8"));
+const modalBase = modals.components.find(component => component.id === "2:81678");
+if (!modalBase) throw new Error("Cannot locate the Figma modal surface for boxShadow");
+const effects = modals.styles[modalBase.defaultLayer.style].effects ?? [];
+const shadows = effects.filter(effect => effect.visible && effect.type === "DROP_SHADOW");
+const elevation = shadows.map(({ offset, radius, spread, color }) => {
+  const rgb = [color.r, color.g, color.b].map(value => Math.round(value * 255));
+  return `${offset.x}px ${offset.y}px ${radius}px ${spread}px rgba(${rgb.join(", ")}, ${Number(color.a.toFixed(4))})`;
+}).join(", ") || "none";
+definitions.set("boxShadow", { Light: elevation, Dark: elevation });
+
+// Public names stay stable when a design value changes. Keep lengths distinct from unitless values.
+const lengths = {
+  "space-1": "sizeXXS", "space-2": "sizeXS", "space-3": "sizeSM", "space-4": "size",
+  "space-5": "sizeMD", "space-6": "sizeLG", "space-8": "sizeXL", "space-12": "sizeXXL",
+  "radius-xs": "borderRadiusXS", "radius-sm": "borderRadiusSM", "radius": "borderRadius",
+  "radius-lg": "borderRadiusLG", "radius-pill": "borderRadiusFull",
+  "font-size-sm": "fontSizeSM", "font-size": "fontSize", "font-size-lg": "fontSizeLG",
+  "font-size-h1": "fontSizeHeading1", "font-size-h2": "fontSizeHeading2", "font-size-h3": "fontSizeHeading3",
+  "font-size-h4": "fontSizeHeading4", "font-size-h5": "fontSizeHeading5",
+  "control-height-sm": "controlHeightSM", "control-height": "controlHeight", "control-height-lg": "controlHeightLG",
+  "sidebar-width": "layout/sidebarWidthMD",
+};
+const values = {
+  "color-primary": "colorPrimary", "color-primary-hover": "colorPrimaryHover", "color-primary-active": "colorPrimaryActive",
+  "color-success": "colorSuccess", "color-warning": "colorWarning", "color-error": "colorError", "color-info": "colorInfo",
+  "color-text": "colorText", "color-text-secondary": "colorTextSecondary", "color-text-disabled": "colorTextDisabled",
+  "color-bg-layout": "colorBgLayout", "color-bg-container": "colorBgContainer", "color-bg-elevated": "colorBgElevated",
+  "color-border": "colorBorder", "color-border-secondary": "colorBorderSecondary",
+  "font-family": "fontFamily", "font-mono": "fontFamilyCode", "font-weight-strong": "fontWeightStrong", "line-height": "lineHeight",
+  "shadow-elevated": "boxShadow", "shadow-button": "Button/defaultShadow", "shadow-button-primary": "Button/primaryShadow",
+  "shadow-button-danger": "Button/dangerShadow",
+};
+
+// Only AntD global tokens belong under ThemeConfig.token. Layout/sidebarWidthMD and
+// borderRadiusFull are Figma-only. Component overrides are emitted in their own namespaces.
+const globalKeys = [
+  ...Object.values(lengths).filter(name => !["layout/sidebarWidthMD", "borderRadiusFull"].includes(name)),
+  ...Object.values(values).filter(name => !name.includes("/")),
+  "colorLink", "colorLinkHover", "colorLinkActive", "colorBgBase", "colorTextBase",
+  "colorTextTertiary", "colorTextQuaternary", "colorFill", "colorFillSecondary", "colorFillTertiary",
+  "colorFillQuaternary", "colorPrimaryBg", "colorPrimaryBgHover", "colorPrimaryBorder",
+  "colorPrimaryBorderHover", "colorPrimaryText", "colorPrimaryTextHover", "colorPrimaryTextActive",
+  ...globals.map(row => row.name).filter(name =>
+    /^color(Success|Warning|Error|Info)(Bg|Border|Text|Hover|Active)/.test(name)
+  ),
+  "paddingXXS", "paddingXS", "paddingSM", "padding", "paddingMD", "paddingLG", "paddingXL",
+  "marginXXS", "marginXS", "marginSM", "margin", "marginMD", "marginLG", "marginXL", "marginXXL",
+  "lineHeightSM", "lineHeightLG",
+];
+
+function resolve(name, mode, path = []) {
+  if (path.includes(name)) throw new Error(`Circular token alias: ${[...path, name].join(" -> ")}`);
+  const raw = definitions.get(name)?.[mode];
+  if (raw == null) throw new Error(`Missing ${mode} value for ${name}`);
+  if (typeof raw === "object") {
+    if (!/^#[\da-f]{6}$/i.test(raw.color) || !/^\d+(\.\d+)?%$/.test(raw.opacity)) {
+      throw new Error(`Invalid color and opacity in ${name}`);
+    }
+    const rgb = raw.color.slice(1).match(/../g).map(hex => parseInt(hex, 16));
+    return `rgba(${rgb.join(", ")}, ${parseFloat(raw.opacity) / 100})`;
+  }
+  if (definitions.has(raw)) return resolve(raw, mode, [...path, name]);
+  if (name === "fontFamily" || name === "fontFamilyCode") {
+    const fallback = name === "fontFamily" ? 'system-ui, "Noto Sans SC", sans-serif' : "ui-monospace, monospace";
+    return raw.includes(",") ? raw : `${JSON.stringify(raw)}, ${fallback}`;
+  }
+  if (/^-?\d+(\.\d+)?$/.test(raw)) return Number(raw);
+  if (raw !== "none" && /^[a-z][\w/]*$/i.test(raw)) throw new Error(`Unresolved token ${raw} in ${name}`);
+  return raw;
+}
+
+function makeTheme(mode) {
+  const token = Object.fromEntries(globalKeys.map(name => [name, resolve(name, mode)]));
+  const components = { Button: {}, Table: {}, Layout: {} };
+  for (const row of componentRows) {
+    const [component, key] = row.name.split("/");
+    components[component][key] = resolve(row.name, mode);
+  }
+  return { token, components };
+}
+
+function cssVariables(mode) {
+  const variables = {};
+  for (const [property, key] of Object.entries(lengths)) {
+    const length = resolve(key, mode);
+    if (typeof length !== "number") throw new Error(`Expected a length for ${key}`);
+    variables[property] = `${length}px`;
+  }
+  for (const [property, key] of Object.entries(values)) variables[property] = resolve(key, mode);
+  return variables;
+}
+
+const light = cssVariables("Light");
+const dark = cssVariables("Dark");
+function cssBlock(selector, entries) {
+  const lines = entries.map(([key, value]) => `  --ws-${key}: ${value};`);
+  return `${selector} {\n${lines.join("\n")}\n}`;
+}
+
+const banner = "Generated from tokens/ant-v6 by npm run build.";
+const changedInDark = Object.entries(dark).filter(([key, value]) => value !== light[key]);
+writeFileSync(new URL("styles/tokens.css", root), [
+  `/* ${banner} */`,
+  cssBlock(':root, [data-bencher-theme="light"]', Object.entries(light)),
+  cssBlock('[data-bencher-theme="dark"]', changedInDark),
+].join("\n\n") + "\n");
+
+mkdirSync(new URL("src/generated/", root), { recursive: true });
+const themes = ["Light", "Dark"].map(mode =>
+  `export const ${mode.toLowerCase()}: ThemeConfig = ${JSON.stringify(makeTheme(mode), null, 2)};\n`
+);
+writeFileSync(new URL("src/generated/theme-values.ts", root),
+  `// ${banner}\nimport type { ThemeConfig } from "antd";\n\n${themes.join("\n")}`);
