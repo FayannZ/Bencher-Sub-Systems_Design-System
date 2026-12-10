@@ -30,8 +30,7 @@ npm install 'git+https://github.com/FayannZ/Bencher-Sub-Systems_Design-System.gi
 组件从 `@bencher/design-system` 导入，主题从 `@bencher/design-system/theme` 导入。在应用入口引入一次 `@bencher/design-system/styles.css`，即可同时使用品牌样式与公共变量。
 
 ```tsx
-import { ConfigProvider } from "antd";
-import { Button, DataTable, PageLayout, type DataTableColumns } from "@bencher/design-system";
+import { Button, ConfigProvider, DataTable, PageLayout, type DataTableColumns } from "@bencher/design-system";
 import { bencherTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
 
@@ -50,7 +49,7 @@ export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }
 }
 ```
 
-`Button` 和 `DataTable` 直接复用同一份 AntD Button 和 Table，保留尺寸、状态、ref、表格行类型以及排序、分页和选择事件。`PageLayout` 用 AntD Layout 组合可选的 `header`、`sidebar`、`footer` 和主内容，默认使用浅色布局变体。通过 `headerProps` 和 `siderProps` 可配置页头和侧栏。在已有页面外壳中可单独导入按钮和表格。
+`Button` 和 `DataTable` 沿用 AntD Button 和 Table 的交互与类型，保留尺寸、状态、ref、表格行类型以及排序、分页和选择事件。`PageLayout` 用 AntD Layout 组合可选的 `header`、`sidebar`、`footer` 和主内容，默认使用浅色布局变体。通过 `headerProps` 和 `siderProps` 可配置页头和侧栏。在已有页面外壳中可单独导入按钮和表格。
 
 从同一入口导入 `Row` 和 `Col` 即可使用 24 个逻辑栏。按设计稿配置主区与辅区时，可以给 `Row` 传入 `gutter="var(--ws-grid-gutter)"`，两个 `Col` 分别使用 `xs={24} md={12} lg={16}` 和 `xs={24} md={12} lg={8}`。页面容器可使用 `padding-inline: var(--ws-grid-page-margin)`。视觉栏数、栏间距和页边距随视口在 768、992 和 1200 px 切换。Figma 的 480、768、1024 和 1440 px 是四张示例画板的宽度。[Grid 预设和断点](tokens/grid.json)
 
@@ -66,19 +65,64 @@ export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }
 
 默认使用亮色。暗色时向 `ConfigProvider` 传入同一主题入口导出的 `bencherDarkTheme`，同时在 `<html>` 设置 `data-bencher-theme="dark"`，使自定义 CSS 和弹层使用一致的模式。品牌 Hero 使用独立的 `--bencher-*` 变量。[全部公共变量](styles/tokens.css)
 
+### 组件和图标
+
+产品组件和类型统一从 `@bencher/design-system` 导入。包转出了 Ant Design 6 的公共 API，保留复合组件、静态方法和泛型。下面列出设计页对应的常用入口。
+
+| 设计页 | 产品代码 |
+| --- | --- |
+| Layout、Grid | `PageLayout`、`Layout.Header / Sider / Content / Footer`、`Row`、`Col` |
+| Button、Icon | `Button`、`Icon`；`startIcon` 和 `endIcon` 可分别显示，也可同时显示 |
+| Input、Form | `Input`、`Input.Password / TextArea / Search`、`Form`、`Form.Item / List / useForm` |
+| Table、Typography | `Table`、`DataTable`、`Typography.Title / Text / Paragraph / Link` |
+| Menu、Tabs、Select | `Menu`、`Tabs`、`Select`，用 `items` 或 `options` 配置子项 |
+| Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty` |
+| Modal、Message | `Modal`、`message`；用 `App.useApp()` 的 `modal` 和 `message` 继承当前主题 |
+| Pagination、Checkbox、DatePicker、Switch | `Pagination`、`Checkbox.Group`、`DatePicker.RangePicker`、`Switch` 及各自的基础控件 |
+| 品牌组件 | `PixelArrow`、`HeroGridTile`；单元格可随悬停激活，也可由 `active` 控制 |
+
+```tsx
+import { Button, Form, Icon, Input, Modal } from "@bencher/design-system";
+
+export function ProjectDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
+  return (
+    <Modal title="新建项目" open={open} onCancel={onClose} footer={null}>
+      <Form onFinish={onClose}>
+        <Form.Item name="name" label="项目名称" rules={[{ required: true }]}><Input /></Form.Item>
+        <Button type="primary" htmlType="submit"
+          startIcon={<Icon name="outlined/plus" />}
+          endIcon={<Icon name="outlined/right" />}>创建项目</Button>
+      </Form>
+    </Modal>
+  );
+}
+```
+
+只传一个图标即可单独显示一侧。原有 `icon` 和 `iconPlacement` 用法继续可用；指定 DS 图标槽时，槽位决定图标位置。`Icon` 的 `name` 取图标索引中 SVG 的相对路径（如 `outlined/plus`，省略扩展名），编辑器会补全。单色图标继承文字颜色，双色图标保留原稿配色。单独表达含义的图标可传 `label`，纯图标按钮应传 `aria-label`。[原始图标索引](assets/icons/index.json)
+
 ### 已有页面迁移
 
 把 WorkSpace 外层 `ConfigProvider` 接到 DS 主题后，直接从 `antd` 导入的已有组件也会继承该配置。管理布局的内层 `ConfigProvider` 及页面 CSS 仍可覆盖它。例如，要让管理页小按钮跟随 DS 的高度，需一并检查外层和内层的 `token.controlHeightSM`、`components.Button.controlHeightSM` 以及显式的 CSS 高度。
 
 ### 同步设计改动
 
-公共 CSS 和主题在构建时读取同一份 Figma 快照。常规控件高度取自 [Seed](tokens/ant-v6/seed.json) 的 `controlHeight`，小号和大号取自 [Map](tokens/ant-v6/map.json) 的 `controlHeightSM/LG`；按钮、表格和布局的专属参数来自 [Components](tokens/ant-v6/components.json)。浮层阴影取自 [Modal 默认图层](components/ant-modal.json) 的叠加阴影。
+公共 CSS 和主题在构建时读取同一份 Figma 快照。常规控件高度取自 [Seed](tokens/ant-v6/seed.json) 的 `controlHeight`，小号和大号取自 [Map](tokens/ant-v6/map.json) 的 `controlHeightSM/LG`；各组件的专属参数来自 [Components](tokens/ant-v6/components.json)。浮层阴影取自 [Modal 默认图层](components/ant-modal.json) 的叠加阴影。
 
 同步快照后运行 `npm ci` 和 `npm test`，将有差异的 `styles/tokens.css` 与 `dist/` 一起提交。Git 包自带 ESM 和类型声明。只在业务 CSS 中覆写变量会影响引用该变量的元素；需要同时调整现有 AntD 组件时，更新源 token 并重新构建，或在消费端显式覆盖主题。
 
 ## 设计资源索引
 
 共 27 页，含 122 个组件集和 18 个独立组件，合计 2,741 个变体或独立组件。画板保留 Figma 原生导出的外观，含位图的组件总览使用 PNG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
+
+每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
+
+下面的命令会列出禁用实心按钮的直接子层和可见性开关。
+
+```sh
+jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyReferences}' figma/nodes/ant-button.json
+```
+
+同步图层时，在 Figma MCP 中运行 [逐页读取函数](scripts/figma-page-layers.js)。用[独立盘点函数](scripts/figma-layer-inventory.js)统计节点数、自身隐藏数以及先序遍历的 ID、父 ID、可见性指纹。将清单 `[{id,count,hidden,h}, ...]` 保存为 `inventory.json`，分段结果按 `2_7-0.json`（页 ID 与起始序号）命名，然后运行 `node scripts/import-page-layers.mjs <目录>` 和 `npm test`。导入和测试都会核对父子关系、隐藏状态、样式引用与组件键。
 
 | Figma 页面 | 离线画板 | 组件定义 |
 | --- | --- | --- |

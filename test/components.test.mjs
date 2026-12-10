@@ -1,0 +1,65 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import { createElement as h } from "react";
+import { renderToStaticMarkup as html } from "react-dom/server";
+import * as native from "antd";
+import * as ds from "@bencher/design-system";
+import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
+
+test("native component pages keep their interactive APIs and compound members", () => {
+  for (const name of ["Layout", "Row", "Col", "Input", "Table", "Form", "Modal", "Typography", "Menu",
+    "Tabs", "Select", "Card", "Tag", "Alert", "Pagination", "Checkbox", "DatePicker", "Switch", "message", "Empty"]) {
+    assert.equal(ds[name], native[name], name);
+  }
+  assert.equal(ds.Button.Group, native.Button.Group);
+  assert.equal(ds.DataTable, native.Table);
+  for (const component of [ds.Form.Item, ds.Input.Password, ds.DatePicker.RangePicker, ds.Checkbox.Group]) assert.ok(component);
+  for (const theme of [bencherTheme, bencherDarkTheme]) {
+    assert.equal(typeof theme.components.Input.paddingBlock, "number");
+    assert.ok(theme.components.Modal);
+    assert.ok(theme.components.Form);
+  }
+});
+
+test("button icon slots preserve sides, native state, and link rendering", () => {
+  const icon = side => h(ds.Icon, { name: "outlined/plus", "data-side": side });
+  const start = html(h(ds.Button, { startIcon: icon("start"), disabled: true }, "New"));
+  const end = html(h(ds.Button, { endIcon: icon("end") }, "New"));
+  assert.match(start, /disabled/);
+  assert.doesNotMatch(start, /ant-btn-icon-end/);
+  assert.match(end, /ant-btn-icon-end/);
+  const both = html(h(ds.Button, { startIcon: icon("start"), endIcon: icon("end"), href: "/new" }, "New"));
+  assert.match(both, /href="\/new"/);
+  assert.ok(both.indexOf('data-side="start"') < both.indexOf(">New<"));
+  assert.ok(both.indexOf('data-side="end"') > both.indexOf(">New<"));
+  assert.match(html(h(ds.Button, { icon: icon("end"), iconPlacement: "end", "aria-label": "Add" })), /ant-btn-icon-only/);
+});
+
+test("every icon key renders its own source SVG and brand states keep their artwork", () => {
+  const root = new URL("../", import.meta.url);
+  const icons = JSON.parse(readFileSync(new URL("assets/icons/index.json", root)));
+  for (const { path } of icons) {
+    const name = path.slice("assets/icons/".length, -4);
+    const markup = html(h(ds.Icon, { name, label: name }));
+    assert.ok(markup.includes(readFileSync(new URL(path, root)).toString("base64")), name);
+  }
+  assert.match(html(h(ds.PixelArrow, { alt: "Bencher" })), /alt="Bencher"/);
+  assert.match(html(h(ds.HeroGridTile, { active: true })), /data-active="true"/);
+});
+
+test("both initially hidden icon slots remain attached to the disabled Button variant", () => {
+  const page = JSON.parse(readFileSync(new URL("../figma/nodes/ant-button.json", import.meta.url)));
+  const variant = page.layers.find(node => node.id === "2:49714");
+  assert.equal(variant?.type, "COMPONENT");
+  const slots = page.layers.filter(node => node.parent === variant.id && node.type === "INSTANCE");
+  assert.deepEqual(slots.map(node => [node.id, node.visible, node.propertyReferences.visible]), [
+    ["2:49715", false, "Icon Placement Start#67:4"],
+    ["2:49717", false, "Icon Placement End#138:0"],
+  ]);
+  for (const slot of slots) {
+    assert.ok(slot.source.key);
+    assert.ok(Object.values(slot.properties).some(prop => prop.type === "INSTANCE_SWAP"));
+    assert.ok(page.layers.some(node => node.parent === slot.id), "Missing children of " + slot.id);
+  }
+});

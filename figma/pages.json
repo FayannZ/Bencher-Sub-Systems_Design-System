@@ -9,7 +9,8 @@
       "board": "boards/bencher-design.svg",
       "layers": "figma/layers/bencher-design.xml",
       "componentFamilies": 0,
-      "componentsIncludingVariants": 0
+      "componentsIncludingVariants": 0,
+      "nodeSnapshot": "figma/nodes/bencher-design.json"
     },
     {
       "id": "2:2",
@@ -19,7 +20,8 @@
       "layers": "figma/layers/brand-components.xml",
       "componentFamilies": 2,
       "componentsIncludingVariants": 3,
-      "catalog": "components/brand-components.json"
+      "catalog": "components/brand-components.json",
+      "nodeSnapshot": "figma/nodes/brand-components.json"
     },
     {
       "id": "2:3",
@@ -28,7 +30,8 @@
       "board": "boards/typography.svg",
       "layers": "figma/layers/typography.xml",
       "componentFamilies": 0,
-      "componentsIncludingVariants": 0
+      "componentsIncludingVariants": 0,
+      "nodeSnapshot": "figma/nodes/typography.json"
     },
     {
       "id": "2:4",
@@ -38,7 +41,8 @@
       "layers": "figma/layers/ant-components-overview.xml",
       "componentFamilies": 1,
       "componentsIncludingVariants": 1,
-      "catalog": "components/ant-components-overview.json"
+      "catalog": "components/ant-components-overview.json",
+      "nodeSnapshot": "figma/nodes/ant-components-overview.json"
     },
     {
       "id": "2:5",
@@ -47,7 +51,8 @@
       "board": "boards/ant-variables-tokens.svg",
       "layers": "figma/layers/ant-variables-tokens.xml",
       "componentFamilies": 0,
-      "componentsIncludingVariants": 0
+      "componentsIncludingVariants": 0,
+      "nodeSnapshot": "figma/nodes/ant-variables-tokens.json"
     },
     {
       "id": "2:6",
@@ -57,7 +62,8 @@
       "layers": "figma/layers/ant-layout.xml",
       "componentFamilies": 7,
       "componentsIncludingVariants": 22,
-      "catalog": "components/ant-layout.json"
+      "catalog": "components/ant-layout.json",
+      "nodeSnapshot": "figma/nodes/ant-layout.json"
     },
     {
       "id": "33:2117",
@@ -66,7 +72,8 @@
       "board": "boards/ant-grid.svg",
       "layers": "figma/layers/ant-grid.xml",
       "componentFamilies": 0,
-      "componentsIncludingVariants": 0
+      "componentsIncludingVariants": 0,
+      "nodeSnapshot": "figma/nodes/ant-grid.json"
     },
     {
       "id": "2:7",
@@ -76,7 +83,8 @@
       "layers": "figma/layers/ant-button.xml",
       "componentFamilies": 3,
       "componentsIncludingVariants": 1080,
-      "catalog": "components/ant-button.json"
+      "catalog": "components/ant-button.json",
+      "nodeSnapshot": "figma/nodes/ant-button.json"
     },
     {
       "id": "2:8",
@@ -86,7 +94,8 @@
       "layers": "figma/layers/ant-input.xml",
       "componentFamilies": 14,
       "componentsIncludingVariants": 354,
-      "catalog": "components/ant-input.json"
+      "catalog": "components/ant-input.json",
+      "nodeSnapshot": "figma/nodes/ant-input.json"
     },
     {
       "id": "2:9",
@@ -96,7 +105,8 @@
       "layers": "figma/layers/ant-table.xml",
       "componentFamilies": 15,
       "componentsIncludingVariants": 231,
-      "catalog": "components/ant-table.json"
+      "catalog": "components/ant-table.json",
+      "nodeSnapshot": "figma/nodes/ant-table.json"
     },
     {
       "id": "2:10",
@@ -106,7 +116,8 @@
       "layers": "figma/layers/ant-typography.xml",
       "componentFamilies": 6,
       "componentsIncludingVariants": 147,
-      "catalog": "components/ant-typography.json"
+      "catalog": "components/ant-typography.json",
+      "nodeSnapshot": "figma/nodes/ant-typography.json"
     },
     {
       "id": "2:11",
@@ -116,7 +127,8 @@
       "layers": "figma/layers/ant-menu.xml",
       "componentFamilies": 20,
       "componentsIncludingVariants": 104,
-      "catalog": "components/ant-menu.json"
+      "catalog": "components/ant-menu.json",
+      "nodeSnapshot": "figma/nodes/ant-menu.json"
     },
     {
       "id": "2:12",
@@ -126,7 +138,8 @@
       "layers": "figma/layers/ant-form.xml",
       "componentFamilies": 7,
       "componentsIncludingVariants": 55,
-      "catalog": "components/ant-form.json"
+      "catalog": "components/ant-form.json",
+      "nodeSnapshot": "figma/nodes/ant-form.json"
     },
     {
       "id": "2:75718",
@@ -135,7 +148,8 @@
       "board": "boards/ant-colors.svg",
       "layers": "figma/layers/ant-colors.xml",
       "componentFamilies": 0,
-      "componentsIncludingVariants": 0
+      "componentsIncludingVariants": 0,
+      "nodeSnapshot": "figma/nodes/ant-colors.json"
     },
     {
       "id": "2:75719",
@@ -145,7 +159,8 @@
       "layers": "figma/layers/ant-tabs.xml",
       "componentFamilies": 4,
       "componentsIncludingVariants": 152,
-      "catalog": "components/ant-tabs.json"
+      "catalog": "components/ant-tabs.json",
+      "nodeSnapshot": "figma/nodes/ant-tabs.json"
     },
     {
       "id": "2:75720",
@@ -155,7 +170,8 @@
       "layers": "figma/layers/ant-select.xml",
       "componentFamilies": 10,
       "componentsIncludingVariants": 127,
-      "catalog": "components/ant-select.json"
+      "catalog": "components/ant-select.json",
+      "nodeSnapshot": "figma/nodes/ant-select.json"
     },
     {
       "id": "2:75721",
@@ -165,7 +181,8 @@
       "layers": "figma/layers/ant-card.xml",
       "componentFamilies": 11,
       "componentsIncludingVariants": 48,
-      "catalog": "components/ant-card.json"
+      "catalog": "components/ant-card.json",
+      "nodeSnapshot": "figma/nodes/ant-card.json"
     },
     {
       "id": "2:75722",
@@ -175,7 +192,8 @@
       "layers": "figma/layers/ant-tag.xml",
       "componentFamilies": 2,
       "componentsIncludingVariants": 58,
-      "catalog": "components/ant-tag.json"
+      "catalog": "components/ant-tag.json",
+      "nodeSnapshot": "figma/nodes/ant-tag.json"
     },
     {
       "id": "2:75723",
@@ -185,7 +203,8 @@
       "layers": "figma/layers/ant-modal.xml",
       "componentFamilies": 7,
       "componentsIncludingVariants": 28,
-      "catalog": "components/ant-modal.json"
+      "catalog": "components/ant-modal.json",
+      "nodeSnapshot": "figma/nodes/ant-modal.json"
     },
     {
       "id": "2:75724",
@@ -195,7 +214,8 @@
       "layers": "figma/layers/ant-alert.xml",
       "componentFamilies": 5,
       "componentsIncludingVariants": 34,
-      "catalog": "components/ant-alert.json"
+      "catalog": "components/ant-alert.json",
+      "nodeSnapshot": "figma/nodes/ant-alert.json"
     },
     {
       "id": "2:75725",
@@ -205,7 +225,8 @@
       "layers": "figma/layers/ant-icon.xml",
       "componentFamilies": 1,
       "componentsIncludingVariants": 11,
-      "catalog": "components/ant-icon.json"
+      "catalog": "components/ant-icon.json",
+      "nodeSnapshot": "figma/nodes/ant-icon.json"
     },
     {
       "id": "2:75726",
@@ -215,7 +236,8 @@
       "layers": "figma/layers/ant-pagination.xml",
       "componentFamilies": 4,
       "componentsIncludingVariants": 64,
-      "catalog": "components/ant-pagination.json"
+      "catalog": "components/ant-pagination.json",
+      "nodeSnapshot": "figma/nodes/ant-pagination.json"
     },
     {
       "id": "2:75727",
@@ -225,7 +247,8 @@
       "layers": "figma/layers/ant-checkbox.xml",
       "componentFamilies": 2,
       "componentsIncludingVariants": 20,
-      "catalog": "components/ant-checkbox.json"
+      "catalog": "components/ant-checkbox.json",
+      "nodeSnapshot": "figma/nodes/ant-checkbox.json"
     },
     {
       "id": "2:75728",
@@ -235,7 +258,8 @@
       "layers": "figma/layers/ant-datepicker.xml",
       "componentFamilies": 10,
       "componentsIncludingVariants": 143,
-      "catalog": "components/ant-datepicker.json"
+      "catalog": "components/ant-datepicker.json",
+      "nodeSnapshot": "figma/nodes/ant-datepicker.json"
     },
     {
       "id": "2:75729",
@@ -245,7 +269,8 @@
       "layers": "figma/layers/ant-switch.xml",
       "componentFamilies": 6,
       "componentsIncludingVariants": 46,
-      "catalog": "components/ant-switch.json"
+      "catalog": "components/ant-switch.json",
+      "nodeSnapshot": "figma/nodes/ant-switch.json"
     },
     {
       "id": "2:75730",
@@ -255,7 +280,8 @@
       "layers": "figma/layers/ant-message.xml",
       "componentFamilies": 1,
       "componentsIncludingVariants": 6,
-      "catalog": "components/ant-message.json"
+      "catalog": "components/ant-message.json",
+      "nodeSnapshot": "figma/nodes/ant-message.json"
     },
     {
       "id": "2:75731",
@@ -265,7 +291,8 @@
       "layers": "figma/layers/ant-empty.xml",
       "componentFamilies": 2,
       "componentsIncludingVariants": 7,
-      "catalog": "components/ant-empty.json"
+      "catalog": "components/ant-empty.json",
+      "nodeSnapshot": "figma/nodes/ant-empty.json"
     }
   ]
 }

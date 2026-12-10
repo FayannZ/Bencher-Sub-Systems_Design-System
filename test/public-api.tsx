@@ -1,5 +1,5 @@
 import { createRef } from "react";
-import { ConfigProvider, type ThemeConfig } from "antd";
+import { ConfigProvider, Form, Input, Modal, DatePicker, Icon, type ThemeConfig } from "@bencher/design-system";
 import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
@@ -31,3 +31,13 @@ export const inferred = <DataTable dataSource={rows} rowKey={task => {
   // @ts-expect-error A missing field must not be accepted as an untyped row.
   return task.missing;
 }} />;
+
+export const form = (
+  <Modal title="发布" open>
+    <Form<{ password: string }>>
+      <Form.Item name="password"><Input.Password /></Form.Item>
+      <DatePicker.RangePicker />
+      <Button htmlType="submit" startIcon={<Icon name="outlined/plus" />} endIcon={<Icon name="outlined/right" />}>发布</Button>
+    </Form>
+  </Modal>
+);

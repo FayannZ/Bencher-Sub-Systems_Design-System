@@ -10,7 +10,7 @@ function readRows(table) {
 const globals = ["colors", "seed", "map", "alias"].flatMap(readRows);
 // Button/groupBorderColor belongs to AntD's internal deprecated Button.Group implementation.
 const componentRows = readRows("components").filter(row =>
-  /^(Button|Table|Layout)\//.test(row.name) && row.name !== "Button/groupBorderColor"
+  row.name !== "Button/groupBorderColor"
 );
 const definitions = new Map([...globals, ...componentRows].map(row => [row.name, row.values]));
 
@@ -84,16 +84,25 @@ function resolve(name, mode, path = []) {
     return raw.includes(",") ? raw : `${JSON.stringify(raw)}, ${fallback}`;
   }
   if (/^-?\d+(\.\d+)?$/.test(raw)) return Number(raw);
-  if (raw !== "none" && /^[a-z][\w/]*$/i.test(raw)) throw new Error(`Unresolved token ${raw} in ${name}`);
+  if (!["none", "unset", "auto", "transparent"].includes(raw) && /^[a-z][\w/]*$/i.test(raw)) throw new Error(`Unresolved token ${raw} in ${name}`);
   return raw;
 }
 
 function makeTheme(mode) {
   const token = Object.fromEntries(globalKeys.map(name => [name, resolve(name, mode)]));
-  const components = { Button: {}, Table: {}, Layout: {} };
+  const components = {};
   for (const row of componentRows) {
-    const [component, key] = row.name.split("/");
-    components[component][key] = resolve(row.name, mode);
+    const [group, key] = row.name.split("/");
+    // These compound controls use their underlying AntD component's token namespace.
+    const component = ({ AutoComplete: "Select", TimePicker: "DatePicker" })[group] ?? group;
+    components[component] ??= {};
+    // The Figma row labeled "circleTextFontSize 2" describes the circular progress icon.
+    const tokenKey = row.name === "Progress/circleTextFontSize 2" ? "circleIconFontSize" : key;
+    const resolved = resolve(row.name, mode);
+    if (tokenKey in components[component] && components[component][tokenKey] !== resolved) {
+      throw new Error(`Conflicting Figma values for ${mode} ${component}.${tokenKey}`);
+    }
+    components[component][tokenKey] = resolved;
   }
   return { token, components };
 }

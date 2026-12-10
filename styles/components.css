@@ -1,0 +1,21 @@
+.bencher-hero-grid-tile {
+  display: inline-grid;
+  width: var(--bencher-hero-cell-px);
+  aspect-ratio: 1;
+}
+.bencher-hero-grid-tile > img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+}
+.bencher-hero-grid-tile > img:last-child {
+  opacity: 0;
+  transition: opacity var(--bencher-hero-follow-ms) linear;
+}
+.bencher-hero-grid-tile[data-active="true"] > img:last-child,
+.bencher-hero-grid-tile:not([data-active]):hover > img:last-child {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bencher-hero-grid-tile > img:last-child { transition: none; }
+}

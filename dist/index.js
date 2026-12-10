@@ -1,2 +1,7 @@
-export { Button, Col, Row, Table as DataTable } from "antd";
+// Keep the native components, compound members, hooks and their TypeScript types together.
+export * from "antd";
+export { Table as DataTable } from "antd";
+export { Button } from "./Button.js";
 export { PageLayout } from "./PageLayout.js";
+export { Icon } from "./Icon.js";
+export { HeroGridTile, PixelArrow } from "./Brand.js";

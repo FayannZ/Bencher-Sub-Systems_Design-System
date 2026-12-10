@@ -1,6 +1,6 @@
 {
   "name": "@bencher/design-system",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Bencher design tokens, Ant Design 6 themes and React components",
   "type": "module",
@@ -26,8 +26,8 @@
     "**/*.css"
   ],
   "scripts": {
-    "build": "node scripts/generate-tokens.mjs && tsc -p tsconfig.json",
-    "test": "npm run build && tsc -p test/tsconfig.json && node --test test/theme.test.mjs"
+    "build": "node scripts/generate-tokens.mjs && node scripts/generate-artwork.mjs && tsc -p tsconfig.json",
+    "test": "npm run build && tsc -p test/tsconfig.json && node --test test/*.test.mjs && node scripts/verify-layers.mjs"
   },
   "peerDependencies": {
     "antd": "^6.0.0",
