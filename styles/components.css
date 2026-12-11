@@ -19,3 +19,43 @@
 @media (prefers-reduced-motion: reduce) {
   .bencher-hero-grid-tile > img:last-child { transition: none; }
 }
+
+/* Native component slots establish the size for font-relative glyphs. A DS Icon
+   in those slots should follow it too. A size prop still sets width and height. */
+:where([class*="-input-prefix"], [class*="-input-suffix"], [class*="-picker-prefix"],
+  [class*="-picker-suffix"], [class*="-select-suffix"], [class*="-select-arrow"],
+  [class*="-tabs-tab-icon"], [class*="-modal-close-x"], [class*="-alert-icon"], [class*="-tag-close-icon"],
+  [class*="-alert-close-icon"], [class*="-form-item-tooltip"], [class*="-message-notice-icon"]) > [data-bencher-icon],
+[data-bencher-icon]:where([class*="-menu-item-icon"], [class*="-alert-icon"], [class*="-form-item-tooltip"]),
+:where([class*="-tag"]) > [data-bencher-icon] {
+  --bencher-slot-icon-size: 1em;
+}
+
+[class*="-alert-"]:not([class*="-alert-with-description"]) > [class*="-alert-icon"] {
+  font-size: var(--ws-alert-icon-size);
+}
+
+[class*="-picker-large"] [class*="-picker-suffix"],
+[class*="-picker-large"] [class*="-picker-prefix"] {
+  font-size: var(--ws-font-size-lg);
+}
+
+/* Figma draws the stroke inside the Alert. Keep the authored content inset and
+   transfer the native variant's border color to a non-layout border. */
+[role="alert"][class*="-alert-"]:not([class*="-alert-banner"]) {
+  border-width: 0;
+}
+[role="alert"][class*="-alert-"]:not([class*="-alert-banner"])::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: var(--ws-alert-stroke-width) solid;
+  border-color: inherit;
+  border-radius: inherit;
+}
+
+[class*="-popconfirm"] [class*="-popconfirm-message"] > [class*="-popconfirm-message-icon"] > :is([role="img"], [data-bencher-icon]) {
+  font-size: var(--ws-popconfirm-icon-size);
+  --bencher-slot-icon-size: 1em;
+}

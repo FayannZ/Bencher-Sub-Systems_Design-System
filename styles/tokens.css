@@ -1,6 +1,12 @@
 /* Generated from tokens/ant-v6 by npm run build. */
 
 :root, [data-bencher-theme="light"] {
+  --ws-button-only-icon-size-sm: 14px;
+  --ws-button-only-icon-size: 16px;
+  --ws-button-only-icon-size-lg: 18px;
+  --ws-alert-icon-size: 16px;
+  --ws-alert-stroke-width: 1px;
+  --ws-popconfirm-icon-size: 18px;
   --ws-space-1: 4px;
   --ws-space-2: 8px;
   --ws-space-3: 12px;

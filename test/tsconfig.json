@@ -7,5 +7,5 @@
     "noEmit": true,
     "noUncheckedSideEffectImports": true
   },
-  "include": ["public-api.tsx"]
+  "include": ["public-api.tsx", "browser-app.tsx"]
 }

@@ -1,37 +1,67 @@
-import { forwardRef, type ComponentRef, type CSSProperties, type ReactNode } from "react";
+import { forwardRef, useContext, type ComponentRef, type CSSProperties, type ReactNode } from "react";
 import { Button as AntButton, ConfigProvider, type ButtonProps as AntButtonProps } from "antd";
+import { buttonSizes } from "./generated/button-sizes.js";
 
 export interface ButtonProps extends AntButtonProps {
   startIcon?: ReactNode;
   endIcon?: ReactNode;
 }
 
-const iconOnlySizes = { small: 14, middle: 16, medium: 16, large: 18 };
+const endSlotStyle = {
+  display: "inline-flex",
+  alignItems: "center",
+  "--bencher-icon-size": "var(--bencher-state-end, var(--bencher-label-icon))",
+  fontSize: "var(--bencher-icon-size)",
+} as CSSProperties;
+
+function buttonScale(size: ButtonProps["size"]) {
+  return size === "large" || size === "small" ? size : "middle";
+}
 
 const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(function Button(
-  { startIcon, endIcon, children, style, ...props }, ref,
+  { startIcon, endIcon, icon, children, classNames, styles, ...props }, ref,
 ) {
-  const { componentSize } = ConfigProvider.useConfig();
-  const size = props.size ?? componentSize;
-  const iconOnly = children == null || children === false || children === "";
-  const iconSize = iconOnly ? iconOnlySizes[size ?? "medium"] : 16;
-  const buttonStyle = { "--bencher-icon-size": iconSize + "px", ...style } as CSSProperties;
+  const { theme, getPrefixCls } = useContext(ConfigProvider.ConfigContext);
+  const prefix = (typeof theme?.cssVar === "object" && theme.cssVar.prefix) || getPrefixCls();
   const hasStart = startIcon != null && typeof startIcon !== "boolean";
   const hasEnd = endIcon != null && typeof endIcon !== "boolean";
-  if (!hasStart && !hasEnd) {
-    return <AntButton {...props} ref={ref} style={buttonStyle}>{children}</AntButton>;
-  }
-  if (hasStart && hasEnd) {
-    return (
-      <AntButton {...props} ref={ref} style={buttonStyle} icon={startIcon} iconPlacement="start">
-        {children}
-        <span style={{ display: "inline-flex", alignItems: "center" }}>{endIcon}</span>
-      </AntButton>
-    );
-  }
+  const both = hasStart && hasEnd;
+  const only = !both && !children && children !== 0;
+  const placement = hasStart ? "start" : hasEnd ? "end" : props.iconPlacement;
   return (
-    <AntButton {...props} ref={ref} style={buttonStyle} icon={hasStart ? startIcon : endIcon} iconPlacement={hasStart ? "start" : "end"}>
-      {children}
+    <AntButton {...props} ref={ref} icon={hasStart ? startIcon : hasEnd ? endIcon : icon} iconPlacement={placement}
+      classNames={info => {
+        const custom = typeof classNames === "function" ? classNames(info) : classNames;
+        const { color, variant, size, shape, disabled } = info.props;
+        const scale = buttonScale(size);
+        const key = [color, variant, scale, shape, only ? "only" : "label", disabled ? "disabled" : "enabled"].join("-");
+        return { ...custom, root: ["bencher-btn-" + key, custom?.root].filter(Boolean).join(" ") };
+      }}
+      styles={info => {
+        const custom = typeof styles === "function" ? styles(info) : styles;
+        const { size, shape, block, iconPlacement } = info.props;
+        const scale = buttonScale(size);
+        const baseline = buttonSizes[scale];
+        const tokenKey = scale === "small" ? "onlyIconSizeSM" : scale === "large" ? "onlyIconSizeLG" : "onlyIconSize";
+        const cssSuffix = scale === "small" ? "-sm" : scale === "large" ? "-lg" : "";
+        const tokenVar = "--" + prefix + "-button-only-icon-size" + cssSuffix;
+        const configured = theme?.components?.Button?.[tokenKey] ?? baseline.only;
+        const onlySize = typeof configured === "number" ? configured + "px" : configured;
+        const controlHeight = `var(--${prefix}-control-height${cssSuffix}, ${baseline.height}px)`;
+        const side = iconPlacement === "end" ? "end" : "start";
+        const root = {
+          "--bencher-label-icon": baseline.label + "px",
+          "--bencher-icon-size": only ? "var(" + tokenVar + ")" : "var(--bencher-state-" + side + ", var(--bencher-label-icon))",
+          ...(only && {
+            [tokenVar]: configured === baseline.only ? "var(--bencher-state-only, " + onlySize + ")" : onlySize,
+            ...(shape === "round" && !block && { width: `var(--bencher-state-width, ${controlHeight})` }),
+          }),
+          ...custom?.root,
+        } as CSSProperties;
+        return { ...custom, root, icon: { fontSize: "var(--bencher-icon-size)", ...custom?.icon } };
+      }}
+    >
+      {both ? <>{children}<span style={endSlotStyle}>{endIcon}</span></> : children}
     </AntButton>
   );
 });

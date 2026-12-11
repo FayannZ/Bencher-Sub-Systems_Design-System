@@ -1,6 +1,8 @@
 // Emit both public surfaces from the checked-in Figma export. No Figma access is needed to build.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
+import { metrics, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
+
 const root = new URL("../", import.meta.url);
 function readRows(table) {
   const file = new URL(`tokens/ant-v6/${table}.json`, root);
@@ -64,7 +66,9 @@ const globalKeys = [
   ),
   "paddingXXS", "paddingXS", "paddingSM", "padding", "paddingMD", "paddingLG", "paddingXL",
   "marginXXS", "marginXS", "marginSM", "margin", "marginMD", "marginLG", "marginXL", "marginXXL",
-  "lineHeightSM", "lineHeightLG",
+  "lineHeightSM", "lineHeightLG", "lineHeightHeading3", "screenXS", "screenXSMin",
+  "colorBgBlur", "colorSplit", "colorHighlight", "colorErrorOutline", "colorWarningOutline",
+  "colorBgSolidActive", "controlOutline",
 ];
 
 function resolve(name, mode, path = []) {
@@ -90,6 +94,8 @@ function resolve(name, mode, path = []) {
 
 function makeTheme(mode) {
   const token = Object.fromEntries(globalKeys.map(name => [name, resolve(name, mode)]));
+  // The map variable colorBorderDisabled uses the same light and dark swatches as colorBorder.
+  token.colorBorderDisabled = resolve("colorBorder", mode);
   const components = {};
   for (const row of componentRows) {
     const [group, key] = row.name.split("/");
@@ -104,11 +110,19 @@ function makeTheme(mode) {
     }
     components[component][tokenKey] = resolved;
   }
+  for (const [name, measured] of Object.entries(metrics)) Object.assign(components[name], measured);
   return { token, components };
 }
 
 function cssVariables(mode) {
-  const variables = {};
+  const variables = {
+    "button-only-icon-size-sm": metrics.Button.onlyIconSizeSM + "px",
+    "button-only-icon-size": metrics.Button.onlyIconSize + "px",
+    "button-only-icon-size-lg": metrics.Button.onlyIconSizeLG + "px",
+    "alert-icon-size": alertIconSize + "px",
+    "alert-stroke-width": alertStrokeWidth + "px",
+    "popconfirm-icon-size": popconfirmIconSize + "px",
+  };
   for (const [property, key] of Object.entries(lengths)) {
     const length = resolve(key, mode);
     if (typeof length !== "number") throw new Error(`Expected a length for ${key}`);
@@ -152,6 +166,9 @@ writeFileSync(new URL("styles/tokens.css", root), [
 ].join("\n\n") + "\n");
 
 mkdirSync(new URL("src/generated/", root), { recursive: true });
+writeFileSync(new URL("src/generated/button-sizes.ts", root),
+  "// Generated from Figma Button variants.\nexport const buttonSizes = " + JSON.stringify(buttonSizes, null, 2) + " as const;\n");
+writeFileSync(new URL("styles/button-states.css", root), "/* Generated from Figma Button variants. */\n" + buttonStateCss);
 const themes = ["Light", "Dark"].map(mode =>
   `export const ${mode.toLowerCase()}: ThemeConfig = ${JSON.stringify(makeTheme(mode), null, 2)};\n`
 );

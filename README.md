@@ -60,6 +60,7 @@ export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }
 | `--ws-font-size-h1`、`--ws-line-height-h1`（H2 同理） | 与 AntD 标题对齐，H1 为 32/40 px，H2 为 28/36 px |
 | `--ws-grid-columns`、`--ws-grid-gutter`、`--ws-grid-page-margin`、`--ws-grid-stretch-margin` | 当前视口的视觉栏数、栏间距、页面及内层边距 |
 | `--ws-space-4`、`--ws-radius` | 通用间距和圆角 |
+| `--ws-button-only-icon-size-sm`、`--ws-button-only-icon-size`、`--ws-button-only-icon-size-lg` | 默认纯图标按钮的图标尺寸，依次为 14、16、18 px |
 | `--ws-control-height-sm`、`--ws-control-height` | 小号和常规控件高度 |
 | `--ws-shadow-elevated`、`--ws-shadow-button-primary` | 浮层和主按钮阴影 |
 
@@ -121,6 +122,10 @@ export function ProjectDialog({ open, onClose }: { open: boolean; onClose: () =>
 ```sh
 jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyReferences}' figma/nodes/ant-button.json
 ```
+
+组件的实际变体与 Figma 变量说明表有出入时，交付值取对应变体里的图层尺寸。原始说明表保存在 `tokens/ant-v6`。例如小号纯图标按钮的默认图标是 14 px，按钮点击区域是 24 × 24 px，小号正文字号仍为 12 px。Button 的图标尺寸随尺寸、形状、状态和槽位变化，交互样式包含在包的公共样式入口中。
+
+运行 `npm test` 会比较浅色和深色主题的公开值、编译消费方类型，并验证图层引用。运行 `npm run test:browser` 会打包实际交付物，在独立消费项目中测量所有 Button 变体和其他组件的代表性尺寸。可使用 `npx playwright-core install chromium` 安装 Chromium，或通过 `CHROMIUM_EXECUTABLE_PATH` 指定本地 Chrome 的可执行文件。
 
 同步图层时，在 Figma MCP 中运行 [逐页读取函数](scripts/figma-page-layers.js)。用[独立盘点函数](scripts/figma-layer-inventory.js)统计节点数、自身隐藏数以及先序遍历的 ID、父 ID、可见性指纹。将清单 `[{id,count,hidden,h}, ...]` 保存为 `inventory.json`，分段结果按 `2_7-0.json`（页 ID 与起始序号）命名，然后运行 `node scripts/import-page-layers.mjs <目录>` 和 `npm test`。导入和测试都会核对父子关系、隐藏状态、样式引用与组件键。
 

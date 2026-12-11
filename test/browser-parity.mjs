@@ -1,0 +1,133 @@
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import { build } from "esbuild";
+import { chromium } from "playwright-core";
+import { designPage } from "../scripts/component-metrics.mjs";
+
+const buttons = designPage("ant-button");
+const variants = [];
+for (const [name, color] of [["Button", "primary"], ["Default Button", "default"], ["Danger Button", "danger"]]) {
+  for (const { id, values } of buttons.components.find(c => c.name === name).variants) {
+    const node = buttons.nodes.get(id);
+    const slots = buttons.children.get(id).filter(n => n.name === "Icon");
+    const only = values["Icon Only"] === "True";
+    variants.push({ id, color, variant: values.Variant, shape: values.Shape, size: values.Size, disabled: values.Disabled === "True",
+      only, state: values.State, expected: { slots: slots.map(n => n.width), height: node.height,
+        ...(only ? { width: node.width } : { font: buttons.firstText(node).fontSize }) } });
+  }
+}
+
+// Look up the actual Figma nodes independently of the generator, including hidden slots.
+const pages = new Map();
+function nodeValue(slug, id, field = "height") {
+  if (!pages.has(slug)) pages.set(slug, designPage("ant-" + slug));
+  const page = pages.get(slug);
+  const node = page.nodes.get(id);
+  assert.ok(node, "Missing " + slug + " node " + id);
+  if (field === "fontSize") return page.firstText(node).fontSize;
+  return node[field] ?? page.styles[node.style][field];
+}
+const tabIds = ["2:77240", "2:77088", "2:77164"];
+const expected = {
+  input: nodeValue("input", "2:56877"), inputLarge: nodeValue("input", "2:56885"),
+  pickerSmall: nodeValue("datepicker", "2:84227"), pickerLarge: nodeValue("datepicker", "2:84205"),
+  select: nodeValue("select", "2:78848"), menu: nodeValue("menu", "2:71470"), tag: nodeValue("tag", "2:81230"),
+  alert: nodeValue("alert", "2:82172"), alertDescription: nodeValue("alert", "2:82256"), alertCustom: nodeValue("alert", "2:82172"),
+  alertAction: nodeValue("alert", "2:82170"), modalClose: nodeValue("modal", "2:81754"),
+  compact: nodeValue("button", "2:49791"), standalone: nodeValue("icon", "2:82566"), explicit: 23, override: 19,
+  tabsSmall: nodeValue("tabs", tabIds[0]), tabsMiddle: nodeValue("tabs", tabIds[1]), tabsLarge: nodeValue("tabs", tabIds[2]),
+  tabFonts: tabIds.map(id => nodeValue("tabs", id, "fontSize")), switch: nodeValue("switch", "2:86517"),
+  checkbox: nodeValue("checkbox", "2:83530"), pagination: nodeValue("pagination", "2:82971"), card: nodeValue("card", "2:79829"),
+  empty: nodeValue("empty", "2:86849"), heading: nodeValue("typography", "2:70795", "fontSize"), form: nodeValue("form", "2:73331", "fontSize"),
+  sidebar: nodeValue("layout", "2:47703", "width"), header: nodeValue("layout", "2:47745"), columns: 12 / 24,
+  tablePadding: nodeValue("table", "2:59920", "paddingLeft"), messageIcon: nodeValue("message", "2:86789"),
+  popconfirm: nodeValue("components-overview", "I2:22266;296:14718"),
+};
+
+const dir = mkdtempSync(join(tmpdir(), "bencher-consumer-"));
+let browser;
+try {
+  // Install the real tarball. Peer dependencies are supplied by this isolated consumer.
+  const pack = JSON.parse(execFileSync("npm", ["pack", "--json", "--pack-destination", dir], { encoding: "utf8" }))[0];
+  const dest = join(dir, "node_modules/@bencher/design-system");
+  mkdirSync(dest, { recursive: true });
+  execFileSync("tar", ["-xf", join(dir, pack.filename), "--strip-components=1", "-C", dest]);
+  for (const name of ["antd", "react", "react-dom"]) symlinkSync(resolve("node_modules", name), join(dir, "node_modules", name), "dir");
+  await build({ stdin: { contents: readFileSync("test/browser-app.tsx", "utf8"), loader: "tsx", resolveDir: dir },
+    bundle: true, minify: true, outfile: join(dir, "app.js"), define: { "process.env.NODE_ENV": '"production"' } });
+  writeFileSync(join(dir, "index.html"), '<!doctype html><link rel="stylesheet" href="app.css"><div id="root"></div><script src="app.js"></script>');
+  browser = await chromium.launch({ executablePath: process.env.CHROMIUM_EXECUTABLE_PATH });
+  for (const mode of ["light", "dark"]) {
+    const page = await browser.newPage();
+    const errors = [];
+    page.on("pageerror", e => errors.push(e.message));
+    await page.addInitScript(data => { window.variants = data; }, variants);
+    await page.goto(pathToFileURL(join(dir, "index.html")).href + "#" + mode);
+    await page.locator("[data-id]").last().waitFor({ state: "attached" });
+    const cdp = await page.context().newCDPSession(page);
+    await cdp.send("DOM.enable"); await cdp.send("CSS.enable");
+    const { root } = await cdp.send("DOM.getDocument");
+    for (const state of ["hover", "active"]) {
+      const { nodeIds } = await cdp.send("DOM.querySelectorAll", { nodeId: root.nodeId, selector: '[data-state="' + state + '"]' });
+      for (let i = 0; i < nodeIds.length; i += 40) await Promise.all(nodeIds.slice(i, i + 40).map(nodeId =>
+        cdp.send("CSS.forcePseudoState", { nodeId, forcedPseudoClasses: state === "active" ? ["active", "hover"] : ["hover"] })));
+    }
+    const actual = await page.locator("[data-id]").evaluateAll(nodes => nodes.map(node => ({
+      id: node.dataset.id, slots: [...node.querySelectorAll("[data-bencher-icon]")].map(n => n.getBoundingClientRect().width),
+      height: node.getBoundingClientRect().height,
+      ...(!node.textContent ? { width: node.getBoundingClientRect().width } : { font: parseFloat(getComputedStyle(node).fontSize) }),
+    })));
+    const mismatches = [];
+    assert.equal(actual.length, variants.length);
+    for (let i = 0; i < actual.length; i++) {
+      const { id, ...measured } = actual[i];
+      const expected = variants[i].expected;
+      assert.equal(id, variants[i].id);
+      if (JSON.stringify(measured) !== JSON.stringify(expected)) mismatches.push({id, measured, expected});
+    }
+    if (mismatches.length) console.error(mode, mismatches.length, "Button mismatches", mismatches.slice(0, 6));
+    await page.evaluate(() => Promise.all(document.getAnimations()
+      .filter(a => Number.isFinite(a.effect?.getComputedTiming().endTime)).map(a => a.finished.catch(() => {}))));
+    const examples = await page.locator("#examples").evaluate(root => {
+      function read(selector, which = "height", index = 0) {
+        const n = root.querySelectorAll(selector)[index];
+        if (!n) return null;
+        return which === "font" ? parseFloat(getComputedStyle(n).fontSize) : n.getBoundingClientRect()[which];
+      }
+      return {
+        input: read(".ant-input-prefix [data-bencher-icon]"), inputLarge: read(".ant-input-prefix [data-bencher-icon]", "height", 1),
+        pickerSmall: read(".ant-picker-suffix [data-bencher-icon]"), pickerLarge: read(".ant-picker-suffix [data-bencher-icon]", "height", 1),
+        select: read(".ant-select [data-bencher-icon]"), menu: read(".ant-menu [data-bencher-icon]"), tag: read(".ant-tag [data-bencher-icon]"),
+        alert: read(".ant-alert-icon"), alertDescription: read(".ant-alert-with-description .ant-alert-icon"), alertCustom: read(".ant-alert [data-bencher-icon]"),
+        alertAction: read(".ant-alert", "height", 2), modalClose: read(".ant-modal-close-x svg"),
+        popconfirm: read(".ant-popconfirm-message-icon svg"), override: read("#override [data-bencher-icon]"),
+        compact: read("#compact [data-bencher-icon]"), standalone: read("#standalone [data-bencher-icon]"), explicit: read("#explicit"),
+        tabsSmall: read("#tabs-small .ant-tabs-tab"), tabsMiddle: read("#tabs-middle .ant-tabs-tab"), tabsLarge: read("#tabs-large .ant-tabs-tab"),
+        tabFonts: ["small","middle","large"].map(s=>read("#tabs-"+s+" .ant-tabs-tab","font")),
+        switch: read(".ant-switch"), checkbox: read(".ant-checkbox"), pagination: read(".ant-pagination-item"),
+        card: read(".ant-card-head"), empty: read(".ant-empty-image"), heading: read("h1","font"), form: read(".ant-form-item-label label","font"),
+        sidebar: read(".ant-layout-sider","width"), header: read(".ant-layout-header"), columns: read(".ant-layout-content .ant-col","width")/read(".ant-layout-content .ant-row","width"),
+        tablePadding: parseFloat(getComputedStyle(root.querySelector("td")).paddingInlineStart),
+        messageIcon: document.querySelector(".ant-message-notice-content .anticon svg, .ant-message .anticon svg")?.getBoundingClientRect().height,
+      };
+    });
+    // Browser layout rounds fractional line boxes to CSS subpixels.
+    const different = Object.entries(expected).filter(([key, value]) => {
+      const result = examples[key];
+      if (typeof value === "number" && typeof result === "number") return Math.abs(value - result) > 1 / 32;
+      return JSON.stringify(result) !== JSON.stringify(value);
+    }).map(([key, value]) => [key, examples[key], value]);
+    assert.deepEqual(different, [], mode + " rendered metrics [field, browser, Figma]");
+    assert.equal(mismatches.length, 0, mode + " Button geometry differs from Figma");
+    assert.deepEqual(errors, []);
+    console.log(mode, actual.length, "Button variants and", Object.keys(expected).length, "component measurements passed");
+    await page.close();
+  }
+} finally {
+  await browser?.close();
+  rmSync(dir, { recursive: true, force: true });
+}

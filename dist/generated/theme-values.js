@@ -117,17 +117,28 @@ export const light = {
         "marginXL": 32,
         "marginXXL": 48,
         "lineHeightSM": 1.6666666269302368,
-        "lineHeightLG": 1.5
+        "lineHeightLG": 1.5,
+        "lineHeightHeading3": 1.3329999446868896,
+        "screenXS": 320,
+        "screenXSMin": 320,
+        "colorBgBlur": "rgba(255, 255, 255, 0)",
+        "colorSplit": "#eeeff1",
+        "colorHighlight": "#ffa39e",
+        "colorErrorOutline": "rgba(255, 77, 79, 0.1)",
+        "colorWarningOutline": "rgba(250, 173, 20, 0.1)",
+        "colorBgSolidActive": "rgba(0, 0, 0, 0.95)",
+        "controlOutline": "rgba(5, 145, 255, 0.1)",
+        "colorBorderDisabled": "#d9d9d9"
     },
     "components": {
         "Button": {
             "borderColorDisabled": "#d9d9d9",
             "contentFontSize": 14,
-            "contentFontSizeLG": 14,
+            "contentFontSizeLG": 16,
             "contentFontSizeSM": 14,
-            "contentLineHeight": 1.5709999799728394,
+            "contentLineHeight": 1.5714285714285714,
             "contentLineHeightLG": 1.5,
-            "contentLineHeightSM": 1.6666666269302368,
+            "contentLineHeightSM": 1.5714285714285714,
             "dangerColor": "#ffffff",
             "dangerShadow": "0 2px 0 rgba(255,38,5,0.06)",
             "defaultActiveBg": "#ffffff",
@@ -146,9 +157,9 @@ export const light = {
             "ghostBg": "rgba(255, 255, 255, 0)",
             "iconGap": 8,
             "linkHoverBg": "rgba(255, 255, 255, 0)",
-            "onlyIconSize": 14,
-            "onlyIconSizeLG": 16,
-            "onlyIconSizeSM": 12,
+            "onlyIconSize": 16,
+            "onlyIconSizeLG": 18,
+            "onlyIconSizeSM": 14,
             "paddingBlock": 4,
             "paddingBlockLG": 7,
             "paddingBlockSM": 0,
@@ -299,11 +310,11 @@ export const light = {
             "cardBg": "rgba(0, 0, 0, 0.02)",
             "cardGutter": 2,
             "cardHeight": 40,
-            "cardHeightLG": 48,
-            "cardHeightSM": 32,
+            "cardHeightLG": 40,
+            "cardHeightSM": 36,
             "cardPadding": "8px 16px",
-            "cardPaddingLG": "11px 16px",
-            "cardPaddingSM": "4px 8px",
+            "cardPaddingLG": "8px 16px 6px",
+            "cardPaddingSM": "6px 16px",
             "horizontalItemGutter": 32,
             "horizontalItemMargin": " ",
             "horizontalItemMarginRTL": " ",
@@ -318,7 +329,7 @@ export const light = {
             "itemSelectedColor": "#1677ff",
             "titleFontSize": 14,
             "titleFontSizeLG": 16,
-            "titleFontSizeSM": 12,
+            "titleFontSizeSM": 14,
             "verticalItemMargin": "16px 0 0 0",
             "verticalItemPadding": "8px 24px",
             "zIndexPopup": 1050
@@ -740,7 +751,8 @@ export const light = {
         "Message": {
             "contentBg": "#ffffff",
             "contentPadding": "9px 12px",
-            "zIndexPopup": 2010
+            "zIndexPopup": 2010,
+            "fontSizeLG": 20
         },
         "Modal": {
             "contentBg": "#ffffff",
@@ -748,7 +760,8 @@ export const light = {
             "headerBg": "#ffffff",
             "titleColor": "rgba(0, 0, 0, 0.88)",
             "titleFontSize": 16,
-            "titleLineHeight": 1.5
+            "titleLineHeight": 1.5,
+            "fontSizeLG": 18
         },
         "Notification": {
             "width": 384,
@@ -914,17 +927,28 @@ export const dark = {
         "marginXL": 32,
         "marginXXL": 48,
         "lineHeightSM": 1.6666666269302368,
-        "lineHeightLG": 1.5
+        "lineHeightLG": 1.5,
+        "lineHeightHeading3": 1.3329999446868896,
+        "screenXS": 320,
+        "screenXSMin": 320,
+        "colorBgBlur": "rgba(0, 0, 0, 0)",
+        "colorSplit": "#313337",
+        "colorHighlight": "#7e2e2f",
+        "colorErrorOutline": "rgba(255, 77, 79, 0.1)",
+        "colorWarningOutline": "rgba(250, 173, 20, 0.1)",
+        "colorBgSolidActive": "rgba(235, 235, 235, 0.9)",
+        "controlOutline": "rgba(5, 145, 255, 0.1)",
+        "colorBorderDisabled": "#2e3137"
     },
     "components": {
         "Button": {
             "borderColorDisabled": "#2e3137",
             "contentFontSize": 14,
-            "contentFontSizeLG": 14,
+            "contentFontSizeLG": 16,
             "contentFontSizeSM": 14,
-            "contentLineHeight": 1.5709999799728394,
+            "contentLineHeight": 1.5714285714285714,
             "contentLineHeightLG": 1.5,
-            "contentLineHeightSM": 1.6666666269302368,
+            "contentLineHeightSM": 1.5714285714285714,
             "dangerColor": "#ffffff",
             "dangerShadow": "0 2px 0 rgba(255,38,5,0.06)",
             "defaultActiveBg": "#141414",
@@ -943,9 +967,9 @@ export const dark = {
             "ghostBg": "rgba(27, 29, 33, 0)",
             "iconGap": 8,
             "linkHoverBg": "rgba(27, 29, 33, 0)",
-            "onlyIconSize": 14,
-            "onlyIconSizeLG": 16,
-            "onlyIconSizeSM": 12,
+            "onlyIconSize": 16,
+            "onlyIconSizeLG": 18,
+            "onlyIconSizeSM": 14,
             "paddingBlock": 4,
             "paddingBlockLG": 7,
             "paddingBlockSM": 0,
@@ -1096,11 +1120,11 @@ export const dark = {
             "cardBg": "rgba(255, 255, 255, 0.04)",
             "cardGutter": 2,
             "cardHeight": 40,
-            "cardHeightLG": 48,
-            "cardHeightSM": 32,
+            "cardHeightLG": 40,
+            "cardHeightSM": 36,
             "cardPadding": "8px 16px",
-            "cardPaddingLG": "11px 16px",
-            "cardPaddingSM": "4px 8px",
+            "cardPaddingLG": "8px 16px 6px",
+            "cardPaddingSM": "6px 16px",
             "horizontalItemGutter": 32,
             "horizontalItemMargin": " ",
             "horizontalItemMarginRTL": " ",
@@ -1115,7 +1139,7 @@ export const dark = {
             "itemSelectedColor": "#1668dc",
             "titleFontSize": 14,
             "titleFontSizeLG": 16,
-            "titleFontSizeSM": 12,
+            "titleFontSizeSM": 14,
             "verticalItemMargin": "16px 0 0 0",
             "verticalItemPadding": "8px 24px",
             "zIndexPopup": 1050
@@ -1537,7 +1561,8 @@ export const dark = {
         "Message": {
             "contentBg": "#1f1f1f",
             "contentPadding": "9px 12px",
-            "zIndexPopup": 2010
+            "zIndexPopup": 2010,
+            "fontSizeLG": 20
         },
         "Modal": {
             "contentBg": "#1f1f1f",
@@ -1545,7 +1570,8 @@ export const dark = {
             "headerBg": "#1f1f1f",
             "titleColor": "rgba(255, 255, 255, 0.85)",
             "titleFontSize": 16,
-            "titleLineHeight": 1.5
+            "titleLineHeight": 1.5,
+            "fontSizeLG": 18
         },
         "Notification": {
             "width": 384,
