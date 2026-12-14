@@ -1,12 +1,12 @@
 # Bencher-Sub-Systems_Design-System
 
-Bencher 子系统设计规范。此版本由 Figma MCP 从 2026-12-10 的设计文件导出。[打开 Figma 原稿](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System)
+Bencher 子系统设计规范。图层、组件和图标资源同步于 2026-12-14。[打开 Figma 原稿](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System)
 
 ## 在项目中使用
 
 - WorkSpace 使用 React 组件、Ant Design 6 主题和公共 CSS 的方式见下节。
 - 引入 [bencher.css](styles/bencher.css) 即可使用 19 个品牌 CSS 变量和 10 个字阶类。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
-- 从 [图标索引](assets/icons/index.json) 按名称、类别和风格查找 825 个原始 SVG。品牌标志和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
+- 从 [图标索引](assets/icons/index.json) 查找 5,241 个 Lucide 原稿变体（2,133 outlined、1,658 solid、1,450 duotone）及旧名称使用的兼容图形。品牌标志和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
 - 查阅 [Ant v6 规范表](tokens/ant-v6/) 中的 Seed、Map、Alias、Components、Colors、Responsive 和 Text Styles。JSON 保留原表中的明暗值、响应式列和别名，颜色透明度独立记录。
 
 ```css
@@ -77,7 +77,7 @@ export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }
 | Input、Form | `Input`、`Input.Password / TextArea / Search`、`Form`、`Form.Item / List / useForm` |
 | Table、Typography | `Table`、`DataTable`、`Typography.Title / Text / Paragraph / Link` |
 | Menu、Tabs、Select | `Menu`、`Tabs`、`Select`，用 `items` 或 `options` 配置子项 |
-| Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty` |
+| Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty`、`EmptyImage` |
 | Modal、Message | `Modal`、`message`；用 `App.useApp()` 的 `modal` 和 `message` 继承当前主题 |
 | Pagination、Checkbox、DatePicker、Switch | `Pagination`、`Checkbox.Group`、`DatePicker.RangePicker`、`Switch` 及各自的基础控件 |
 | 品牌组件 | `PixelArrow`、`HeroGridTile`；单元格可随悬停激活，也可由 `active` 控制 |
@@ -99,7 +99,34 @@ export function ProjectDialog({ open, onClose }: { open: boolean; onClose: () =>
 }
 ```
 
-只传一个图标即可单独显示一侧。原有 `icon` 和 `iconPlacement` 用法继续可用；指定 DS 图标槽时，槽位决定图标位置。`Icon` 的 `name` 取图标索引中 SVG 的相对路径（如 `outlined/plus`，省略扩展名），编辑器会补全。单色图标继承文字颜色，双色图标保留原稿配色。单独表达含义的图标可传 `label`，纯图标按钮应传 `aria-label`。[原始图标索引](assets/icons/index.json)
+默认不传图标时，两侧槽位都隐藏。只传一个图标即可单独显示一侧。原有 `icon` 和 `iconPlacement` 用法继续可用。两侧槽位都接受 React 节点。图标可传 `size`、`style`、`ref` 和事件。独立表达含义时传 `label`，纯图标按钮用 `aria-label` 命名。
+
+| 使用场景 | 写法 |
+| --- | --- |
+| 业务操作跟随 DS 映射 | `<Icon name="role/action.delete" />` |
+| 明确指定原稿风格 | `<Icon name="lucide/duotone/heart" />`，也可选 `solid` 或 `outlined` |
+| 旧页面直接升级 | 原有 `<Icon name="outlined/delete" />` 继续表示删除，映射到垃圾桶 |
+| 直接使用 Ant 图标 | 保留 `import { SearchOutlined } from "@ant-design/icons"` 及 `<SearchOutlined />`，在应用入口引入 DS 公共样式 |
+
+Figma 和 React 共用 85 个用途名。[图标变量](tokens/icons.json) 保存 68 个图形映射和 85 个用途别名。可从 [用途主组件](components/ant-variables-tokens.json) 的实例引用追到 [图标主组件](components/ant-icon.json) 和对应的 SVG。业务代码可用 `role/…` 绑定用途，也可以用完整的 `lucide/<format>/<slug>` 精确选择图形。原稿各风格的覆盖范围不同，TypeScript 会补全实际存在的组合。旧名称与 Lucide 原名重叠时，简写优先保留旧语义。例如，`outlined/delete` 表示删除，`lucide/outlined/delete` 表示退格。
+
+DS 图标继承文字色，双色图形保留原稿的透明度层级。Alert 启用 `showIcon` 后，普通状态使用 16 px 实心图标，带描述时使用 24 px 双色图标。原生 Ant 图标与组件内置图标通过公共 CSS 换图，继续使用原组件的事件、属性与 `twoToneColor`。样式按安装时验证的 Ant SVG 路径识别图标，浏览器需支持 CSS 路径、遮罩及 `:has()`。升级 Ant 图标版本后可重新构建并核对选择器。品牌专名及文件类型另有兼容映射。
+
+[语义映射](assets/icons/roles.json) · [825 个旧名称的取值](assets/icons/aliases.json) · [图标来源](assets/icons/SOURCES.md)
+
+### 职位已关闭
+
+从 DS 包导入 `EmptyImage`，把插图传给 `Empty` 的 `image`。默认图片区域为 134 × 100 px。未指定 `alt` 时，插图作为装饰，读屏软件读取 `description` 中的状态文案。
+
+```tsx
+import { Empty, EmptyImage } from "@bencher/design-system";
+
+export function ClosedJob() {
+  return <Empty image={<EmptyImage type="closed-job" />} description="职位已关闭" />;
+}
+```
+
+[Empty Image 插图](assets/empty/) 包含 `default`、`simple`、`custom` 和 [`closed-job`](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=103-4432)。需要图片地址时，可从同一入口导入 `emptyImages` 并读取 `emptyImages["closed-job"]`。所有插图都随包交付。
 
 ### 已有页面迁移
 
@@ -113,7 +140,7 @@ export function ProjectDialog({ open, onClose }: { open: boolean; onClose: () =>
 
 ## 设计资源索引
 
-共 27 页，含 122 个组件集和 18 个独立组件，合计 2,741 个变体或独立组件。画板保留 Figma 原生导出的外观，含位图的组件总览使用 PNG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
+共 27 页，记录 223,662 个图层节点，其中 21,136 个图层自身设为隐藏。122 个组件集含 2,724 个变体，另有 5,344 个独立组件，共 8,068 个变体或独立组件。含位图的组件总览使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 
@@ -125,7 +152,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 
 组件的实际变体与 Figma 变量说明表有出入时，交付值取对应变体里的图层尺寸。原始说明表保存在 `tokens/ant-v6`。例如小号纯图标按钮的默认图标是 14 px，按钮点击区域是 24 × 24 px，小号正文字号仍为 12 px。Button 的图标尺寸随尺寸、形状、状态和槽位变化，交互样式包含在包的公共样式入口中。
 
-运行 `npm test` 会比较浅色和深色主题的公开值、编译消费方类型，并验证图层引用。运行 `npm run test:browser` 会打包实际交付物，在独立消费项目中测量所有 Button 变体和其他组件的代表性尺寸。可使用 `npx playwright-core install chromium` 安装 Chromium，或通过 `CHROMIUM_EXECUTABLE_PATH` 指定本地 Chrome 的可执行文件。
+运行 `npm test` 会比较浅色和深色主题的公开值，编译消费方类型，并核对图层、图标变量与用途主组件之间的引用。运行 `npm run test:browser` 会打包实际交付物，在独立消费项目中编译 TypeScript，测量所有 Button 变体和其他组件的代表性尺寸，验证左右图标的显示、隐藏和替换。可使用 `npx playwright-core install chromium` 安装 Chromium，或通过 `CHROMIUM_EXECUTABLE_PATH` 指定本地 Chrome 的可执行文件。
 
 同步图层时，在 Figma MCP 中运行 [逐页读取函数](scripts/figma-page-layers.js)。用[独立盘点函数](scripts/figma-layer-inventory.js)统计节点数、自身隐藏数以及先序遍历的 ID、父 ID、可见性指纹。将清单 `[{id,count,hidden,h}, ...]` 保存为 `inventory.json`，分段结果按 `2_7-0.json`（页 ID 与起始序号）命名，然后运行 `node scripts/import-page-layers.mjs <目录>` 和 `npm test`。导入和测试都会核对父子关系、隐藏状态、样式引用与组件键。
 
@@ -135,7 +162,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [02 · 品牌组件 Brand components](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-2) | [SVG](boards/brand-components.svg) | [2 组](components/brand-components.json) |
 | [03 · 字阶 Typography](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-3) | [SVG](boards/typography.svg) | — |
 | [Ant v6 · Components overview](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-4) | [PNG](boards/ant-components-overview.png) | [1 组](components/ant-components-overview.json) |
-| [Ant v6 · Variables & tokens](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-5) | [SVG](boards/ant-variables-tokens.svg) | — |
+| [Ant v6 · Variables & tokens](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-5) | [SVG](boards/ant-variables-tokens.svg) | [85 组](components/ant-variables-tokens.json) |
 | [Ant v6 · Layout](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-6) | [SVG](boards/ant-layout.svg) | [7 组](components/ant-layout.json) |
 | [Ant v6 · Grid](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=33-2117) | [SVG](boards/ant-grid.svg) | [8 个栅格样式](tokens/grid.json) |
 | [Ant v6 · Button](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-7) | [SVG](boards/ant-button.svg) | [3 组](components/ant-button.json) |
@@ -151,7 +178,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [Ant v6 · Tag](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75722) | [SVG](boards/ant-tag.svg) | [2 组](components/ant-tag.json) |
 | [Ant v6 · Modal](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75723) | [SVG](boards/ant-modal.svg) | [7 组](components/ant-modal.json) |
 | [Ant v6 · Alert](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75724) | [SVG](boards/ant-alert.svg) | [5 组](components/ant-alert.json) |
-| [Ant v6 · Icon](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75725) | [SVG](boards/ant-icon.svg) | [1 组](components/ant-icon.json) |
+| [Ant v6 · Icon](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75725) | [完整画板](boards/ant-icon.svg) · [尺寸示例](boards/ant-icon-sizes.svg) | [5,242 组](components/ant-icon.json) · [图标索引](assets/icons/index.json) |
 | [Ant v6 · Pagination](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75726) | [SVG](boards/ant-pagination.svg) | [4 组](components/ant-pagination.json) |
 | [Ant v6 · Checkbox](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75727) | [SVG](boards/ant-checkbox.svg) | [2 组](components/ant-checkbox.json) |
 | [Ant v6 · DatePicker](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75728) | [SVG](boards/ant-datepicker.svg) | [10 组](components/ant-datepicker.json) |

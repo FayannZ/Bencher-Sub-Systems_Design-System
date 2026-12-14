@@ -63,3 +63,16 @@ test("both initially hidden icon slots remain attached to the disabled Button va
     assert.ok(page.layers.some(node => node.parent === slot.id), "Missing children of " + slot.id);
   }
 });
+
+test("Empty Image publishes every Figma variant as a local illustration", () => {
+  const root = new URL("../", import.meta.url);
+  const { components } = JSON.parse(readFileSync(new URL("components/ant-empty.json", root)));
+  const variants = components.find(c => c.name === "Empty Image").variants;
+  assert.deepEqual(Object.keys(ds.emptyImages), variants.map(v => v.values.Type));
+  for (const { values: { Type } } of variants) {
+    const file = readFileSync(new URL("assets/empty/" + Type + ".svg", root));
+    assert.equal(ds.emptyImages[Type], "data:image/svg+xml;base64," + file.toString("base64"));
+    const markup = html(h(ds.Empty, { image: h(ds.EmptyImage, { type: Type }), description: "Empty" }));
+    assert.ok(markup.includes('alt=""') && markup.includes('src="' + ds.emptyImages[Type] + '"'), Type);
+  }
+});

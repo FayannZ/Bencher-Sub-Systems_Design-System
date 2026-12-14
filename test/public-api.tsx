@@ -1,5 +1,5 @@
 import { createRef } from "react";
-import { ConfigProvider, Form, Input, Modal, DatePicker, Icon, type ThemeConfig } from "@bencher/design-system";
+import { ConfigProvider, Empty, EmptyImage, emptyImages, Form, Input, Modal, DatePicker, Icon, type ThemeConfig } from "@bencher/design-system";
 import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
@@ -41,3 +41,16 @@ export const form = (
     </Form>
   </Modal>
 );
+
+export const iconFormats = [
+  <Icon name="lucide/outlined/delete" />, <Icon name="lucide/solid/heart" />,
+  <Icon name="duotone/heart" />, <Icon name="role/action.delete" />,
+  <Icon name="outlined/delete" ref={createRef<HTMLSpanElement>()} onClick={() => {}} />,
+  // @ts-expect-error Only names from the actual catalog are accepted.
+  <Icon name="lucide/duotone/nonexistent-bencher-symbol" />,
+];
+
+export const jobClosed = <Empty image={<EmptyImage type="closed-job" />} description="职位已关闭" />;
+export const emptyList = <Empty image={emptyImages.simple} />;
+// @ts-expect-error Only published Empty Image variants are valid.
+export const unknownImage = <EmptyImage type="unknown" />;

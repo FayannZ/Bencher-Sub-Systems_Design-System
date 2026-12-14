@@ -1,0 +1,27 @@
+export declare const icons: {
+    "lucide/outlined/ice-cream-bowl": string;
+    "lucide/outlined/ice-cream-cone": string;
+    "lucide/outlined/id-card-lanyard": string;
+    "lucide/outlined/id-card": string;
+    "lucide/outlined/image-down": string;
+    "lucide/outlined/image-minus": string;
+    "lucide/outlined/image-off": string;
+    "lucide/outlined/image-play": string;
+    "lucide/outlined/image-plus": string;
+    "lucide/outlined/image-up": string;
+    "lucide/outlined/image-upscale": string;
+    "lucide/outlined/image": string;
+    "lucide/outlined/images": string;
+    "lucide/outlined/import": string;
+    "lucide/outlined/inbox": string;
+    "lucide/outlined/indian-rupee": string;
+    "lucide/outlined/infinity": string;
+    "lucide/outlined/info": string;
+    "lucide/outlined/inspection-panel": string;
+    "lucide/outlined/italic": string;
+    "lucide/outlined/iteration-ccw": string;
+    "lucide/outlined/iteration-cw": string;
+    "lucide/outlined/iv-bag": string;
+    "lucide/outlined/image-sparkles": string;
+    "lucide/outlined/ice-skate": string;
+};

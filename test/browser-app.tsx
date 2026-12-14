@@ -1,6 +1,6 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, Form, Icon, Input, Menu,
+import { Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
@@ -13,6 +13,30 @@ declare global {
 }
 
 const icon = (props: Omit<IconProps, "name"> = {}) => <Icon name="outlined/plus" {...props} />;
+function IconSlots() {
+  const [step, setStep] = useState(0);
+  const start = step === 1 || step === 3 ? <Icon name="role/action.add" /> : undefined;
+  const end = step >= 2 ? <Icon name={step === 4 ? "lucide/duotone/heart" : "role/action.close"} /> : undefined;
+  return <Button id="slot-cycle" size="small" startIcon={start} endIcon={end} onClick={() => setStep((step + 1) % 5)}>
+    Apply
+  </Button>;
+}
+
+function NativeIcons() {
+  const [value, setValue] = useState("test");
+  const [open, setOpen] = useState(true);
+  return <section id="native-icons">
+    <Input allowClear value={value} onChange={e => setValue(e.target.value)} />
+    <Empty image={<EmptyImage type="closed-job" />} description="职位已关闭" />
+    {(["success", "info", "warning", "error"] as const).map(type =>
+      <Alert key={type} type={type} title={type} description="Detail" showIcon />)}
+    <DatePicker /><Select options={[{ value: "1" }]} />
+    <Button onClick={() => setOpen(true)}>Restore</Button>
+    {open && <Alert type="success" title="Saved" showIcon
+      action={<Button size="small" endIcon={<Icon name="role/action.close" />} onClick={() => setOpen(false)}>UNDO</Button>} />}
+  </section>;
+}
+
 function Examples() {
   const [api, holder] = message.useMessage();
   useEffect(() => { api.info({ content: "Message", duration: 0 }); }, [api]);
@@ -34,6 +58,7 @@ function Examples() {
     <DataTable pagination={false} columns={[{ title: "Name", dataIndex: "name" }]} dataSource={[{ key: 1, name: "Row" }]} />
     <Typography.Title>Title</Typography.Title>
     <PageLayout sidebar="Side" header="Header"><Row><Col span={12}>Cell</Col></Row></PageLayout>
+    <IconSlots /><NativeIcons />
     <div id="standalone">{icon()}</div><Input prefix={icon({ size: 23, id: "explicit" })} />
     <Space.Compact size="small"><Button id="compact" icon={icon()} /></Space.Compact>
     {(["small", "middle", "large"] as const).map(size => <div key={size} id={"tabs-" + size}>

@@ -445,7 +445,7 @@
           "id": "2:31077",
           "name": "colorIcon",
           "label": "colorIcon",
-          "description": "Weak action. Such as `allowClear` or Alert close button",
+          "description": "弱化操作图标的默认色，例如清除或关闭。\nLight #000000 / 45% · Dark #ffffff / 45%",
           "values": {
             "Light": "colorTextTertiary",
             "Dark": "colorTextTertiary"
@@ -455,7 +455,7 @@
           "id": "2:31101",
           "name": "colorIconHover",
           "label": "colorIconHover",
-          "description": "Weak action hover color. Such as `allowClear` or Alert close button",
+          "description": "弱化操作图标的悬停色，例如清除或关闭。\nLight #000000 / 88% · Dark #ffffff / 85%",
           "values": {
             "Light": "colorText",
             "Dark": "colorText"
@@ -1165,6 +1165,947 @@
             "Light": "95",
             "Dark": "95"
           }
+        }
+      ]
+    },
+    {
+      "id": "104:852",
+      "name": "Lucide · Icon Alias",
+      "rows": [
+        {
+          "id": "104:872",
+          "name": "icon/action/add",
+          "label": "icon/action/add",
+          "description": "添加项目",
+          "values": {
+            "Light": "Lucide/outlined/plus",
+            "Dark": "Lucide/outlined/plus"
+          },
+          "preview": "Icon Role/action.add"
+        },
+        {
+          "id": "104:891",
+          "name": "icon/action/close",
+          "label": "icon/action/close",
+          "description": "关闭弹窗、消息或提示",
+          "values": {
+            "Light": "Lucide/outlined/x",
+            "Dark": "Lucide/outlined/x"
+          },
+          "preview": "Icon Role/action.close"
+        },
+        {
+          "id": "104:909",
+          "name": "icon/input/clear",
+          "label": "icon/input/clear",
+          "description": "清除输入值",
+          "values": {
+            "Light": "Lucide/solid/circle-x",
+            "Dark": "Lucide/solid/circle-x"
+          },
+          "preview": "Icon Role/input.clear"
+        },
+        {
+          "id": "104:918",
+          "name": "icon/status/error",
+          "label": "icon/status/error",
+          "description": "显示错误或校验失败",
+          "values": {
+            "Light": "Lucide/solid/circle-x",
+            "Dark": "Lucide/solid/circle-x"
+          },
+          "preview": "Icon Role/status.error"
+        },
+        {
+          "id": "104:935",
+          "name": "icon/status/success",
+          "label": "icon/status/success",
+          "description": "显示成功或校验通过",
+          "values": {
+            "Light": "Lucide/solid/circle-check",
+            "Dark": "Lucide/solid/circle-check"
+          },
+          "preview": "Icon Role/status.success"
+        },
+        {
+          "id": "104:952",
+          "name": "icon/status/warning",
+          "label": "icon/status/warning",
+          "description": "提示需要注意的问题",
+          "values": {
+            "Light": "Lucide/solid/circle-exclamation-point",
+            "Dark": "Lucide/solid/circle-exclamation-point"
+          },
+          "preview": "Icon Role/status.warning"
+        },
+        {
+          "id": "104:969",
+          "name": "icon/status/info",
+          "label": "icon/status/info",
+          "description": "提供补充信息",
+          "values": {
+            "Light": "Lucide/solid/info",
+            "Dark": "Lucide/solid/info"
+          },
+          "preview": "Icon Role/status.info"
+        },
+        {
+          "id": "104:988",
+          "name": "icon/status/error/outline",
+          "label": "icon/status/error/outline",
+          "description": "用线性图标标记错误",
+          "values": {
+            "Light": "Lucide/outlined/circle-x",
+            "Dark": "Lucide/outlined/circle-x"
+          },
+          "preview": "Icon Role/status.error.outline"
+        },
+        {
+          "id": "104:1008",
+          "name": "icon/status/success/outline",
+          "label": "icon/status/success/outline",
+          "description": "用线性图标标记成功",
+          "values": {
+            "Light": "Lucide/outlined/circle-check",
+            "Dark": "Lucide/outlined/circle-check"
+          },
+          "preview": "Icon Role/status.success.outline"
+        },
+        {
+          "id": "104:1028",
+          "name": "icon/status/warning/outline",
+          "label": "icon/status/warning/outline",
+          "description": "用线性图标标记警告",
+          "values": {
+            "Light": "Lucide/outlined/circle-alert",
+            "Dark": "Lucide/outlined/circle-alert"
+          },
+          "preview": "Icon Role/status.warning.outline"
+        },
+        {
+          "id": "104:1049",
+          "name": "icon/help/info",
+          "label": "icon/help/info",
+          "description": "展示说明或字段帮助",
+          "values": {
+            "Light": "Lucide/outlined/info",
+            "Dark": "Lucide/outlined/info"
+          },
+          "preview": "Icon Role/help.info"
+        },
+        {
+          "id": "104:1070",
+          "name": "icon/status/success/detail",
+          "label": "icon/status/success/detail",
+          "description": "在带描述的反馈中表示成功",
+          "values": {
+            "Light": "Lucide/duotone/circle-check",
+            "Dark": "Lucide/duotone/circle-check"
+          },
+          "preview": "Icon Role/status.success.detail"
+        },
+        {
+          "id": "104:1092",
+          "name": "icon/status/warning/detail",
+          "label": "icon/status/warning/detail",
+          "description": "在带描述的反馈中表示警告",
+          "values": {
+            "Light": "Lucide/duotone/circle-exclamation-point",
+            "Dark": "Lucide/duotone/circle-exclamation-point"
+          },
+          "preview": "Icon Role/status.warning.detail"
+        },
+        {
+          "id": "104:1115",
+          "name": "icon/status/error/detail",
+          "label": "icon/status/error/detail",
+          "description": "在带描述的反馈中表示错误",
+          "values": {
+            "Light": "Lucide/duotone/circle-x",
+            "Dark": "Lucide/duotone/circle-x"
+          },
+          "preview": "Icon Role/status.error.detail"
+        },
+        {
+          "id": "104:1138",
+          "name": "icon/status/info/detail",
+          "label": "icon/status/info/detail",
+          "description": "在带描述的反馈中提供信息",
+          "values": {
+            "Light": "Lucide/duotone/info",
+            "Dark": "Lucide/duotone/info"
+          },
+          "preview": "Icon Role/status.info.detail"
+        },
+        {
+          "id": "104:1159",
+          "name": "icon/status/pending",
+          "label": "icon/status/pending",
+          "description": "表示等待或时间状态",
+          "values": {
+            "Light": "Lucide/outlined/clock",
+            "Dark": "Lucide/outlined/clock"
+          },
+          "preview": "Icon Role/status.pending"
+        },
+        {
+          "id": "104:1177",
+          "name": "icon/status/loading",
+          "label": "icon/status/loading",
+          "description": "表示操作正在加载",
+          "values": {
+            "Light": "Lucide/outlined/loader-circle",
+            "Dark": "Lucide/outlined/loader-circle"
+          },
+          "preview": "Icon Role/status.loading"
+        },
+        {
+          "id": "104:1197",
+          "name": "icon/status/processing",
+          "label": "icon/status/processing",
+          "description": "表示处理中或同步中",
+          "values": {
+            "Light": "Lucide/outlined/refresh-cw",
+            "Dark": "Lucide/outlined/refresh-cw"
+          },
+          "preview": "Icon Role/status.processing"
+        },
+        {
+          "id": "104:1217",
+          "name": "icon/action/confirm",
+          "label": "icon/action/confirm",
+          "description": "确认选择或表示已选",
+          "values": {
+            "Light": "Lucide/outlined/check",
+            "Dark": "Lucide/outlined/check"
+          },
+          "preview": "Icon Role/action.confirm"
+        },
+        {
+          "id": "104:1235",
+          "name": "icon/action/search",
+          "label": "icon/action/search",
+          "description": "搜索内容",
+          "values": {
+            "Light": "Lucide/outlined/search",
+            "Dark": "Lucide/outlined/search"
+          },
+          "preview": "Icon Role/action.search"
+        },
+        {
+          "id": "104:1254",
+          "name": "icon/action/edit",
+          "label": "icon/action/edit",
+          "description": "编辑内容",
+          "values": {
+            "Light": "Lucide/outlined/pencil",
+            "Dark": "Lucide/outlined/pencil"
+          },
+          "preview": "Icon Role/action.edit"
+        },
+        {
+          "id": "104:1273",
+          "name": "icon/action/copy",
+          "label": "icon/action/copy",
+          "description": "复制内容",
+          "values": {
+            "Light": "Lucide/outlined/copy",
+            "Dark": "Lucide/outlined/copy"
+          },
+          "preview": "Icon Role/action.copy"
+        },
+        {
+          "id": "104:1295",
+          "name": "icon/action/delete",
+          "label": "icon/action/delete",
+          "description": "删除项目",
+          "values": {
+            "Light": "Lucide/outlined/trash",
+            "Dark": "Lucide/outlined/trash"
+          },
+          "preview": "Icon Role/action.delete"
+        },
+        {
+          "id": "104:1318",
+          "name": "icon/action/upload",
+          "label": "icon/action/upload",
+          "description": "上传文件",
+          "values": {
+            "Light": "Lucide/outlined/upload",
+            "Dark": "Lucide/outlined/upload"
+          },
+          "preview": "Icon Role/action.upload"
+        },
+        {
+          "id": "104:1339",
+          "name": "icon/action/more",
+          "label": "icon/action/more",
+          "description": "展开更多操作",
+          "values": {
+            "Light": "Lucide/outlined/ellipsis",
+            "Dark": "Lucide/outlined/ellipsis"
+          },
+          "preview": "Icon Role/action.more"
+        },
+        {
+          "id": "104:1359",
+          "name": "icon/action/settings",
+          "label": "icon/action/settings",
+          "description": "打开设置",
+          "values": {
+            "Light": "Lucide/outlined/settings",
+            "Dark": "Lucide/outlined/settings"
+          },
+          "preview": "Icon Role/action.settings"
+        },
+        {
+          "id": "104:1377",
+          "name": "icon/action/filter",
+          "label": "icon/action/filter",
+          "description": "筛选数据",
+          "values": {
+            "Light": "Lucide/solid/funnel",
+            "Dark": "Lucide/solid/funnel"
+          },
+          "preview": "Icon Role/action.filter"
+        },
+        {
+          "id": "104:1399",
+          "name": "icon/action/drag",
+          "label": "icon/action/drag",
+          "description": "拖拽调整顺序",
+          "values": {
+            "Light": "Lucide/outlined/grip-vertical",
+            "Dark": "Lucide/outlined/grip-vertical"
+          },
+          "preview": "Icon Role/action.drag"
+        },
+        {
+          "id": "104:1413",
+          "name": "icon/action/expand",
+          "label": "icon/action/expand",
+          "description": "展开折叠行",
+          "values": {
+            "Light": "Lucide/outlined/plus",
+            "Dark": "Lucide/outlined/plus"
+          },
+          "preview": "Icon Role/action.expand"
+        },
+        {
+          "id": "104:1431",
+          "name": "icon/action/collapse",
+          "label": "icon/action/collapse",
+          "description": "收起展开行",
+          "values": {
+            "Light": "Lucide/outlined/minus",
+            "Dark": "Lucide/outlined/minus"
+          },
+          "preview": "Icon Role/action.collapse"
+        },
+        {
+          "id": "104:1449",
+          "name": "icon/action/showPassword",
+          "label": "icon/action/showPassword",
+          "description": "表示当前密码可见，可切换显示状态",
+          "values": {
+            "Light": "Lucide/outlined/eye",
+            "Dark": "Lucide/outlined/eye"
+          },
+          "preview": "Icon Role/action.showPassword"
+        },
+        {
+          "id": "104:1470",
+          "name": "icon/action/hidePassword",
+          "label": "icon/action/hidePassword",
+          "description": "表示当前密码隐藏，可切换显示状态",
+          "values": {
+            "Light": "Lucide/outlined/eye-off",
+            "Dark": "Lucide/outlined/eye-off"
+          },
+          "preview": "Icon Role/action.hidePassword"
+        },
+        {
+          "id": "104:1491",
+          "name": "icon/input/user",
+          "label": "icon/input/user",
+          "description": "标识用户或账号字段",
+          "values": {
+            "Light": "Lucide/outlined/user",
+            "Dark": "Lucide/outlined/user"
+          },
+          "preview": "Icon Role/input.user"
+        },
+        {
+          "id": "104:1512",
+          "name": "icon/input/calendar",
+          "label": "icon/input/calendar",
+          "description": "选择日期",
+          "values": {
+            "Light": "Lucide/outlined/calendar",
+            "Dark": "Lucide/outlined/calendar"
+          },
+          "preview": "Icon Role/input.calendar"
+        },
+        {
+          "id": "104:1533",
+          "name": "icon/input/dateRange",
+          "label": "icon/input/dateRange",
+          "description": "分隔起始与结束日期",
+          "values": {
+            "Light": "Lucide/outlined/arrow-right",
+            "Dark": "Lucide/outlined/arrow-right"
+          },
+          "preview": "Icon Role/input.dateRange"
+        },
+        {
+          "id": "104:1553",
+          "name": "icon/input/fontSize",
+          "label": "icon/input/fontSize",
+          "description": "选择文字大小",
+          "values": {
+            "Light": "Lucide/outlined/type",
+            "Dark": "Lucide/outlined/type"
+          },
+          "preview": "Icon Role/input.fontSize"
+        },
+        {
+          "id": "104:1572",
+          "name": "icon/nav/next",
+          "label": "icon/nav/next",
+          "description": "进入下一项或下一页",
+          "values": {
+            "Light": "Lucide/outlined/chevron-right",
+            "Dark": "Lucide/outlined/chevron-right"
+          },
+          "preview": "Icon Role/nav.next"
+        },
+        {
+          "id": "104:1589",
+          "name": "icon/nav/previous",
+          "label": "icon/nav/previous",
+          "description": "返回上一项或上一页",
+          "values": {
+            "Light": "Lucide/outlined/chevron-left",
+            "Dark": "Lucide/outlined/chevron-left"
+          },
+          "preview": "Icon Role/nav.previous"
+        },
+        {
+          "id": "104:1607",
+          "name": "icon/nav/fastForward",
+          "label": "icon/nav/fastForward",
+          "description": "跳到后续分页或日期区间",
+          "values": {
+            "Light": "Lucide/outlined/chevrons-right",
+            "Dark": "Lucide/outlined/chevrons-right"
+          },
+          "preview": "Icon Role/nav.fastForward"
+        },
+        {
+          "id": "104:1626",
+          "name": "icon/nav/fastBack",
+          "label": "icon/nav/fastBack",
+          "description": "跳到先前分页或日期区间",
+          "values": {
+            "Light": "Lucide/outlined/chevrons-left",
+            "Dark": "Lucide/outlined/chevrons-left"
+          },
+          "preview": "Icon Role/nav.fastBack"
+        },
+        {
+          "id": "104:1644",
+          "name": "icon/nav/dropdown",
+          "label": "icon/nav/dropdown",
+          "description": "展开下拉选项",
+          "values": {
+            "Light": "Lucide/outlined/chevron-down",
+            "Dark": "Lucide/outlined/chevron-down"
+          },
+          "preview": "Icon Role/nav.dropdown"
+        },
+        {
+          "id": "104:1661",
+          "name": "icon/sort/ascending",
+          "label": "icon/sort/ascending",
+          "description": "升序排列",
+          "values": {
+            "Light": "Lucide/outlined/chevron-up",
+            "Dark": "Lucide/outlined/chevron-up"
+          },
+          "preview": "Icon Role/sort.ascending"
+        },
+        {
+          "id": "104:1670",
+          "name": "icon/sort/descending",
+          "label": "icon/sort/descending",
+          "description": "降序排列",
+          "values": {
+            "Light": "Lucide/outlined/chevron-down",
+            "Dark": "Lucide/outlined/chevron-down"
+          },
+          "preview": "Icon Role/sort.descending"
+        },
+        {
+          "id": "104:1679",
+          "name": "icon/tree/expanded",
+          "label": "icon/tree/expanded",
+          "description": "表示树节点已展开",
+          "values": {
+            "Light": "Lucide/outlined/chevron-down",
+            "Dark": "Lucide/outlined/chevron-down"
+          },
+          "preview": "Icon Role/tree.expanded"
+        },
+        {
+          "id": "104:1688",
+          "name": "icon/tree/collapsed",
+          "label": "icon/tree/collapsed",
+          "description": "表示树节点已收起",
+          "values": {
+            "Light": "Lucide/outlined/chevron-right",
+            "Dark": "Lucide/outlined/chevron-right"
+          },
+          "preview": "Icon Role/tree.collapsed"
+        },
+        {
+          "id": "104:1706",
+          "name": "icon/nav/home",
+          "label": "icon/nav/home",
+          "description": "进入首页",
+          "values": {
+            "Light": "Lucide/outlined/house",
+            "Dark": "Lucide/outlined/house"
+          },
+          "preview": "Icon Role/nav.home"
+        },
+        {
+          "id": "104:1727",
+          "name": "icon/nav/apps",
+          "label": "icon/nav/apps",
+          "description": "进入应用列表",
+          "values": {
+            "Light": "Lucide/outlined/layout-grid",
+            "Dark": "Lucide/outlined/layout-grid"
+          },
+          "preview": "Icon Role/nav.apps"
+        },
+        {
+          "id": "104:1748",
+          "name": "icon/nav/read",
+          "label": "icon/nav/read",
+          "description": "打开阅读或内容模块",
+          "values": {
+            "Light": "Lucide/outlined/book-open",
+            "Dark": "Lucide/outlined/book-open"
+          },
+          "preview": "Icon Role/nav.read"
+        },
+        {
+          "id": "104:1767",
+          "name": "icon/nav/mail",
+          "label": "icon/nav/mail",
+          "description": "进入邮件或消息模块",
+          "values": {
+            "Light": "Lucide/outlined/mail",
+            "Dark": "Lucide/outlined/mail"
+          },
+          "preview": "Icon Role/nav.mail"
+        },
+        {
+          "id": "104:1786",
+          "name": "icon/nav/analytics",
+          "label": "icon/nav/analytics",
+          "description": "进入趋势图表",
+          "values": {
+            "Light": "Lucide/outlined/chart-line",
+            "Dark": "Lucide/outlined/chart-line"
+          },
+          "preview": "Icon Role/nav.analytics"
+        },
+        {
+          "id": "104:1805",
+          "name": "icon/nav/dashboard",
+          "label": "icon/nav/dashboard",
+          "description": "进入仪表盘",
+          "values": {
+            "Light": "Lucide/outlined/gauge",
+            "Dark": "Lucide/outlined/gauge"
+          },
+          "preview": "Icon Role/nav.dashboard"
+        },
+        {
+          "id": "104:1824",
+          "name": "icon/nav/notifications",
+          "label": "icon/nav/notifications",
+          "description": "查看通知",
+          "values": {
+            "Light": "Lucide/outlined/bell",
+            "Dark": "Lucide/outlined/bell"
+          },
+          "preview": "Icon Role/nav.notifications"
+        },
+        {
+          "id": "104:1834",
+          "name": "icon/nav/forward",
+          "label": "icon/nav/forward",
+          "description": "跳转至下一步",
+          "values": {
+            "Light": "Lucide/outlined/arrow-right",
+            "Dark": "Lucide/outlined/arrow-right"
+          },
+          "preview": "Icon Role/nav.forward"
+        },
+        {
+          "id": "104:1854",
+          "name": "icon/nav/collapseMenu",
+          "label": "icon/nav/collapseMenu",
+          "description": "收起侧边菜单",
+          "values": {
+            "Light": "Lucide/outlined/panel-left-close",
+            "Dark": "Lucide/outlined/panel-left-close"
+          },
+          "preview": "Icon Role/nav.collapseMenu"
+        },
+        {
+          "id": "104:1881",
+          "name": "icon/theme/light",
+          "label": "icon/theme/light",
+          "description": "选择浅色主题",
+          "values": {
+            "Light": "Lucide/outlined/sun",
+            "Dark": "Lucide/outlined/sun"
+          },
+          "preview": "Icon Role/theme.light"
+        },
+        {
+          "id": "104:1906",
+          "name": "icon/theme/dark",
+          "label": "icon/theme/dark",
+          "description": "选择深色主题",
+          "values": {
+            "Light": "Lucide/outlined/moon",
+            "Dark": "Lucide/outlined/moon"
+          },
+          "preview": "Icon Role/theme.dark"
+        },
+        {
+          "id": "104:1925",
+          "name": "icon/theme/system",
+          "label": "icon/theme/system",
+          "description": "选择跟随系统的主题",
+          "values": {
+            "Light": "Lucide/outlined/monitor",
+            "Dark": "Lucide/outlined/monitor"
+          },
+          "preview": "Icon Role/theme.system"
+        },
+        {
+          "id": "104:1946",
+          "name": "icon/tool/paint",
+          "label": "icon/tool/paint",
+          "description": "选择格式刷",
+          "values": {
+            "Light": "Lucide/outlined/paint-roller",
+            "Dark": "Lucide/outlined/paint-roller"
+          },
+          "preview": "Icon Role/tool.paint"
+        },
+        {
+          "id": "104:1969",
+          "name": "icon/tool/palette",
+          "label": "icon/tool/palette",
+          "description": "调整背景配色",
+          "values": {
+            "Light": "Lucide/outlined/palette",
+            "Dark": "Lucide/outlined/palette"
+          },
+          "preview": "Icon Role/tool.palette"
+        },
+        {
+          "id": "104:1992",
+          "name": "icon/tool/audio",
+          "label": "icon/tool/audio",
+          "description": "打开音频或录音工具",
+          "values": {
+            "Light": "Lucide/outlined/mic",
+            "Dark": "Lucide/outlined/mic"
+          },
+          "preview": "Icon Role/tool.audio"
+        },
+        {
+          "id": "104:2012",
+          "name": "icon/tool/code",
+          "label": "icon/tool/code",
+          "description": "进入代码功能",
+          "values": {
+            "Light": "Lucide/outlined/code",
+            "Dark": "Lucide/outlined/code"
+          },
+          "preview": "Icon Role/tool.code"
+        },
+        {
+          "id": "104:2031",
+          "name": "icon/metric/trending",
+          "label": "icon/metric/trending",
+          "description": "表示上升趋势",
+          "values": {
+            "Light": "Lucide/outlined/trending-up",
+            "Dark": "Lucide/outlined/trending-up"
+          },
+          "preview": "Icon Role/metric.trending"
+        },
+        {
+          "id": "104:2050",
+          "name": "icon/metric/increase",
+          "label": "icon/metric/increase",
+          "description": "数值上升",
+          "values": {
+            "Light": "Lucide/outlined/arrow-up",
+            "Dark": "Lucide/outlined/arrow-up"
+          },
+          "preview": "Icon Role/metric.increase"
+        },
+        {
+          "id": "104:2069",
+          "name": "icon/metric/decrease",
+          "label": "icon/metric/decrease",
+          "description": "数值下降",
+          "values": {
+            "Light": "Lucide/outlined/arrow-down",
+            "Dark": "Lucide/outlined/arrow-down"
+          },
+          "preview": "Icon Role/metric.decrease"
+        },
+        {
+          "id": "104:2091",
+          "name": "icon/content/task",
+          "label": "icon/content/task",
+          "description": "表示待办或日程任务",
+          "values": {
+            "Light": "Lucide/outlined/calendar-check",
+            "Dark": "Lucide/outlined/calendar-check"
+          },
+          "preview": "Icon Role/content.task"
+        },
+        {
+          "id": "104:2114",
+          "name": "icon/content/image",
+          "label": "icon/content/image",
+          "description": "表示图片内容",
+          "values": {
+            "Light": "Lucide/outlined/image",
+            "Dark": "Lucide/outlined/image"
+          },
+          "preview": "Icon Role/content.image"
+        },
+        {
+          "id": "104:2133",
+          "name": "icon/content/imageFilled",
+          "label": "icon/content/imageFilled",
+          "description": "表示图片内容的实心状态",
+          "values": {
+            "Light": "Lucide/solid/image",
+            "Dark": "Lucide/solid/image"
+          },
+          "preview": "Icon Role/content.imageFilled"
+        },
+        {
+          "id": "104:2150",
+          "name": "icon/action/favorite",
+          "label": "icon/action/favorite",
+          "description": "收藏项目",
+          "values": {
+            "Light": "Lucide/outlined/star",
+            "Dark": "Lucide/outlined/star"
+          },
+          "preview": "Icon Role/action.favorite"
+        },
+        {
+          "id": "104:2167",
+          "name": "icon/rating/selected",
+          "label": "icon/rating/selected",
+          "description": "评分星标的选中状态",
+          "values": {
+            "Light": "Lucide/solid/star",
+            "Dark": "Lucide/solid/star"
+          },
+          "preview": "Icon Role/rating.selected"
+        },
+        {
+          "id": "104:2185",
+          "name": "icon/action/like",
+          "label": "icon/action/like",
+          "description": "点赞",
+          "values": {
+            "Light": "Lucide/outlined/thumbs-up",
+            "Dark": "Lucide/outlined/thumbs-up"
+          },
+          "preview": "Icon Role/action.like"
+        },
+        {
+          "id": "104:2203",
+          "name": "icon/action/comment",
+          "label": "icon/action/comment",
+          "description": "查看或添加评论",
+          "values": {
+            "Light": "Lucide/outlined/message-square",
+            "Dark": "Lucide/outlined/message-square"
+          },
+          "preview": "Icon Role/action.comment"
+        },
+        {
+          "id": "104:2221",
+          "name": "icon/help/support",
+          "label": "icon/help/support",
+          "description": "联系客户支持",
+          "values": {
+            "Light": "Lucide/outlined/headset",
+            "Dark": "Lucide/outlined/headset"
+          },
+          "preview": "Icon Role/help.support"
+        },
+        {
+          "id": "104:2231",
+          "name": "icon/input/time",
+          "label": "icon/input/time",
+          "description": "选择或输入时间",
+          "values": {
+            "Light": "Lucide/outlined/clock",
+            "Dark": "Lucide/outlined/clock"
+          },
+          "preview": "Icon Role/input.time"
+        },
+        {
+          "id": "104:2241",
+          "name": "icon/selection/checkedCircle",
+          "label": "icon/selection/checkedCircle",
+          "description": "标识可选标签的勾选状态",
+          "values": {
+            "Light": "Lucide/outlined/circle-check",
+            "Dark": "Lucide/outlined/circle-check"
+          },
+          "preview": "Icon Role/selection.checkedCircle"
+        },
+        {
+          "id": "104:2251",
+          "name": "icon/selection/remove",
+          "label": "icon/selection/remove",
+          "description": "移除标签或多选项",
+          "values": {
+            "Light": "Lucide/outlined/x",
+            "Dark": "Lucide/outlined/x"
+          },
+          "preview": "Icon Role/selection.remove"
+        },
+        {
+          "id": "104:2261",
+          "name": "icon/tab/close",
+          "label": "icon/tab/close",
+          "description": "关闭当前页签",
+          "values": {
+            "Light": "Lucide/outlined/x",
+            "Dark": "Lucide/outlined/x"
+          },
+          "preview": "Icon Role/tab.close"
+        },
+        {
+          "id": "104:2271",
+          "name": "icon/nav/submenuClosed",
+          "label": "icon/nav/submenuClosed",
+          "description": "标记可展开的子菜单",
+          "values": {
+            "Light": "Lucide/outlined/chevron-down",
+            "Dark": "Lucide/outlined/chevron-down"
+          },
+          "preview": "Icon Role/nav.submenuClosed"
+        },
+        {
+          "id": "104:2280",
+          "name": "icon/nav/submenuOpen",
+          "label": "icon/nav/submenuOpen",
+          "description": "标记可收起的子菜单",
+          "values": {
+            "Light": "Lucide/outlined/chevron-up",
+            "Dark": "Lucide/outlined/chevron-up"
+          },
+          "preview": "Icon Role/nav.submenuOpen"
+        },
+        {
+          "id": "104:2289",
+          "name": "icon/nav/submenuInline",
+          "label": "icon/nav/submenuInline",
+          "description": "标记横向进入的子菜单",
+          "values": {
+            "Light": "Lucide/outlined/chevron-right",
+            "Dark": "Lucide/outlined/chevron-right"
+          },
+          "preview": "Icon Role/nav.submenuInline"
+        },
+        {
+          "id": "104:2298",
+          "name": "icon/selection/checked",
+          "label": "icon/selection/checked",
+          "description": "复选框的已选标记",
+          "values": {
+            "Light": "Lucide/outlined/check",
+            "Dark": "Lucide/outlined/check"
+          },
+          "preview": "Icon Role/selection.checked"
+        },
+        {
+          "id": "104:2315",
+          "name": "icon/selection/indeterminate",
+          "label": "icon/selection/indeterminate",
+          "description": "复选框部分选中的实心方形标记",
+          "values": {
+            "Light": "Lucide/solid/square",
+            "Dark": "Lucide/solid/square"
+          },
+          "preview": "Icon Role/selection.indeterminate"
+        },
+        {
+          "id": "104:2324",
+          "name": "icon/switch/on",
+          "label": "icon/switch/on",
+          "description": "表示开关当前处于开启状态",
+          "values": {
+            "Light": "Lucide/outlined/check",
+            "Dark": "Lucide/outlined/check"
+          },
+          "preview": "Icon Role/switch.on"
+        },
+        {
+          "id": "104:2333",
+          "name": "icon/switch/off",
+          "label": "icon/switch/off",
+          "description": "表示开关当前处于关闭状态",
+          "values": {
+            "Light": "Lucide/outlined/x",
+            "Dark": "Lucide/outlined/x"
+          },
+          "preview": "Icon Role/switch.off"
+        },
+        {
+          "id": "104:2343",
+          "name": "icon/selection/selected",
+          "label": "icon/selection/selected",
+          "description": "标记下拉选项已被选中",
+          "values": {
+            "Light": "Lucide/outlined/check",
+            "Dark": "Lucide/outlined/check"
+          },
+          "preview": "Icon Role/selection.selected"
+        },
+        {
+          "id": "105:179155",
+          "name": "icon/slot/placeholder",
+          "label": "icon/slot/placeholder",
+          "description": "尚未指定用途的可替换图标槽位",
+          "values": {
+            "Light": "Lucide/outlined/square-dashed",
+            "Dark": "Lucide/outlined/square-dashed"
+          },
+          "preview": "Icon Role/slot.placeholder"
         }
       ]
     }

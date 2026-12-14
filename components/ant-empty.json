@@ -257,7 +257,8 @@
           "variantOptions": [
             "default",
             "simple",
-            "custom"
+            "custom",
+            "closed-job"
           ]
         }
       },
@@ -298,6 +299,18 @@
           "height": 79.3431625366211,
           "description": "import { Empty } from 'antd';\n\n&lt;Empty image=\"https://example.com/empty.png\" /&gt;",
           "style": 18
+        },
+        {
+          "id": "103:4432",
+          "name": "Type=closed-job",
+          "key": "a6c56bbf7d5d79925b2eb640c9616fa450e6c616",
+          "values": {
+            "Type": "closed-job"
+          },
+          "width": 134,
+          "height": 100,
+          "description": "用于职位已关闭的空状态。",
+          "style": 19
         }
       ],
       "defaultLayer": {
@@ -1255,6 +1268,34 @@
           "boundVariables": {}
         }
       ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
       "cornerRadius": 0,

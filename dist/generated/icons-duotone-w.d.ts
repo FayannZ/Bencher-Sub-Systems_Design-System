@@ -1,0 +1,21 @@
+export declare const icons: {
+    "lucide/duotone/wallet-cards": string;
+    "lucide/duotone/wallet": string;
+    "lucide/duotone/wallpaper": string;
+    "lucide/duotone/wand-sparkles": string;
+    "lucide/duotone/warehouse": string;
+    "lucide/duotone/washing-machine": string;
+    "lucide/duotone/watch": string;
+    "lucide/duotone/waypoints": string;
+    "lucide/duotone/webcam": string;
+    "lucide/duotone/weight-tilde": string;
+    "lucide/duotone/weight": string;
+    "lucide/duotone/wheat": string;
+    "lucide/duotone/whistle": string;
+    "lucide/duotone/wifi-lock": string;
+    "lucide/duotone/wifi-pen": string;
+    "lucide/duotone/wine": string;
+    "lucide/duotone/workflow": string;
+    "lucide/duotone/worm": string;
+    "lucide/duotone/wrench": string;
+};

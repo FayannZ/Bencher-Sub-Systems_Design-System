@@ -1,5 +1,5 @@
 <canvas id="2:5" name="Ant v6 · Variables &amp; tokens" x="0" y="0" width="0" height="0">
-  <frame id="2:27573" name="Map" x="3100" y="0" width="1350" height="8189">
+  <frame id="2:27573" name="Map" x="3100" y="0" width="1350" height="11875">
     <frame id="2:27574" name="Header" x="100" y="100" width="1150" height="44">
       <frame id="2:27575" name="map" x="0" y="0" width="383.3333435058594" height="44">
         <text id="2:27576" name="map" x="16" y="12" width="30" height="20" />
@@ -11,7 +11,7 @@
         <text id="2:27580" name="Dark" x="16" y="12" width="32" height="20" />
       </frame>
     </frame>
-    <frame id="2:27581" name="default" x="100" y="160" width="1150" height="7929">
+    <frame id="2:27581" name="default" x="100" y="160" width="1150" height="7913">
       <frame id="2:27582" name="default" x="0" y="0" width="1150" height="1" />
       <frame id="2:27583" name="colorPrimaryBg" x="0" y="1" width="1150" height="80">
         <frame id="2:27584" name="colorPrimaryBg" x="0" y="0" width="383.3333435058594" height="80">
@@ -1050,7 +1050,7 @@
             <text id="2:28732" name="colorText" x="28" y="0" width="63" height="20" />
           </frame>
           <frame id="2:28733" name="Default text color which comply with W3C standards, and this color is also the darkest neutral color." x="16" y="36" width="351.3333435058594" height="32">
-            <text id="2:28734" name="Default text color which comply with W3C standards, and this color is also the darkest neutral color." x="28" y="0" width="323.3333435058594" height="32" />
+            <text id="2:28734" name="默认正文与高强调的中性前景色。colorIconHover 引用此值。" x="28" y="0" width="323.3333435058594" height="32" />
           </frame>
         </frame>
         <frame id="2:28735" name="#000000" x="383.3333435058594" y="0" width="383.33331298828125" height="80">
@@ -1085,28 +1085,28 @@
           <text id="2:28770" name="65%" x="100" y="12" width="29" height="20" />
         </frame>
       </frame>
-      <frame id="2:28771" name="colorTextTertiary" x="0" y="3633" width="1150" height="96">
-        <frame id="2:28772" name="colorTextTertiary" x="0" y="0" width="383.3333435058594" height="96">
+      <frame id="2:28771" name="colorTextTertiary" x="0" y="3633" width="1150" height="80">
+        <frame id="2:28772" name="colorTextTertiary" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:28773" name="colorTextTertiary" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28774" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:28780" name="colorTextTertiary" x="28" y="0" width="115" height="20" />
           </frame>
-          <frame id="2:28781" name="The third level of text color is generally used for descriptive text, such as form supplementary explanation text, list descriptive text, etc." x="16" y="36" width="351.3333435058594" height="48">
-            <text id="2:28782" name="The third level of text color is generally used for descriptive text, such as form supplementary explanation text, list descriptive text, etc." x="28" y="0" width="323.3333435058594" height="48" />
+          <frame id="2:28781" name="The third level of text color is generally used for descriptive text, such as form supplementary explanation text, list descriptive text, etc." x="16" y="36" width="351.3333435058594" height="32">
+            <text id="2:28782" name="用于补充说明、列表描述与弱化操作图标。colorIcon 引用此值。" x="28" y="0" width="323.3333435058594" height="32" />
           </frame>
         </frame>
-        <frame id="2:28783" name="#000000" x="383.3333435058594" y="0" width="383.33331298828125" height="96">
+        <frame id="2:28783" name="#000000" x="383.3333435058594" y="0" width="383.33331298828125" height="80">
           <frame id="2:28784" name="ColorSample" x="16" y="12" width="20" height="20" />
           <text id="2:28787" name="#000000" x="48" y="12" width="62" height="20" />
           <text id="2:28788" name="45%" x="122" y="12" width="30" height="20" />
         </frame>
-        <frame id="2:28789" name="#ffffff" x="766.6666259765625" y="0" width="383.33331298828125" height="96">
+        <frame id="2:28789" name="#ffffff" x="766.6666259765625" y="0" width="383.33331298828125" height="80">
           <frame id="2:28790" name="ColorSample" x="16" y="12" width="20" height="20" />
           <text id="2:28793" name="#ffffff" x="48" y="12" width="40" height="20" />
           <text id="2:28794" name="45%" x="100" y="12" width="30" height="20" />
         </frame>
       </frame>
-      <frame id="2:28795" name="colorTextQuaternary" x="0" y="3729" width="1150" height="80">
+      <frame id="2:28795" name="colorTextQuaternary" x="0" y="3713" width="1150" height="80">
         <frame id="2:28796" name="colorTextQuaternary" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:28797" name="colorTextQuaternary" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28798" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1127,7 +1127,7 @@
           <text id="2:28818" name="25%" x="100" y="12" width="29" height="20" />
         </frame>
       </frame>
-      <frame id="2:28819" name="colorBorder" x="0" y="3809" width="1150" height="80">
+      <frame id="2:28819" name="colorBorder" x="0" y="3793" width="1150" height="80">
         <frame id="2:28820" name="colorBorder" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:28821" name="colorBorder" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28822" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1146,7 +1146,7 @@
           <text id="2:28840" name="#2e3137" x="48" y="12" width="59" height="20" />
         </frame>
       </frame>
-      <frame id="2:28841" name="colorBorderSecondary" x="0" y="3889" width="1150" height="80">
+      <frame id="2:28841" name="colorBorderSecondary" x="0" y="3873" width="1150" height="80">
         <frame id="2:28842" name="colorBorderSecondary" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:28843" name="colorBorderSecondary" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28844" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1165,7 +1165,7 @@
           <text id="2:28862" name="#282b31" x="48" y="12" width="59" height="20" />
         </frame>
       </frame>
-      <frame id="2:28863" name="colorFill" x="0" y="3969" width="1150" height="96">
+      <frame id="2:28863" name="colorFill" x="0" y="3953" width="1150" height="96">
         <frame id="2:28864" name="colorFill" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:28865" name="colorFill" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28866" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1186,7 +1186,7 @@
           <text id="2:28886" name="18%" x="100" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:28887" name="colorFillSecondary" x="0" y="4065" width="1150" height="112">
+      <frame id="2:28887" name="colorFillSecondary" x="0" y="4049" width="1150" height="112">
         <frame id="2:28888" name="colorFillSecondary" x="0" y="0" width="383.3333435058594" height="112">
           <frame id="2:28889" name="colorFillSecondary" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28890" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1207,7 +1207,7 @@
           <text id="2:28910" name="12%" x="100" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:28911" name="colorFillTertiary" x="0" y="4177" width="1150" height="112">
+      <frame id="2:28911" name="colorFillTertiary" x="0" y="4161" width="1150" height="112">
         <frame id="2:28912" name="colorFillTertiary" x="0" y="0" width="383.3333435058594" height="112">
           <frame id="2:28913" name="colorFillTertiary" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28914" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1228,7 +1228,7 @@
           <text id="2:28934" name="8%" x="100" y="12" width="21" height="20" />
         </frame>
       </frame>
-      <frame id="2:28935" name="colorFillQuaternary" x="0" y="4289" width="1150" height="96">
+      <frame id="2:28935" name="colorFillQuaternary" x="0" y="4273" width="1150" height="96">
         <frame id="2:28936" name="colorFillQuaternary" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:28937" name="colorFillQuaternary" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28938" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1249,7 +1249,7 @@
           <text id="2:28958" name="4%" x="100" y="12" width="21" height="20" />
         </frame>
       </frame>
-      <frame id="2:28959" name="colorBgLayout" x="0" y="4385" width="1150" height="112">
+      <frame id="2:28959" name="colorBgLayout" x="0" y="4369" width="1150" height="112">
         <frame id="2:28960" name="colorBgLayout" x="0" y="0" width="383.3333435058594" height="112">
           <frame id="2:28961" name="colorBgLayout" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28962" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1268,7 +1268,7 @@
           <text id="2:28980" name="#000000" x="48" y="12" width="62" height="20" />
         </frame>
       </frame>
-      <frame id="2:28981" name="colorBgContainer" x="0" y="4497" width="1150" height="96">
+      <frame id="2:28981" name="colorBgContainer" x="0" y="4481" width="1150" height="96">
         <frame id="2:28982" name="colorBgContainer" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:28983" name="colorBgContainer" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:28984" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1287,7 +1287,7 @@
           <text id="2:29002" name="#141414" x="48" y="12" width="56" height="20" />
         </frame>
       </frame>
-      <frame id="2:29003" name="colorBgElevated" x="0" y="4593" width="1150" height="96">
+      <frame id="2:29003" name="colorBgElevated" x="0" y="4577" width="1150" height="96">
         <frame id="2:29004" name="colorBgElevated" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29005" name="colorBgElevated" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29006" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1306,14 +1306,14 @@
           <text id="2:29024" name="#1f1f1f" x="48" y="12" width="44" height="20" />
         </frame>
       </frame>
-      <frame id="2:29025" name="colorBgSpotlight" x="0" y="4689" width="1150" height="96">
+      <frame id="2:29025" name="colorBgSpotlight" x="0" y="4673" width="1150" height="96">
         <frame id="2:29026" name="colorBgSpotlight" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29027" name="colorBgSpotlight" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29028" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:29034" name="colorBgSpotlight" x="28" y="0" width="114" height="20" />
           </frame>
-          <frame id="2:29035" name="This color is used to draw the user&#39;s strong attention to the background color, and is currently only used in the background color of Tooltip." x="16" y="36" width="351.3333435058594" height="48">
-            <text id="2:29036" name="This color is used to draw the user&#39;s strong attention to the background color, and is currently only used in the background color of Tooltip." x="28" y="0" width="323.3333435058594" height="48" />
+          <frame id="2:29035" name="This color is used to draw the user's strong attention to the background color, and is currently only used in the background color of Tooltip." x="16" y="36" width="351.3333435058594" height="48">
+            <text id="2:29036" name="This color is used to draw the user's strong attention to the background color, and is currently only used in the background color of Tooltip." x="28" y="0" width="323.3333435058594" height="48" />
           </frame>
         </frame>
         <frame id="2:29037" name="#000000" x="383.3333435058594" y="0" width="383.33331298828125" height="96">
@@ -1326,7 +1326,7 @@
           <text id="2:29047" name="#424242" x="48" y="12" width="62" height="20" />
         </frame>
       </frame>
-      <frame id="2:29048" name="colorBgMask" x="0" y="4785" width="1150" height="96">
+      <frame id="2:29048" name="colorBgMask" x="0" y="4769" width="1150" height="96">
         <frame id="2:29049" name="colorBgMask" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29050" name="colorBgMask" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29051" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1347,7 +1347,7 @@
           <text id="2:29071" name="45%" x="122" y="12" width="30" height="20" />
         </frame>
       </frame>
-      <frame id="2:29072" name="sizeXXL" x="0" y="4881" width="1150" height="64">
+      <frame id="2:29072" name="sizeXXL" x="0" y="4865" width="1150" height="64">
         <frame id="2:29073" name="sizeXXL" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29074" name="sizeXXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29075" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1364,7 +1364,7 @@
           <text id="2:29084" name="48" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29085" name="sizeXL" x="0" y="4945" width="1150" height="44">
+      <frame id="2:29085" name="sizeXL" x="0" y="4929" width="1150" height="44">
         <frame id="2:29086" name="sizeXL" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29087" name="sizeXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29088" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1378,7 +1378,7 @@
           <text id="2:29095" name="32" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29096" name="sizeLG" x="0" y="4989" width="1150" height="44">
+      <frame id="2:29096" name="sizeLG" x="0" y="4973" width="1150" height="44">
         <frame id="2:29097" name="sizeLG" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29098" name="sizeLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29099" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1392,7 +1392,7 @@
           <text id="2:29106" name="24" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29107" name="sizeMD" x="0" y="5033" width="1150" height="44">
+      <frame id="2:29107" name="sizeMD" x="0" y="5017" width="1150" height="44">
         <frame id="2:29108" name="sizeMD" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29109" name="sizeMD" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29110" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1406,7 +1406,7 @@
           <text id="2:29117" name="20" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29118" name="sizeMS" x="0" y="5077" width="1150" height="44">
+      <frame id="2:29118" name="sizeMS" x="0" y="5061" width="1150" height="44">
         <frame id="2:29119" name="sizeMS" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29120" name="sizeMS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29121" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1420,7 +1420,7 @@
           <text id="2:29128" name="16" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29129" name="size" x="0" y="5121" width="1150" height="44">
+      <frame id="2:29129" name="size" x="0" y="5105" width="1150" height="44">
         <frame id="2:29130" name="size" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29131" name="size" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29132" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1434,7 +1434,7 @@
           <text id="2:29139" name="16" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29140" name="sizeSM" x="0" y="5165" width="1150" height="44">
+      <frame id="2:29140" name="sizeSM" x="0" y="5149" width="1150" height="44">
         <frame id="2:29141" name="sizeSM" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29142" name="sizeSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29143" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1448,7 +1448,7 @@
           <text id="2:29150" name="12" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29151" name="sizeXS" x="0" y="5209" width="1150" height="44">
+      <frame id="2:29151" name="sizeXS" x="0" y="5193" width="1150" height="44">
         <frame id="2:29152" name="sizeXS" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29153" name="sizeXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29154" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1462,7 +1462,7 @@
           <text id="2:29161" name="8" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29162" name="sizeXXS" x="0" y="5253" width="1150" height="44">
+      <frame id="2:29162" name="sizeXXS" x="0" y="5237" width="1150" height="44">
         <frame id="2:29163" name="sizeXXS" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29164" name="sizeXXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29165" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1476,7 +1476,7 @@
           <text id="2:29172" name="4" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29173" name="controlHeightLG" x="0" y="5297" width="1150" height="64">
+      <frame id="2:29173" name="controlHeightLG" x="0" y="5281" width="1150" height="64">
         <frame id="2:29174" name="controlHeightLG" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29175" name="controlHeightLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29176" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1493,7 +1493,7 @@
           <text id="2:29185" name="40" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29186" name="controlHeightSM" x="0" y="5361" width="1150" height="64">
+      <frame id="2:29186" name="controlHeightSM" x="0" y="5345" width="1150" height="64">
         <frame id="2:29187" name="controlHeightSM" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29188" name="controlHeightSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29189" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1510,7 +1510,7 @@
           <text id="2:29198" name="24" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29199" name="controlHeightXS" x="0" y="5425" width="1150" height="64">
+      <frame id="2:29199" name="controlHeightXS" x="0" y="5409" width="1150" height="64">
         <frame id="2:29200" name="controlHeightXS" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29201" name="controlHeightXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29202" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1527,7 +1527,7 @@
           <text id="2:29211" name="16" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29212" name="borderRadiusXS" x="0" y="5489" width="1150" height="96">
+      <frame id="2:29212" name="borderRadiusXS" x="0" y="5473" width="1150" height="96">
         <frame id="2:29213" name="borderRadiusXS" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29214" name="borderRadiusXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29215" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1544,7 +1544,7 @@
           <text id="2:29224" name="2" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29225" name="borderRadiusSM" x="0" y="5585" width="1150" height="96">
+      <frame id="2:29225" name="borderRadiusSM" x="0" y="5569" width="1150" height="96">
         <frame id="2:29226" name="borderRadiusSM" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29227" name="borderRadiusSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29228" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1561,7 +1561,7 @@
           <text id="2:29237" name="4" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29238" name="borderRadiusLG" x="0" y="5681" width="1150" height="96">
+      <frame id="2:29238" name="borderRadiusLG" x="0" y="5665" width="1150" height="96">
         <frame id="2:29239" name="borderRadiusLG" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29240" name="borderRadiusLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29241" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1578,7 +1578,7 @@
           <text id="2:29250" name="8" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29251" name="borderRadiusXL" x="0" y="5777" width="1150" height="96">
+      <frame id="2:29251" name="borderRadiusXL" x="0" y="5761" width="1150" height="96">
         <frame id="2:29252" name="borderRadiusXL" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29253" name="borderRadiusXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29254" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1595,7 +1595,7 @@
           <text id="2:29263" name="12" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29264" name="borderRadiusXXL" x="0" y="5873" width="1150" height="96">
+      <frame id="2:29264" name="borderRadiusXXL" x="0" y="5857" width="1150" height="96">
         <frame id="2:29265" name="borderRadiusXXL" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29266" name="borderRadiusXXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29267" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1612,7 +1612,7 @@
           <text id="2:29276" name="16" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29277" name="borderRadiusOuter" x="0" y="5969" width="1150" height="64">
+      <frame id="2:29277" name="borderRadiusOuter" x="0" y="5953" width="1150" height="64">
         <frame id="2:29278" name="borderRadiusOuter" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29279" name="borderRadiusOuter" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29280" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1629,14 +1629,14 @@
           <text id="2:29289" name="4" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29290" name="colorWhite" x="0" y="6033" width="1150" height="64">
+      <frame id="2:29290" name="colorWhite" x="0" y="6017" width="1150" height="64">
         <frame id="2:29291" name="colorWhite" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29292" name="colorWhite" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29293" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:29299" name="colorWhite" x="28" y="0" width="74" height="20" />
           </frame>
-          <frame id="2:29300" name="Pure white color don&#39;t changed by theme" x="16" y="36" width="351.3333435058594" height="16">
-            <text id="2:29301" name="Pure white color don&#39;t changed by theme" x="28" y="0" width="323.3333435058594" height="16" />
+          <frame id="2:29300" name="Pure white color don't changed by theme" x="16" y="36" width="351.3333435058594" height="16">
+            <text id="2:29301" name="Pure white color don't changed by theme" x="28" y="0" width="323.3333435058594" height="16" />
           </frame>
         </frame>
         <frame id="2:29302" name="#ffffff" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
@@ -1648,7 +1648,7 @@
           <text id="2:29311" name="#ffffff" x="48" y="12" width="40" height="20" />
         </frame>
       </frame>
-      <frame id="2:29312" name="colorBlack" x="0" y="6097" width="1150" height="44">
+      <frame id="2:29312" name="colorBlack" x="0" y="6081" width="1150" height="44">
         <frame id="2:29313" name="colorBlack" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29314" name="colorBlack" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29315" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1664,7 +1664,7 @@
           <text id="2:29331" name="#000000" x="48" y="12" width="62" height="20" />
         </frame>
       </frame>
-      <frame id="2:29332" name="fontSizeXL" x="0" y="6141" width="1150" height="64">
+      <frame id="2:29332" name="fontSizeXL" x="0" y="6125" width="1150" height="64">
         <frame id="2:29333" name="fontSizeXL" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29334" name="fontSizeXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29335" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1681,7 +1681,7 @@
           <text id="2:29344" name="20" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29345" name="fontSizeLG" x="0" y="6205" width="1150" height="64">
+      <frame id="2:29345" name="fontSizeLG" x="0" y="6189" width="1150" height="64">
         <frame id="2:29346" name="fontSizeLG" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29347" name="fontSizeLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29348" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1698,7 +1698,7 @@
           <text id="2:29357" name="16" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29358" name="fontSizeSM" x="0" y="6269" width="1150" height="64">
+      <frame id="2:29358" name="fontSizeSM" x="0" y="6253" width="1150" height="64">
         <frame id="2:29359" name="fontSizeSM" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29360" name="fontSizeSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29361" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1715,7 +1715,7 @@
           <text id="2:29370" name="12" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29371" name="fontSizeXS" x="0" y="6333" width="1150" height="64">
+      <frame id="2:29371" name="fontSizeXS" x="0" y="6317" width="1150" height="64">
         <frame id="2:29372" name="fontSizeXS" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29373" name="fontSizeXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29374" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1732,7 +1732,7 @@
           <text id="2:29383" name="11" x="16" y="12" width="14" height="20" />
         </frame>
       </frame>
-      <frame id="2:29384" name="fontSizeXXS" x="0" y="6397" width="1150" height="64">
+      <frame id="2:29384" name="fontSizeXXS" x="0" y="6381" width="1150" height="64">
         <frame id="2:29385" name="fontSizeXXS" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29386" name="fontSizeXXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29387" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1749,7 +1749,7 @@
           <text id="2:29396" name="10" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29397" name="fontSizeHeading1" x="0" y="6461" width="1150" height="64">
+      <frame id="2:29397" name="fontSizeHeading1" x="0" y="6445" width="1150" height="64">
         <frame id="2:29398" name="fontSizeHeading1" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29399" name="fontSizeHeading1" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29400" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1766,7 +1766,7 @@
           <text id="2:29409" name="32" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29410" name="fontSizeHeading2" x="0" y="6525" width="1150" height="64">
+      <frame id="2:29410" name="fontSizeHeading2" x="0" y="6509" width="1150" height="64">
         <frame id="2:29411" name="fontSizeHeading2" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29412" name="fontSizeHeading2" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29413" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1783,7 +1783,7 @@
           <text id="2:29422" name="28" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29423" name="fontSizeHeading3" x="0" y="6589" width="1150" height="64">
+      <frame id="2:29423" name="fontSizeHeading3" x="0" y="6573" width="1150" height="64">
         <frame id="2:29424" name="fontSizeHeading3" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29425" name="fontSizeHeading3" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29426" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1800,7 +1800,7 @@
           <text id="2:29435" name="24" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29436" name="fontSizeHeading4" x="0" y="6653" width="1150" height="64">
+      <frame id="2:29436" name="fontSizeHeading4" x="0" y="6637" width="1150" height="64">
         <frame id="2:29437" name="fontSizeHeading4" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29438" name="fontSizeHeading4" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29439" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1817,7 +1817,7 @@
           <text id="2:29448" name="20" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:29449" name="fontSizeHeading5" x="0" y="6717" width="1150" height="64">
+      <frame id="2:29449" name="fontSizeHeading5" x="0" y="6701" width="1150" height="64">
         <frame id="2:29450" name="fontSizeHeading5" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29451" name="fontSizeHeading5" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29452" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1834,7 +1834,7 @@
           <text id="2:29461" name="16" x="16" y="12" width="16" height="20" />
         </frame>
       </frame>
-      <frame id="2:29462" name="lineHeight" x="0" y="6781" width="1150" height="64">
+      <frame id="2:29462" name="lineHeight" x="0" y="6765" width="1150" height="64">
         <frame id="2:29463" name="lineHeight" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29464" name="lineHeight" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29465" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1851,7 +1851,7 @@
           <text id="2:29474" name="1.5709999799728394" x="16" y="12" width="148" height="20" />
         </frame>
       </frame>
-      <frame id="2:29475" name="lineHeightLG" x="0" y="6845" width="1150" height="64">
+      <frame id="2:29475" name="lineHeightLG" x="0" y="6829" width="1150" height="64">
         <frame id="2:29476" name="lineHeightLG" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29477" name="lineHeightLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29478" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1868,7 +1868,7 @@
           <text id="2:29487" name="1.5" x="16" y="12" width="19" height="20" />
         </frame>
       </frame>
-      <frame id="2:29488" name="lineHeightSM" x="0" y="6909" width="1150" height="64">
+      <frame id="2:29488" name="lineHeightSM" x="0" y="6893" width="1150" height="64">
         <frame id="2:29489" name="lineHeightSM" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29490" name="lineHeightSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29491" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1885,7 +1885,7 @@
           <text id="2:29500" name="1.6666666269302368" x="16" y="12" width="151" height="20" />
         </frame>
       </frame>
-      <frame id="2:29501" name="lineHeightHeading1" x="0" y="6973" width="1150" height="64">
+      <frame id="2:29501" name="lineHeightHeading1" x="0" y="6957" width="1150" height="64">
         <frame id="2:29502" name="lineHeightHeading1" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29503" name="lineHeightHeading1" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29504" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1902,7 +1902,7 @@
           <text id="2:29513" name="1.25" x="16" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:29514" name="lineHeightHeading2" x="0" y="7037" width="1150" height="64">
+      <frame id="2:29514" name="lineHeightHeading2" x="0" y="7021" width="1150" height="64">
         <frame id="2:29515" name="lineHeightHeading2" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29516" name="lineHeightHeading2" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29517" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1919,7 +1919,7 @@
           <text id="2:29526" name="1.285714286" x="16" y="12" width="86" height="20" />
         </frame>
       </frame>
-      <frame id="2:29527" name="lineHeightHeading3" x="0" y="7101" width="1150" height="64">
+      <frame id="2:29527" name="lineHeightHeading3" x="0" y="7085" width="1150" height="64">
         <frame id="2:29528" name="lineHeightHeading3" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29529" name="lineHeightHeading3" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29530" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1936,7 +1936,7 @@
           <text id="2:29539" name="1.3329999446868896" x="16" y="12" width="151" height="20" />
         </frame>
       </frame>
-      <frame id="2:29540" name="lineHeightHeading4" x="0" y="7165" width="1150" height="64">
+      <frame id="2:29540" name="lineHeightHeading4" x="0" y="7149" width="1150" height="64">
         <frame id="2:29541" name="lineHeightHeading4" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29542" name="lineHeightHeading4" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29543" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1953,7 +1953,7 @@
           <text id="2:29552" name="1.399999976158142" x="16" y="12" width="136" height="20" />
         </frame>
       </frame>
-      <frame id="2:29553" name="lineHeightHeading5" x="0" y="7229" width="1150" height="64">
+      <frame id="2:29553" name="lineHeightHeading5" x="0" y="7213" width="1150" height="64">
         <frame id="2:29554" name="lineHeightHeading5" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29555" name="lineHeightHeading5" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29556" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1970,7 +1970,7 @@
           <text id="2:29565" name="1.5" x="16" y="12" width="19" height="20" />
         </frame>
       </frame>
-      <frame id="2:29566" name="lineWidthBold" x="0" y="7293" width="1150" height="44">
+      <frame id="2:29566" name="lineWidthBold" x="0" y="7277" width="1150" height="44">
         <frame id="2:29567" name="lineWidthBold" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29568" name="lineWidthBold" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29569" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1984,7 +1984,7 @@
           <text id="2:29576" name="2" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29577" name="borderRadiusFull" x="0" y="7337" width="1150" height="44">
+      <frame id="2:29577" name="borderRadiusFull" x="0" y="7321" width="1150" height="44">
         <frame id="2:29578" name="borderRadiusFull" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29579" name="borderRadiusFull" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29580" name="Frame" x="0" y="2" width="16" height="16" />
@@ -1998,7 +1998,7 @@
           <text id="2:29587" name="9999" x="16" y="12" width="36" height="20" />
         </frame>
       </frame>
-      <frame id="2:29588" name="colorFillContrast" x="0" y="7381" width="1150" height="96">
+      <frame id="2:29588" name="colorFillContrast" x="0" y="7365" width="1150" height="96">
         <frame id="2:29589" name="colorFillContrast" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29590" name="colorFillContrast" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29591" name="Frame" x="0" y="2" width="16" height="16" />
@@ -2019,7 +2019,7 @@
           <text id="2:29611" name="30%" x="122" y="12" width="30" height="20" />
         </frame>
       </frame>
-      <frame id="2:29612" name="colorBgBlur" x="0" y="7477" width="1150" height="80">
+      <frame id="2:29612" name="colorBgBlur" x="0" y="7461" width="1150" height="80">
         <frame id="2:29613" name="colorBgBlur" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29614" name="colorBgBlur" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29615" name="Frame" x="0" y="2" width="16" height="16" />
@@ -2040,7 +2040,7 @@
           <text id="2:29635" name="0%" x="122" y="12" width="21" height="20" />
         </frame>
       </frame>
-      <frame id="2:29636" name="transparent" x="0" y="7557" width="1150" height="44">
+      <frame id="2:29636" name="transparent" x="0" y="7541" width="1150" height="44">
         <frame id="2:29637" name="transparent" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29638" name="transparent" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29639" name="Frame" x="0" y="2" width="16" height="16" />
@@ -2058,7 +2058,7 @@
           <text id="2:29657" name="0%" x="115" y="12" width="21" height="20" />
         </frame>
       </frame>
-      <frame id="2:29658" name="colorBgSolid" x="0" y="7601" width="1150" height="80">
+      <frame id="2:29658" name="colorBgSolid" x="0" y="7585" width="1150" height="80">
         <frame id="2:29659" name="colorBgSolid" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29660" name="colorBgSolid" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29661" name="Frame" x="0" y="2" width="16" height="16" />
@@ -2080,7 +2080,7 @@
           <text id="2:29681" name="95%" x="100" y="12" width="29" height="20" />
         </frame>
       </frame>
-      <frame id="2:29682" name="colorBgSolidHover" x="0" y="7681" width="1150" height="80">
+      <frame id="2:29682" name="colorBgSolidHover" x="0" y="7665" width="1150" height="80">
         <frame id="2:29683" name="colorBgSolidHover" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29684" name="colorBgSolidHover" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29685" name="Frame" x="0" y="2" width="16" height="16" />
@@ -2100,7 +2100,7 @@
           <text id="2:29704" name="#ffffff" x="48" y="12" width="40" height="20" />
         </frame>
       </frame>
-      <frame id="2:29705" name="colorBgSolidActive" x="0" y="7761" width="1150" height="80">
+      <frame id="2:29705" name="colorBgSolidActive" x="0" y="7745" width="1150" height="80">
         <frame id="2:29706" name="colorBgSolidActive" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29707" name="colorBgSolidActive" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29708" name="Frame" x="0" y="2" width="16" height="16" />
@@ -2121,7 +2121,7 @@
           <text id="2:29728" name="90%" x="120" y="12" width="30" height="20" />
         </frame>
       </frame>
-      <frame id="2:29729" name="colorErrorBgFilledHover" x="0" y="7841" width="1150" height="44">
+      <frame id="2:29729" name="colorErrorBgFilledHover" x="0" y="7825" width="1150" height="44">
         <frame id="2:29730" name="colorErrorBgFilledHover" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29731" name="colorErrorBgFilledHover" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29732" name="Frame" x="0" y="2" width="16" height="16" />
@@ -2137,7 +2137,7 @@
           <text id="2:29748" name="#441e1f" x="48" y="12" width="54" height="20" />
         </frame>
       </frame>
-      <frame id="2:29749" name="colorErrorBgActive" x="0" y="7885" width="1150" height="44">
+      <frame id="2:29749" name="colorErrorBgActive" x="0" y="7869" width="1150" height="44">
         <frame id="2:29750" name="colorErrorBgActive" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29751" name="colorErrorBgActive" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29752" name="Frame" x="0" y="2" width="16" height="16" />
@@ -2152,6 +2152,566 @@
           <frame id="2:29765" name="ColorSample" x="16" y="12" width="20" height="20" />
           <text id="2:29768" name="#5b2526" x="48" y="12" width="61" height="20" />
         </frame>
+      </frame>
+    </frame>
+    <frame id="104:844" name="Lucide · Icon Map" x="100" y="8089" width="1150" height="3686">
+      <text id="104:845" name="Title" x="0" y="0" width="1120" height="34" />
+      <text id="104:846" name="Usage" x="0" y="34" width="1100" height="18" />
+      <frame id="105:179879" name="完整图标库" x="0" y="52" width="1150" height="50">
+        <text id="105:179880" name="完整图标库" x="0" y="16.5" width="70" height="17" />
+        <text id="105:179881" name="solid · 1,658" x="98" y="16.5" width="79" height="17" />
+        <text id="105:179882" name="duotone · 1,450" x="205" y="16.5" width="103" height="17" />
+        <text id="105:179883" name="outlined · 2,133" x="336" y="16.5" width="101" height="17" />
+      </frame>
+      <frame id="104:847" name="Column names" x="0" y="102" width="1150" height="48">
+        <text id="104:848" name="Column 1" x="16" y="15.5" width="48" height="17" />
+        <text id="104:849" name="Column 2" x="84" y="15.5" width="260" height="17" />
+        <text id="104:850" name="Column 3" x="364" y="15.5" width="326" height="17" />
+        <text id="104:851" name="Column 4" x="710" y="15.5" width="420" height="17" />
+      </frame>
+      <frame id="104:864" name="icon/outlined/plus" x="0" y="150" width="1150" height="52">
+        <frame id="104:865" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:866" name="Lucide/outlined/plus" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:869" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:870" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:871" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:883" name="icon/outlined/x" x="0" y="202" width="1150" height="52">
+        <frame id="104:884" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:885" name="Lucide/outlined/x" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:888" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:889" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:890" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:902" name="icon/solid/circle-x" x="0" y="254" width="1150" height="52">
+        <frame id="104:903" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:904" name="Lucide/solid/circle-x" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:906" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:907" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:908" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:928" name="icon/solid/circle-check" x="0" y="306" width="1150" height="52">
+        <frame id="104:929" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:930" name="Lucide/solid/circle-check" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:932" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:933" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:934" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:945" name="icon/solid/circle-exclamation-point" x="0" y="358" width="1150" height="52">
+        <frame id="104:946" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:947" name="Lucide/solid/circle-exclamation-point" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:949" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:950" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:951" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:962" name="icon/solid/info" x="0" y="410" width="1150" height="52">
+        <frame id="104:963" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:964" name="Lucide/solid/info" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:966" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:967" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:968" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:979" name="icon/outlined/circle-x" x="0" y="462" width="1150" height="52">
+        <frame id="104:980" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:981" name="Lucide/outlined/circle-x" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:985" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:986" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:987" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1000" name="icon/outlined/circle-check" x="0" y="514" width="1150" height="52">
+        <frame id="104:1001" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1002" name="Lucide/outlined/circle-check" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1005" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1006" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1007" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1019" name="icon/outlined/circle-alert" x="0" y="566" width="1150" height="52">
+        <frame id="104:1020" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1021" name="Lucide/outlined/circle-alert" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1025" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1026" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1027" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1040" name="icon/outlined/info" x="0" y="618" width="1150" height="52">
+        <frame id="104:1041" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1042" name="Lucide/outlined/info" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1046" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1047" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1048" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1061" name="icon/duotone/circle-check" x="0" y="670" width="1150" height="52">
+        <frame id="104:1062" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1063" name="Lucide/duotone/circle-check" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1067" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1068" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1069" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1082" name="icon/duotone/circle-exclamation-point" x="0" y="722" width="1150" height="52">
+        <frame id="104:1083" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1084" name="Lucide/duotone/circle-exclamation-point" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1089" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1090" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1091" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1105" name="icon/duotone/circle-x" x="0" y="774" width="1150" height="52">
+        <frame id="104:1106" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1107" name="Lucide/duotone/circle-x" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1112" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1113" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1114" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1128" name="icon/duotone/info" x="0" y="826" width="1150" height="52">
+        <frame id="104:1129" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1130" name="Lucide/duotone/info" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1135" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1136" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1137" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1151" name="icon/outlined/clock" x="0" y="878" width="1150" height="52">
+        <frame id="104:1152" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1153" name="Lucide/outlined/clock" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1156" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1157" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1158" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1170" name="icon/outlined/loader-circle" x="0" y="930" width="1150" height="52">
+        <frame id="104:1171" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1172" name="Lucide/outlined/loader-circle" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1174" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1175" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1176" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1187" name="icon/outlined/refresh-cw" x="0" y="982" width="1150" height="52">
+        <frame id="104:1188" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1189" name="Lucide/outlined/refresh-cw" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1194" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1195" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1196" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1210" name="icon/outlined/check" x="0" y="1034" width="1150" height="52">
+        <frame id="104:1211" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1212" name="Lucide/outlined/check" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1214" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1215" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1216" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1227" name="icon/outlined/search" x="0" y="1086" width="1150" height="52">
+        <frame id="104:1228" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1229" name="Lucide/outlined/search" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1232" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1233" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1234" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1246" name="icon/outlined/pencil" x="0" y="1138" width="1150" height="52">
+        <frame id="104:1247" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1248" name="Lucide/outlined/pencil" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1251" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1252" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1253" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1265" name="icon/outlined/copy" x="0" y="1190" width="1150" height="52">
+        <frame id="104:1266" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1267" name="Lucide/outlined/copy" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1270" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1271" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1272" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1284" name="icon/outlined/trash" x="0" y="1242" width="1150" height="52">
+        <frame id="104:1285" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1286" name="Lucide/outlined/trash" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1292" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1293" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1294" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1309" name="icon/outlined/upload" x="0" y="1294" width="1150" height="52">
+        <frame id="104:1310" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1311" name="Lucide/outlined/upload" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1315" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1316" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1317" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1330" name="icon/outlined/ellipsis" x="0" y="1346" width="1150" height="52">
+        <frame id="104:1331" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1332" name="Lucide/outlined/ellipsis" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1336" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1337" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1338" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1351" name="icon/outlined/settings" x="0" y="1398" width="1150" height="52">
+        <frame id="104:1352" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1353" name="Lucide/outlined/settings" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1356" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1357" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1358" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1370" name="icon/solid/funnel" x="0" y="1450" width="1150" height="52">
+        <frame id="104:1371" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1372" name="Lucide/solid/funnel" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1374" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1375" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1376" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1387" name="icon/outlined/grip-vertical" x="0" y="1502" width="1150" height="52">
+        <frame id="104:1388" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1389" name="Lucide/outlined/grip-vertical" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1396" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1397" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1398" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1424" name="icon/outlined/minus" x="0" y="1554" width="1150" height="52">
+        <frame id="104:1425" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1426" name="Lucide/outlined/minus" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1428" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1429" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1430" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1441" name="icon/outlined/eye" x="0" y="1606" width="1150" height="52">
+        <frame id="104:1442" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1443" name="Lucide/outlined/eye" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1446" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1447" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1448" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1460" name="icon/outlined/eye-off" x="0" y="1658" width="1150" height="52">
+        <frame id="104:1461" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1462" name="Lucide/outlined/eye-off" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1467" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1468" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1469" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1483" name="icon/outlined/user" x="0" y="1710" width="1150" height="52">
+        <frame id="104:1484" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1485" name="Lucide/outlined/user" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1488" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1489" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1490" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1502" name="icon/outlined/calendar" x="0" y="1762" width="1150" height="52">
+        <frame id="104:1503" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1504" name="Lucide/outlined/calendar" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1509" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1510" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1511" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1525" name="icon/outlined/arrow-right" x="0" y="1814" width="1150" height="52">
+        <frame id="104:1526" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1527" name="Lucide/outlined/arrow-right" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1530" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1531" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1532" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1544" name="icon/outlined/type" x="0" y="1866" width="1150" height="52">
+        <frame id="104:1545" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1546" name="Lucide/outlined/type" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1550" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1551" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1552" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1565" name="icon/outlined/chevron-right" x="0" y="1918" width="1150" height="52">
+        <frame id="104:1566" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1567" name="Lucide/outlined/chevron-right" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1569" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1570" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1571" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1582" name="icon/outlined/chevron-left" x="0" y="1970" width="1150" height="52">
+        <frame id="104:1583" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1584" name="Lucide/outlined/chevron-left" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1586" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1587" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1588" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1599" name="icon/outlined/chevrons-right" x="0" y="2022" width="1150" height="52">
+        <frame id="104:1600" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1601" name="Lucide/outlined/chevrons-right" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1604" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1605" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1606" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1618" name="icon/outlined/chevrons-left" x="0" y="2074" width="1150" height="52">
+        <frame id="104:1619" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1620" name="Lucide/outlined/chevrons-left" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1623" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1624" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1625" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1637" name="icon/outlined/chevron-down" x="0" y="2126" width="1150" height="52">
+        <frame id="104:1638" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1639" name="Lucide/outlined/chevron-down" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1641" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1642" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1643" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1654" name="icon/outlined/chevron-up" x="0" y="2178" width="1150" height="52">
+        <frame id="104:1655" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1656" name="Lucide/outlined/chevron-up" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1658" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1659" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1660" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1698" name="icon/outlined/house" x="0" y="2230" width="1150" height="52">
+        <frame id="104:1699" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1700" name="Lucide/outlined/house" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1703" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1704" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1705" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1717" name="icon/outlined/layout-grid" x="0" y="2282" width="1150" height="52">
+        <frame id="104:1718" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1719" name="Lucide/outlined/layout-grid" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1724" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1725" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1726" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1740" name="icon/outlined/book-open" x="0" y="2334" width="1150" height="52">
+        <frame id="104:1741" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1742" name="Lucide/outlined/book-open" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1745" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1746" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1747" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1759" name="icon/outlined/mail" x="0" y="2386" width="1150" height="52">
+        <frame id="104:1760" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1761" name="Lucide/outlined/mail" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1764" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1765" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1766" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1778" name="icon/outlined/chart-line" x="0" y="2438" width="1150" height="52">
+        <frame id="104:1779" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1780" name="Lucide/outlined/chart-line" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1783" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1784" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1785" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1797" name="icon/outlined/gauge" x="0" y="2490" width="1150" height="52">
+        <frame id="104:1798" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1799" name="Lucide/outlined/gauge" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1802" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1803" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1804" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1816" name="icon/outlined/bell" x="0" y="2542" width="1150" height="52">
+        <frame id="104:1817" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1818" name="Lucide/outlined/bell" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1821" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1822" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1823" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1845" name="icon/outlined/panel-left-close" x="0" y="2594" width="1150" height="52">
+        <frame id="104:1846" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1847" name="Lucide/outlined/panel-left-close" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1851" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1852" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1853" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1866" name="icon/outlined/sun" x="0" y="2646" width="1150" height="52">
+        <frame id="104:1867" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1868" name="Lucide/outlined/sun" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1878" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1879" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1880" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1899" name="icon/outlined/moon" x="0" y="2698" width="1150" height="52">
+        <frame id="104:1900" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1901" name="Lucide/outlined/moon" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1903" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1904" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1905" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1916" name="icon/outlined/monitor" x="0" y="2750" width="1150" height="52">
+        <frame id="104:1917" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1918" name="Lucide/outlined/monitor" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1922" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1923" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1924" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1937" name="icon/outlined/paint-roller" x="0" y="2802" width="1150" height="52">
+        <frame id="104:1938" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1939" name="Lucide/outlined/paint-roller" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1943" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1944" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1945" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1958" name="icon/outlined/palette" x="0" y="2854" width="1150" height="52">
+        <frame id="104:1959" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1960" name="Lucide/outlined/palette" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1966" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1967" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1968" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1983" name="icon/outlined/mic" x="0" y="2906" width="1150" height="52">
+        <frame id="104:1984" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:1985" name="Lucide/outlined/mic" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1989" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1990" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1991" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2004" name="icon/outlined/code" x="0" y="2958" width="1150" height="52">
+        <frame id="104:2005" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2006" name="Lucide/outlined/code" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2009" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2010" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2011" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2023" name="icon/outlined/trending-up" x="0" y="3010" width="1150" height="52">
+        <frame id="104:2024" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2025" name="Lucide/outlined/trending-up" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2028" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2029" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2030" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2042" name="icon/outlined/arrow-up" x="0" y="3062" width="1150" height="52">
+        <frame id="104:2043" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2044" name="Lucide/outlined/arrow-up" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2047" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2048" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2049" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2061" name="icon/outlined/arrow-down" x="0" y="3114" width="1150" height="52">
+        <frame id="104:2062" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2063" name="Lucide/outlined/arrow-down" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2066" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2067" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2068" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2080" name="icon/outlined/calendar-check" x="0" y="3166" width="1150" height="52">
+        <frame id="104:2081" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2082" name="Lucide/outlined/calendar-check" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2088" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2089" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2090" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2105" name="icon/outlined/image" x="0" y="3218" width="1150" height="52">
+        <frame id="104:2106" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2107" name="Lucide/outlined/image" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2111" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2112" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2113" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2126" name="icon/solid/image" x="0" y="3270" width="1150" height="52">
+        <frame id="104:2127" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2128" name="Lucide/solid/image" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2130" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2131" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2132" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2143" name="icon/outlined/star" x="0" y="3322" width="1150" height="52">
+        <frame id="104:2144" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2145" name="Lucide/outlined/star" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2147" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2148" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2149" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2160" name="icon/solid/star" x="0" y="3374" width="1150" height="52">
+        <frame id="104:2161" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2162" name="Lucide/solid/star" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2164" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2165" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2166" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2177" name="icon/outlined/thumbs-up" x="0" y="3426" width="1150" height="52">
+        <frame id="104:2178" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2179" name="Lucide/outlined/thumbs-up" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2182" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2183" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2184" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2196" name="icon/outlined/message-square" x="0" y="3478" width="1150" height="52">
+        <frame id="104:2197" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2198" name="Lucide/outlined/message-square" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2200" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2201" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2202" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2213" name="icon/outlined/headset" x="0" y="3530" width="1150" height="52">
+        <frame id="104:2214" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2215" name="Lucide/outlined/headset" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2218" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2219" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2220" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2308" name="icon/solid/square" x="0" y="3582" width="1150" height="52">
+        <frame id="104:2309" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="104:2310" name="Lucide/solid/square" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2312" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2313" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2314" name="Actual value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="105:179137" name="icon/outlined/square-dashed" x="0" y="3634" width="1150" height="52">
+        <frame id="105:179138" name="Preview" x="16" y="10" width="48" height="32">
+          <instance id="105:179139" name="Lucide/outlined/square-dashed" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="105:179152" name="Map token" x="84" y="17.5" width="260" height="17" />
+        <text id="105:179153" name="Format / name" x="364" y="17.5" width="326" height="17" />
+        <text id="105:179154" name="Actual value" x="710" y="17.5" width="420" height="17" />
       </frame>
     </frame>
   </frame>
@@ -2413,8 +2973,8 @@
             <frame id="2:30011" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:30014" name="fontFamily" x="28" y="0" width="72" height="20" />
           </frame>
-          <frame id="2:30015" name="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, &#39;Helvetica Neue&#39;, Arial, &#39;Noto Sans&#39;, sans-serif, &#39;Apple Color Emoji&#39;, &#39;Segoe UI Emoji&#39;, &#39;Segoe UI Symbol&#39;, &#39;Noto Color Emoji&#39;" x="16" y="36" width="351.3333435058594" height="64">
-            <text id="2:30016" name="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, &#39;Helvetica Neue&#39;, Arial, &#39;Noto Sans&#39;, sans-serif, &#39;Apple Color Emoji&#39;, &#39;Segoe UI Emoji&#39;, &#39;Segoe UI Symbol&#39;, &#39;Noto Color Emoji&#39;" x="28" y="0" width="323.3333435058594" height="64" />
+          <frame id="2:30015" name="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'" x="16" y="36" width="351.3333435058594" height="64">
+            <text id="2:30016" name="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'" x="28" y="0" width="323.3333435058594" height="64" />
           </frame>
         </frame>
         <frame id="2:30017" name="SF Pro" x="383.3333435058594" y="0" width="383.33331298828125" height="112">
@@ -2430,8 +2990,8 @@
             <frame id="2:30024" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:30027" name="fontFamilyCode" x="28" y="0" width="108" height="20" />
           </frame>
-          <frame id="2:30028" name="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, Courier, monospace" x="16" y="36" width="351.3333435058594" height="32">
-            <text id="2:30029" name="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, Courier, monospace" x="28" y="0" width="323.3333435058594" height="32" />
+          <frame id="2:30028" name="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" x="16" y="36" width="351.3333435058594" height="32">
+            <text id="2:30029" name="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" x="28" y="0" width="323.3333435058594" height="32" />
           </frame>
         </frame>
         <frame id="2:30030" name="SFMono-Regular" x="383.3333435058594" y="0" width="383.33331298828125" height="80">
@@ -2747,7 +3307,7 @@
       </frame>
     </frame>
   </frame>
-  <frame id="2:30276" name="Alias" x="4650" y="0" width="1350" height="7345">
+  <frame id="2:30276" name="Alias" x="4650" y="0" width="1350" height="11897">
     <frame id="2:30277" name="Header" x="100" y="100" width="1150" height="44">
       <frame id="2:30278" name="alias" x="0" y="0" width="383.3333435058594" height="44">
         <text id="2:30279" name="alias" x="16" y="12" width="31" height="20" />
@@ -2759,7 +3319,7 @@
         <text id="2:30283" name="Dark" x="16" y="12" width="32" height="20" />
       </frame>
     </frame>
-    <frame id="2:30284" name="default" x="100" y="160" width="1150" height="5401">
+    <frame id="2:30284" name="default" x="100" y="160" width="1150" height="5417">
       <frame id="2:30285" name="default" x="0" y="0" width="1150" height="1" />
       <frame id="2:30286" name="colorLink" x="0" y="1" width="1150" height="64">
         <frame id="2:30287" name="colorLink" x="0" y="0" width="383.3333435058594" height="64">
@@ -3668,37 +4228,37 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31077" name="colorIcon" x="0" y="2961" width="1150" height="64">
-        <frame id="2:31078" name="colorIcon" x="0" y="0" width="383.3333435058594" height="64">
+      <frame id="2:31077" name="colorIcon" x="0" y="2961" width="1150" height="80">
+        <frame id="2:31078" name="colorIcon" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31079" name="colorIcon" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31080" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:31086" name="colorIcon" x="28" y="0" width="63" height="20" />
           </frame>
-          <frame id="2:31087" name="Weak action. Such as `allowClear` or Alert close button" x="16" y="36" width="351.3333435058594" height="16">
-            <text id="2:31088" name="Weak action. Such as `allowClear` or Alert close button" x="28" y="0" width="323.3333435058594" height="16" />
+          <frame id="2:31087" name="Weak action. Such as `allowClear` or Alert close button" x="16" y="36" width="351.3333435058594" height="32">
+            <text id="2:31088" name="弱化操作图标的默认色，例如清除或关闭。 Light #000000 / 45% · Dark #ffffff / 45%" x="28" y="0" width="323.3333435058594" height="32" />
           </frame>
         </frame>
-        <frame id="2:31089" name="colorTextTertiary" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
+        <frame id="2:31089" name="colorTextTertiary" x="383.3333435058594" y="0" width="383.33331298828125" height="80">
           <frame id="2:31090" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:31093" name="colorTextTertiary" x="48" y="12" width="125" height="20">
             <text id="2:31094" name="colorTextTertiary" x="6" y="0" width="113" height="20" />
           </frame>
         </frame>
-        <frame id="2:31095" name="colorTextTertiary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
+        <frame id="2:31095" name="colorTextTertiary" x="766.6666259765625" y="0" width="383.33331298828125" height="80">
           <frame id="2:31096" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:31099" name="colorTextTertiary" x="48" y="12" width="125" height="20">
             <text id="2:31100" name="colorTextTertiary" x="6" y="0" width="113" height="20" />
           </frame>
         </frame>
       </frame>
-      <frame id="2:31101" name="colorIconHover" x="0" y="3025" width="1150" height="80">
+      <frame id="2:31101" name="colorIconHover" x="0" y="3041" width="1150" height="80">
         <frame id="2:31102" name="colorIconHover" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31103" name="colorIconHover" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31104" name="Frame" x="0" y="2" width="16" height="16" />
             <text id="2:31110" name="colorIconHover" x="28" y="0" width="103" height="20" />
           </frame>
           <frame id="2:31111" name="Weak action hover color. Such as `allowClear` or Alert close button" x="16" y="36" width="351.3333435058594" height="32">
-            <text id="2:31112" name="Weak action hover color. Such as `allowClear` or Alert close button" x="28" y="0" width="323.3333435058594" height="32" />
+            <text id="2:31112" name="弱化操作图标的悬停色，例如清除或关闭。 Light #000000 / 88% · Dark #ffffff / 85%" x="28" y="0" width="323.3333435058594" height="32" />
           </frame>
         </frame>
         <frame id="2:31113" name="colorText" x="383.3333435058594" y="0" width="383.33331298828125" height="80">
@@ -3714,7 +4274,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31125" name="colorErrorOutline" x="0" y="3105" width="1150" height="80">
+      <frame id="2:31125" name="colorErrorOutline" x="0" y="3121" width="1150" height="80">
         <frame id="2:31126" name="colorErrorOutline" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31127" name="colorErrorOutline" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31128" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3735,7 +4295,7 @@
           <text id="2:31148" name="10%" x="111" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:31149" name="colorWarningOutline" x="0" y="3185" width="1150" height="80">
+      <frame id="2:31149" name="colorWarningOutline" x="0" y="3201" width="1150" height="80">
         <frame id="2:31150" name="colorWarningOutline" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31151" name="colorWarningOutline" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31152" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3756,7 +4316,7 @@
           <text id="2:31172" name="10%" x="115" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:31173" name="controlItemBgHover" x="0" y="3265" width="1150" height="80">
+      <frame id="2:31173" name="controlItemBgHover" x="0" y="3281" width="1150" height="80">
         <frame id="2:31174" name="controlItemBgHover" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31175" name="controlItemBgHover" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31176" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3779,7 +4339,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31197" name="controlItemBgActive" x="0" y="3345" width="1150" height="80">
+      <frame id="2:31197" name="controlItemBgActive" x="0" y="3361" width="1150" height="80">
         <frame id="2:31198" name="controlItemBgActive" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31199" name="controlItemBgActive" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31200" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3802,7 +4362,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31221" name="controlItemBgActiveHover" x="0" y="3425" width="1150" height="80">
+      <frame id="2:31221" name="controlItemBgActiveHover" x="0" y="3441" width="1150" height="80">
         <frame id="2:31222" name="controlItemBgActiveHover" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31223" name="controlItemBgActiveHover" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31224" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3825,7 +4385,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31245" name="controlItemBgActiveDisabled" x="0" y="3505" width="1150" height="80">
+      <frame id="2:31245" name="controlItemBgActiveDisabled" x="0" y="3521" width="1150" height="80">
         <frame id="2:31246" name="controlItemBgActiveDisabled" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31247" name="controlItemBgActiveDisabled" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31248" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3848,7 +4408,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31269" name="controlTmpOutline" x="0" y="3585" width="1150" height="64">
+      <frame id="2:31269" name="controlTmpOutline" x="0" y="3601" width="1150" height="64">
         <frame id="2:31270" name="controlTmpOutline" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31271" name="controlTmpOutline" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31272" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3871,7 +4431,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31293" name="controlOutline" x="0" y="3649" width="1150" height="64">
+      <frame id="2:31293" name="controlOutline" x="0" y="3665" width="1150" height="64">
         <frame id="2:31294" name="controlOutline" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31295" name="controlOutline" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31296" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3892,7 +4452,7 @@
           <text id="2:31316" name="10%" x="112" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:31317" name="controlOutlineWidth" x="0" y="3713" width="1150" height="64">
+      <frame id="2:31317" name="controlOutlineWidth" x="0" y="3729" width="1150" height="64">
         <frame id="2:31318" name="controlOutlineWidth" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31319" name="controlOutlineWidth" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31320" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3909,7 +4469,7 @@
           <text id="2:31329" name="2" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:31330" name="opacityLoading" x="0" y="3777" width="1150" height="64">
+      <frame id="2:31330" name="opacityLoading" x="0" y="3793" width="1150" height="64">
         <frame id="2:31331" name="opacityLoading" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31332" name="opacityLoading" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31333" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3926,7 +4486,7 @@
           <text id="2:31342" name="65" x="16" y="12" width="18" height="20" />
         </frame>
       </frame>
-      <frame id="2:31343" name="screenXS" x="0" y="3841" width="1150" height="64">
+      <frame id="2:31343" name="screenXS" x="0" y="3857" width="1150" height="64">
         <frame id="2:31344" name="screenXS" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31345" name="screenXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31346" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3943,7 +4503,7 @@
           <text id="2:31355" name="320" x="16" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:31356" name="screenSM" x="0" y="3905" width="1150" height="64">
+      <frame id="2:31356" name="screenSM" x="0" y="3921" width="1150" height="64">
         <frame id="2:31357" name="screenSM" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31358" name="screenSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31359" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3960,7 +4520,7 @@
           <text id="2:31368" name="576" x="16" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:31369" name="screenMD" x="0" y="3969" width="1150" height="64">
+      <frame id="2:31369" name="screenMD" x="0" y="3985" width="1150" height="64">
         <frame id="2:31370" name="screenMD" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31371" name="screenMD" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31372" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3977,7 +4537,7 @@
           <text id="2:31381" name="768" x="16" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:31382" name="screenLG" x="0" y="4033" width="1150" height="64">
+      <frame id="2:31382" name="screenLG" x="0" y="4049" width="1150" height="64">
         <frame id="2:31383" name="screenLG" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31384" name="screenLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31385" name="Frame" x="0" y="2" width="16" height="16" />
@@ -3994,7 +4554,7 @@
           <text id="2:31394" name="992" x="16" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:31395" name="screenXL" x="0" y="4097" width="1150" height="64">
+      <frame id="2:31395" name="screenXL" x="0" y="4113" width="1150" height="64">
         <frame id="2:31396" name="screenXL" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31397" name="screenXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31398" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4011,7 +4571,7 @@
           <text id="2:31407" name="1200" x="16" y="12" width="33" height="20" />
         </frame>
       </frame>
-      <frame id="2:31408" name="screenXXL" x="0" y="4161" width="1150" height="64">
+      <frame id="2:31408" name="screenXXL" x="0" y="4177" width="1150" height="64">
         <frame id="2:31409" name="screenXXL" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31410" name="screenXXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31411" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4028,7 +4588,7 @@
           <text id="2:31420" name="1600" x="16" y="12" width="33" height="20" />
         </frame>
       </frame>
-      <frame id="2:31421" name="screenXSMin" x="0" y="4225" width="1150" height="64">
+      <frame id="2:31421" name="screenXSMin" x="0" y="4241" width="1150" height="64">
         <frame id="2:31422" name="screenXSMin" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31423" name="screenXSMin" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31424" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4049,7 +4609,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31436" name="screenXSMax" x="0" y="4289" width="1150" height="64">
+      <frame id="2:31436" name="screenXSMax" x="0" y="4305" width="1150" height="64">
         <frame id="2:31437" name="screenXSMax" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31438" name="screenXSMax" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31439" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4066,7 +4626,7 @@
           <text id="2:31448" name="575" x="16" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:31449" name="screenSMMin" x="0" y="4353" width="1150" height="64">
+      <frame id="2:31449" name="screenSMMin" x="0" y="4369" width="1150" height="64">
         <frame id="2:31450" name="screenSMMin" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31451" name="screenSMMin" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31452" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4087,7 +4647,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31464" name="screenSMMax" x="0" y="4417" width="1150" height="64">
+      <frame id="2:31464" name="screenSMMax" x="0" y="4433" width="1150" height="64">
         <frame id="2:31465" name="screenSMMax" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31466" name="screenSMMax" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31467" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4104,7 +4664,7 @@
           <text id="2:31476" name="767" x="16" y="12" width="25" height="20" />
         </frame>
       </frame>
-      <frame id="2:31477" name="screenMDMin" x="0" y="4481" width="1150" height="64">
+      <frame id="2:31477" name="screenMDMin" x="0" y="4497" width="1150" height="64">
         <frame id="2:31478" name="screenMDMin" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31479" name="screenMDMin" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31480" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4125,7 +4685,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31492" name="screenMDMax" x="0" y="4545" width="1150" height="64">
+      <frame id="2:31492" name="screenMDMax" x="0" y="4561" width="1150" height="64">
         <frame id="2:31493" name="screenMDMax" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31494" name="screenMDMax" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31495" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4142,7 +4702,7 @@
           <text id="2:31504" name="991" x="16" y="12" width="25" height="20" />
         </frame>
       </frame>
-      <frame id="2:31505" name="screenLGMin" x="0" y="4609" width="1150" height="64">
+      <frame id="2:31505" name="screenLGMin" x="0" y="4625" width="1150" height="64">
         <frame id="2:31506" name="screenLGMin" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31507" name="screenLGMin" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31508" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4163,7 +4723,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31520" name="screenLGMax" x="0" y="4673" width="1150" height="64">
+      <frame id="2:31520" name="screenLGMax" x="0" y="4689" width="1150" height="64">
         <frame id="2:31521" name="screenLGMax" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31522" name="screenLGMax" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31523" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4180,7 +4740,7 @@
           <text id="2:31532" name="1199" x="16" y="12" width="31" height="20" />
         </frame>
       </frame>
-      <frame id="2:31533" name="screenXLMin" x="0" y="4737" width="1150" height="64">
+      <frame id="2:31533" name="screenXLMin" x="0" y="4753" width="1150" height="64">
         <frame id="2:31534" name="screenXLMin" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31535" name="screenXLMin" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31536" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4201,7 +4761,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31548" name="screenXLMax" x="0" y="4801" width="1150" height="64">
+      <frame id="2:31548" name="screenXLMax" x="0" y="4817" width="1150" height="64">
         <frame id="2:31549" name="screenXLMax" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31550" name="screenXLMax" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31551" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4218,7 +4778,7 @@
           <text id="2:31560" name="1599" x="16" y="12" width="33" height="20" />
         </frame>
       </frame>
-      <frame id="2:31561" name="screenXXLMin" x="0" y="4865" width="1150" height="64">
+      <frame id="2:31561" name="screenXXLMin" x="0" y="4881" width="1150" height="64">
         <frame id="2:31562" name="screenXXLMin" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31563" name="screenXXLMin" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31564" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4239,7 +4799,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:31576" name="lineWidthFocus" x="0" y="4929" width="1150" height="44">
+      <frame id="2:31576" name="lineWidthFocus" x="0" y="4945" width="1150" height="44">
         <frame id="2:31577" name="lineWidthFocus" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:31578" name="lineWidthFocus" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31579" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4253,7 +4813,7 @@
           <text id="2:31586" name="3" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:31587" name="linkDecoration" x="0" y="4973" width="1150" height="64">
+      <frame id="2:31587" name="linkDecoration" x="0" y="4989" width="1150" height="64">
         <frame id="2:31588" name="linkDecoration" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31589" name="linkDecoration" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31590" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4270,7 +4830,7 @@
           <text id="2:31599" name="none" x="16" y="12" width="351.33331298828125" height="20" />
         </frame>
       </frame>
-      <frame id="2:31600" name="linkFocusDecoration" x="0" y="5037" width="1150" height="64">
+      <frame id="2:31600" name="linkFocusDecoration" x="0" y="5053" width="1150" height="64">
         <frame id="2:31601" name="linkFocusDecoration" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:31602" name="linkFocusDecoration" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31603" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4287,7 +4847,7 @@
           <text id="2:31612" name="none" x="16" y="12" width="351.33331298828125" height="20" />
         </frame>
       </frame>
-      <frame id="2:31613" name="linkHoverDecoration" x="0" y="5101" width="1150" height="80">
+      <frame id="2:31613" name="linkHoverDecoration" x="0" y="5117" width="1150" height="80">
         <frame id="2:31614" name="linkHoverDecoration" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:31615" name="linkHoverDecoration" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31616" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4304,7 +4864,7 @@
           <text id="2:31625" name="none" x="16" y="12" width="351.33331298828125" height="20" />
         </frame>
       </frame>
-      <frame id="2:31626" name="fontWeightStrong" x="0" y="5181" width="1150" height="44">
+      <frame id="2:31626" name="fontWeightStrong" x="0" y="5197" width="1150" height="44">
         <frame id="2:31627" name="fontWeightStrong" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:31628" name="fontWeightStrong" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31629" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4318,7 +4878,7 @@
           <text id="2:31636" name="700" x="16" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:31637" name="fontWeightNormal" x="0" y="5225" width="1150" height="44">
+      <frame id="2:31637" name="fontWeightNormal" x="0" y="5241" width="1150" height="44">
         <frame id="2:31638" name="fontWeightNormal" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:31639" name="fontWeightNormal" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31640" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4332,7 +4892,7 @@
           <text id="2:31647" name="400" x="16" y="12" width="27" height="20" />
         </frame>
       </frame>
-      <frame id="2:31648" name="drawerWidth" x="0" y="5269" width="1150" height="44">
+      <frame id="2:31648" name="drawerWidth" x="0" y="5285" width="1150" height="44">
         <frame id="2:31649" name="drawerWidth" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:31650" name="drawerWidth" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31651" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4346,7 +4906,7 @@
           <text id="2:31658" name="378" x="16" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:31659" name="drawerWidthMD" x="0" y="5313" width="1150" height="44">
+      <frame id="2:31659" name="drawerWidthMD" x="0" y="5329" width="1150" height="44">
         <frame id="2:31660" name="drawerWidthMD" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:31661" name="drawerWidthMD" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31662" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4360,7 +4920,7 @@
           <text id="2:31669" name="520" x="16" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:31670" name="drawerWidthLG" x="0" y="5357" width="1150" height="44">
+      <frame id="2:31670" name="drawerWidthLG" x="0" y="5373" width="1150" height="44">
         <frame id="2:31671" name="drawerWidthLG" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:31672" name="drawerWidthLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:31673" name="Frame" x="0" y="2" width="16" height="16" />
@@ -4375,7 +4935,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:31681" name="fontStyle" x="100" y="5577" width="1150" height="208">
+    <frame id="2:31681" name="fontStyle" x="100" y="5593" width="1150" height="208">
       <frame id="2:31682" name="fontStyle" x="0" y="0" width="1150" height="32">
         <text id="2:31683" name="fontStyle" x="16" y="6" width="62" height="20" />
       </frame>
@@ -4436,7 +4996,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:31728" name="layout" x="100" y="5801" width="1150" height="340">
+    <frame id="2:31728" name="layout" x="100" y="5817" width="1150" height="340">
       <frame id="2:31729" name="layout" x="0" y="0" width="1150" height="32">
         <text id="2:31730" name="layout" x="16" y="6" width="42" height="20" />
       </frame>
@@ -4543,7 +5103,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:31818" name="opacity" x="100" y="6157" width="1150" height="1088">
+    <frame id="2:31818" name="opacity" x="100" y="6173" width="1150" height="1088">
       <frame id="2:31819" name="opacity" x="0" y="0" width="1150" height="32">
         <text id="2:31820" name="opacity" x="16" y="6" width="51" height="20" />
       </frame>
@@ -4882,6 +5442,696 @@
         <frame id="2:32083" name="95" x="766.6666259765625" y="0" width="383.33331298828125" height="44">
           <text id="2:32084" name="95" x="16" y="12" width="18" height="20" />
         </frame>
+      </frame>
+    </frame>
+    <frame id="104:852" name="Lucide · Icon Alias" x="100" y="7277" width="1150" height="4520">
+      <text id="104:853" name="Title" x="0" y="0" width="1120" height="34" />
+      <text id="104:854" name="Usage" x="0" y="34" width="1100" height="18" />
+      <frame id="104:855" name="Column names" x="0" y="52" width="1150" height="48">
+        <text id="104:856" name="Column 1" x="16" y="15.5" width="48" height="17" />
+        <text id="104:857" name="Column 2" x="84" y="15.5" width="260" height="17" />
+        <text id="104:858" name="Column 3" x="364" y="15.5" width="326" height="17" />
+        <text id="104:859" name="Column 4" x="710" y="15.5" width="420" height="17" />
+      </frame>
+      <frame id="104:872" name="icon/action/add" x="0" y="100" width="1150" height="52">
+        <frame id="104:873" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:874" name="Icon Role/action.add" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:878" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:879" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:880" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:891" name="icon/action/close" x="0" y="152" width="1150" height="52">
+        <frame id="104:892" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:893" name="Icon Role/action.close" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:897" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:898" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:899" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:909" name="icon/input/clear" x="0" y="204" width="1150" height="52">
+        <frame id="104:910" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:911" name="Icon Role/input.clear" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:914" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:915" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:916" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:918" name="icon/status/error" x="0" y="256" width="1150" height="52">
+        <frame id="104:919" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:920" name="Icon Role/status.error" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:923" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:924" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:925" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:935" name="icon/status/success" x="0" y="308" width="1150" height="52">
+        <frame id="104:936" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:937" name="Icon Role/status.success" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:940" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:941" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:942" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:952" name="icon/status/warning" x="0" y="360" width="1150" height="52">
+        <frame id="104:953" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:954" name="Icon Role/status.warning" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:957" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:958" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:959" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:969" name="icon/status/info" x="0" y="412" width="1150" height="52">
+        <frame id="104:970" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:971" name="Icon Role/status.info" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:974" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:975" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:976" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:988" name="icon/status/error/outline" x="0" y="464" width="1150" height="52">
+        <frame id="104:989" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:990" name="Icon Role/status.error.outline" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:995" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:996" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:997" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1008" name="icon/status/success/outline" x="0" y="516" width="1150" height="52">
+        <frame id="104:1009" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1010" name="Icon Role/status.success.outline" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1014" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1015" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1016" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1028" name="icon/status/warning/outline" x="0" y="568" width="1150" height="52">
+        <frame id="104:1029" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1030" name="Icon Role/status.warning.outline" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1035" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1036" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1037" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1049" name="icon/help/info" x="0" y="620" width="1150" height="52">
+        <frame id="104:1050" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1051" name="Icon Role/help.info" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1056" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1057" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1058" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1070" name="icon/status/success/detail" x="0" y="672" width="1150" height="52">
+        <frame id="104:1071" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1072" name="Icon Role/status.success.detail" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1077" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1078" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1079" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1092" name="icon/status/warning/detail" x="0" y="724" width="1150" height="52">
+        <frame id="104:1093" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1094" name="Icon Role/status.warning.detail" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1100" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1101" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1102" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1115" name="icon/status/error/detail" x="0" y="776" width="1150" height="52">
+        <frame id="104:1116" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1117" name="Icon Role/status.error.detail" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1123" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1124" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1125" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1138" name="icon/status/info/detail" x="0" y="828" width="1150" height="52">
+        <frame id="104:1139" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1140" name="Icon Role/status.info.detail" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1146" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1147" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1148" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1159" name="icon/status/pending" x="0" y="880" width="1150" height="52">
+        <frame id="104:1160" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1161" name="Icon Role/status.pending" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1165" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1166" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1167" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1177" name="icon/status/loading" x="0" y="932" width="1150" height="52">
+        <frame id="104:1178" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1179" name="Icon Role/status.loading" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1182" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1183" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1184" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1197" name="icon/status/processing" x="0" y="984" width="1150" height="52">
+        <frame id="104:1198" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1199" name="Icon Role/status.processing" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1205" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1206" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1207" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1217" name="icon/action/confirm" x="0" y="1036" width="1150" height="52">
+        <frame id="104:1218" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1219" name="Icon Role/action.confirm" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1222" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1223" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1224" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1235" name="icon/action/search" x="0" y="1088" width="1150" height="52">
+        <frame id="104:1236" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1237" name="Icon Role/action.search" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1241" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1242" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1243" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1254" name="icon/action/edit" x="0" y="1140" width="1150" height="52">
+        <frame id="104:1255" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1256" name="Icon Role/action.edit" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1260" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1261" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1262" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1273" name="icon/action/copy" x="0" y="1192" width="1150" height="52">
+        <frame id="104:1274" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1275" name="Icon Role/action.copy" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1279" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1280" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1281" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1295" name="icon/action/delete" x="0" y="1244" width="1150" height="52">
+        <frame id="104:1296" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1297" name="Icon Role/action.delete" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1304" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1305" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1306" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1318" name="icon/action/upload" x="0" y="1296" width="1150" height="52">
+        <frame id="104:1319" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1320" name="Icon Role/action.upload" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1325" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1326" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1327" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1339" name="icon/action/more" x="0" y="1348" width="1150" height="52">
+        <frame id="104:1340" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1341" name="Icon Role/action.more" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1346" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1347" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1348" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1359" name="icon/action/settings" x="0" y="1400" width="1150" height="52">
+        <frame id="104:1360" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1361" name="Icon Role/action.settings" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1365" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1366" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1367" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1377" name="icon/action/filter" x="0" y="1452" width="1150" height="52">
+        <frame id="104:1378" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1379" name="Icon Role/action.filter" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1382" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1383" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1384" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1399" name="icon/action/drag" x="0" y="1504" width="1150" height="52">
+        <frame id="104:1400" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1401" name="Icon Role/action.drag" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1409" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1410" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1411" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1413" name="icon/action/expand" x="0" y="1556" width="1150" height="52">
+        <frame id="104:1414" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1415" name="Icon Role/action.expand" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1419" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1420" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1421" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1431" name="icon/action/collapse" x="0" y="1608" width="1150" height="52">
+        <frame id="104:1432" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1433" name="Icon Role/action.collapse" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1436" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1437" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1438" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1449" name="icon/action/showPassword" x="0" y="1660" width="1150" height="52">
+        <frame id="104:1450" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1451" name="Icon Role/action.showPassword" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1455" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1456" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1457" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1470" name="icon/action/hidePassword" x="0" y="1712" width="1150" height="52">
+        <frame id="104:1471" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1472" name="Icon Role/action.hidePassword" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1478" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1479" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1480" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1491" name="icon/input/user" x="0" y="1764" width="1150" height="52">
+        <frame id="104:1492" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1493" name="Icon Role/input.user" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1497" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1498" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1499" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1512" name="icon/input/calendar" x="0" y="1816" width="1150" height="52">
+        <frame id="104:1513" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1514" name="Icon Role/input.calendar" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1520" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1521" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1522" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1533" name="icon/input/dateRange" x="0" y="1868" width="1150" height="52">
+        <frame id="104:1534" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1535" name="Icon Role/input.dateRange" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1539" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1540" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1541" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1553" name="icon/input/fontSize" x="0" y="1920" width="1150" height="52">
+        <frame id="104:1554" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1555" name="Icon Role/input.fontSize" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1560" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1561" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1562" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1572" name="icon/nav/next" x="0" y="1972" width="1150" height="52">
+        <frame id="104:1573" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1574" name="Icon Role/nav.next" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1577" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1578" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1579" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1589" name="icon/nav/previous" x="0" y="2024" width="1150" height="52">
+        <frame id="104:1590" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1591" name="Icon Role/nav.previous" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1594" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1595" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1596" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1607" name="icon/nav/fastForward" x="0" y="2076" width="1150" height="52">
+        <frame id="104:1608" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1609" name="Icon Role/nav.fastForward" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1613" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1614" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1615" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1626" name="icon/nav/fastBack" x="0" y="2128" width="1150" height="52">
+        <frame id="104:1627" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1628" name="Icon Role/nav.fastBack" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1632" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1633" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1634" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1644" name="icon/nav/dropdown" x="0" y="2180" width="1150" height="52">
+        <frame id="104:1645" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1646" name="Icon Role/nav.dropdown" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1649" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1650" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1651" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1661" name="icon/sort/ascending" x="0" y="2232" width="1150" height="52">
+        <frame id="104:1662" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1663" name="Icon Role/sort.ascending" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1666" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1667" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1668" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1670" name="icon/sort/descending" x="0" y="2284" width="1150" height="52">
+        <frame id="104:1671" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1672" name="Icon Role/sort.descending" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1675" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1676" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1677" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1679" name="icon/tree/expanded" x="0" y="2336" width="1150" height="52">
+        <frame id="104:1680" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1681" name="Icon Role/tree.expanded" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1684" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1685" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1686" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1688" name="icon/tree/collapsed" x="0" y="2388" width="1150" height="52">
+        <frame id="104:1689" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1690" name="Icon Role/tree.collapsed" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1693" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1694" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1695" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1706" name="icon/nav/home" x="0" y="2440" width="1150" height="52">
+        <frame id="104:1707" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1708" name="Icon Role/nav.home" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1712" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1713" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1714" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1727" name="icon/nav/apps" x="0" y="2492" width="1150" height="52">
+        <frame id="104:1728" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1729" name="Icon Role/nav.apps" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1735" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1736" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1737" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1748" name="icon/nav/read" x="0" y="2544" width="1150" height="52">
+        <frame id="104:1749" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1750" name="Icon Role/nav.read" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1754" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1755" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1756" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1767" name="icon/nav/mail" x="0" y="2596" width="1150" height="52">
+        <frame id="104:1768" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1769" name="Icon Role/nav.mail" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1773" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1774" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1775" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1786" name="icon/nav/analytics" x="0" y="2648" width="1150" height="52">
+        <frame id="104:1787" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1788" name="Icon Role/nav.analytics" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1792" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1793" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1794" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1805" name="icon/nav/dashboard" x="0" y="2700" width="1150" height="52">
+        <frame id="104:1806" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1807" name="Icon Role/nav.dashboard" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1811" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1812" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1813" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1824" name="icon/nav/notifications" x="0" y="2752" width="1150" height="52">
+        <frame id="104:1825" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1826" name="Icon Role/nav.notifications" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1830" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1831" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1832" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1834" name="icon/nav/forward" x="0" y="2804" width="1150" height="52">
+        <frame id="104:1835" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1836" name="Icon Role/nav.forward" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1840" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1841" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1842" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1854" name="icon/nav/collapseMenu" x="0" y="2856" width="1150" height="52">
+        <frame id="104:1855" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1856" name="Icon Role/nav.collapseMenu" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1861" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1862" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1863" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1881" name="icon/theme/light" x="0" y="2908" width="1150" height="52">
+        <frame id="104:1882" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1883" name="Icon Role/theme.light" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1894" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1895" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1896" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1906" name="icon/theme/dark" x="0" y="2960" width="1150" height="52">
+        <frame id="104:1907" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1908" name="Icon Role/theme.dark" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1911" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1912" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1913" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1925" name="icon/theme/system" x="0" y="3012" width="1150" height="52">
+        <frame id="104:1926" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1927" name="Icon Role/theme.system" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1932" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1933" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1934" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1946" name="icon/tool/paint" x="0" y="3064" width="1150" height="52">
+        <frame id="104:1947" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1948" name="Icon Role/tool.paint" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1953" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1954" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1955" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1969" name="icon/tool/palette" x="0" y="3116" width="1150" height="52">
+        <frame id="104:1970" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1971" name="Icon Role/tool.palette" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1978" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:1979" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:1980" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:1992" name="icon/tool/audio" x="0" y="3168" width="1150" height="52">
+        <frame id="104:1993" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:1994" name="Icon Role/tool.audio" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:1999" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2000" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2001" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2012" name="icon/tool/code" x="0" y="3220" width="1150" height="52">
+        <frame id="104:2013" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2014" name="Icon Role/tool.code" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2018" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2019" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2020" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2031" name="icon/metric/trending" x="0" y="3272" width="1150" height="52">
+        <frame id="104:2032" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2033" name="Icon Role/metric.trending" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2037" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2038" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2039" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2050" name="icon/metric/increase" x="0" y="3324" width="1150" height="52">
+        <frame id="104:2051" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2052" name="Icon Role/metric.increase" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2056" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2057" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2058" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2069" name="icon/metric/decrease" x="0" y="3376" width="1150" height="52">
+        <frame id="104:2070" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2071" name="Icon Role/metric.decrease" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2075" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2076" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2077" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2091" name="icon/content/task" x="0" y="3428" width="1150" height="52">
+        <frame id="104:2092" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2093" name="Icon Role/content.task" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2100" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2101" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2102" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2114" name="icon/content/image" x="0" y="3480" width="1150" height="52">
+        <frame id="104:2115" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2116" name="Icon Role/content.image" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2121" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2122" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2123" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2133" name="icon/content/imageFilled" x="0" y="3532" width="1150" height="52">
+        <frame id="104:2134" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2135" name="Icon Role/content.imageFilled" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2138" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2139" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2140" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2150" name="icon/action/favorite" x="0" y="3584" width="1150" height="52">
+        <frame id="104:2151" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2152" name="Icon Role/action.favorite" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2155" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2156" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2157" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2167" name="icon/rating/selected" x="0" y="3636" width="1150" height="52">
+        <frame id="104:2168" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2169" name="Icon Role/rating.selected" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2172" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2173" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2174" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2185" name="icon/action/like" x="0" y="3688" width="1150" height="52">
+        <frame id="104:2186" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2187" name="Icon Role/action.like" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2191" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2192" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2193" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2203" name="icon/action/comment" x="0" y="3740" width="1150" height="52">
+        <frame id="104:2204" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2205" name="Icon Role/action.comment" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2208" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2209" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2210" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2221" name="icon/help/support" x="0" y="3792" width="1150" height="52">
+        <frame id="104:2222" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2223" name="Icon Role/help.support" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2227" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2228" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2229" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2231" name="icon/input/time" x="0" y="3844" width="1150" height="52">
+        <frame id="104:2232" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2233" name="Icon Role/input.time" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2237" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2238" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2239" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2241" name="icon/selection/checkedCircle" x="0" y="3896" width="1150" height="52">
+        <frame id="104:2242" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2243" name="Icon Role/selection.checkedCircle" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2247" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2248" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2249" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2251" name="icon/selection/remove" x="0" y="3948" width="1150" height="52">
+        <frame id="104:2252" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2253" name="Icon Role/selection.remove" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2257" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2258" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2259" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2261" name="icon/tab/close" x="0" y="4000" width="1150" height="52">
+        <frame id="104:2262" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2263" name="Icon Role/tab.close" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2267" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2268" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2269" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2271" name="icon/nav/submenuClosed" x="0" y="4052" width="1150" height="52">
+        <frame id="104:2272" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2273" name="Icon Role/nav.submenuClosed" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2276" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2277" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2278" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2280" name="icon/nav/submenuOpen" x="0" y="4104" width="1150" height="52">
+        <frame id="104:2281" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2282" name="Icon Role/nav.submenuOpen" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2285" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2286" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2287" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2289" name="icon/nav/submenuInline" x="0" y="4156" width="1150" height="52">
+        <frame id="104:2290" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2291" name="Icon Role/nav.submenuInline" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2294" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2295" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2296" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2298" name="icon/selection/checked" x="0" y="4208" width="1150" height="52">
+        <frame id="104:2299" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2300" name="Icon Role/selection.checked" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2303" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2304" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2305" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2315" name="icon/selection/indeterminate" x="0" y="4260" width="1150" height="52">
+        <frame id="104:2316" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2317" name="Icon Role/selection.indeterminate" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2320" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2321" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2322" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2324" name="icon/switch/on" x="0" y="4312" width="1150" height="52">
+        <frame id="104:2325" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2326" name="Icon Role/switch.on" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2329" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2330" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2331" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2333" name="icon/switch/off" x="0" y="4364" width="1150" height="52">
+        <frame id="104:2334" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2335" name="Icon Role/switch.off" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2339" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2340" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2341" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="104:2343" name="icon/selection/selected" x="0" y="4416" width="1150" height="52">
+        <frame id="104:2344" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="104:2345" name="Icon Role/selection.selected" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="104:2348" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="104:2349" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="104:2350" name="Resolved value" x="710" y="17.5" width="420" height="17" />
+      </frame>
+      <frame id="105:179155" name="icon/slot/placeholder" x="0" y="4468" width="1150" height="52">
+        <frame id="105:179156" name="Preview" x="16" y="10" width="48" height="32">
+          <symbol id="105:179157" name="Icon Role/slot.placeholder" x="12" y="4" width="24" height="24" />
+        </frame>
+        <text id="105:179171" name="Alias token" x="84" y="17.5" width="260" height="17" />
+        <text id="105:179172" name="Usage" x="364" y="17.5" width="326" height="17" />
+        <text id="105:179173" name="Resolved value" x="710" y="17.5" width="420" height="17" />
       </frame>
     </frame>
   </frame>

@@ -56,7 +56,11 @@ try {
   const dest = join(dir, "node_modules/@bencher/design-system");
   mkdirSync(dest, { recursive: true });
   execFileSync("tar", ["-xf", join(dir, pack.filename), "--strip-components=1", "-C", dest]);
-  for (const name of ["antd", "react", "react-dom"]) symlinkSync(resolve("node_modules", name), join(dir, "node_modules", name), "dir");
+  for (const name of ["antd", "react", "react-dom", "@types"]) symlinkSync(resolve("node_modules", name), join(dir, "node_modules", name), "dir");
+  writeFileSync(join(dir, "app.tsx"), readFileSync("test/browser-app.tsx"));
+  execFileSync(process.execPath, [resolve("node_modules/typescript/bin/tsc"), "--strict", "--skipLibCheck",
+    "--noEmit", "--target", "ES2022", "--module", "ESNext", "--moduleResolution", "Bundler",
+    "--jsx", "react-jsx", "--noUncheckedSideEffectImports", join(dir, "app.tsx")], { stdio: "inherit" });
   await build({ stdin: { contents: readFileSync("test/browser-app.tsx", "utf8"), loader: "tsx", resolveDir: dir },
     bundle: true, minify: true, outfile: join(dir, "app.js"), define: { "process.env.NODE_ENV": '"production"' } });
   writeFileSync(join(dir, "index.html"), '<!doctype html><link rel="stylesheet" href="app.css"><div id="root"></div><script src="app.js"></script>');
@@ -123,6 +127,66 @@ try {
     }).map(([key, value]) => [key, examples[key], value]);
     assert.deepEqual(different, [], mode + " rendered metrics [field, browser, Figma]");
     assert.equal(mismatches.length, 0, mode + " Button geometry differs from Figma");
+    const cycle = page.locator("#slot-cycle");
+    const start = "lucide/outlined/plus";
+    const end = "lucide/outlined/x";
+    for (const glyphs of [[], [start], [end], [start, end], ["lucide/duotone/heart"], []]) {
+      const icons = cycle.locator("[data-bencher-glyph]");
+      await icons.evaluateAll(items => Promise.all(items.map(async el => {
+        const image = new Image();
+        const mask = getComputedStyle(el).maskImage;
+        image.src = mask.slice(5, -2);
+        await image.decode();
+      })));
+      assert.deepEqual(await icons.evaluateAll(items => items.map(el => el.dataset.bencherGlyph)), glyphs);
+      const positions = await cycle.evaluate(button => {
+        const text = document.createTreeWalker(button, NodeFilter.SHOW_TEXT).nextNode();
+        const range = document.createRange();
+        range.selectNodeContents(text);
+        const label = range.getBoundingClientRect();
+        return [...button.querySelectorAll("[data-bencher-glyph]")].map(el => {
+          const rect = el.getBoundingClientRect();
+          return [rect.width, rect.height, rect.right <= label.left ? "start" : rect.left >= label.right ? "end" : "overlap"];
+        });
+      });
+      assert.deepEqual(positions, glyphs.map(glyph => [expected.compact, expected.compact, glyph === start ? "start" : "end"]));
+      // The modal fixture is intentionally open, so dispatch to this specific control.
+      await cycle.evaluate(button => button.click());
+      await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => resolve())));
+    }
+    const nativeIcons = page.locator("#native-icons");
+    // Check what the installed AntD components really paint, including glyphs emitted by AntD itself.
+    for (const [selector, target] of [
+      ['.ant-input-clear-icon svg', 'solid/circle-x'],
+      ['.ant-picker-suffix svg', 'outlined/calendar'],
+      ['.ant-select svg[data-icon="down"]', 'outlined/chevron-down'],
+      ['.ant-alert:not(.ant-alert-with-description) .ant-alert-icon svg', 'solid/circle-check'],
+      ['.ant-alert-success.ant-alert-with-description .ant-alert-icon svg', 'duotone/circle-check'],
+      ['.ant-alert-info.ant-alert-with-description .ant-alert-icon svg', 'duotone/info'],
+      ['.ant-alert-warning.ant-alert-with-description .ant-alert-icon svg', 'duotone/circle-exclamation-point'],
+      ['.ant-alert-error.ant-alert-with-description .ant-alert-icon svg', 'duotone/circle-x'],
+    ]) {
+      const paths = nativeIcons.locator(selector).first().locator("path");
+      const masks = await paths.evaluateAll(items => items
+        .map(el => getComputedStyle(el)).filter(style => style.visibility === "visible")
+        .map(style => style.maskImage).filter(mask => mask !== "none"));
+      const asset = readFileSync("assets/icons/lucide/" + target + ".svg").toString("base64");
+      assert.ok(masks.some(mask => mask.includes(asset)), mode + " native " + selector + " → " + target);
+    }
+    const illustration = nativeIcons.locator('[data-bencher-empty-image="closed-job"]');
+    const dimensions = await illustration.evaluate(async img => {
+      if (!(img instanceof HTMLImageElement)) throw Error("Missing Empty illustration");
+      await img.decode();
+      const rect = img.getBoundingClientRect();
+      return [rect.width, rect.height];
+    });
+    assert.deepEqual(dimensions, [nodeValue("empty", "103:4432", "width"), nodeValue("empty", "103:4432")]);
+    await nativeIcons.locator(".ant-input-clear-icon").evaluate(el => el.click());
+    await page.waitForFunction(() => document.querySelector("#native-icons input").value === "");
+    await nativeIcons.locator(".ant-alert button").evaluate(el => el.click());
+    await nativeIcons.locator(".ant-alert:not(.ant-alert-with-description)").waitFor({ state: "detached" });
+    await nativeIcons.getByText("Restore").evaluate(el => el.click());
+    await nativeIcons.locator(".ant-alert:not(.ant-alert-with-description)").waitFor({ state: "visible" });
     assert.deepEqual(errors, []);
     console.log(mode, actual.length, "Button variants and", Object.keys(expected).length, "component measurements passed");
     await page.close();

@@ -1,0 +1,3223 @@
+{
+  "pageId": "2:5",
+  "pageName": "Ant v6 · Variables & tokens",
+  "components": [
+    {
+      "id": "104:874",
+      "name": "Icon Role/action.add",
+      "key": "aafbe3613971a55d78e7e654f16065b1a18e41d5",
+      "type": "COMPONENT",
+      "description": "添加项目 · Lucide/outlined/plus",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:874",
+        "name": "Icon Role/action.add",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:875",
+            "name": "Lucide/outlined/plus",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:2273",
+              "key": "84a796952b4109284f07119ace1bae35b49eb40e",
+              "name": "Lucide/outlined/plus"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:893",
+      "name": "Icon Role/action.close",
+      "key": "594b0fce61fc1e491c1adf358666de7b6a241ad4",
+      "type": "COMPONENT",
+      "description": "关闭弹窗、消息或提示 · Lucide/outlined/x",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:893",
+        "name": "Icon Role/action.close",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:894",
+            "name": "Lucide/outlined/x",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:4608",
+              "key": "84c304f7d3680129800edd03f90f6de7a7fb5bce",
+              "name": "Lucide/outlined/x"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:911",
+      "name": "Icon Role/input.clear",
+      "key": "a63a0b4b42e8ae016778c7850f2fe1bbbfd9fa2d",
+      "type": "COMPONENT",
+      "description": "清除输入值 · Lucide/solid/circle-x",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:911",
+        "name": "Icon Role/input.clear",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:912",
+            "name": "Lucide/solid/circle-x",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "92:9015",
+              "key": "3404b6d2953ddabab7da0e05c4a9e7b37b57830a",
+              "name": "Lucide/solid/circle-x"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:920",
+      "name": "Icon Role/status.error",
+      "key": "4151b3609314d90361ed015bd58492f9de6f6f1b",
+      "type": "COMPONENT",
+      "description": "显示错误或校验失败 · Lucide/solid/circle-x",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:920",
+        "name": "Icon Role/status.error",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:921",
+            "name": "Lucide/solid/circle-x",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "92:9015",
+              "key": "3404b6d2953ddabab7da0e05c4a9e7b37b57830a",
+              "name": "Lucide/solid/circle-x"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:937",
+      "name": "Icon Role/status.success",
+      "key": "938685a434d6fdb925f0e4d6c7df17cf73bc2a32",
+      "type": "COMPONENT",
+      "description": "显示成功或校验通过 · Lucide/solid/circle-check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:937",
+        "name": "Icon Role/status.success",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:938",
+            "name": "Lucide/solid/circle-check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "92:8725",
+              "key": "47d285324b3127c94d38e284ca6b4402685eba8f",
+              "name": "Lucide/solid/circle-check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:954",
+      "name": "Icon Role/status.warning",
+      "key": "db9b1618115750a2c5fbceecb013da309e3ec617",
+      "type": "COMPONENT",
+      "description": "提示需要注意的问题 · Lucide/solid/circle-exclamation-point",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:954",
+        "name": "Icon Role/status.warning",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:955",
+            "name": "Lucide/solid/circle-exclamation-point",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "92:8787",
+              "key": "d8349bc8348d1b7863489ae5f932c07c1ae35e5b",
+              "name": "Lucide/solid/circle-exclamation-point"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:971",
+      "name": "Icon Role/status.info",
+      "key": "f7d593b188d0292a249afba6099eb6485a447f60",
+      "type": "COMPONENT",
+      "description": "提供补充信息 · Lucide/solid/info",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:971",
+        "name": "Icon Role/status.info",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:972",
+            "name": "Lucide/solid/info",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "94:1154",
+              "key": "2144832547371e1327400fb3f0095528979e9226",
+              "name": "Lucide/solid/info"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:990",
+      "name": "Icon Role/status.error.outline",
+      "key": "fae5c8a6db909bc198d7a5a0535a3f935d146083",
+      "type": "COMPONENT",
+      "description": "用线性图标标记错误 · Lucide/outlined/circle-x",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:990",
+        "name": "Icon Role/status.error.outline",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:991",
+            "name": "Lucide/outlined/circle-x",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:2152",
+              "key": "3a94924aeb00986bbc9982bed11405d433ae9903",
+              "name": "Lucide/outlined/circle-x"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1010",
+      "name": "Icon Role/status.success.outline",
+      "key": "1087d691291332b4caedf262894632a44602f0ad",
+      "type": "COMPONENT",
+      "description": "用线性图标标记成功 · Lucide/outlined/circle-check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1010",
+        "name": "Icon Role/status.success.outline",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1011",
+            "name": "Lucide/outlined/circle-check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1878",
+              "key": "2f1040ba8de6efbf2518a62e2deaceba8fed30ea",
+              "name": "Lucide/outlined/circle-check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1030",
+      "name": "Icon Role/status.warning.outline",
+      "key": "7eda781cd1634bf2038e2b5b57c1c56620d63634",
+      "type": "COMPONENT",
+      "description": "用线性图标标记警告 · Lucide/outlined/circle-alert",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1030",
+        "name": "Icon Role/status.warning.outline",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1031",
+            "name": "Lucide/outlined/circle-alert",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1820",
+              "key": "63a9a739207bb44828180183b9f8d24c4ec39eed",
+              "name": "Lucide/outlined/circle-alert"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1051",
+      "name": "Icon Role/help.info",
+      "key": "59acb31e61e595782d2472395bcbdd67f28ffaf5",
+      "type": "COMPONENT",
+      "description": "展示说明或字段帮助 · Lucide/outlined/info",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1051",
+        "name": "Icon Role/help.info",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1052",
+            "name": "Lucide/outlined/info",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:2795",
+              "key": "6ed6990ef3daea27a4748db1169272dc0e9d45f6",
+              "name": "Lucide/outlined/info"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1072",
+      "name": "Icon Role/status.success.detail",
+      "key": "e6c158657b604dbb59cdae8c950e8a265ca5aa6e",
+      "type": "COMPONENT",
+      "description": "在带描述的反馈中表示成功 · Lucide/duotone/circle-check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1072",
+        "name": "Icon Role/status.success.detail",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1073",
+            "name": "Lucide/duotone/circle-check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "90:2708",
+              "key": "afd0e9c2b68f578f8b573a453b46cf5d353be4d6",
+              "name": "Lucide/duotone/circle-check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1094",
+      "name": "Icon Role/status.warning.detail",
+      "key": "71136f86cfd9cca14b2a7859709f04d8bc0a8b51",
+      "type": "COMPONENT",
+      "description": "在带描述的反馈中表示警告 · Lucide/duotone/circle-exclamation-point",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1094",
+        "name": "Icon Role/status.warning.detail",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1095",
+            "name": "Lucide/duotone/circle-exclamation-point",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "90:2810",
+              "key": "58303e5f97450a5b9be5ee75b7012cd40504fd60",
+              "name": "Lucide/duotone/circle-exclamation-point"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1117",
+      "name": "Icon Role/status.error.detail",
+      "key": "89e25590f10f83fc73873e70c3d5d46427b00931",
+      "type": "COMPONENT",
+      "description": "在带描述的反馈中表示错误 · Lucide/duotone/circle-x",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1117",
+        "name": "Icon Role/status.error.detail",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1118",
+            "name": "Lucide/duotone/circle-x",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "90:3133",
+              "key": "969ad3ba9f45a0f99ec5dae66eaebcc739dd4642",
+              "name": "Lucide/duotone/circle-x"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1140",
+      "name": "Icon Role/status.info.detail",
+      "key": "ab165cef02a778f90a853931d3c4270fb6b587dc",
+      "type": "COMPONENT",
+      "description": "在带描述的反馈中提供信息 · Lucide/duotone/info",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1140",
+        "name": "Icon Role/status.info.detail",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1141",
+            "name": "Lucide/duotone/info",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "92:1108",
+              "key": "336c07cdb9c17e657bfc09d21701b5317d5d6387",
+              "name": "Lucide/duotone/info"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1161",
+      "name": "Icon Role/status.pending",
+      "key": "80dc544dcb20b5a3f594c073ae4ae98f345eed0d",
+      "type": "COMPONENT",
+      "description": "表示等待或时间状态 · Lucide/outlined/clock",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1161",
+        "name": "Icon Role/status.pending",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1162",
+            "name": "Lucide/outlined/clock",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:2404",
+              "key": "fe0a25c2b93c4a9a90bbc28440f367a34d3b6704",
+              "name": "Lucide/outlined/clock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1179",
+      "name": "Icon Role/status.loading",
+      "key": "83926c8b178a8d302cfdcac1b9162bd3ede3bd92",
+      "type": "COMPONENT",
+      "description": "表示操作正在加载 · Lucide/outlined/loader-circle",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1179",
+        "name": "Icon Role/status.loading",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1180",
+            "name": "Lucide/outlined/loader-circle",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:3484",
+              "key": "4cdd3b9bf552027e69bc3ad8f2a33cc64fb4f5f5",
+              "name": "Lucide/outlined/loader-circle"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1199",
+      "name": "Icon Role/status.processing",
+      "key": "de73a06f204b3f86292d893c5f12f7e3125a8c27",
+      "type": "COMPONENT",
+      "description": "表示处理中或同步中 · Lucide/outlined/refresh-cw",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1199",
+        "name": "Icon Role/status.processing",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1200",
+            "name": "Lucide/outlined/refresh-cw",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:2653",
+              "key": "c755bf7efec6c28c753ee21da9f93c668ab5ddd0",
+              "name": "Lucide/outlined/refresh-cw"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1219",
+      "name": "Icon Role/action.confirm",
+      "key": "18d2d6086b6108d57dded8520c1a8462837d9eb4",
+      "type": "COMPONENT",
+      "description": "确认选择或表示已选 · Lucide/outlined/check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1219",
+        "name": "Icon Role/action.confirm",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1220",
+            "name": "Lucide/outlined/check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1652",
+              "key": "fc248b3e2e90b521b32346ba28c31e00c7c7e4e4",
+              "name": "Lucide/outlined/check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1237",
+      "name": "Icon Role/action.search",
+      "key": "a8ab7934d9950444683c71e65e544fe943acab46",
+      "type": "COMPONENT",
+      "description": "搜索内容 · Lucide/outlined/search",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1237",
+        "name": "Icon Role/action.search",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1238",
+            "name": "Lucide/outlined/search",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:1070",
+              "key": "98a05c775a149e2aac093a8a13b9c779705f3717",
+              "name": "Lucide/outlined/search"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1256",
+      "name": "Icon Role/action.edit",
+      "key": "70623bc88419c23273cd9ad3ee871423ed9952b0",
+      "type": "COMPONENT",
+      "description": "编辑内容 · Lucide/outlined/pencil",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1256",
+        "name": "Icon Role/action.edit",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1257",
+            "name": "Lucide/outlined/pencil",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:2008",
+              "key": "ef239d8692884a8a8853fbce5b7ef7fc1d1f306a",
+              "name": "Lucide/outlined/pencil"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1275",
+      "name": "Icon Role/action.copy",
+      "key": "c1afa8f27e9a929460f490acf89b45d985cc97ee",
+      "type": "COMPONENT",
+      "description": "复制内容 · Lucide/outlined/copy",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1275",
+        "name": "Icon Role/action.copy",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1276",
+            "name": "Lucide/outlined/copy",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:2788",
+              "key": "01a8dd3794c4bfee5fc8b3586c590ea6ffb06ed2",
+              "name": "Lucide/outlined/copy"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1297",
+      "name": "Icon Role/action.delete",
+      "key": "e9b19a88ed4cf73f7bddc25a78d3e0ccfff59c13",
+      "type": "COMPONENT",
+      "description": "删除项目 · Lucide/outlined/trash",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1297",
+        "name": "Icon Role/action.delete",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1298",
+            "name": "Lucide/outlined/trash",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:3374",
+              "key": "fe97d0a0daf64c3e4dbb79087c3d856e9889f426",
+              "name": "Lucide/outlined/trash"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1320",
+      "name": "Icon Role/action.upload",
+      "key": "f387eb1dbf5222d42098ca7fea80b2386e01f837",
+      "type": "COMPONENT",
+      "description": "上传文件 · Lucide/outlined/upload",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1320",
+        "name": "Icon Role/action.upload",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1321",
+            "name": "Lucide/outlined/upload",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:3638",
+              "key": "3ef279c2f6bfe943e5b481e491652bdd414884ab",
+              "name": "Lucide/outlined/upload"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1341",
+      "name": "Icon Role/action.more",
+      "key": "9a68d8cf1464f713abe69076056adbcae39c808d",
+      "type": "COMPONENT",
+      "description": "展开更多操作 · Lucide/outlined/ellipsis",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1341",
+        "name": "Icon Role/action.more",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1342",
+            "name": "Lucide/outlined/ellipsis",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:3521",
+              "key": "6bb2fb48f3fa7cdc90a168ddcb4cd70ac838f596",
+              "name": "Lucide/outlined/ellipsis"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1361",
+      "name": "Icon Role/action.settings",
+      "key": "a237714abd4a3d8f3bd6923ad30e4a9f88707afb",
+      "type": "COMPONENT",
+      "description": "打开设置 · Lucide/outlined/settings",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1361",
+        "name": "Icon Role/action.settings",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1362",
+            "name": "Lucide/outlined/settings",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:1173",
+              "key": "22aa28fa425b24c9aa542d3bc5d67de8dfd2e845",
+              "name": "Lucide/outlined/settings"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1379",
+      "name": "Icon Role/action.filter",
+      "key": "0bc83b0fae146322c9873ba8bf9a1dae16dfff71",
+      "type": "COMPONENT",
+      "description": "筛选数据 · Lucide/solid/funnel",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1379",
+        "name": "Icon Role/action.filter",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1380",
+            "name": "Lucide/solid/funnel",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "93:1423",
+              "key": "91d36e9a84ed1b948328835a035bafee4d759c25",
+              "name": "Lucide/solid/funnel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1401",
+      "name": "Icon Role/action.drag",
+      "key": "3212925cacabafce9f94ee14beb16b2828a6fb35",
+      "type": "COMPONENT",
+      "description": "拖拽调整顺序 · Lucide/outlined/grip-vertical",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1401",
+        "name": "Icon Role/action.drag",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1402",
+            "name": "Lucide/outlined/grip-vertical",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:2189",
+              "key": "7e25c827dc280cb16ad9cebb96ce6e9a43a85632",
+              "name": "Lucide/outlined/grip-vertical"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1415",
+      "name": "Icon Role/action.expand",
+      "key": "0a8f57f99d1043163229a768c14cc2653d1c9c0f",
+      "type": "COMPONENT",
+      "description": "展开折叠行 · Lucide/outlined/plus",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1415",
+        "name": "Icon Role/action.expand",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1416",
+            "name": "Lucide/outlined/plus",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:2273",
+              "key": "84a796952b4109284f07119ace1bae35b49eb40e",
+              "name": "Lucide/outlined/plus"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1433",
+      "name": "Icon Role/action.collapse",
+      "key": "56111dd3f76623035ac98dc09f131cb545269c5a",
+      "type": "COMPONENT",
+      "description": "收起展开行 · Lucide/outlined/minus",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1433",
+        "name": "Icon Role/action.collapse",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1434",
+            "name": "Lucide/outlined/minus",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:1096",
+              "key": "443e82a4c2f4451dafad82c671581246637fb49c",
+              "name": "Lucide/outlined/minus"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1451",
+      "name": "Icon Role/action.showPassword",
+      "key": "3b39b6076103b17e0fcdcdf2177cc049b57e4147",
+      "type": "COMPONENT",
+      "description": "表示当前密码可见，可切换显示状态 · Lucide/outlined/eye",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1451",
+        "name": "Icon Role/action.showPassword",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1452",
+            "name": "Lucide/outlined/eye",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:3627",
+              "key": "fcad0aac6c97ae8c9a5fe2e599ad8dfb8fd09b78",
+              "name": "Lucide/outlined/eye"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1472",
+      "name": "Icon Role/action.hidePassword",
+      "key": "80453fe466b14c4fb1d760da38037ab07d269195",
+      "type": "COMPONENT",
+      "description": "表示当前密码隐藏，可切换显示状态 · Lucide/outlined/eye-off",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1472",
+        "name": "Icon Role/action.hidePassword",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1473",
+            "name": "Lucide/outlined/eye-off",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:3622",
+              "key": "2454054a46339ba89b9e391458b5416f235f696c",
+              "name": "Lucide/outlined/eye-off"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1493",
+      "name": "Icon Role/input.user",
+      "key": "1665658a348f762048c245562119dfbb79b34ad6",
+      "type": "COMPONENT",
+      "description": "标识用户或账号字段 · Lucide/outlined/user",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1493",
+        "name": "Icon Role/input.user",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1494",
+            "name": "Lucide/outlined/user",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:3835",
+              "key": "fab98fbd90decaf6cbbecd35485a9aa9eea41f96",
+              "name": "Lucide/outlined/user"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1514",
+      "name": "Icon Role/input.calendar",
+      "key": "362fe77deed25b1d04f780bfbe2ce0cb933254c0",
+      "type": "COMPONENT",
+      "description": "选择日期 · Lucide/outlined/calendar",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1514",
+        "name": "Icon Role/input.calendar",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1515",
+            "name": "Lucide/outlined/calendar",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1236",
+              "key": "1b3470955bdc138b570384717b3508c43e61d0c7",
+              "name": "Lucide/outlined/calendar"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1535",
+      "name": "Icon Role/input.dateRange",
+      "key": "2c923060847b2eae03a7ec992d278fb4e67bf9c9",
+      "type": "COMPONENT",
+      "description": "分隔起始与结束日期 · Lucide/outlined/arrow-right",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1535",
+        "name": "Icon Role/input.dateRange",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1536",
+            "name": "Lucide/outlined/arrow-right",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "98:1675",
+              "key": "908cb334a4cebb9b0b7d60743bcad95906793761",
+              "name": "Lucide/outlined/arrow-right"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1555",
+      "name": "Icon Role/input.fontSize",
+      "key": "3e1528ecf79e490b93ece698dd122390e99d17ea",
+      "type": "COMPONENT",
+      "description": "选择文字大小 · Lucide/outlined/type",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1555",
+        "name": "Icon Role/input.fontSize",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1556",
+            "name": "Lucide/outlined/type",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:3538",
+              "key": "9e890a03f1335a70f99fff75e471312a20fd1056",
+              "name": "Lucide/outlined/type"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1574",
+      "name": "Icon Role/nav.next",
+      "key": "d31fed3c0801b36eb849a9d3f0a5477469b6881d",
+      "type": "COMPONENT",
+      "description": "进入下一项或下一页 · Lucide/outlined/chevron-right",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1574",
+        "name": "Icon Role/nav.next",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1575",
+            "name": "Lucide/outlined/chevron-right",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1737",
+              "key": "0d3b2a5ca5f37ba917ed531d033e25267df778ca",
+              "name": "Lucide/outlined/chevron-right"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1591",
+      "name": "Icon Role/nav.previous",
+      "key": "9ca63711684cd9eb3c4b8eea11900a4cdbde0b5e",
+      "type": "COMPONENT",
+      "description": "返回上一项或上一页 · Lucide/outlined/chevron-left",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1591",
+        "name": "Icon Role/nav.previous",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1592",
+            "name": "Lucide/outlined/chevron-left",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1733",
+              "key": "41ac4ce51b252e970172c5e20440ef388a5a5ff3",
+              "name": "Lucide/outlined/chevron-left"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1609",
+      "name": "Icon Role/nav.fastForward",
+      "key": "737c58b97ec5da4ab4e55b11e1ceccb0eaaa42f8",
+      "type": "COMPONENT",
+      "description": "跳到后续分页或日期区间 · Lucide/outlined/chevrons-right",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1609",
+        "name": "Icon Role/nav.fastForward",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1610",
+            "name": "Lucide/outlined/chevrons-right",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1779",
+              "key": "31d1676291d0ad89e3967bfc646c960126987207",
+              "name": "Lucide/outlined/chevrons-right"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1628",
+      "name": "Icon Role/nav.fastBack",
+      "key": "afb161c75fd1e39b3892c50caa3a2a8a4f005a77",
+      "type": "COMPONENT",
+      "description": "跳到先前分页或日期区间 · Lucide/outlined/chevrons-left",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1628",
+        "name": "Icon Role/nav.fastBack",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1629",
+            "name": "Lucide/outlined/chevrons-left",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1769",
+              "key": "3308ed0d75a8e8f6a60a10707d57f43811099a79",
+              "name": "Lucide/outlined/chevrons-left"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1646",
+      "name": "Icon Role/nav.dropdown",
+      "key": "fdcb1cba0ebc1a80a179236976f4b1d263361767",
+      "type": "COMPONENT",
+      "description": "展开下拉选项 · Lucide/outlined/chevron-down",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1646",
+        "name": "Icon Role/nav.dropdown",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1647",
+            "name": "Lucide/outlined/chevron-down",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1719",
+              "key": "2993a9f55823b762368e99f70eaa0a55ec29fbb1",
+              "name": "Lucide/outlined/chevron-down"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1663",
+      "name": "Icon Role/sort.ascending",
+      "key": "74c94f9bb8d6070e91cfdd18f51d34b9e6ce89b5",
+      "type": "COMPONENT",
+      "description": "升序排列 · Lucide/outlined/chevron-up",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1663",
+        "name": "Icon Role/sort.ascending",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1664",
+            "name": "Lucide/outlined/chevron-up",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1741",
+              "key": "efd630de66f436c6b1c7d733a73535f2097ebb38",
+              "name": "Lucide/outlined/chevron-up"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1672",
+      "name": "Icon Role/sort.descending",
+      "key": "c3a1b815eb762ebabaceaca7f8049b5206ecf180",
+      "type": "COMPONENT",
+      "description": "降序排列 · Lucide/outlined/chevron-down",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1672",
+        "name": "Icon Role/sort.descending",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1673",
+            "name": "Lucide/outlined/chevron-down",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1719",
+              "key": "2993a9f55823b762368e99f70eaa0a55ec29fbb1",
+              "name": "Lucide/outlined/chevron-down"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1681",
+      "name": "Icon Role/tree.expanded",
+      "key": "2d2a5647d746ac9fc065b8ec6c97a3780596391f",
+      "type": "COMPONENT",
+      "description": "表示树节点已展开 · Lucide/outlined/chevron-down",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1681",
+        "name": "Icon Role/tree.expanded",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1682",
+            "name": "Lucide/outlined/chevron-down",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1719",
+              "key": "2993a9f55823b762368e99f70eaa0a55ec29fbb1",
+              "name": "Lucide/outlined/chevron-down"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1690",
+      "name": "Icon Role/tree.collapsed",
+      "key": "b23609d9617bf6ee3a94921647b4c33954aaac92",
+      "type": "COMPONENT",
+      "description": "表示树节点已收起 · Lucide/outlined/chevron-right",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1690",
+        "name": "Icon Role/tree.collapsed",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1691",
+            "name": "Lucide/outlined/chevron-right",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1737",
+              "key": "0d3b2a5ca5f37ba917ed531d033e25267df778ca",
+              "name": "Lucide/outlined/chevron-right"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1708",
+      "name": "Icon Role/nav.home",
+      "key": "81bb856e7ad4f01072161c7ea2ae0fe565861e62",
+      "type": "COMPONENT",
+      "description": "进入首页 · Lucide/outlined/house",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1708",
+        "name": "Icon Role/nav.home",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1709",
+            "name": "Lucide/outlined/house",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:2663",
+              "key": "8fe2adbab15218d3439aada3187723e89b5ce5f3",
+              "name": "Lucide/outlined/house"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1729",
+      "name": "Icon Role/nav.apps",
+      "key": "6fb8c0fbc57f81a97343ab75f8cf19d0d85a559a",
+      "type": "COMPONENT",
+      "description": "进入应用列表 · Lucide/outlined/layout-grid",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1729",
+        "name": "Icon Role/nav.apps",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1730",
+            "name": "Lucide/outlined/layout-grid",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:3108",
+              "key": "00896697cf853b465d4758c65de80eff73238de0",
+              "name": "Lucide/outlined/layout-grid"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1750",
+      "name": "Icon Role/nav.read",
+      "key": "56fbdae480dcabef0500ef55f2e273d04c353a7d",
+      "type": "COMPONENT",
+      "description": "打开阅读或内容模块 · Lucide/outlined/book-open",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1750",
+        "name": "Icon Role/nav.read",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1751",
+            "name": "Lucide/outlined/book-open",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "98:2556",
+              "key": "edf23690a00e16faa87c42c2ca9c62ed11118745",
+              "name": "Lucide/outlined/book-open"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1769",
+      "name": "Icon Role/nav.mail",
+      "key": "86202d10a05977577bfb9d4fda6142ab6d69ec79",
+      "type": "COMPONENT",
+      "description": "进入邮件或消息模块 · Lucide/outlined/mail",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1769",
+        "name": "Icon Role/nav.mail",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1770",
+            "name": "Lucide/outlined/mail",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:3680",
+              "key": "6114db963621d5b30495303094dcab33cae61cee",
+              "name": "Lucide/outlined/mail"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1788",
+      "name": "Icon Role/nav.analytics",
+      "key": "82ed4c041cf8e9fe3505deb1031e3e96b26aa965",
+      "type": "COMPONENT",
+      "description": "进入趋势图表 · Lucide/outlined/chart-line",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1788",
+        "name": "Icon Role/nav.analytics",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1789",
+            "name": "Lucide/outlined/chart-line",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1575",
+              "key": "4817ce9f74d06bb11cd1f36a47906a6153b35bd6",
+              "name": "Lucide/outlined/chart-line"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1807",
+      "name": "Icon Role/nav.dashboard",
+      "key": "ae01a74d0413e374c87f523a6b6b4c6db9f7d9f1",
+      "type": "COMPONENT",
+      "description": "进入仪表盘 · Lucide/outlined/gauge",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1807",
+        "name": "Icon Role/nav.dashboard",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1808",
+            "name": "Lucide/outlined/gauge",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:1828",
+              "key": "898b8217cfcecc7495202067965e8d47d9085031",
+              "name": "Lucide/outlined/gauge"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1826",
+      "name": "Icon Role/nav.notifications",
+      "key": "c9bb5414aec2920ea31992bf31bae5892d44029d",
+      "type": "COMPONENT",
+      "description": "查看通知 · Lucide/outlined/bell",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1826",
+        "name": "Icon Role/nav.notifications",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1827",
+            "name": "Lucide/outlined/bell",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "98:2274",
+              "key": "02f5a8c8c62da966b953c364d19542f55e11eb94",
+              "name": "Lucide/outlined/bell"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1836",
+      "name": "Icon Role/nav.forward",
+      "key": "ef3bfe66b121bde1ed3104816c9edea35a106aa0",
+      "type": "COMPONENT",
+      "description": "跳转至下一步 · Lucide/outlined/arrow-right",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1836",
+        "name": "Icon Role/nav.forward",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1837",
+            "name": "Lucide/outlined/arrow-right",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "98:1675",
+              "key": "908cb334a4cebb9b0b7d60743bcad95906793761",
+              "name": "Lucide/outlined/arrow-right"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1856",
+      "name": "Icon Role/nav.collapseMenu",
+      "key": "ed22c59c262c8d6afaf571af374808799597552d",
+      "type": "COMPONENT",
+      "description": "收起侧边菜单 · Lucide/outlined/panel-left-close",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1856",
+        "name": "Icon Role/nav.collapseMenu",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1857",
+            "name": "Lucide/outlined/panel-left-close",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:1767",
+              "key": "5907ecfc55e95ef845d51cc87397c159fa136a9c",
+              "name": "Lucide/outlined/panel-left-close"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1883",
+      "name": "Icon Role/theme.light",
+      "key": "93a46ef6f03be63cdba6cd4901b659fc2e90a996",
+      "type": "COMPONENT",
+      "description": "选择浅色主题 · Lucide/outlined/sun",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1883",
+        "name": "Icon Role/theme.light",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1884",
+            "name": "Lucide/outlined/sun",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:2594",
+              "key": "63495d7fd12e498a8262f40a31d27a6d57e9b134",
+              "name": "Lucide/outlined/sun"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1908",
+      "name": "Icon Role/theme.dark",
+      "key": "b59e7f0d3a59f8a856ee9c05bc3d343f70e54f30",
+      "type": "COMPONENT",
+      "description": "选择深色主题 · Lucide/outlined/moon",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1908",
+        "name": "Icon Role/theme.dark",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1909",
+            "name": "Lucide/outlined/moon",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:1241",
+              "key": "07adb4226b0a23ce18981d22c2e4c8779594f55c",
+              "name": "Lucide/outlined/moon"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1927",
+      "name": "Icon Role/theme.system",
+      "key": "e8fc0be67707d13a0efa3f9ebd7fd9db5c7666c8",
+      "type": "COMPONENT",
+      "description": "选择跟随系统的主题 · Lucide/outlined/monitor",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1927",
+        "name": "Icon Role/theme.system",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1928",
+            "name": "Lucide/outlined/monitor",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:1231",
+              "key": "ccfa8b5c93f29194c3ce082bc6f816860dd1bb76",
+              "name": "Lucide/outlined/monitor"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1948",
+      "name": "Icon Role/tool.paint",
+      "key": "b4d9eded84da39bf818e675087d5d4798300b1a4",
+      "type": "COMPONENT",
+      "description": "选择格式刷 · Lucide/outlined/paint-roller",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1948",
+        "name": "Icon Role/tool.paint",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1949",
+            "name": "Lucide/outlined/paint-roller",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:1706",
+              "key": "7b23ea6081c72371bc284856327205a2423db941",
+              "name": "Lucide/outlined/paint-roller"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1971",
+      "name": "Icon Role/tool.palette",
+      "key": "4ed85f7245ca18b02b9d28f75fbd5b97223519c0",
+      "type": "COMPONENT",
+      "description": "调整背景配色 · Lucide/outlined/palette",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1971",
+        "name": "Icon Role/tool.palette",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1972",
+            "name": "Lucide/outlined/palette",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:1727",
+              "key": "c8cb619b9d53f022329855a8b59060f51d522ec6",
+              "name": "Lucide/outlined/palette"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:1994",
+      "name": "Icon Role/tool.audio",
+      "key": "4d3ca379d2656bfa21c1af3a221b0fa133272987",
+      "type": "COMPONENT",
+      "description": "打开音频或录音工具 · Lucide/outlined/mic",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:1994",
+        "name": "Icon Role/tool.audio",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:1995",
+            "name": "Lucide/outlined/mic",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:1019",
+              "key": "114599abca01872c2fec4ec003974e6700e2dabb",
+              "name": "Lucide/outlined/mic"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2014",
+      "name": "Icon Role/tool.code",
+      "key": "d4f5b2589e0818f6b26e278eb3e180eacacbdc5d",
+      "type": "COMPONENT",
+      "description": "进入代码功能 · Lucide/outlined/code",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2014",
+        "name": "Icon Role/tool.code",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2015",
+            "name": "Lucide/outlined/code",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:2583",
+              "key": "2a2da81dfd56121876c8eb340ee68d044994b891",
+              "name": "Lucide/outlined/code"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2033",
+      "name": "Icon Role/metric.trending",
+      "key": "8144d17ee679c891a7d9a37128861794f8def822",
+      "type": "COMPONENT",
+      "description": "表示上升趋势 · Lucide/outlined/trending-up",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2033",
+        "name": "Icon Role/metric.trending",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2034",
+            "name": "Lucide/outlined/trending-up",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:3415",
+              "key": "2686e50ff80b08890020aeb113282673021d316f",
+              "name": "Lucide/outlined/trending-up"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2052",
+      "name": "Icon Role/metric.increase",
+      "key": "8f403034482794656efbb2ccf59b4aaf0e5a4ab6",
+      "type": "COMPONENT",
+      "description": "数值上升 · Lucide/outlined/arrow-up",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2052",
+        "name": "Icon Role/metric.increase",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2053",
+            "name": "Lucide/outlined/arrow-up",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "98:1763",
+              "key": "2c059232e37cd19ecb5d5062c86af39a21178393",
+              "name": "Lucide/outlined/arrow-up"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2071",
+      "name": "Icon Role/metric.decrease",
+      "key": "69be0af69b9e9d618394743de4fd50147176ceba",
+      "type": "COMPONENT",
+      "description": "数值下降 · Lucide/outlined/arrow-down",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2071",
+        "name": "Icon Role/metric.decrease",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2072",
+            "name": "Lucide/outlined/arrow-down",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "98:1627",
+              "key": "dda2ed72afbc7692f39c3f0cb580d463a176b941",
+              "name": "Lucide/outlined/arrow-down"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2093",
+      "name": "Icon Role/content.task",
+      "key": "a9098910a9a69f9519e98b1ddc0ecac530646a0f",
+      "type": "COMPONENT",
+      "description": "表示待办或日程任务 · Lucide/outlined/calendar-check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2093",
+        "name": "Icon Role/content.task",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2094",
+            "name": "Lucide/outlined/calendar-check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1066",
+              "key": "e637a727230017aa87bd3e837e1f1d3f5d095f8a",
+              "name": "Lucide/outlined/calendar-check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2116",
+      "name": "Icon Role/content.image",
+      "key": "f96474d9a061294be2028ccdc525ceabbe97d678",
+      "type": "COMPONENT",
+      "description": "表示图片内容 · Lucide/outlined/image",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2116",
+        "name": "Icon Role/content.image",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2117",
+            "name": "Lucide/outlined/image",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:2759",
+              "key": "8e0366173eaedbcdd9c018a0a8eb79f8f8d85b38",
+              "name": "Lucide/outlined/image"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2135",
+      "name": "Icon Role/content.imageFilled",
+      "key": "86ad4ce72b49d5e0857391fe351bcca29596ffbb",
+      "type": "COMPONENT",
+      "description": "表示图片内容的实心状态 · Lucide/solid/image",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2135",
+        "name": "Icon Role/content.imageFilled",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2136",
+            "name": "Lucide/solid/image",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "94:1136",
+              "key": "a9481208306544e0b3ed1205d3f64042d587e832",
+              "name": "Lucide/solid/image"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2152",
+      "name": "Icon Role/action.favorite",
+      "key": "68676bd82a63791b8bda5bb1a16ff7e6ee73c527",
+      "type": "COMPONENT",
+      "description": "收藏项目 · Lucide/outlined/star",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2152",
+        "name": "Icon Role/action.favorite",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2153",
+            "name": "Lucide/outlined/star",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:2423",
+              "key": "c993df0f454cab2e86fb66b4dff66536f2af1676",
+              "name": "Lucide/outlined/star"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2169",
+      "name": "Icon Role/rating.selected",
+      "key": "f1de6882d79b8b82fa66806ea21931d0712a9498",
+      "type": "COMPONENT",
+      "description": "评分星标的选中状态 · Lucide/solid/star",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2169",
+        "name": "Icon Role/rating.selected",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2170",
+            "name": "Lucide/solid/star",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "96:1871",
+              "key": "0e4170c7104a2e6f29178844e0cf5ad229da9d71",
+              "name": "Lucide/solid/star"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2187",
+      "name": "Icon Role/action.like",
+      "key": "b1fcbd49a17be6a1ca06296aedb0402773e5342f",
+      "type": "COMPONENT",
+      "description": "点赞 · Lucide/outlined/thumbs-up",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2187",
+        "name": "Icon Role/action.like",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2188",
+            "name": "Lucide/outlined/thumbs-up",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:3071",
+              "key": "6b1925c525b35f31f8d78015d378aadad5b6d0fd",
+              "name": "Lucide/outlined/thumbs-up"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2205",
+      "name": "Icon Role/action.comment",
+      "key": "6b13ea65e0d786e02a5c71456519511824305ad8",
+      "type": "COMPONENT",
+      "description": "查看或添加评论 · Lucide/outlined/message-square",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2205",
+        "name": "Icon Role/action.comment",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2206",
+            "name": "Lucide/outlined/message-square",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "102:959",
+              "key": "3f3568c2c6570808729c3069c63e765bc859f321",
+              "name": "Lucide/outlined/message-square"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2223",
+      "name": "Icon Role/help.support",
+      "key": "a089cb1c7e8013da9ca782d66fd26e997d3c4752",
+      "type": "COMPONENT",
+      "description": "联系客户支持 · Lucide/outlined/headset",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2223",
+        "name": "Icon Role/help.support",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2224",
+            "name": "Lucide/outlined/headset",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "101:2471",
+              "key": "7614b55dd31691fc737899b775ac8962a7b4c956",
+              "name": "Lucide/outlined/headset"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2233",
+      "name": "Icon Role/input.time",
+      "key": "7b25a66d7bbe8c11ef4da3ce5204985df7d3bef2",
+      "type": "COMPONENT",
+      "description": "选择或输入时间 · Lucide/outlined/clock",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2233",
+        "name": "Icon Role/input.time",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2234",
+            "name": "Lucide/outlined/clock",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:2404",
+              "key": "fe0a25c2b93c4a9a90bbc28440f367a34d3b6704",
+              "name": "Lucide/outlined/clock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2243",
+      "name": "Icon Role/selection.checkedCircle",
+      "key": "c7c7dcd2e779532972cbdb45218c46153d56d142",
+      "type": "COMPONENT",
+      "description": "标识可选标签的勾选状态 · Lucide/outlined/circle-check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2243",
+        "name": "Icon Role/selection.checkedCircle",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2244",
+            "name": "Lucide/outlined/circle-check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1878",
+              "key": "2f1040ba8de6efbf2518a62e2deaceba8fed30ea",
+              "name": "Lucide/outlined/circle-check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2253",
+      "name": "Icon Role/selection.remove",
+      "key": "78a7b6033ad26e1b4549ebdfdb8f2602c35608d0",
+      "type": "COMPONENT",
+      "description": "移除标签或多选项 · Lucide/outlined/x",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2253",
+        "name": "Icon Role/selection.remove",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2254",
+            "name": "Lucide/outlined/x",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:4608",
+              "key": "84c304f7d3680129800edd03f90f6de7a7fb5bce",
+              "name": "Lucide/outlined/x"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2263",
+      "name": "Icon Role/tab.close",
+      "key": "5ac705921be4acef757a4975211b563a7ceef70b",
+      "type": "COMPONENT",
+      "description": "关闭当前页签 · Lucide/outlined/x",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2263",
+        "name": "Icon Role/tab.close",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2264",
+            "name": "Lucide/outlined/x",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:4608",
+              "key": "84c304f7d3680129800edd03f90f6de7a7fb5bce",
+              "name": "Lucide/outlined/x"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2273",
+      "name": "Icon Role/nav.submenuClosed",
+      "key": "9d14d0ac417066267b55011b5a654d6d4be36c17",
+      "type": "COMPONENT",
+      "description": "标记可展开的子菜单 · Lucide/outlined/chevron-down",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2273",
+        "name": "Icon Role/nav.submenuClosed",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2274",
+            "name": "Lucide/outlined/chevron-down",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1719",
+              "key": "2993a9f55823b762368e99f70eaa0a55ec29fbb1",
+              "name": "Lucide/outlined/chevron-down"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2282",
+      "name": "Icon Role/nav.submenuOpen",
+      "key": "927f675fb2f31033f9975f2b343f2c55ead4611a",
+      "type": "COMPONENT",
+      "description": "标记可收起的子菜单 · Lucide/outlined/chevron-up",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2282",
+        "name": "Icon Role/nav.submenuOpen",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2283",
+            "name": "Lucide/outlined/chevron-up",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1741",
+              "key": "efd630de66f436c6b1c7d733a73535f2097ebb38",
+              "name": "Lucide/outlined/chevron-up"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2291",
+      "name": "Icon Role/nav.submenuInline",
+      "key": "fb4c4c3a3152ea323b4869914f338d38c2547715",
+      "type": "COMPONENT",
+      "description": "标记横向进入的子菜单 · Lucide/outlined/chevron-right",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2291",
+        "name": "Icon Role/nav.submenuInline",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2292",
+            "name": "Lucide/outlined/chevron-right",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1737",
+              "key": "0d3b2a5ca5f37ba917ed531d033e25267df778ca",
+              "name": "Lucide/outlined/chevron-right"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2300",
+      "name": "Icon Role/selection.checked",
+      "key": "3f4bfc926c574f29519727555b511756781e8b9f",
+      "type": "COMPONENT",
+      "description": "复选框的已选标记 · Lucide/outlined/check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2300",
+        "name": "Icon Role/selection.checked",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2301",
+            "name": "Lucide/outlined/check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1652",
+              "key": "fc248b3e2e90b521b32346ba28c31e00c7c7e4e4",
+              "name": "Lucide/outlined/check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2317",
+      "name": "Icon Role/selection.indeterminate",
+      "key": "1d070ff002cc8fce23367a7b50c54ea1c7c84567",
+      "type": "COMPONENT",
+      "description": "复选框部分选中的实心方形标记 · Lucide/solid/square",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2317",
+        "name": "Icon Role/selection.indeterminate",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2318",
+            "name": "Lucide/solid/square",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "96:1797",
+              "key": "c7c04fde7c9a0fd05bc7532c4e642436b4b8a189",
+              "name": "Lucide/solid/square"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2326",
+      "name": "Icon Role/switch.on",
+      "key": "d7a8eb29ab05796ac79c39a9f75b832d651233a0",
+      "type": "COMPONENT",
+      "description": "表示开关当前处于开启状态 · Lucide/outlined/check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2326",
+        "name": "Icon Role/switch.on",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2327",
+            "name": "Lucide/outlined/check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1652",
+              "key": "fc248b3e2e90b521b32346ba28c31e00c7c7e4e4",
+              "name": "Lucide/outlined/check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2335",
+      "name": "Icon Role/switch.off",
+      "key": "3a7414661a095e7f5ed6a367fe1d487589364415",
+      "type": "COMPONENT",
+      "description": "表示开关当前处于关闭状态 · Lucide/outlined/x",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2335",
+        "name": "Icon Role/switch.off",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2336",
+            "name": "Lucide/outlined/x",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:4608",
+              "key": "84c304f7d3680129800edd03f90f6de7a7fb5bce",
+              "name": "Lucide/outlined/x"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "104:2345",
+      "name": "Icon Role/selection.selected",
+      "key": "f4d1c711f7360d3986b031c61d7e96c5d73ed6a7",
+      "type": "COMPONENT",
+      "description": "标记下拉选项已被选中 · Lucide/outlined/check",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "104:2345",
+        "name": "Icon Role/selection.selected",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "104:2346",
+            "name": "Lucide/outlined/check",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "99:1652",
+              "key": "fc248b3e2e90b521b32346ba28c31e00c7c7e4e4",
+              "name": "Lucide/outlined/check"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "105:179157",
+      "name": "Icon Role/slot.placeholder",
+      "key": "94792e65a1132dfd4525db1162add8ab6ad5170d",
+      "type": "COMPONENT",
+      "description": "尚未指定用途的可替换图标槽位 · Lucide/outlined/square-dashed",
+      "properties": {},
+      "width": 24,
+      "height": 24,
+      "defaultLayer": {
+        "id": "105:179157",
+        "name": "Icon Role/slot.placeholder",
+        "type": "COMPONENT",
+        "x": 12,
+        "y": 4,
+        "width": 24,
+        "height": 24,
+        "style": 0,
+        "children": [
+          {
+            "id": "105:179158",
+            "name": "Lucide/outlined/square-dashed",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "style": 1,
+            "source": {
+              "id": "103:2083",
+              "key": "e5b5b389a6bbaf78b430fa6a4fdd873b72dc3454",
+              "name": "Lucide/outlined/square-dashed"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "styles": [
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    }
+  ]
+}

@@ -1,0 +1,2125 @@
+{
+  "collections": [
+    {
+      "name": "Bencher · Icon Map",
+      "id": "VariableCollectionId:104:860",
+      "key": "ead5cd8f588c805905e2c6b36e870f40da28c413",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "104:0"
+        }
+      ],
+      "defaultModeId": "104:0",
+      "variableIds": [
+        "VariableID:104:862",
+        "VariableID:104:881",
+        "VariableID:104:900",
+        "VariableID:104:926",
+        "VariableID:104:943",
+        "VariableID:104:960",
+        "VariableID:104:977",
+        "VariableID:104:998",
+        "VariableID:104:1017",
+        "VariableID:104:1038",
+        "VariableID:104:1059",
+        "VariableID:104:1080",
+        "VariableID:104:1103",
+        "VariableID:104:1126",
+        "VariableID:104:1149",
+        "VariableID:104:1168",
+        "VariableID:104:1185",
+        "VariableID:104:1208",
+        "VariableID:104:1225",
+        "VariableID:104:1244",
+        "VariableID:104:1263",
+        "VariableID:104:1282",
+        "VariableID:104:1307",
+        "VariableID:104:1328",
+        "VariableID:104:1349",
+        "VariableID:104:1368",
+        "VariableID:104:1385",
+        "VariableID:104:1422",
+        "VariableID:104:1439",
+        "VariableID:104:1458",
+        "VariableID:104:1481",
+        "VariableID:104:1500",
+        "VariableID:104:1523",
+        "VariableID:104:1542",
+        "VariableID:104:1563",
+        "VariableID:104:1580",
+        "VariableID:104:1597",
+        "VariableID:104:1616",
+        "VariableID:104:1635",
+        "VariableID:104:1652",
+        "VariableID:104:1696",
+        "VariableID:104:1715",
+        "VariableID:104:1738",
+        "VariableID:104:1757",
+        "VariableID:104:1776",
+        "VariableID:104:1795",
+        "VariableID:104:1814",
+        "VariableID:104:1843",
+        "VariableID:104:1864",
+        "VariableID:104:1897",
+        "VariableID:104:1914",
+        "VariableID:104:1935",
+        "VariableID:104:1956",
+        "VariableID:104:1981",
+        "VariableID:104:2002",
+        "VariableID:104:2021",
+        "VariableID:104:2040",
+        "VariableID:104:2059",
+        "VariableID:104:2078",
+        "VariableID:104:2103",
+        "VariableID:104:2124",
+        "VariableID:104:2141",
+        "VariableID:104:2158",
+        "VariableID:104:2175",
+        "VariableID:104:2194",
+        "VariableID:104:2211",
+        "VariableID:104:2306",
+        "VariableID:105:179135"
+      ]
+    },
+    {
+      "name": "Bencher · Icon Alias",
+      "id": "VariableCollectionId:104:861",
+      "key": "d69fd0ba465c835045f4bac69bdfc8b0b1ef8be6",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "104:1"
+        }
+      ],
+      "defaultModeId": "104:1",
+      "variableIds": [
+        "VariableID:104:863",
+        "VariableID:104:882",
+        "VariableID:104:901",
+        "VariableID:104:917",
+        "VariableID:104:927",
+        "VariableID:104:944",
+        "VariableID:104:961",
+        "VariableID:104:978",
+        "VariableID:104:999",
+        "VariableID:104:1018",
+        "VariableID:104:1039",
+        "VariableID:104:1060",
+        "VariableID:104:1081",
+        "VariableID:104:1104",
+        "VariableID:104:1127",
+        "VariableID:104:1150",
+        "VariableID:104:1169",
+        "VariableID:104:1186",
+        "VariableID:104:1209",
+        "VariableID:104:1226",
+        "VariableID:104:1245",
+        "VariableID:104:1264",
+        "VariableID:104:1283",
+        "VariableID:104:1308",
+        "VariableID:104:1329",
+        "VariableID:104:1350",
+        "VariableID:104:1369",
+        "VariableID:104:1386",
+        "VariableID:104:1412",
+        "VariableID:104:1423",
+        "VariableID:104:1440",
+        "VariableID:104:1459",
+        "VariableID:104:1482",
+        "VariableID:104:1501",
+        "VariableID:104:1524",
+        "VariableID:104:1543",
+        "VariableID:104:1564",
+        "VariableID:104:1581",
+        "VariableID:104:1598",
+        "VariableID:104:1617",
+        "VariableID:104:1636",
+        "VariableID:104:1653",
+        "VariableID:104:1669",
+        "VariableID:104:1678",
+        "VariableID:104:1687",
+        "VariableID:104:1697",
+        "VariableID:104:1716",
+        "VariableID:104:1739",
+        "VariableID:104:1758",
+        "VariableID:104:1777",
+        "VariableID:104:1796",
+        "VariableID:104:1815",
+        "VariableID:104:1833",
+        "VariableID:104:1844",
+        "VariableID:104:1865",
+        "VariableID:104:1898",
+        "VariableID:104:1915",
+        "VariableID:104:1936",
+        "VariableID:104:1957",
+        "VariableID:104:1982",
+        "VariableID:104:2003",
+        "VariableID:104:2022",
+        "VariableID:104:2041",
+        "VariableID:104:2060",
+        "VariableID:104:2079",
+        "VariableID:104:2104",
+        "VariableID:104:2125",
+        "VariableID:104:2142",
+        "VariableID:104:2159",
+        "VariableID:104:2176",
+        "VariableID:104:2195",
+        "VariableID:104:2212",
+        "VariableID:104:2230",
+        "VariableID:104:2240",
+        "VariableID:104:2250",
+        "VariableID:104:2260",
+        "VariableID:104:2270",
+        "VariableID:104:2279",
+        "VariableID:104:2288",
+        "VariableID:104:2297",
+        "VariableID:104:2307",
+        "VariableID:104:2323",
+        "VariableID:104:2332",
+        "VariableID:104:2342",
+        "VariableID:105:179136"
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:104:862",
+      "name": "icon/outlined/plus",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/plus"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "18bbc34c7a3ee2681cdffcfbb51277ab2e402b67",
+      "description": "Lucide Extended · outlined · plus"
+    },
+    {
+      "id": "VariableID:104:863",
+      "name": "icon/action/add",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:862"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "4e0200fe0dd99b3fcf490423fc676c296c40cd86",
+      "description": "添加项目"
+    },
+    {
+      "id": "VariableID:104:881",
+      "name": "icon/outlined/x",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/x"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "1d5bfc81f9987e8cb99a425d31d606eed72eafb6",
+      "description": "Lucide Extended · outlined · x"
+    },
+    {
+      "id": "VariableID:104:882",
+      "name": "icon/action/close",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:881"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "fbe11a44a3f27b3f508aca1b3a21d099779baca9",
+      "description": "关闭弹窗、消息或提示"
+    },
+    {
+      "id": "VariableID:104:900",
+      "name": "icon/solid/circle-x",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/solid/circle-x"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "67d6fbabd90b0747810b810a235ef7f354cd877f",
+      "description": "Lucide Extended · solid · circle-x"
+    },
+    {
+      "id": "VariableID:104:901",
+      "name": "icon/input/clear",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:900"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "a53487de0020007c95c00597a36db36af898d6cd",
+      "description": "清除输入值"
+    },
+    {
+      "id": "VariableID:104:917",
+      "name": "icon/status/error",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:900"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "61fde31b5f52849a4c64351e7a7afea324e7e8c2",
+      "description": "显示错误或校验失败"
+    },
+    {
+      "id": "VariableID:104:926",
+      "name": "icon/solid/circle-check",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/solid/circle-check"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "40d8914e0704df0bf4343680d9a266b6299c0ea4",
+      "description": "Lucide Extended · solid · circle-check"
+    },
+    {
+      "id": "VariableID:104:927",
+      "name": "icon/status/success",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:926"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "054c9caa3205edb7aa2b8c20dbe6d5ddc129c3ab",
+      "description": "显示成功或校验通过"
+    },
+    {
+      "id": "VariableID:104:943",
+      "name": "icon/solid/circle-exclamation-point",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/solid/circle-exclamation-point"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "7fd19214c00b9b0bb5c0bbc5ebefa080d650b8c3",
+      "description": "Lucide Extended · solid · circle-exclamation-point"
+    },
+    {
+      "id": "VariableID:104:944",
+      "name": "icon/status/warning",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:943"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "2631367fcc65e1db29022b9f08c91de40c11bec2",
+      "description": "提示需要注意的问题"
+    },
+    {
+      "id": "VariableID:104:960",
+      "name": "icon/solid/info",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/solid/info"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "4979aca155a921e2639a0f86ed0c8844e68b01cd",
+      "description": "Lucide Extended · solid · info"
+    },
+    {
+      "id": "VariableID:104:961",
+      "name": "icon/status/info",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:960"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "4420ddb336bbeb82466e671a2ffc526b0a830d0f",
+      "description": "提供补充信息"
+    },
+    {
+      "id": "VariableID:104:977",
+      "name": "icon/outlined/circle-x",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/circle-x"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "eb607880ab04e8c4c413a886b7e625464a531b7b",
+      "description": "Lucide Extended · outlined · circle-x"
+    },
+    {
+      "id": "VariableID:104:978",
+      "name": "icon/status/error/outline",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:977"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "7bc73a2f00dde210171c8da0c0c09c11e48678f8",
+      "description": "用线性图标标记错误"
+    },
+    {
+      "id": "VariableID:104:998",
+      "name": "icon/outlined/circle-check",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/circle-check"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "01a5a9fd5bc3fccae75e2ba0ad0dc5402460ef8f",
+      "description": "Lucide Extended · outlined · circle-check"
+    },
+    {
+      "id": "VariableID:104:999",
+      "name": "icon/status/success/outline",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:998"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "8784a4bb63c0dfb06cb139dd65f25de41a78bee6",
+      "description": "用线性图标标记成功"
+    },
+    {
+      "id": "VariableID:104:1017",
+      "name": "icon/outlined/circle-alert",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/circle-alert"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "c6717c16bd4c0c2262646899db109f9a1289654b",
+      "description": "Lucide Extended · outlined · circle-alert"
+    },
+    {
+      "id": "VariableID:104:1018",
+      "name": "icon/status/warning/outline",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1017"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "ff83ce541d60a8667e03c3949842e5419d4e53bc",
+      "description": "用线性图标标记警告"
+    },
+    {
+      "id": "VariableID:104:1038",
+      "name": "icon/outlined/info",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/info"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "9a914fdc64bfb815bf05fad48ad5fc09ef3c0dff",
+      "description": "Lucide Extended · outlined · info"
+    },
+    {
+      "id": "VariableID:104:1039",
+      "name": "icon/help/info",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1038"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "9b01070fd41439e9082f97c20fc4dfc5412f9b0c",
+      "description": "展示说明或字段帮助"
+    },
+    {
+      "id": "VariableID:104:1059",
+      "name": "icon/duotone/circle-check",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/duotone/circle-check"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "445c71d354f7398aeef4833d5f8ff77964fbf54d",
+      "description": "Lucide Extended · duotone · circle-check"
+    },
+    {
+      "id": "VariableID:104:1060",
+      "name": "icon/status/success/detail",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1059"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "72b14df2569426a2631bb394b495f68408e1c22d",
+      "description": "在带描述的反馈中表示成功"
+    },
+    {
+      "id": "VariableID:104:1080",
+      "name": "icon/duotone/circle-exclamation-point",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/duotone/circle-exclamation-point"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "fca97b79a92da9b29d299f5767b7a806970e4813",
+      "description": "Lucide Extended · duotone · circle-exclamation-point"
+    },
+    {
+      "id": "VariableID:104:1081",
+      "name": "icon/status/warning/detail",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1080"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "84cbe673c9a53bf8c5b9d1fe278adc3ae400dbfc",
+      "description": "在带描述的反馈中表示警告"
+    },
+    {
+      "id": "VariableID:104:1103",
+      "name": "icon/duotone/circle-x",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/duotone/circle-x"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "b5ea1776f9df3a24968731bbff3e61f3000fa299",
+      "description": "Lucide Extended · duotone · circle-x"
+    },
+    {
+      "id": "VariableID:104:1104",
+      "name": "icon/status/error/detail",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1103"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "f3f5f437b99c071b0b735045e7ac86daf40cd047",
+      "description": "在带描述的反馈中表示错误"
+    },
+    {
+      "id": "VariableID:104:1126",
+      "name": "icon/duotone/info",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/duotone/info"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "6a891f0532dbbdf34ce06ff5c436a6881dd0bfcc",
+      "description": "Lucide Extended · duotone · info"
+    },
+    {
+      "id": "VariableID:104:1127",
+      "name": "icon/status/info/detail",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1126"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "2c454937ee380063d9852c76d91d5f472c7b16c8",
+      "description": "在带描述的反馈中提供信息"
+    },
+    {
+      "id": "VariableID:104:1149",
+      "name": "icon/outlined/clock",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/clock"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "ffc51bb4e672f485bdb7e560f07d4c7799c42aa7",
+      "description": "Lucide Extended · outlined · clock"
+    },
+    {
+      "id": "VariableID:104:1150",
+      "name": "icon/status/pending",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1149"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "0e72bcc3295de3386bad8ea9da13ccc0c28a5be0",
+      "description": "表示等待或时间状态"
+    },
+    {
+      "id": "VariableID:104:1168",
+      "name": "icon/outlined/loader-circle",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/loader-circle"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "c1de128757dfb12c0e55931b6b2fe07db83e3c14",
+      "description": "Lucide Extended · outlined · loader-circle"
+    },
+    {
+      "id": "VariableID:104:1169",
+      "name": "icon/status/loading",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1168"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "e7a9871ee24bb93b0c8b5874ac087af3151cc5ae",
+      "description": "表示操作正在加载"
+    },
+    {
+      "id": "VariableID:104:1185",
+      "name": "icon/outlined/refresh-cw",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/refresh-cw"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "e1a1a48ead4eb31d0b1d0f2db81d147104723e33",
+      "description": "Lucide Extended · outlined · refresh-cw"
+    },
+    {
+      "id": "VariableID:104:1186",
+      "name": "icon/status/processing",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1185"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "64a3fd2f873e5c54c5facd6365b541bbb5b53a2c",
+      "description": "表示处理中或同步中"
+    },
+    {
+      "id": "VariableID:104:1208",
+      "name": "icon/outlined/check",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/check"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "90fe5c50fc638333e98794173669810f2d8a7fd3",
+      "description": "Lucide Extended · outlined · check"
+    },
+    {
+      "id": "VariableID:104:1209",
+      "name": "icon/action/confirm",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1208"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "2155a69007892462ea2dd01aa90046768fce1cb8",
+      "description": "确认选择或表示已选"
+    },
+    {
+      "id": "VariableID:104:1225",
+      "name": "icon/outlined/search",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/search"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "5f7c58f7066e442ffa69dac4e1e97fe7559b7df9",
+      "description": "Lucide Extended · outlined · search"
+    },
+    {
+      "id": "VariableID:104:1226",
+      "name": "icon/action/search",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1225"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "fe1de6c318cbf8fc6a87b1278464131ac883a9c4",
+      "description": "搜索内容"
+    },
+    {
+      "id": "VariableID:104:1244",
+      "name": "icon/outlined/pencil",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/pencil"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "9f585e73fdf99ed0b87412153283344ab5fe8f43",
+      "description": "Lucide Extended · outlined · pencil"
+    },
+    {
+      "id": "VariableID:104:1245",
+      "name": "icon/action/edit",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1244"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "2c069df6e2b84b23683d5b904ea9ba55723688ea",
+      "description": "编辑内容"
+    },
+    {
+      "id": "VariableID:104:1263",
+      "name": "icon/outlined/copy",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/copy"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "e7efb3d38303d19b9137faf550017851c7914f07",
+      "description": "Lucide Extended · outlined · copy"
+    },
+    {
+      "id": "VariableID:104:1264",
+      "name": "icon/action/copy",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1263"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "be3d8764de9a5f19f2b39ad22a8380d37af4ca0c",
+      "description": "复制内容"
+    },
+    {
+      "id": "VariableID:104:1282",
+      "name": "icon/outlined/trash",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/trash"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "0a08767d223ed7e33d4c4ce9c91bc4e4d5e7d78e",
+      "description": "Lucide Extended · outlined · trash"
+    },
+    {
+      "id": "VariableID:104:1283",
+      "name": "icon/action/delete",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1282"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "f6deae2cb22298602955567b3cae13a8f0ae1758",
+      "description": "删除项目"
+    },
+    {
+      "id": "VariableID:104:1307",
+      "name": "icon/outlined/upload",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/upload"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "35a4659fa20d82fd0ef48d57b97a5b8be134be78",
+      "description": "Lucide Extended · outlined · upload"
+    },
+    {
+      "id": "VariableID:104:1308",
+      "name": "icon/action/upload",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1307"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "ef67ca7dd2b0d2c4203882e1ddab13a855f5d448",
+      "description": "上传文件"
+    },
+    {
+      "id": "VariableID:104:1328",
+      "name": "icon/outlined/ellipsis",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/ellipsis"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "2de0757318150ced79c23f92eee9819e66ff0eb1",
+      "description": "Lucide Extended · outlined · ellipsis"
+    },
+    {
+      "id": "VariableID:104:1329",
+      "name": "icon/action/more",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1328"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "0c2bffdcf6beb1601aca94cf8d779d95ef29e308",
+      "description": "展开更多操作"
+    },
+    {
+      "id": "VariableID:104:1349",
+      "name": "icon/outlined/settings",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/settings"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "8216bf119deea2ecd41cf9fb09bc9145e29c3fbf",
+      "description": "Lucide Extended · outlined · settings"
+    },
+    {
+      "id": "VariableID:104:1350",
+      "name": "icon/action/settings",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1349"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "679eb9fe5c6906bf69224c41e24b644f388ba219",
+      "description": "打开设置"
+    },
+    {
+      "id": "VariableID:104:1368",
+      "name": "icon/solid/funnel",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/solid/funnel"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "cae0d9cded27bd4af9c9c54925081f88b645bfb2",
+      "description": "Lucide Extended · solid · funnel"
+    },
+    {
+      "id": "VariableID:104:1369",
+      "name": "icon/action/filter",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1368"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "2806b117d342498dadcf03b6dac4477ee0553270",
+      "description": "筛选数据"
+    },
+    {
+      "id": "VariableID:104:1385",
+      "name": "icon/outlined/grip-vertical",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/grip-vertical"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "3f82e1f13accb7d99c73285fa736817d07a58480",
+      "description": "Lucide Extended · outlined · grip-vertical"
+    },
+    {
+      "id": "VariableID:104:1386",
+      "name": "icon/action/drag",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1385"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "765b34707c0eae9a7ccf3ce133bc20f904d83796",
+      "description": "拖拽调整顺序"
+    },
+    {
+      "id": "VariableID:104:1412",
+      "name": "icon/action/expand",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:862"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "38311700cba34d0cd3f38bb82862dd660e659b93",
+      "description": "展开折叠行"
+    },
+    {
+      "id": "VariableID:104:1422",
+      "name": "icon/outlined/minus",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/minus"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "1f6984249e9acf4b5ea1e418dc2a1623a66fc248",
+      "description": "Lucide Extended · outlined · minus"
+    },
+    {
+      "id": "VariableID:104:1423",
+      "name": "icon/action/collapse",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1422"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "8c82e6e8fbdaeba6b3b3da3ea7be9ef74ad1fc52",
+      "description": "收起展开行"
+    },
+    {
+      "id": "VariableID:104:1439",
+      "name": "icon/outlined/eye",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/eye"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "e5eb11534754e92e9036834120289c4f268d48b4",
+      "description": "Lucide Extended · outlined · eye"
+    },
+    {
+      "id": "VariableID:104:1440",
+      "name": "icon/action/showPassword",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1439"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "f561ddfc238e469e2b6f5d0143a5fcdc8e5be1c5",
+      "description": "表示当前密码可见，可切换显示状态"
+    },
+    {
+      "id": "VariableID:104:1458",
+      "name": "icon/outlined/eye-off",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/eye-off"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "34eca4dfadd82ca31366c4277aaef0b5da8bb4b4",
+      "description": "Lucide Extended · outlined · eye-off"
+    },
+    {
+      "id": "VariableID:104:1459",
+      "name": "icon/action/hidePassword",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1458"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "4a73dbaf9465d150990e1323f6c6f48b331aa01d",
+      "description": "表示当前密码隐藏，可切换显示状态"
+    },
+    {
+      "id": "VariableID:104:1481",
+      "name": "icon/outlined/user",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/user"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "21feefae4e1a821421352e967e4ad6cba9e74465",
+      "description": "Lucide Extended · outlined · user"
+    },
+    {
+      "id": "VariableID:104:1482",
+      "name": "icon/input/user",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1481"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "3547112c6159f62b82af5454fe452d91f74ff40a",
+      "description": "标识用户或账号字段"
+    },
+    {
+      "id": "VariableID:104:1500",
+      "name": "icon/outlined/calendar",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/calendar"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "11fb2a6e724f51bdbc0249edfe6f7ca7176c1863",
+      "description": "Lucide Extended · outlined · calendar"
+    },
+    {
+      "id": "VariableID:104:1501",
+      "name": "icon/input/calendar",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1500"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "d51bc2ce2bcb97dcfdbfe49e5c26869889ce6e66",
+      "description": "选择日期"
+    },
+    {
+      "id": "VariableID:104:1523",
+      "name": "icon/outlined/arrow-right",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/arrow-right"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "7dd4dd075f87db29685e4f74493dff1cd1c2c427",
+      "description": "Lucide Extended · outlined · arrow-right"
+    },
+    {
+      "id": "VariableID:104:1524",
+      "name": "icon/input/dateRange",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1523"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "7e610bb2fbad6f3fb9bc209e306347d8bfe3b144",
+      "description": "分隔起始与结束日期"
+    },
+    {
+      "id": "VariableID:104:1542",
+      "name": "icon/outlined/type",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/type"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "457afaf5240538ff19829b9e6eb6df6e4711ddc3",
+      "description": "Lucide Extended · outlined · type"
+    },
+    {
+      "id": "VariableID:104:1543",
+      "name": "icon/input/fontSize",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1542"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "ef32739d354531f51348061a317acc3d1c8f9b27",
+      "description": "选择文字大小"
+    },
+    {
+      "id": "VariableID:104:1563",
+      "name": "icon/outlined/chevron-right",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/chevron-right"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "e483807b1ffcc990fe19a4c920442cb1c691f44c",
+      "description": "Lucide Extended · outlined · chevron-right"
+    },
+    {
+      "id": "VariableID:104:1564",
+      "name": "icon/nav/next",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1563"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "e240daa5d18df99cbafb3352f978d6ad901e1415",
+      "description": "进入下一项或下一页"
+    },
+    {
+      "id": "VariableID:104:1580",
+      "name": "icon/outlined/chevron-left",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/chevron-left"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "c2cc71cf840f5535fb3bbaa6b1074d867eb010bb",
+      "description": "Lucide Extended · outlined · chevron-left"
+    },
+    {
+      "id": "VariableID:104:1581",
+      "name": "icon/nav/previous",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1580"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "bb323da07181015d035cad7ed1131bd6c8880834",
+      "description": "返回上一项或上一页"
+    },
+    {
+      "id": "VariableID:104:1597",
+      "name": "icon/outlined/chevrons-right",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/chevrons-right"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "afd2e77c4c96cb10fd3170e08a2ca2710ad97712",
+      "description": "Lucide Extended · outlined · chevrons-right"
+    },
+    {
+      "id": "VariableID:104:1598",
+      "name": "icon/nav/fastForward",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1597"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "79c55aa7421da3df2f0665db8f916228e25de0c8",
+      "description": "跳到后续分页或日期区间"
+    },
+    {
+      "id": "VariableID:104:1616",
+      "name": "icon/outlined/chevrons-left",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/chevrons-left"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "885064ed3c28be5e94b47b4ed0cf8baaa7245490",
+      "description": "Lucide Extended · outlined · chevrons-left"
+    },
+    {
+      "id": "VariableID:104:1617",
+      "name": "icon/nav/fastBack",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1616"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "32775c39769009448ff1401b5a65506b6bb86c26",
+      "description": "跳到先前分页或日期区间"
+    },
+    {
+      "id": "VariableID:104:1635",
+      "name": "icon/outlined/chevron-down",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/chevron-down"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "c817195707879e881be922b28a02f828f42efa83",
+      "description": "Lucide Extended · outlined · chevron-down"
+    },
+    {
+      "id": "VariableID:104:1636",
+      "name": "icon/nav/dropdown",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1635"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "f053fbf18939aad5bcf3a665dae83fdb644d1303",
+      "description": "展开下拉选项"
+    },
+    {
+      "id": "VariableID:104:1652",
+      "name": "icon/outlined/chevron-up",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/chevron-up"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "f4f5aa15a1643b0efc083d8cc7180dc3f85941fa",
+      "description": "Lucide Extended · outlined · chevron-up"
+    },
+    {
+      "id": "VariableID:104:1653",
+      "name": "icon/sort/ascending",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1652"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "c391d73c92469b21721b03180ae640064f9f29bf",
+      "description": "升序排列"
+    },
+    {
+      "id": "VariableID:104:1669",
+      "name": "icon/sort/descending",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1635"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "673f2d7231db2df703851c95d7b31a8151f57a39",
+      "description": "降序排列"
+    },
+    {
+      "id": "VariableID:104:1678",
+      "name": "icon/tree/expanded",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1635"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "e37ad0c904dbf5df06f3846fc0efffd9dc6c56fb",
+      "description": "表示树节点已展开"
+    },
+    {
+      "id": "VariableID:104:1687",
+      "name": "icon/tree/collapsed",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1563"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "0e1b628fc91352c1d44b81224f35868f37b92ef6",
+      "description": "表示树节点已收起"
+    },
+    {
+      "id": "VariableID:104:1696",
+      "name": "icon/outlined/house",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/house"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "823e4a1ab1069152ac2fd93ff004414ce2c34ed9",
+      "description": "Lucide Extended · outlined · house"
+    },
+    {
+      "id": "VariableID:104:1697",
+      "name": "icon/nav/home",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1696"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "dce89072eda7c9756151eb9c55140c5e0df5acc3",
+      "description": "进入首页"
+    },
+    {
+      "id": "VariableID:104:1715",
+      "name": "icon/outlined/layout-grid",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/layout-grid"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "3d5cf9c8e48a6f10a2561705203bba4d8d7c6cec",
+      "description": "Lucide Extended · outlined · layout-grid"
+    },
+    {
+      "id": "VariableID:104:1716",
+      "name": "icon/nav/apps",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1715"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "b44a20a0d1c913df2a965d27264fdf03c655bfb3",
+      "description": "进入应用列表"
+    },
+    {
+      "id": "VariableID:104:1738",
+      "name": "icon/outlined/book-open",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/book-open"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "3ccc9f081e90a6b3106694d5fdecd5cb54fe5455",
+      "description": "Lucide Extended · outlined · book-open"
+    },
+    {
+      "id": "VariableID:104:1739",
+      "name": "icon/nav/read",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1738"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "de2d0d780f5387b4e9cf705123674f7bcb285359",
+      "description": "打开阅读或内容模块"
+    },
+    {
+      "id": "VariableID:104:1757",
+      "name": "icon/outlined/mail",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/mail"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "1a3d41f829cb8d9d27c51569559a476b09e5e2e6",
+      "description": "Lucide Extended · outlined · mail"
+    },
+    {
+      "id": "VariableID:104:1758",
+      "name": "icon/nav/mail",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1757"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "e617986f30fc422595243a37539001601d56fa57",
+      "description": "进入邮件或消息模块"
+    },
+    {
+      "id": "VariableID:104:1776",
+      "name": "icon/outlined/chart-line",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/chart-line"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "6283bdd5eea86d92cecaaccee4cd4c891f3fd9ad",
+      "description": "Lucide Extended · outlined · chart-line"
+    },
+    {
+      "id": "VariableID:104:1777",
+      "name": "icon/nav/analytics",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1776"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "6da96ab9f0ca95b1e75d859c4931e2e06769fdf2",
+      "description": "进入趋势图表"
+    },
+    {
+      "id": "VariableID:104:1795",
+      "name": "icon/outlined/gauge",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/gauge"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "2a772df63bcc20b619c0c7337dcfa9970409315f",
+      "description": "Lucide Extended · outlined · gauge"
+    },
+    {
+      "id": "VariableID:104:1796",
+      "name": "icon/nav/dashboard",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1795"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "c5211868b25d6df5bdad3ccd7216f04f559b7588",
+      "description": "进入仪表盘"
+    },
+    {
+      "id": "VariableID:104:1814",
+      "name": "icon/outlined/bell",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/bell"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "80bf81bc324bff1bdea33d66e880d71ea9e7d165",
+      "description": "Lucide Extended · outlined · bell"
+    },
+    {
+      "id": "VariableID:104:1815",
+      "name": "icon/nav/notifications",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1814"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "bbd84c34ee7a42fab5bd14ffa3a539e4ddec80c4",
+      "description": "查看通知"
+    },
+    {
+      "id": "VariableID:104:1833",
+      "name": "icon/nav/forward",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1523"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "4263e8d3fc27567927ffd8110e7af779c1b1e1e3",
+      "description": "跳转至下一步"
+    },
+    {
+      "id": "VariableID:104:1843",
+      "name": "icon/outlined/panel-left-close",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/panel-left-close"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "cdb1610dd663a8e6869c4d3fb632b4a3bc16ce54",
+      "description": "Lucide Extended · outlined · panel-left-close"
+    },
+    {
+      "id": "VariableID:104:1844",
+      "name": "icon/nav/collapseMenu",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1843"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "80298162e5582b29345cf10e3821749e7028afab",
+      "description": "收起侧边菜单"
+    },
+    {
+      "id": "VariableID:104:1864",
+      "name": "icon/outlined/sun",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/sun"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "55e71682d217ad32891db8e2240a1fc7ba23c7d6",
+      "description": "Lucide Extended · outlined · sun"
+    },
+    {
+      "id": "VariableID:104:1865",
+      "name": "icon/theme/light",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1864"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "38e37169183dbd29febea6eecadf18e74d4b397e",
+      "description": "选择浅色主题"
+    },
+    {
+      "id": "VariableID:104:1897",
+      "name": "icon/outlined/moon",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/moon"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "90e958981dfaf49649675feb75864dfeb325c6fb",
+      "description": "Lucide Extended · outlined · moon"
+    },
+    {
+      "id": "VariableID:104:1898",
+      "name": "icon/theme/dark",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1897"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "8565ef15d7dd48e3a1d6f07f5a32b66d5eab93cd",
+      "description": "选择深色主题"
+    },
+    {
+      "id": "VariableID:104:1914",
+      "name": "icon/outlined/monitor",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/monitor"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "f97a3cb13866c87a37801c2b6444e4236551e224",
+      "description": "Lucide Extended · outlined · monitor"
+    },
+    {
+      "id": "VariableID:104:1915",
+      "name": "icon/theme/system",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1914"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "26108df6562d5e333f83f1e7533f9352bbc7e1a4",
+      "description": "选择跟随系统的主题"
+    },
+    {
+      "id": "VariableID:104:1935",
+      "name": "icon/outlined/paint-roller",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/paint-roller"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "db600e09f216b59806ed67eab5fcf666139b1251",
+      "description": "Lucide Extended · outlined · paint-roller"
+    },
+    {
+      "id": "VariableID:104:1936",
+      "name": "icon/tool/paint",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1935"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "dc258791675db671fc71aa2f504e490ab8c00a73",
+      "description": "选择格式刷"
+    },
+    {
+      "id": "VariableID:104:1956",
+      "name": "icon/outlined/palette",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/palette"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "6bfdf0d2071e26f0c9d1e1c2bc07c9f0b9b678c9",
+      "description": "Lucide Extended · outlined · palette"
+    },
+    {
+      "id": "VariableID:104:1957",
+      "name": "icon/tool/palette",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1956"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "8c2d8ebb7f6a6c0f523d471b57fcf64a6bb4b0ea",
+      "description": "调整背景配色"
+    },
+    {
+      "id": "VariableID:104:1981",
+      "name": "icon/outlined/mic",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/mic"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "07afaf4fac88dd77ab5f22125503c6dd0f1b9502",
+      "description": "Lucide Extended · outlined · mic"
+    },
+    {
+      "id": "VariableID:104:1982",
+      "name": "icon/tool/audio",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1981"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "f6b876ac78b52d2531bb6cef101aeb3b953284b7",
+      "description": "打开音频或录音工具"
+    },
+    {
+      "id": "VariableID:104:2002",
+      "name": "icon/outlined/code",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/code"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "8442a979a0afd90885680aba5c4c0dcc257e0420",
+      "description": "Lucide Extended · outlined · code"
+    },
+    {
+      "id": "VariableID:104:2003",
+      "name": "icon/tool/code",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2002"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "e8e096da45b1e303754fe420380ebce00a12fabc",
+      "description": "进入代码功能"
+    },
+    {
+      "id": "VariableID:104:2021",
+      "name": "icon/outlined/trending-up",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/trending-up"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "ba746ac292bc5978ae1d02b2dccb421cef26bee0",
+      "description": "Lucide Extended · outlined · trending-up"
+    },
+    {
+      "id": "VariableID:104:2022",
+      "name": "icon/metric/trending",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2021"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "d8295a482860db8f024d92377753ff59a87279ad",
+      "description": "表示上升趋势"
+    },
+    {
+      "id": "VariableID:104:2040",
+      "name": "icon/outlined/arrow-up",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/arrow-up"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "fdcc649d5c2060c35f407bb9c2d5efc6bae43ccb",
+      "description": "Lucide Extended · outlined · arrow-up"
+    },
+    {
+      "id": "VariableID:104:2041",
+      "name": "icon/metric/increase",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2040"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "a60b24e02494cbfb0291bd41e6c3b7d1bf819191",
+      "description": "数值上升"
+    },
+    {
+      "id": "VariableID:104:2059",
+      "name": "icon/outlined/arrow-down",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/arrow-down"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "d9618da39f3f70a99f4ebc7125e926d3b17d0791",
+      "description": "Lucide Extended · outlined · arrow-down"
+    },
+    {
+      "id": "VariableID:104:2060",
+      "name": "icon/metric/decrease",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2059"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "5e12bd9efd4af79f01efd38025140d7dde35288c",
+      "description": "数值下降"
+    },
+    {
+      "id": "VariableID:104:2078",
+      "name": "icon/outlined/calendar-check",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/calendar-check"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "471c8fc7da4a813dd87e7f962ad3e4564e7ff85b",
+      "description": "Lucide Extended · outlined · calendar-check"
+    },
+    {
+      "id": "VariableID:104:2079",
+      "name": "icon/content/task",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2078"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "448f2a5514a73578b395fb0e4ac590f821f65a3a",
+      "description": "表示待办或日程任务"
+    },
+    {
+      "id": "VariableID:104:2103",
+      "name": "icon/outlined/image",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/image"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "7cd2ebdaed64396f1bc5606fb31b49d5b599a866",
+      "description": "Lucide Extended · outlined · image"
+    },
+    {
+      "id": "VariableID:104:2104",
+      "name": "icon/content/image",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2103"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "573efadc45ee85fa98e60c8c5e116128480661e8",
+      "description": "表示图片内容"
+    },
+    {
+      "id": "VariableID:104:2124",
+      "name": "icon/solid/image",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/solid/image"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "578079f0dcbf2873bd78e945293636f06a757775",
+      "description": "Lucide Extended · solid · image"
+    },
+    {
+      "id": "VariableID:104:2125",
+      "name": "icon/content/imageFilled",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2124"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "7706f21282e9c674c6e35f0f0b000f23b8dbfc7e",
+      "description": "表示图片内容的实心状态"
+    },
+    {
+      "id": "VariableID:104:2141",
+      "name": "icon/outlined/star",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/star"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "6817d2e305932ddd12616f8646e400b36e56a8b8",
+      "description": "Lucide Extended · outlined · star"
+    },
+    {
+      "id": "VariableID:104:2142",
+      "name": "icon/action/favorite",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2141"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "ef5bb557646a8caf707071777043622ad78f8349",
+      "description": "收藏项目"
+    },
+    {
+      "id": "VariableID:104:2158",
+      "name": "icon/solid/star",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/solid/star"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "a56d2727e7cbf1ba0e450f7077bfd98621972c53",
+      "description": "Lucide Extended · solid · star"
+    },
+    {
+      "id": "VariableID:104:2159",
+      "name": "icon/rating/selected",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2158"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "65d9501271d865b44d5ee6583e8d5d3c856041f7",
+      "description": "评分星标的选中状态"
+    },
+    {
+      "id": "VariableID:104:2175",
+      "name": "icon/outlined/thumbs-up",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/thumbs-up"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "f3b73870901b752a840e17a00b17b6c19cd9b4af",
+      "description": "Lucide Extended · outlined · thumbs-up"
+    },
+    {
+      "id": "VariableID:104:2176",
+      "name": "icon/action/like",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2175"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "e450e955d6aaed3f3e83ba713e433d186d6e9f60",
+      "description": "点赞"
+    },
+    {
+      "id": "VariableID:104:2194",
+      "name": "icon/outlined/message-square",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/message-square"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "7ca80cdca384c72d5772b53e393d99320086e422",
+      "description": "Lucide Extended · outlined · message-square"
+    },
+    {
+      "id": "VariableID:104:2195",
+      "name": "icon/action/comment",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2194"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "847bc157e909a7fd33b420579cacfc0db899218e",
+      "description": "查看或添加评论"
+    },
+    {
+      "id": "VariableID:104:2211",
+      "name": "icon/outlined/headset",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/headset"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "95251cb260700867f97f8a137df13c5326008831",
+      "description": "Lucide Extended · outlined · headset"
+    },
+    {
+      "id": "VariableID:104:2212",
+      "name": "icon/help/support",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2211"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "fa6fe9038998c736e7f1d130d98af6e0eb3e8b85",
+      "description": "联系客户支持"
+    },
+    {
+      "id": "VariableID:104:2230",
+      "name": "icon/input/time",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1149"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "58d815e5ee5f242aceabddb44031350d56ae198d",
+      "description": "选择或输入时间"
+    },
+    {
+      "id": "VariableID:104:2240",
+      "name": "icon/selection/checkedCircle",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:998"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "b3cf72d41203b1f71a6482176a452e8df5aa06c7",
+      "description": "标识可选标签的勾选状态"
+    },
+    {
+      "id": "VariableID:104:2250",
+      "name": "icon/selection/remove",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:881"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "123d605f805bd8e0ac0f413bed411b9ffb16800e",
+      "description": "移除标签或多选项"
+    },
+    {
+      "id": "VariableID:104:2260",
+      "name": "icon/tab/close",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:881"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "46ba3e91728cae246176900a01bf7c5271498b15",
+      "description": "关闭当前页签"
+    },
+    {
+      "id": "VariableID:104:2270",
+      "name": "icon/nav/submenuClosed",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1635"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "a269f621067eefe0a4d4680962e030ee446bf763",
+      "description": "标记可展开的子菜单"
+    },
+    {
+      "id": "VariableID:104:2279",
+      "name": "icon/nav/submenuOpen",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1652"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "bbfeba5121f51692aa39c02e4ae1e1dddf9a26e2",
+      "description": "标记可收起的子菜单"
+    },
+    {
+      "id": "VariableID:104:2288",
+      "name": "icon/nav/submenuInline",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1563"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "c755ba1742431607ab4bc7514b824761a764acd0",
+      "description": "标记横向进入的子菜单"
+    },
+    {
+      "id": "VariableID:104:2297",
+      "name": "icon/selection/checked",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1208"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "46fb615b5fbcc057524afbe636b5d2e43ae7c5c3",
+      "description": "复选框的已选标记"
+    },
+    {
+      "id": "VariableID:104:2306",
+      "name": "icon/solid/square",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/solid/square"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "f2701a55971f4c0f79684395264d9e1979443c4d",
+      "description": "Lucide Extended · solid · square"
+    },
+    {
+      "id": "VariableID:104:2307",
+      "name": "icon/selection/indeterminate",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:2306"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "5cc0a734007d15924138244955a2bfd7f2149429",
+      "description": "复选框部分选中的实心方形标记"
+    },
+    {
+      "id": "VariableID:104:2323",
+      "name": "icon/switch/on",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1208"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "7dd1295424cb14a1f74df6495db713a03860b0be",
+      "description": "表示开关当前处于开启状态"
+    },
+    {
+      "id": "VariableID:104:2332",
+      "name": "icon/switch/off",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:881"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "20a72b066aa54086322a40ed37a700f83ae54753",
+      "description": "表示开关当前处于关闭状态"
+    },
+    {
+      "id": "VariableID:104:2342",
+      "name": "icon/selection/selected",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:104:1208"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "17a06fa03fe5c0d1302c2a74f720d072201b8000",
+      "description": "标记下拉选项已被选中"
+    },
+    {
+      "id": "VariableID:105:179135",
+      "name": "icon/outlined/square-dashed",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:0": "Lucide/outlined/square-dashed"
+      },
+      "collection": "VariableCollectionId:104:860",
+      "key": "c32912eecfe583d2596c6999f7f90113b6b9197c",
+      "description": "Lucide Extended · outlined · square-dashed"
+    },
+    {
+      "id": "VariableID:105:179136",
+      "name": "icon/slot/placeholder",
+      "type": "STRING",
+      "valuesByMode": {
+        "104:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:105:179135"
+        }
+      },
+      "collection": "VariableCollectionId:104:861",
+      "key": "2ead1b306c45336493276484b6024252a7b76e7d",
+      "description": "尚未指定用途的可替换图标槽位"
+    }
+  ]
+}

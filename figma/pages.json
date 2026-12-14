@@ -50,9 +50,10 @@
       "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-5",
       "board": "boards/ant-variables-tokens.svg",
       "layers": "figma/layers/ant-variables-tokens.xml",
-      "componentFamilies": 0,
-      "componentsIncludingVariants": 0,
-      "nodeSnapshot": "figma/nodes/ant-variables-tokens.json"
+      "componentFamilies": 85,
+      "componentsIncludingVariants": 85,
+      "nodeSnapshot": "figma/nodes/ant-variables-tokens.json",
+      "catalog": "components/ant-variables-tokens.json"
     },
     {
       "id": "2:6",
@@ -223,10 +224,11 @@
       "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75725",
       "board": "boards/ant-icon.svg",
       "layers": "figma/layers/ant-icon.xml",
-      "componentFamilies": 1,
-      "componentsIncludingVariants": 11,
+      "componentFamilies": 5242,
+      "componentsIncludingVariants": 5252,
       "catalog": "components/ant-icon.json",
-      "nodeSnapshot": "figma/nodes/ant-icon.json"
+      "nodeSnapshot": "figma/nodes/ant-icon.json",
+      "iconSizesBoard": "boards/ant-icon-sizes.svg"
     },
     {
       "id": "2:75726",
@@ -290,7 +292,7 @@
       "board": "boards/ant-empty.svg",
       "layers": "figma/layers/ant-empty.xml",
       "componentFamilies": 2,
-      "componentsIncludingVariants": 7,
+      "componentsIncludingVariants": 8,
       "catalog": "components/ant-empty.json",
       "nodeSnapshot": "figma/nodes/ant-empty.json"
     }

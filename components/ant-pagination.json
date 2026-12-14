@@ -1384,17 +1384,17 @@
         "children": [
           {
             "id": "2:83001",
-            "name": "Outlined/right",
+            "name": "Icon Role/nav.next",
             "type": "INSTANCE",
             "x": 10,
             "y": 10,
             "width": 12,
             "height": 12,
-            "style": 21,
+            "style": 32,
             "source": {
-              "id": "2:3648",
-              "key": "81a3c37478d18338ac2ac6b435be774d48a9928f",
-              "name": "Outlined/right"
+              "id": "104:1574",
+              "key": "d31fed3c0801b36eb849a9d3f0a5477469b6881d",
+              "name": "Icon Role/nav.next"
             }
           }
         ]
@@ -4042,6 +4042,34 @@
           "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
         }
       }
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
     }
   ]
 }

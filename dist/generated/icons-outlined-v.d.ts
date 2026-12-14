@@ -1,0 +1,27 @@
+export declare const icons: {
+    "lucide/outlined/van": string;
+    "lucide/outlined/variable": string;
+    "lucide/outlined/vault": string;
+    "lucide/outlined/vector-polygon": string;
+    "lucide/outlined/vector-square": string;
+    "lucide/outlined/vegan": string;
+    "lucide/outlined/venetian-mask": string;
+    "lucide/outlined/venus-and-mars": string;
+    "lucide/outlined/venus": string;
+    "lucide/outlined/vibrate-off": string;
+    "lucide/outlined/vibrate": string;
+    "lucide/outlined/video-off": string;
+    "lucide/outlined/video": string;
+    "lucide/outlined/videotape": string;
+    "lucide/outlined/view": string;
+    "lucide/outlined/virus-off": string;
+    "lucide/outlined/virus": string;
+    "lucide/outlined/voicemail": string;
+    "lucide/outlined/volleyball": string;
+    "lucide/outlined/volume-1": string;
+    "lucide/outlined/volume-2": string;
+    "lucide/outlined/volume-off": string;
+    "lucide/outlined/volume-x": string;
+    "lucide/outlined/volume": string;
+    "lucide/outlined/vote": string;
+};

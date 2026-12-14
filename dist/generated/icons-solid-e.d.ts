@@ -1,0 +1,25 @@
+export declare const icons: {
+    "lucide/solid/ear-off": string;
+    "lucide/solid/ear": string;
+    "lucide/solid/earbuds-off": string;
+    "lucide/solid/earbuds": string;
+    "lucide/solid/earth-lock": string;
+    "lucide/solid/earth": string;
+    "lucide/solid/eclipse": string;
+    "lucide/solid/egg-fried": string;
+    "lucide/solid/egg-off": string;
+    "lucide/solid/egg": string;
+    "lucide/solid/eighth-note": string;
+    "lucide/solid/eighth-notes": string;
+    "lucide/solid/eject": string;
+    "lucide/solid/elevator": string;
+    "lucide/solid/ellipse": string;
+    "lucide/solid/engine": string;
+    "lucide/solid/eraser": string;
+    "lucide/solid/ethernet-port": string;
+    "lucide/solid/ev-charger": string;
+    "lucide/solid/external-link": string;
+    "lucide/solid/eye-dashed": string;
+    "lucide/solid/eye-off": string;
+    "lucide/solid/eye": string;
+};

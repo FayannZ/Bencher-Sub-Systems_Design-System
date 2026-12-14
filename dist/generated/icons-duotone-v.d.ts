@@ -1,0 +1,20 @@
+export declare const icons: {
+    "lucide/duotone/van": string;
+    "lucide/duotone/vault": string;
+    "lucide/duotone/vector-polygon": string;
+    "lucide/duotone/vector-square": string;
+    "lucide/duotone/vegan": string;
+    "lucide/duotone/venetian-mask": string;
+    "lucide/duotone/vibrate": string;
+    "lucide/duotone/video": string;
+    "lucide/duotone/videotape": string;
+    "lucide/duotone/view": string;
+    "lucide/duotone/virus": string;
+    "lucide/duotone/voicemail": string;
+    "lucide/duotone/volleyball": string;
+    "lucide/duotone/volume-1": string;
+    "lucide/duotone/volume-2": string;
+    "lucide/duotone/volume-x": string;
+    "lucide/duotone/volume": string;
+    "lucide/duotone/vote": string;
+};

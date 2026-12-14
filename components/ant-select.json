@@ -1116,17 +1116,17 @@
               },
               {
                 "id": "2:78377",
-                "name": "Filled/check-circle",
+                "name": "Icon Role/status.success",
                 "type": "INSTANCE",
                 "x": 20,
                 "y": 13,
                 "width": 14,
                 "height": 14,
-                "style": 8,
+                "style": 83,
                 "source": {
-                  "id": "2:4129",
-                  "key": "c63fa6dc83969e8a1304820b2503901fe5884118",
-                  "name": "Filled/check-circle"
+                  "id": "104:937",
+                  "key": "938685a434d6fdb925f0e4d6c7df17cf73bc2a32",
+                  "name": "Icon Role/status.success"
                 }
               }
             ]
@@ -1766,7 +1766,7 @@
             "x": 0,
             "y": 36,
             "width": 200,
-            "height": 9.999999747378752e-05,
+            "height": 0.00009999999747378752,
             "style": 57,
             "children": [
               {
@@ -2706,17 +2706,17 @@
                 "children": [
                   {
                     "id": "2:78822",
-                    "name": "Outlined/close",
+                    "name": "Icon Role/action.close",
                     "type": "INSTANCE",
                     "x": 0,
                     "y": 7,
                     "width": 10,
                     "height": 10,
-                    "style": 80,
+                    "style": 56,
                     "source": {
-                      "id": "2:124",
-                      "key": "0bf8fb218eb3ec3e444291d8da33c1f12640f60b",
-                      "name": "Outlined/close"
+                      "id": "104:893",
+                      "key": "594b0fce61fc1e491c1adf358666de7b6a241ad4",
+                      "name": "Icon Role/action.close"
                     }
                   }
                 ]
@@ -2811,8 +2811,8 @@
             "height": 12,
             "style": 4,
             "source": {
-              "id": "2:58",
-              "key": "f1180eeaec707a62f6b25205ad48ecaf2b962cd6",
+              "id": "2:82568",
+              "key": "1b40e1f15e612c2ef506417e82bb03ff7518e6b8",
               "name": "Size=12"
             }
           }
@@ -9671,6 +9671,34 @@
           }
         ]
       }
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": false,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
     }
   ]
 }

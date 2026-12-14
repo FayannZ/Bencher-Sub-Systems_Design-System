@@ -1,0 +1,24 @@
+export declare const icons: {
+    "lucide/solid/wallet-cards": string;
+    "lucide/solid/wallet-minimal": string;
+    "lucide/solid/wallet": string;
+    "lucide/solid/wallpaper": string;
+    "lucide/solid/wand-sparkles": string;
+    "lucide/solid/warehouse": string;
+    "lucide/solid/washing-machine": string;
+    "lucide/solid/watch": string;
+    "lucide/solid/waypoints": string;
+    "lucide/solid/webcam-off": string;
+    "lucide/solid/webcam": string;
+    "lucide/solid/weight-tilde": string;
+    "lucide/solid/weight": string;
+    "lucide/solid/whistle": string;
+    "lucide/solid/wifi-lock": string;
+    "lucide/solid/wifi-pen": string;
+    "lucide/solid/wine-off": string;
+    "lucide/solid/wine": string;
+    "lucide/solid/workflow": string;
+    "lucide/solid/worm": string;
+    "lucide/solid/wrench-off": string;
+    "lucide/solid/wrench": string;
+};

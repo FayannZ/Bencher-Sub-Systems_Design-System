@@ -1988,8 +1988,8 @@
                         "height": 12,
                         "style": 60,
                         "source": {
-                          "id": "2:58",
-                          "key": "f1180eeaec707a62f6b25205ad48ecaf2b962cd6",
+                          "id": "2:82568",
+                          "key": "1b40e1f15e612c2ef506417e82bb03ff7518e6b8",
                           "name": "Size=12"
                         }
                       },
@@ -2003,8 +2003,8 @@
                         "height": 12,
                         "style": 60,
                         "source": {
-                          "id": "2:58",
-                          "key": "f1180eeaec707a62f6b25205ad48ecaf2b962cd6",
+                          "id": "2:82568",
+                          "key": "1b40e1f15e612c2ef506417e82bb03ff7518e6b8",
                           "name": "Size=12"
                         }
                       }
@@ -2085,8 +2085,8 @@
                         "height": 12,
                         "style": 60,
                         "source": {
-                          "id": "2:58",
-                          "key": "f1180eeaec707a62f6b25205ad48ecaf2b962cd6",
+                          "id": "2:82568",
+                          "key": "1b40e1f15e612c2ef506417e82bb03ff7518e6b8",
                           "name": "Size=12"
                         }
                       },
@@ -2100,8 +2100,8 @@
                         "height": 12,
                         "style": 60,
                         "source": {
-                          "id": "2:58",
-                          "key": "f1180eeaec707a62f6b25205ad48ecaf2b962cd6",
+                          "id": "2:82568",
+                          "key": "1b40e1f15e612c2ef506417e82bb03ff7518e6b8",
                           "name": "Size=12"
                         }
                       }
@@ -3268,17 +3268,17 @@
                 "children": [
                   {
                     "id": "2:84202",
-                    "name": "Filled/CloseCircleFilled",
+                    "name": "Icon Role/input.clear",
                     "type": "INSTANCE",
                     "x": 0,
                     "y": 0,
                     "width": 12,
                     "height": 12,
-                    "style": 72,
+                    "style": 100,
                     "source": {
-                      "id": "2:4084",
-                      "key": "8c679032d0a56e9f123c47c05c9e29d01ba3374d",
-                      "name": "Filled/CloseCircleFilled"
+                      "id": "104:911",
+                      "key": "a63a0b4b42e8ae016778c7850f2fe1bbbfd9fa2d",
+                      "name": "Icon Role/input.clear"
                     }
                   }
                 ]
@@ -3795,8 +3795,7 @@
                     "y": 31,
                     "width": 145,
                     "height": 1,
-                    "style": 81,
-                    "children": []
+                    "style": 81
                   }
                 ]
               },
@@ -3820,8 +3819,8 @@
                     "height": 16,
                     "style": 60,
                     "source": {
-                      "id": "2:62",
-                      "key": "0eddc4d8327c1de36b411d4fa136a0a61b223a71",
+                      "id": "2:82572",
+                      "key": "cc6dd72e4c545f1f4994bbb7222c43c55bba30c7",
                       "name": "Size=16"
                     }
                   }
@@ -3900,8 +3899,7 @@
                     "y": 31,
                     "width": 145,
                     "height": 1,
-                    "style": 83,
-                    "children": []
+                    "style": 83
                   }
                 ]
               }
@@ -4016,17 +4014,17 @@
             "children": [
               {
                 "id": "2:84388",
-                "name": "Filled/CloseCircleFilled",
+                "name": "Icon Role/input.clear",
                 "type": "INSTANCE",
                 "x": 0,
                 "y": 0,
                 "width": 12,
                 "height": 12,
-                "style": 72,
+                "style": 100,
                 "source": {
-                  "id": "2:4084",
-                  "key": "8c679032d0a56e9f123c47c05c9e29d01ba3374d",
-                  "name": "Filled/CloseCircleFilled"
+                  "id": "104:911",
+                  "key": "a63a0b4b42e8ae016778c7850f2fe1bbbfd9fa2d",
+                  "name": "Icon Role/input.clear"
                 }
               }
             ]
@@ -12074,6 +12072,34 @@
       "layoutWrap": "NO_WRAP",
       "layoutSizingHorizontal": "HUG",
       "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
       "primaryAxisAlignItems": "MIN",
       "counterAxisAlignItems": "MIN",
       "paddingTop": 0,

@@ -10,3 +10,5 @@ export { Icon } from "./Icon.js";
 export type { IconName, IconProps } from "./Icon.js";
 export { HeroGridTile, PixelArrow } from "./Brand.js";
 export type { HeroGridTileProps, PixelArrowProps } from "./Brand.js";
+export { EmptyImage, emptyImages } from "./EmptyImage.js";
+export type { EmptyImageProps, EmptyImageType } from "./EmptyImage.js";

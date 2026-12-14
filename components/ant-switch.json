@@ -392,8 +392,7 @@
             "y": 2,
             "width": 18,
             "height": 18,
-            "style": 1,
-            "children": []
+            "style": 1
           }
         ]
       }
@@ -788,8 +787,7 @@
             "y": 2,
             "width": 18,
             "height": 18,
-            "style": 1,
-            "children": []
+            "style": 1
           },
           {
             "id": "2:86564",
@@ -912,7 +910,7 @@
       "properties": {
         "↪ Icon Name#188:3": {
           "type": "INSTANCE_SWAP",
-          "defaultValue": "2:86508",
+          "defaultValue": "104:2326",
           "preferredValues": [
             {
               "type": "COMPONENT",
@@ -2607,17 +2605,17 @@
         "children": [
           {
             "id": "2:86652",
-            "name": "AntIcons/Check",
+            "name": "Icon Role/switch.on",
             "type": "INSTANCE",
             "x": 0,
             "y": 0,
             "width": 14,
             "height": 14,
-            "style": 36,
+            "style": 38,
             "source": {
-              "id": "2:86510",
-              "key": "1ecd9e8602df22a36ce1b325dccf372d37984b26",
-              "name": "AntIcons/Check"
+              "id": "104:2326",
+              "key": "d7a8eb29ab05796ac79c39a9f75b832d651233a0",
+              "name": "Icon Role/switch.on"
             }
           }
         ]
@@ -5773,6 +5771,34 @@
           "id": "VariableID:1cb6bbde44dc3e2b4383c531ffd80048996472b4/4214:70"
         }
       }
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FILL",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
     }
   ]
 }

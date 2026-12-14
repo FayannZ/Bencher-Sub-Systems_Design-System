@@ -1,0 +1,21 @@
+export declare const icons: {
+    "lucide/outlined/navigation-2-off": string;
+    "lucide/outlined/navigation-2": string;
+    "lucide/outlined/navigation-off": string;
+    "lucide/outlined/navigation": string;
+    "lucide/outlined/nepali-rupee": string;
+    "lucide/outlined/network": string;
+    "lucide/outlined/newspaper": string;
+    "lucide/outlined/nfc": string;
+    "lucide/outlined/non-binary": string;
+    "lucide/outlined/notebook-dot": string;
+    "lucide/outlined/notebook-pen": string;
+    "lucide/outlined/notebook-tabs": string;
+    "lucide/outlined/notebook-text": string;
+    "lucide/outlined/notebook": string;
+    "lucide/outlined/notepad-text-dashed": string;
+    "lucide/outlined/notepad-text": string;
+    "lucide/outlined/nut-off": string;
+    "lucide/outlined/nut": string;
+    "lucide/outlined/numbers": string;
+};

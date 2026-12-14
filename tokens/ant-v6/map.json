@@ -515,7 +515,7 @@
           "id": "2:28723",
           "name": "colorText",
           "label": "colorText",
-          "description": "Default text color which comply with W3C standards, and this color is also the darkest neutral color.",
+          "description": "默认正文与高强调的中性前景色。colorIconHover 引用此值。",
           "values": {
             "Light": {
               "color": "#000000",
@@ -547,7 +547,7 @@
           "id": "2:28771",
           "name": "colorTextTertiary",
           "label": "colorTextTertiary",
-          "description": "The third level of text color is generally used for descriptive text, such as form supplementary explanation text, list descriptive text, etc.",
+          "description": "用于补充说明、列表描述与弱化操作图标。colorIcon 引用此值。",
           "values": {
             "Light": {
               "color": "#000000",
@@ -1213,6 +1213,760 @@
             "Light": "#ffccc7",
             "Dark": "#5b2526"
           }
+        }
+      ]
+    },
+    {
+      "id": "104:844",
+      "name": "Lucide · Icon Map",
+      "rows": [
+        {
+          "id": "104:864",
+          "name": "icon/outlined/plus",
+          "label": "icon/outlined/plus",
+          "description": "outlined / plus",
+          "values": {
+            "Light": "Lucide/outlined/plus",
+            "Dark": "Lucide/outlined/plus"
+          },
+          "preview": "Lucide/outlined/plus"
+        },
+        {
+          "id": "104:883",
+          "name": "icon/outlined/x",
+          "label": "icon/outlined/x",
+          "description": "outlined / x",
+          "values": {
+            "Light": "Lucide/outlined/x",
+            "Dark": "Lucide/outlined/x"
+          },
+          "preview": "Lucide/outlined/x"
+        },
+        {
+          "id": "104:902",
+          "name": "icon/solid/circle-x",
+          "label": "icon/solid/circle-x",
+          "description": "solid / circle-x",
+          "values": {
+            "Light": "Lucide/solid/circle-x",
+            "Dark": "Lucide/solid/circle-x"
+          },
+          "preview": "Lucide/solid/circle-x"
+        },
+        {
+          "id": "104:928",
+          "name": "icon/solid/circle-check",
+          "label": "icon/solid/circle-check",
+          "description": "solid / circle-check",
+          "values": {
+            "Light": "Lucide/solid/circle-check",
+            "Dark": "Lucide/solid/circle-check"
+          },
+          "preview": "Lucide/solid/circle-check"
+        },
+        {
+          "id": "104:945",
+          "name": "icon/solid/circle-exclamation-point",
+          "label": "icon/solid/circle-exclamation-point",
+          "description": "solid / circle-exclamation-point",
+          "values": {
+            "Light": "Lucide/solid/circle-exclamation-point",
+            "Dark": "Lucide/solid/circle-exclamation-point"
+          },
+          "preview": "Lucide/solid/circle-exclamation-point"
+        },
+        {
+          "id": "104:962",
+          "name": "icon/solid/info",
+          "label": "icon/solid/info",
+          "description": "solid / info",
+          "values": {
+            "Light": "Lucide/solid/info",
+            "Dark": "Lucide/solid/info"
+          },
+          "preview": "Lucide/solid/info"
+        },
+        {
+          "id": "104:979",
+          "name": "icon/outlined/circle-x",
+          "label": "icon/outlined/circle-x",
+          "description": "outlined / circle-x",
+          "values": {
+            "Light": "Lucide/outlined/circle-x",
+            "Dark": "Lucide/outlined/circle-x"
+          },
+          "preview": "Lucide/outlined/circle-x"
+        },
+        {
+          "id": "104:1000",
+          "name": "icon/outlined/circle-check",
+          "label": "icon/outlined/circle-check",
+          "description": "outlined / circle-check",
+          "values": {
+            "Light": "Lucide/outlined/circle-check",
+            "Dark": "Lucide/outlined/circle-check"
+          },
+          "preview": "Lucide/outlined/circle-check"
+        },
+        {
+          "id": "104:1019",
+          "name": "icon/outlined/circle-alert",
+          "label": "icon/outlined/circle-alert",
+          "description": "outlined / circle-alert",
+          "values": {
+            "Light": "Lucide/outlined/circle-alert",
+            "Dark": "Lucide/outlined/circle-alert"
+          },
+          "preview": "Lucide/outlined/circle-alert"
+        },
+        {
+          "id": "104:1040",
+          "name": "icon/outlined/info",
+          "label": "icon/outlined/info",
+          "description": "outlined / info",
+          "values": {
+            "Light": "Lucide/outlined/info",
+            "Dark": "Lucide/outlined/info"
+          },
+          "preview": "Lucide/outlined/info"
+        },
+        {
+          "id": "104:1061",
+          "name": "icon/duotone/circle-check",
+          "label": "icon/duotone/circle-check",
+          "description": "duotone / circle-check",
+          "values": {
+            "Light": "Lucide/duotone/circle-check",
+            "Dark": "Lucide/duotone/circle-check"
+          },
+          "preview": "Lucide/duotone/circle-check"
+        },
+        {
+          "id": "104:1082",
+          "name": "icon/duotone/circle-exclamation-point",
+          "label": "icon/duotone/circle-exclamation-point",
+          "description": "duotone / circle-exclamation-point",
+          "values": {
+            "Light": "Lucide/duotone/circle-exclamation-point",
+            "Dark": "Lucide/duotone/circle-exclamation-point"
+          },
+          "preview": "Lucide/duotone/circle-exclamation-point"
+        },
+        {
+          "id": "104:1105",
+          "name": "icon/duotone/circle-x",
+          "label": "icon/duotone/circle-x",
+          "description": "duotone / circle-x",
+          "values": {
+            "Light": "Lucide/duotone/circle-x",
+            "Dark": "Lucide/duotone/circle-x"
+          },
+          "preview": "Lucide/duotone/circle-x"
+        },
+        {
+          "id": "104:1128",
+          "name": "icon/duotone/info",
+          "label": "icon/duotone/info",
+          "description": "duotone / info",
+          "values": {
+            "Light": "Lucide/duotone/info",
+            "Dark": "Lucide/duotone/info"
+          },
+          "preview": "Lucide/duotone/info"
+        },
+        {
+          "id": "104:1151",
+          "name": "icon/outlined/clock",
+          "label": "icon/outlined/clock",
+          "description": "outlined / clock",
+          "values": {
+            "Light": "Lucide/outlined/clock",
+            "Dark": "Lucide/outlined/clock"
+          },
+          "preview": "Lucide/outlined/clock"
+        },
+        {
+          "id": "104:1170",
+          "name": "icon/outlined/loader-circle",
+          "label": "icon/outlined/loader-circle",
+          "description": "outlined / loader-circle",
+          "values": {
+            "Light": "Lucide/outlined/loader-circle",
+            "Dark": "Lucide/outlined/loader-circle"
+          },
+          "preview": "Lucide/outlined/loader-circle"
+        },
+        {
+          "id": "104:1187",
+          "name": "icon/outlined/refresh-cw",
+          "label": "icon/outlined/refresh-cw",
+          "description": "outlined / refresh-cw",
+          "values": {
+            "Light": "Lucide/outlined/refresh-cw",
+            "Dark": "Lucide/outlined/refresh-cw"
+          },
+          "preview": "Lucide/outlined/refresh-cw"
+        },
+        {
+          "id": "104:1210",
+          "name": "icon/outlined/check",
+          "label": "icon/outlined/check",
+          "description": "outlined / check",
+          "values": {
+            "Light": "Lucide/outlined/check",
+            "Dark": "Lucide/outlined/check"
+          },
+          "preview": "Lucide/outlined/check"
+        },
+        {
+          "id": "104:1227",
+          "name": "icon/outlined/search",
+          "label": "icon/outlined/search",
+          "description": "outlined / search",
+          "values": {
+            "Light": "Lucide/outlined/search",
+            "Dark": "Lucide/outlined/search"
+          },
+          "preview": "Lucide/outlined/search"
+        },
+        {
+          "id": "104:1246",
+          "name": "icon/outlined/pencil",
+          "label": "icon/outlined/pencil",
+          "description": "outlined / pencil",
+          "values": {
+            "Light": "Lucide/outlined/pencil",
+            "Dark": "Lucide/outlined/pencil"
+          },
+          "preview": "Lucide/outlined/pencil"
+        },
+        {
+          "id": "104:1265",
+          "name": "icon/outlined/copy",
+          "label": "icon/outlined/copy",
+          "description": "outlined / copy",
+          "values": {
+            "Light": "Lucide/outlined/copy",
+            "Dark": "Lucide/outlined/copy"
+          },
+          "preview": "Lucide/outlined/copy"
+        },
+        {
+          "id": "104:1284",
+          "name": "icon/outlined/trash",
+          "label": "icon/outlined/trash",
+          "description": "outlined / trash",
+          "values": {
+            "Light": "Lucide/outlined/trash",
+            "Dark": "Lucide/outlined/trash"
+          },
+          "preview": "Lucide/outlined/trash"
+        },
+        {
+          "id": "104:1309",
+          "name": "icon/outlined/upload",
+          "label": "icon/outlined/upload",
+          "description": "outlined / upload",
+          "values": {
+            "Light": "Lucide/outlined/upload",
+            "Dark": "Lucide/outlined/upload"
+          },
+          "preview": "Lucide/outlined/upload"
+        },
+        {
+          "id": "104:1330",
+          "name": "icon/outlined/ellipsis",
+          "label": "icon/outlined/ellipsis",
+          "description": "outlined / ellipsis",
+          "values": {
+            "Light": "Lucide/outlined/ellipsis",
+            "Dark": "Lucide/outlined/ellipsis"
+          },
+          "preview": "Lucide/outlined/ellipsis"
+        },
+        {
+          "id": "104:1351",
+          "name": "icon/outlined/settings",
+          "label": "icon/outlined/settings",
+          "description": "outlined / settings",
+          "values": {
+            "Light": "Lucide/outlined/settings",
+            "Dark": "Lucide/outlined/settings"
+          },
+          "preview": "Lucide/outlined/settings"
+        },
+        {
+          "id": "104:1370",
+          "name": "icon/solid/funnel",
+          "label": "icon/solid/funnel",
+          "description": "solid / funnel",
+          "values": {
+            "Light": "Lucide/solid/funnel",
+            "Dark": "Lucide/solid/funnel"
+          },
+          "preview": "Lucide/solid/funnel"
+        },
+        {
+          "id": "104:1387",
+          "name": "icon/outlined/grip-vertical",
+          "label": "icon/outlined/grip-vertical",
+          "description": "outlined / grip-vertical",
+          "values": {
+            "Light": "Lucide/outlined/grip-vertical",
+            "Dark": "Lucide/outlined/grip-vertical"
+          },
+          "preview": "Lucide/outlined/grip-vertical"
+        },
+        {
+          "id": "104:1424",
+          "name": "icon/outlined/minus",
+          "label": "icon/outlined/minus",
+          "description": "outlined / minus",
+          "values": {
+            "Light": "Lucide/outlined/minus",
+            "Dark": "Lucide/outlined/minus"
+          },
+          "preview": "Lucide/outlined/minus"
+        },
+        {
+          "id": "104:1441",
+          "name": "icon/outlined/eye",
+          "label": "icon/outlined/eye",
+          "description": "outlined / eye",
+          "values": {
+            "Light": "Lucide/outlined/eye",
+            "Dark": "Lucide/outlined/eye"
+          },
+          "preview": "Lucide/outlined/eye"
+        },
+        {
+          "id": "104:1460",
+          "name": "icon/outlined/eye-off",
+          "label": "icon/outlined/eye-off",
+          "description": "outlined / eye-off",
+          "values": {
+            "Light": "Lucide/outlined/eye-off",
+            "Dark": "Lucide/outlined/eye-off"
+          },
+          "preview": "Lucide/outlined/eye-off"
+        },
+        {
+          "id": "104:1483",
+          "name": "icon/outlined/user",
+          "label": "icon/outlined/user",
+          "description": "outlined / user",
+          "values": {
+            "Light": "Lucide/outlined/user",
+            "Dark": "Lucide/outlined/user"
+          },
+          "preview": "Lucide/outlined/user"
+        },
+        {
+          "id": "104:1502",
+          "name": "icon/outlined/calendar",
+          "label": "icon/outlined/calendar",
+          "description": "outlined / calendar",
+          "values": {
+            "Light": "Lucide/outlined/calendar",
+            "Dark": "Lucide/outlined/calendar"
+          },
+          "preview": "Lucide/outlined/calendar"
+        },
+        {
+          "id": "104:1525",
+          "name": "icon/outlined/arrow-right",
+          "label": "icon/outlined/arrow-right",
+          "description": "outlined / arrow-right",
+          "values": {
+            "Light": "Lucide/outlined/arrow-right",
+            "Dark": "Lucide/outlined/arrow-right"
+          },
+          "preview": "Lucide/outlined/arrow-right"
+        },
+        {
+          "id": "104:1544",
+          "name": "icon/outlined/type",
+          "label": "icon/outlined/type",
+          "description": "outlined / type",
+          "values": {
+            "Light": "Lucide/outlined/type",
+            "Dark": "Lucide/outlined/type"
+          },
+          "preview": "Lucide/outlined/type"
+        },
+        {
+          "id": "104:1565",
+          "name": "icon/outlined/chevron-right",
+          "label": "icon/outlined/chevron-right",
+          "description": "outlined / chevron-right",
+          "values": {
+            "Light": "Lucide/outlined/chevron-right",
+            "Dark": "Lucide/outlined/chevron-right"
+          },
+          "preview": "Lucide/outlined/chevron-right"
+        },
+        {
+          "id": "104:1582",
+          "name": "icon/outlined/chevron-left",
+          "label": "icon/outlined/chevron-left",
+          "description": "outlined / chevron-left",
+          "values": {
+            "Light": "Lucide/outlined/chevron-left",
+            "Dark": "Lucide/outlined/chevron-left"
+          },
+          "preview": "Lucide/outlined/chevron-left"
+        },
+        {
+          "id": "104:1599",
+          "name": "icon/outlined/chevrons-right",
+          "label": "icon/outlined/chevrons-right",
+          "description": "outlined / chevrons-right",
+          "values": {
+            "Light": "Lucide/outlined/chevrons-right",
+            "Dark": "Lucide/outlined/chevrons-right"
+          },
+          "preview": "Lucide/outlined/chevrons-right"
+        },
+        {
+          "id": "104:1618",
+          "name": "icon/outlined/chevrons-left",
+          "label": "icon/outlined/chevrons-left",
+          "description": "outlined / chevrons-left",
+          "values": {
+            "Light": "Lucide/outlined/chevrons-left",
+            "Dark": "Lucide/outlined/chevrons-left"
+          },
+          "preview": "Lucide/outlined/chevrons-left"
+        },
+        {
+          "id": "104:1637",
+          "name": "icon/outlined/chevron-down",
+          "label": "icon/outlined/chevron-down",
+          "description": "outlined / chevron-down",
+          "values": {
+            "Light": "Lucide/outlined/chevron-down",
+            "Dark": "Lucide/outlined/chevron-down"
+          },
+          "preview": "Lucide/outlined/chevron-down"
+        },
+        {
+          "id": "104:1654",
+          "name": "icon/outlined/chevron-up",
+          "label": "icon/outlined/chevron-up",
+          "description": "outlined / chevron-up",
+          "values": {
+            "Light": "Lucide/outlined/chevron-up",
+            "Dark": "Lucide/outlined/chevron-up"
+          },
+          "preview": "Lucide/outlined/chevron-up"
+        },
+        {
+          "id": "104:1698",
+          "name": "icon/outlined/house",
+          "label": "icon/outlined/house",
+          "description": "outlined / house",
+          "values": {
+            "Light": "Lucide/outlined/house",
+            "Dark": "Lucide/outlined/house"
+          },
+          "preview": "Lucide/outlined/house"
+        },
+        {
+          "id": "104:1717",
+          "name": "icon/outlined/layout-grid",
+          "label": "icon/outlined/layout-grid",
+          "description": "outlined / layout-grid",
+          "values": {
+            "Light": "Lucide/outlined/layout-grid",
+            "Dark": "Lucide/outlined/layout-grid"
+          },
+          "preview": "Lucide/outlined/layout-grid"
+        },
+        {
+          "id": "104:1740",
+          "name": "icon/outlined/book-open",
+          "label": "icon/outlined/book-open",
+          "description": "outlined / book-open",
+          "values": {
+            "Light": "Lucide/outlined/book-open",
+            "Dark": "Lucide/outlined/book-open"
+          },
+          "preview": "Lucide/outlined/book-open"
+        },
+        {
+          "id": "104:1759",
+          "name": "icon/outlined/mail",
+          "label": "icon/outlined/mail",
+          "description": "outlined / mail",
+          "values": {
+            "Light": "Lucide/outlined/mail",
+            "Dark": "Lucide/outlined/mail"
+          },
+          "preview": "Lucide/outlined/mail"
+        },
+        {
+          "id": "104:1778",
+          "name": "icon/outlined/chart-line",
+          "label": "icon/outlined/chart-line",
+          "description": "outlined / chart-line",
+          "values": {
+            "Light": "Lucide/outlined/chart-line",
+            "Dark": "Lucide/outlined/chart-line"
+          },
+          "preview": "Lucide/outlined/chart-line"
+        },
+        {
+          "id": "104:1797",
+          "name": "icon/outlined/gauge",
+          "label": "icon/outlined/gauge",
+          "description": "outlined / gauge",
+          "values": {
+            "Light": "Lucide/outlined/gauge",
+            "Dark": "Lucide/outlined/gauge"
+          },
+          "preview": "Lucide/outlined/gauge"
+        },
+        {
+          "id": "104:1816",
+          "name": "icon/outlined/bell",
+          "label": "icon/outlined/bell",
+          "description": "outlined / bell",
+          "values": {
+            "Light": "Lucide/outlined/bell",
+            "Dark": "Lucide/outlined/bell"
+          },
+          "preview": "Lucide/outlined/bell"
+        },
+        {
+          "id": "104:1845",
+          "name": "icon/outlined/panel-left-close",
+          "label": "icon/outlined/panel-left-close",
+          "description": "outlined / panel-left-close",
+          "values": {
+            "Light": "Lucide/outlined/panel-left-close",
+            "Dark": "Lucide/outlined/panel-left-close"
+          },
+          "preview": "Lucide/outlined/panel-left-close"
+        },
+        {
+          "id": "104:1866",
+          "name": "icon/outlined/sun",
+          "label": "icon/outlined/sun",
+          "description": "outlined / sun",
+          "values": {
+            "Light": "Lucide/outlined/sun",
+            "Dark": "Lucide/outlined/sun"
+          },
+          "preview": "Lucide/outlined/sun"
+        },
+        {
+          "id": "104:1899",
+          "name": "icon/outlined/moon",
+          "label": "icon/outlined/moon",
+          "description": "outlined / moon",
+          "values": {
+            "Light": "Lucide/outlined/moon",
+            "Dark": "Lucide/outlined/moon"
+          },
+          "preview": "Lucide/outlined/moon"
+        },
+        {
+          "id": "104:1916",
+          "name": "icon/outlined/monitor",
+          "label": "icon/outlined/monitor",
+          "description": "outlined / monitor",
+          "values": {
+            "Light": "Lucide/outlined/monitor",
+            "Dark": "Lucide/outlined/monitor"
+          },
+          "preview": "Lucide/outlined/monitor"
+        },
+        {
+          "id": "104:1937",
+          "name": "icon/outlined/paint-roller",
+          "label": "icon/outlined/paint-roller",
+          "description": "outlined / paint-roller",
+          "values": {
+            "Light": "Lucide/outlined/paint-roller",
+            "Dark": "Lucide/outlined/paint-roller"
+          },
+          "preview": "Lucide/outlined/paint-roller"
+        },
+        {
+          "id": "104:1958",
+          "name": "icon/outlined/palette",
+          "label": "icon/outlined/palette",
+          "description": "outlined / palette",
+          "values": {
+            "Light": "Lucide/outlined/palette",
+            "Dark": "Lucide/outlined/palette"
+          },
+          "preview": "Lucide/outlined/palette"
+        },
+        {
+          "id": "104:1983",
+          "name": "icon/outlined/mic",
+          "label": "icon/outlined/mic",
+          "description": "outlined / mic",
+          "values": {
+            "Light": "Lucide/outlined/mic",
+            "Dark": "Lucide/outlined/mic"
+          },
+          "preview": "Lucide/outlined/mic"
+        },
+        {
+          "id": "104:2004",
+          "name": "icon/outlined/code",
+          "label": "icon/outlined/code",
+          "description": "outlined / code",
+          "values": {
+            "Light": "Lucide/outlined/code",
+            "Dark": "Lucide/outlined/code"
+          },
+          "preview": "Lucide/outlined/code"
+        },
+        {
+          "id": "104:2023",
+          "name": "icon/outlined/trending-up",
+          "label": "icon/outlined/trending-up",
+          "description": "outlined / trending-up",
+          "values": {
+            "Light": "Lucide/outlined/trending-up",
+            "Dark": "Lucide/outlined/trending-up"
+          },
+          "preview": "Lucide/outlined/trending-up"
+        },
+        {
+          "id": "104:2042",
+          "name": "icon/outlined/arrow-up",
+          "label": "icon/outlined/arrow-up",
+          "description": "outlined / arrow-up",
+          "values": {
+            "Light": "Lucide/outlined/arrow-up",
+            "Dark": "Lucide/outlined/arrow-up"
+          },
+          "preview": "Lucide/outlined/arrow-up"
+        },
+        {
+          "id": "104:2061",
+          "name": "icon/outlined/arrow-down",
+          "label": "icon/outlined/arrow-down",
+          "description": "outlined / arrow-down",
+          "values": {
+            "Light": "Lucide/outlined/arrow-down",
+            "Dark": "Lucide/outlined/arrow-down"
+          },
+          "preview": "Lucide/outlined/arrow-down"
+        },
+        {
+          "id": "104:2080",
+          "name": "icon/outlined/calendar-check",
+          "label": "icon/outlined/calendar-check",
+          "description": "outlined / calendar-check",
+          "values": {
+            "Light": "Lucide/outlined/calendar-check",
+            "Dark": "Lucide/outlined/calendar-check"
+          },
+          "preview": "Lucide/outlined/calendar-check"
+        },
+        {
+          "id": "104:2105",
+          "name": "icon/outlined/image",
+          "label": "icon/outlined/image",
+          "description": "outlined / image",
+          "values": {
+            "Light": "Lucide/outlined/image",
+            "Dark": "Lucide/outlined/image"
+          },
+          "preview": "Lucide/outlined/image"
+        },
+        {
+          "id": "104:2126",
+          "name": "icon/solid/image",
+          "label": "icon/solid/image",
+          "description": "solid / image",
+          "values": {
+            "Light": "Lucide/solid/image",
+            "Dark": "Lucide/solid/image"
+          },
+          "preview": "Lucide/solid/image"
+        },
+        {
+          "id": "104:2143",
+          "name": "icon/outlined/star",
+          "label": "icon/outlined/star",
+          "description": "outlined / star",
+          "values": {
+            "Light": "Lucide/outlined/star",
+            "Dark": "Lucide/outlined/star"
+          },
+          "preview": "Lucide/outlined/star"
+        },
+        {
+          "id": "104:2160",
+          "name": "icon/solid/star",
+          "label": "icon/solid/star",
+          "description": "solid / star",
+          "values": {
+            "Light": "Lucide/solid/star",
+            "Dark": "Lucide/solid/star"
+          },
+          "preview": "Lucide/solid/star"
+        },
+        {
+          "id": "104:2177",
+          "name": "icon/outlined/thumbs-up",
+          "label": "icon/outlined/thumbs-up",
+          "description": "outlined / thumbs-up",
+          "values": {
+            "Light": "Lucide/outlined/thumbs-up",
+            "Dark": "Lucide/outlined/thumbs-up"
+          },
+          "preview": "Lucide/outlined/thumbs-up"
+        },
+        {
+          "id": "104:2196",
+          "name": "icon/outlined/message-square",
+          "label": "icon/outlined/message-square",
+          "description": "outlined / message-square",
+          "values": {
+            "Light": "Lucide/outlined/message-square",
+            "Dark": "Lucide/outlined/message-square"
+          },
+          "preview": "Lucide/outlined/message-square"
+        },
+        {
+          "id": "104:2213",
+          "name": "icon/outlined/headset",
+          "label": "icon/outlined/headset",
+          "description": "outlined / headset",
+          "values": {
+            "Light": "Lucide/outlined/headset",
+            "Dark": "Lucide/outlined/headset"
+          },
+          "preview": "Lucide/outlined/headset"
+        },
+        {
+          "id": "104:2308",
+          "name": "icon/solid/square",
+          "label": "icon/solid/square",
+          "description": "solid / square",
+          "values": {
+            "Light": "Lucide/solid/square",
+            "Dark": "Lucide/solid/square"
+          },
+          "preview": "Lucide/solid/square"
+        },
+        {
+          "id": "105:179137",
+          "name": "icon/outlined/square-dashed",
+          "label": "icon/outlined/square-dashed",
+          "description": "outlined / square-dashed",
+          "values": {
+            "Light": "Lucide/outlined/square-dashed",
+            "Dark": "Lucide/outlined/square-dashed"
+          },
+          "preview": "Lucide/outlined/square-dashed"
         }
       ]
     }

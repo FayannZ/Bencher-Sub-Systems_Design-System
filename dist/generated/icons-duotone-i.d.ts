@@ -1,0 +1,20 @@
+export declare const icons: {
+    "lucide/duotone/ice-cream-bowl": string;
+    "lucide/duotone/ice-cream-cone": string;
+    "lucide/duotone/id-card-lanyard": string;
+    "lucide/duotone/id-card": string;
+    "lucide/duotone/image-down": string;
+    "lucide/duotone/image-minus": string;
+    "lucide/duotone/image-play": string;
+    "lucide/duotone/image-plus": string;
+    "lucide/duotone/image-sparkles": string;
+    "lucide/duotone/image-up": string;
+    "lucide/duotone/image-upscale": string;
+    "lucide/duotone/image": string;
+    "lucide/duotone/images": string;
+    "lucide/duotone/inbox": string;
+    "lucide/duotone/info": string;
+    "lucide/duotone/inspection-panel": string;
+    "lucide/duotone/iv-bag": string;
+    "lucide/duotone/ice-skate": string;
+};

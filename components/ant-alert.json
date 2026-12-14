@@ -449,8 +449,8 @@
                 "height": 16,
                 "style": 2,
                 "source": {
-                  "id": "2:62",
-                  "key": "0eddc4d8327c1de36b411d4fa136a0a61b223a71",
+                  "id": "2:82572",
+                  "key": "cc6dd72e4c545f1f4994bbb7222c43c55bba30c7",
                   "name": "Size=16"
                 }
               }
@@ -591,17 +591,17 @@
             "children": [
               {
                 "id": "2:82356",
-                "name": "Outlined/close",
+                "name": "Icon Role/action.close",
                 "type": "INSTANCE",
                 "x": 8,
                 "y": 0,
                 "width": 12,
                 "height": 12,
-                "style": 31,
+                "style": 39,
                 "source": {
-                  "id": "2:124",
-                  "key": "0bf8fb218eb3ec3e444291d8da33c1f12640f60b",
-                  "name": "Outlined/close"
+                  "id": "104:893",
+                  "key": "594b0fce61fc1e491c1adf358666de7b6a241ad4",
+                  "name": "Icon Role/action.close"
                 }
               }
             ]
@@ -3917,6 +3917,40 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "width": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:fa6bcf4010d385b14eaef916a821f0356d422732/4214:51"
+        }
+      }
     }
   ]
 }

@@ -230,8 +230,7 @@
             "y": 16,
             "width": 84,
             "height": 84,
-            "style": 1,
-            "children": []
+            "style": 1
           },
           {
             "id": "2:81631",
@@ -337,8 +336,7 @@
         "y": 20,
         "width": 1440,
         "height": 1024,
-        "style": 6,
-        "children": []
+        "style": 6
       }
     },
     {
@@ -678,17 +676,17 @@
                 "children": [
                   {
                     "id": "2:81701",
-                    "name": "Filled/exclamation-circle",
+                    "name": "Icon Role/status.warning",
                     "type": "INSTANCE",
                     "x": 0,
                     "y": 1,
                     "width": 22,
                     "height": 22,
-                    "style": 20,
+                    "style": 37,
                     "source": {
-                      "id": "2:4133",
-                      "key": "b5d5ac30d305abac5caf5bbf4f05c5b4b1adaf46",
-                      "name": "Filled/exclamation-circle"
+                      "id": "104:954",
+                      "key": "db9b1618115750a2c5fbceecb013da309e3ec617",
+                      "name": "Icon Role/status.warning"
                     }
                   }
                 ]
@@ -1112,8 +1110,8 @@
             "height": 18,
             "style": 35,
             "source": {
-              "id": "2:64",
-              "key": "06923d5f8a8d4fc52f6156a720c8256732b8c3c5",
+              "id": "2:82574",
+              "key": "930e76c7f2eafdb2c87874519b2d373059966df8",
               "name": "Size=18"
             }
           }
@@ -3336,6 +3334,44 @@
             "id": "VariableID:ffebafdcf45d0408ba70104181126bdf5828c433/792:203"
           }
         ]
+      }
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "width": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:75aacf7a3b8175f5620d5514ece969436a4d3eb1/4214:124"
+        },
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:75aacf7a3b8175f5620d5514ece969436a4d3eb1/4214:124"
+        }
       }
     }
   ]
