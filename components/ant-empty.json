@@ -309,7 +309,7 @@
           },
           "width": 134,
           "height": 100,
-          "description": "用于职位已关闭的空状态。",
+          "description": "用于职位已关闭的空状态。原稿为卡片尺寸 134 × 100 px。需要切换尺寸时，请使用 Empty Image / Closed Job 的 Size 属性。",
           "style": 19
         }
       ],
@@ -438,6 +438,103 @@
                 ]
               }
             ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "178:916",
+      "name": "Empty Image / Closed Job",
+      "key": "e5d93c79b88109113a0181eaf2ba5f94337b95e1",
+      "type": "COMPONENT_SET",
+      "description": "职位已关闭。按空状态所在容器选择 Size。compact · 紧凑区 67 × 50 px，card · 卡片 134 × 100 px，panel · 面板 201 × 150 px，page · 整页 268 × 200 px。尺寸包含原稿留白。",
+      "properties": {
+        "Size": {
+          "type": "VARIANT",
+          "defaultValue": "card",
+          "variantOptions": [
+            "card",
+            "compact",
+            "panel",
+            "page"
+          ]
+        }
+      },
+      "defaultVariantId": "178:912",
+      "variants": [
+        {
+          "id": "178:912",
+          "name": "Size=card",
+          "key": "cc124da423c7077bfc0f9cb385dbd426d248e5e8",
+          "values": {
+            "Size": "card"
+          },
+          "width": 134,
+          "height": 100,
+          "description": "职位已关闭 · 卡片。用于职位卡片、仪表盘区块。插图画布 134 × 100 px。",
+          "style": 20
+        },
+        {
+          "id": "178:913",
+          "name": "Size=compact",
+          "key": "939dadd4ba4b96c4874060452fe6f71cbfa2b7c7",
+          "values": {
+            "Size": "compact"
+          },
+          "width": 67,
+          "height": 50,
+          "description": "职位已关闭 · 紧凑区。用于下拉结果、窄侧栏。插图画布 67 × 50 px。",
+          "style": 20
+        },
+        {
+          "id": "178:914",
+          "name": "Size=panel",
+          "key": "c069a3af96d38a11be33256f8ff1b2a8243b4ae9",
+          "values": {
+            "Size": "panel"
+          },
+          "width": 201,
+          "height": 150,
+          "description": "职位已关闭 · 面板。用于弹窗、抽屉的主内容区。插图画布 201 × 150 px。",
+          "style": 20
+        },
+        {
+          "id": "178:915",
+          "name": "Size=page",
+          "key": "1d3f680cf27b399bc17c416a56f293590cb0e713",
+          "values": {
+            "Size": "page"
+          },
+          "width": 268,
+          "height": 200,
+          "description": "职位已关闭 · 整页。用于独占主内容区的空页面。插图画布 268 × 200 px。",
+          "style": 20
+        }
+      ],
+      "defaultLayer": {
+        "id": "178:912",
+        "name": "Size=card",
+        "type": "COMPONENT",
+        "x": 54,
+        "y": 20,
+        "width": 134,
+        "height": 100,
+        "style": 20,
+        "children": [
+          {
+            "id": "178:917",
+            "name": "Artwork",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 134,
+            "height": 100,
+            "style": 19,
+            "source": {
+              "id": "103:4432",
+              "key": "a6c56bbf7d5d79925b2eb640c9616fa450e6c616",
+              "name": "Type=closed-job"
+            }
           }
         ]
       }
@@ -1283,6 +1380,34 @@
       "layoutSizingVertical": "FIXED",
       "primaryAxisAlignItems": "MIN",
       "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
       "paddingTop": 0,
       "paddingRight": 0,
       "paddingBottom": 0,

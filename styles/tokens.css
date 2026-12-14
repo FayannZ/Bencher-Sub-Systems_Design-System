@@ -241,6 +241,19 @@
   --ws-spacing-grid-gutter-sm: var(--ws-spacing-scale-8);
 }
 
+/* Empty Image / Closed Job */
+
+:root {
+  --ws-empty-closed-job-card-width: 134px;
+  --ws-empty-closed-job-card-height: 100px;
+  --ws-empty-closed-job-compact-width: 67px;
+  --ws-empty-closed-job-compact-height: 50px;
+  --ws-empty-closed-job-panel-width: 201px;
+  --ws-empty-closed-job-panel-height: 150px;
+  --ws-empty-closed-job-page-width: 268px;
+  --ws-empty-closed-job-page-height: 200px;
+}
+
 /* Responsive layout presets from tokens/grid.json. */
 
 :root {

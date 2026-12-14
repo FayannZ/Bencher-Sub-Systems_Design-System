@@ -146,7 +146,7 @@ TypeScript 可从包根入口或 `@bencher/design-system/theme` 导入 `bencherE
 | Input、Form | `Input`、`Input.Password / TextArea / Search`、`Form`、`Form.Item / List / useForm` |
 | Table、Typography | `Table`、`DataTable`、`Typography.Title / Text / Paragraph / Link` |
 | Menu、Tabs、Select | `Menu`、`Tabs`、`Select`，用 `items` 或 `options` 配置子项 |
-| Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty`、`EmptyImage` |
+| Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty`、`EmptyImage`、`ClosedJobImage` |
 | Modal、Message | `Modal`、`message`；用 `App.useApp()` 的 `modal` 和 `message` 继承当前主题 |
 | Pagination、Checkbox、DatePicker、Switch | `Pagination`、`Checkbox.Group`、`DatePicker.RangePicker`、`Switch` 及各自的基础控件 |
 | 品牌组件 | `PixelArrow`、`HeroGridTile`；单元格可随悬停激活，也可由 `active` 控制 |
@@ -185,15 +185,27 @@ DS 图标继承文字色，双色图形保留原稿的透明度层级。Alert �
 
 ### 职位已关闭
 
-从 DS 包导入 `EmptyImage`，把插图传给 `Empty` 的 `image`。默认图片区域为 134 × 100 px。未指定 `alt` 时，插图作为装饰，读屏软件读取 `description` 中的状态文案。
+「职位已关闭」插图按空状态所在的容器选择 [Size 变体](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=179-1232)。例如整页中的卡片仍使用 `card`。宽高包含原稿留白。
+
+| `size` | 宽 × 高 | 适用容器 |
+| --- | --- | --- |
+| `compact` | 67 × 50 px | 下拉结果、窄侧栏 |
+| `card`（默认） | 134 × 100 px | 职位卡片、仪表盘区块 |
+| `panel` | 201 × 150 px | 弹窗、抽屉的主内容区 |
+| `page` | 268 × 200 px | 独占主内容区的空页面 |
 
 ```tsx
-import { Empty, EmptyImage } from "@bencher/design-system";
+import { Empty, ClosedJobImage } from "@bencher/design-system";
+import "@bencher/design-system/styles.css";
 
 export function ClosedJob() {
-  return <Empty image={<EmptyImage type="closed-job" />} description="职位已关闭" />;
+  return <Empty image={<ClosedJobImage size="page" />} description="职位已关闭" />;
 }
 ```
+
+也可以使用 `<EmptyImage type="closed-job" size="panel" />`。旧用法省略 `size` 时保持卡片尺寸。引入公共样式后，AntD 的图片区域随这张插图的高度变化。未指定 `alt` 时，读屏软件读取 `description` 中的状态文案。
+
+尺寸类型为 `ClosedJobImageSize`。在包入口读取 `closedJobImageSizes.panel.width` 或在 CSS 中使用 `--ws-empty-closed-job-panel-width` 和 `--ws-empty-closed-job-panel-height`。四档共用同一份矢量图。
 
 [Empty Image 插图](assets/empty/) 包含 `default`、`simple`、`custom` 和 [`closed-job`](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=103-4432)。需要图片地址时，可从同一入口导入 `emptyImages` 并读取 `emptyImages["closed-job"]`。所有插图都随包交付。
 
@@ -209,7 +221,7 @@ export function ClosedJob() {
 
 ## 设计资源索引
 
-共 29 页，记录 225,665 个图层节点，其中 21,137 个图层自身设为隐藏。122 个组件集含 2,724 个变体，另有 5,344 个独立组件，共 8,068 个变体或独立组件。组件总览、阴影和间距规范画板使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
+共 29 页，记录 226,364 个图层节点，其中 21,137 个图层自身设为隐藏。123 个组件集含 2,728 个变体，另有 5,344 个独立组件，共 8,072 个变体或独立组件。组件总览、阴影和间距规范画板使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 
@@ -255,4 +267,4 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [Ant v6 · DatePicker](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75728) | [SVG](boards/ant-datepicker.svg) | [10 组](components/ant-datepicker.json) |
 | [Ant v6 · Switch](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75729) | [SVG](boards/ant-switch.svg) | [6 组](components/ant-switch.json) |
 | [Ant v6 · Message](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75730) | [SVG](boards/ant-message.svg) | [1 组](components/ant-message.json) |
-| [Ant v6 · Empty](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75731) | [SVG](boards/ant-empty.svg) | [2 组](components/ant-empty.json) |
+| [Ant v6 · Empty](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75731) | [SVG](boards/ant-empty.svg) | [3 组](components/ant-empty.json) |

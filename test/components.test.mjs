@@ -76,3 +76,25 @@ test("Empty Image publishes every Figma variant as a local illustration", () => 
     assert.ok(markup.includes('alt=""') && markup.includes('src="' + ds.emptyImages[Type] + '"'), Type);
   }
 });
+
+test("Closed Job dimensions, default and CSS lengths follow the linked Figma variants", () => {
+  const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
+  const catalog = JSON.parse(read("components/ant-empty.json"));
+  const family = catalog.components.find(c => c.name === "Empty Image / Closed Job");
+  const { layers } = JSON.parse(read("figma/nodes/ant-empty.json"));
+  const css = read("styles/tokens.css");
+  assert.deepEqual(Object.keys(ds.closedJobImageSizes).sort(), [...family.properties.Size.variantOptions].sort());
+  for (const variant of family.variants) {
+    const size = variant.values.Size;
+    const { width, height } = layers.find(n => n.id === variant.id);
+    assert.deepEqual(ds.closedJobImageSizes[size], { width, height });
+    for (const [axis, px] of Object.entries({ width, height })) {
+      assert.ok(css.includes(`--ws-empty-closed-job-${size}-${axis}: ${px}px;`));
+    }
+    const markup = html(h(ds.ClosedJobImage, { size }));
+    assert.equal(markup, html(h(ds.EmptyImage, { type: "closed-job", size })));
+    assert.ok(markup.includes(`width="${width}"`) && markup.includes(`height="${height}"`));
+    if (variant.id === family.defaultVariantId) assert.equal(markup, html(h(ds.EmptyImage, { type: "closed-job" })));
+  }
+  assert.ok(!html(h(ds.EmptyImage, { type: "simple" })).includes("data-bencher-empty-size"));
+});

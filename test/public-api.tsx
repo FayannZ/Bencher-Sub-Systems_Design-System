@@ -1,5 +1,6 @@
 import { createRef } from "react";
-import { ConfigProvider, Empty, EmptyImage, emptyImages, Form, Input, Modal, DatePicker, Icon, type ThemeConfig } from "@bencher/design-system";
+import { ConfigProvider, Empty, EmptyImage, ClosedJobImage, closedJobImageSizes, emptyImages, Form, Input, Modal,
+  DatePicker, Icon, type ThemeConfig, type ClosedJobImageSize, type EmptyImageType } from "@bencher/design-system";
 import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme, bencherSpacing, type BencherSpacing } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
@@ -52,6 +53,14 @@ export const iconFormats = [
 ];
 
 export const jobClosed = <Empty image={<EmptyImage type="closed-job" />} description="职位已关闭" />;
+export const closedIllustration = (size?: ClosedJobImageSize) => <EmptyImage type="closed-job" size={size} />;
+export const standalone = <ClosedJobImage size="page" alt="职位已关闭" />;
+export const panelWidth: number = closedJobImageSizes.panel.width;
+export const dynamicImage = (type: EmptyImageType) => <EmptyImage type={type} />;
+// @ts-expect-error The size family belongs only to the closed-job artwork.
+export const unrelatedSize = <EmptyImage type="simple" size="compact" />;
+// @ts-expect-error Size names come from the Figma component set.
+export const unknownSize = <ClosedJobImage size="large" />;
 export const emptyList = <Empty image={emptyImages.simple} />;
 // @ts-expect-error Only published Empty Image variants are valid.
 export const unknownImage = <EmptyImage type="unknown" />;

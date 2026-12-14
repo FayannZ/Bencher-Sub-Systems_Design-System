@@ -2,7 +2,8 @@ import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
-import { bencherEffects, bencherSpacing, type ShadowLevel, type BlurLevel } from "@bencher/design-system";
+import { bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
+  type ClosedJobImageSize, type ShadowLevel, type BlurLevel } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
 
@@ -26,9 +27,14 @@ function IconSlots() {
 function NativeIcons() {
   const [value, setValue] = useState("test");
   const [open, setOpen] = useState(true);
+  const [size, setSize] = useState<ClosedJobImageSize>("card");
   return <section id="native-icons">
     <Input allowClear value={value} onChange={e => setValue(e.target.value)} />
-    <Empty image={<EmptyImage type="closed-job" />} description="职位已关闭" />
+    <select id="art-size" value={size} onChange={e => setSize(e.target.value as ClosedJobImageSize)}>
+      {Object.keys(closedJobImageSizes).map(key => <option key={key}>{key}</option>)}
+    </select>
+    <Empty image={size === "card" ? <EmptyImage type="closed-job" /> : <ClosedJobImage size={size} />}
+      description="职位已关闭" />
     {(["success", "info", "warning", "error"] as const).map(type =>
       <Alert key={type} type={type} title={type} description="Detail" showIcon />)}
     <DatePicker /><Select options={[{ value: "1" }]} />

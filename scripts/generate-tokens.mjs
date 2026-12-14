@@ -1,7 +1,7 @@
 // Emit both public surfaces from the checked-in Figma export. No Figma access is needed to build.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
-import { metrics, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
+import { metrics, designPage, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
 import { bencherEffects } from "./surface-effects.mjs";
 import { bencherSpacing, gridLength, spacingCss } from "./spacing.mjs";
 
@@ -168,6 +168,18 @@ const gridBlocks = [...grid.presets].sort((a, b) =>
   ]);
   return minWidth === 0 ? block : `@media (min-width: ${minWidth}px) {\n${block.replace(/^/gm, "  ")}\n}`;
 });
+// These are four scaled instances of one SVG. Read the frames, including the artwork's whitespace.
+const empty = designPage("ant-empty");
+const closedJob = empty.components.find(c => c.name === "Empty Image / Closed Job");
+const source = empty.variant("Empty Image", { Type: "closed-job" });
+const closedJobSizes = Object.fromEntries(closedJob.variants.map(({ id, values: { Size } }) => {
+  const { width, height } = empty.nodes.get(id);
+  const [art] = empty.children.get(id);
+  if (art.source?.id !== source.id || art.width !== width || art.height !== height ||
+      width * source.height !== height * source.width) throw Error("Unexpected closed-job artwork at " + id);
+  return [Size, { width, height }];
+}));
+const closedJobDefault = closedJob.variants.find(v => v.id === closedJob.defaultVariantId).values.Size;
 const changedInDark = Object.entries(dark).filter(([key, value]) => value !== light[key]);
 writeFileSync(new URL("styles/tokens.css", root), [
   "/* Generated from Figma tokens, grid and effects by npm run build. */",
@@ -175,11 +187,18 @@ writeFileSync(new URL("styles/tokens.css", root), [
   cssBlock('[data-bencher-theme="dark"]', changedInDark),
   "/* Figma spacing scale and semantic aliases. */",
   cssBlock(":root", [...spacingCss]),
+  "/* Empty Image / Closed Job */",
+  cssBlock(":root", Object.entries(closedJobSizes).flatMap(([size, dimensions]) =>
+    Object.entries(dimensions).map(([axis, px]) => [`empty-closed-job-${size}-${axis}`, px + "px"]))),
   "/* Responsive layout presets from tokens/grid.json. */",
   ...gridBlocks,
 ].join("\n\n") + "\n");
 
 mkdirSync(new URL("src/generated/", root), { recursive: true });
+writeFileSync(new URL("src/generated/closed-job.ts", root),
+  "// Generated from Figma Empty Image / Closed Job variants.\n" +
+  "export const closedJobImageSizes = " + JSON.stringify(closedJobSizes, null, 2) + " as const;\n" +
+  "export const defaultClosedJobSize = " + JSON.stringify(closedJobDefault) + ";\n");
 writeFileSync(new URL("src/generated/spacing.ts", root),
   "// Generated from tokens/spacing.json. Numeric lengths in CSS pixels.\n" +
   "export const bencherSpacing = " + JSON.stringify(bencherSpacing, null, 2) + " as const;\n" +

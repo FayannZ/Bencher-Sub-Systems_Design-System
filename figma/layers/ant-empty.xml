@@ -1,7 +1,7 @@
 <canvas id="2:75731" name="Ant v6 · Empty" x="0" y="0" width="0" height="0">
-  <section id="2:86843" name="Empty" x="-566" y="1156" width="1437" height="1045">
+  <section id="2:86843" name="Empty" x="-566" y="1156" width="1437" height="1706">
     <instance id="2:86844" name=".Component Cover" x="20" y="20" width="1400" height="274" />
-    <frame id="2:86845" name=" " x="10" y="320" width="1417" height="715">
+    <frame id="2:86845" name=" " x="10" y="320" width="1417" height="871">
       <frame id="2:86846" name="Empty" x="80" y="80" width="640" height="555">
         <symbol id="2:86847" name="Size=default, Custom=None" x="24" y="24" width="600" height="130" />
         <symbol id="2:86855" name="Size=normal, Custom=None" x="24" y="178" width="600" height="134" />
@@ -13,6 +13,78 @@
         <symbol id="2:86892" name="Type=simple" x="264" y="20" width="64" height="40" />
         <symbol id="2:86898" name="Type=custom" x="388" y="20" width="128.9488525390625" height="79.3431625366211" />
         <symbol id="103:4432" name="Type=closed-job" x="20" y="191" width="134" height="100" />
+      </frame>
+      <frame id="178:916" name="Empty Image / Closed Job" x="800" y="431" width="537" height="360">
+        <symbol id="178:912" name="Size=card" x="54" y="20" width="134" height="100" />
+        <symbol id="178:913" name="Size=compact" x="350" y="45" width="67" height="50" />
+        <symbol id="178:914" name="Size=panel" x="20" y="165" width="201" height="150" />
+        <symbol id="178:915" name="Size=page" x="249" y="140" width="268" height="200" />
+      </frame>
+    </frame>
+    <frame id="179:1232" name="职位已关闭 · 插图尺寸 / Closed Job · Size" x="10" y="1201" width="1417" height="495">
+      <frame id="179:1233" name="尺寸选择" x="80" y="40" width="1257" height="62">
+        <frame id="179:1234" name="标题" x="0" y="0" width="293" height="62">
+          <text id="179:1235" name="组件链接" x="0" y="0" width="202" height="22" />
+          <text id="179:1236" name="职位已关闭 · 插图尺寸" x="0" y="26" width="293" height="36" />
+        </frame>
+        <text id="179:1237" name="按空状态所在的容器选择 Size。整页中的卡片仍使用 card。" x="887" y="19.5" width="370" height="23" />
+      </frame>
+      <frame id="179:1238" name="容器尺寸对照" x="80" y="134" width="1257" height="313">
+        <frame id="179:1239" name="紧凑区 / compact" x="0" y="0" width="313" height="313">
+          <frame id="179:1240" name="插图" x="0" y="0" width="313" height="208">
+            <instance id="179:1241" name="Empty Image / Closed Job" x="123" y="79" width="67" height="50" />
+          </frame>
+          <frame id="179:1566" name="应用说明" x="0" y="232" width="313" height="81">
+            <frame id="179:1567" name="容器与变体名称" x="96" y="0" width="121" height="28">
+              <text id="179:1568" name="紧凑区" x="0" y="0" width="54" height="28" />
+              <text id="179:1569" name="compact" x="62" y="3" width="59" height="22" />
+            </frame>
+            <text id="179:1570" name="67 × 50 px" x="114.5" y="32" width="84" height="22" />
+            <text id="179:1571" name="下拉结果、窄侧栏" x="100.5" y="58" width="112" height="23" />
+          </frame>
+        </frame>
+        <rounded-rectangle id="179:1572" name="分隔线" x="313" y="10" width="1" height="293" />
+        <frame id="179:1573" name="卡片 / card" x="314" y="0" width="314" height="313">
+          <frame id="179:1574" name="插图" x="0" y="0" width="314" height="208">
+            <instance id="179:1575" name="Empty Image / Closed Job" x="90" y="54" width="134" height="100" />
+          </frame>
+          <frame id="179:1657" name="应用说明" x="0" y="232" width="314" height="81">
+            <frame id="179:1658" name="容器与变体名称" x="118" y="0" width="78" height="28">
+              <text id="179:1659" name="卡片" x="0" y="0" width="36" height="28" />
+              <text id="179:1660" name="card" x="44" y="3" width="34" height="22" />
+            </frame>
+            <text id="179:1661" name="134 × 100 px" x="106.5" y="32" width="101" height="22" />
+            <text id="179:1662" name="职位卡片、仪表盘区块" x="87" y="58" width="140" height="23" />
+          </frame>
+        </frame>
+        <rounded-rectangle id="179:1663" name="分隔线" x="628" y="10" width="1" height="293" />
+        <frame id="179:1664" name="面板 / panel" x="629" y="0" width="314" height="313">
+          <frame id="179:1665" name="插图" x="0" y="0" width="314" height="208">
+            <instance id="179:1666" name="Empty Image / Closed Job" x="56.5" y="29" width="201" height="150" />
+          </frame>
+          <frame id="179:1829" name="应用说明" x="0" y="232" width="314" height="81">
+            <frame id="179:1830" name="容器与变体名称" x="114" y="0" width="86" height="28">
+              <text id="179:1831" name="面板" x="0" y="0" width="36" height="28" />
+              <text id="179:1832" name="panel" x="44" y="3" width="42" height="22" />
+            </frame>
+            <text id="179:1833" name="201 × 150 px" x="106.5" y="32" width="101" height="22" />
+            <text id="179:1834" name="弹窗、抽屉的主内容区" x="87" y="58" width="140" height="23" />
+          </frame>
+        </frame>
+        <rounded-rectangle id="179:1835" name="分隔线" x="943" y="10" width="1" height="293" />
+        <frame id="179:1836" name="整页 / page" x="944" y="0" width="313" height="313">
+          <frame id="179:1837" name="插图" x="0" y="0" width="313" height="208">
+            <instance id="179:1838" name="Empty Image / Closed Job" x="22.5" y="4" width="268" height="200" />
+          </frame>
+          <frame id="179:2001" name="应用说明" x="0" y="232" width="313" height="81">
+            <frame id="179:2002" name="容器与变体名称" x="117.5" y="0" width="78" height="28">
+              <text id="179:2003" name="整页" x="0" y="0" width="36" height="28" />
+              <text id="179:2004" name="page" x="44" y="3" width="34" height="22" />
+            </frame>
+            <text id="179:2005" name="268 × 200 px" x="106" y="32" width="101" height="22" />
+            <text id="179:2006" name="独占主内容区的空页面" x="86.5" y="58" width="140" height="23" />
+          </frame>
+        </frame>
       </frame>
     </frame>
   </section>

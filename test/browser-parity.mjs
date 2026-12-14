@@ -218,13 +218,20 @@ try {
       assert.ok(masks.some(mask => mask.includes(asset)), mode + " native " + selector + " → " + target);
     }
     const illustration = nativeIcons.locator('[data-bencher-empty-image="closed-job"]');
-    const dimensions = await illustration.evaluate(async img => {
-      if (!(img instanceof HTMLImageElement)) throw Error("Missing Empty illustration");
-      await img.decode();
-      const rect = img.getBoundingClientRect();
-      return [rect.width, rect.height];
-    });
-    assert.deepEqual(dimensions, [nodeValue("empty", "103:4432", "width"), nodeValue("empty", "103:4432")]);
+    const family = pages.get("empty").components.find(c => c.name === "Empty Image / Closed Job");
+    for (const { id, values: { Size } } of family.variants) {
+      await nativeIcons.locator("#art-size").selectOption(Size);
+      const measured = await illustration.evaluate(async img => {
+        if (!(img instanceof HTMLImageElement)) throw Error("Missing Empty illustration");
+        await img.decode();
+        const rect = img.getBoundingClientRect();
+        const slot = img.parentElement;
+        return [img.dataset.bencherEmptySize, rect.width, rect.height, slot.getBoundingClientRect().height,
+          slot.nextElementSibling.getBoundingClientRect().top >= rect.bottom];
+      });
+      const height = nodeValue("empty", id);
+      assert.deepEqual(measured, [Size, nodeValue("empty", id, "width"), height, height, true], mode + " " + Size);
+    }
     await nativeIcons.locator(".ant-input-clear-icon").evaluate(el => el.click());
     await page.waitForFunction(() => document.querySelector("#native-icons input").value === "");
     await nativeIcons.locator(".ant-alert button").evaluate(el => el.click());
