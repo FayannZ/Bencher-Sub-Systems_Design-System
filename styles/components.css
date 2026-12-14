@@ -31,6 +31,24 @@
   --bencher-slot-icon-size: 1em;
 }
 
+/* Segmented wraps the icon and its caption in separate spans. Center the
+   glyph itself instead of aligning its inline-block baseline to the caption. */
+[class*="-segmented-item-label"]:has(> [class*="-segmented-item-icon"] > [data-bencher-icon]) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+[class*="-segmented-item-icon"]:has(> [data-bencher-icon]) {
+  display: flex;
+  flex: none;
+}
+/* With flex layout the caption owns the overflow, including in block mode. */
+[class*="-segmented-item-icon"]:has(> [data-bencher-icon]) + span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: inherit;
+}
+
 [class*="-alert-"]:not([class*="-alert-with-description"]) > [class*="-alert-icon"] {
   font-size: var(--ws-alert-icon-size);
 }

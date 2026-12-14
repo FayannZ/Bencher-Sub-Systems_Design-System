@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
-  Modal, PageLayout, Pagination, Popconfirm, Row, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
+  Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
 
@@ -37,6 +37,22 @@ function NativeIcons() {
   </section>;
 }
 
+function SegmentedIcons() {
+  return <section id="segmented-icons">
+    {(["small", "middle", "large"] as const).map(size =>
+      <Segmented key={size} size={size} aria-label={size} options={[
+        { value: "table", icon: <Icon name="outlined/table" />, label: "表格" },
+        { value: "cards", icon: <Icon name="outlined/appstore" />, label: "卡片" },
+      ]} />)}
+    <ConfigProvider prefixCls="wt">
+      <Segmented block style={{ width: 180 }} options={[
+        { value: "long", icon: icon({ id: "segment-long", size: 16 }), label: "A long label that must truncate" },
+        { value: "icon", icon: <Icon id="segment-only" name="outlined/table" label="Table" /> },
+      ]} />
+    </ConfigProvider>
+  </section>;
+}
+
 function Examples() {
   const [api, holder] = message.useMessage();
   useEffect(() => { api.info({ content: "Message", duration: 0 }); }, [api]);
@@ -58,7 +74,7 @@ function Examples() {
     <DataTable pagination={false} columns={[{ title: "Name", dataIndex: "name" }]} dataSource={[{ key: 1, name: "Row" }]} />
     <Typography.Title>Title</Typography.Title>
     <PageLayout sidebar="Side" header="Header"><Row><Col span={12}>Cell</Col></Row></PageLayout>
-    <IconSlots /><NativeIcons />
+    <IconSlots /><NativeIcons /><SegmentedIcons />
     <div id="standalone">{icon()}</div><Input prefix={icon({ size: 23, id: "explicit" })} />
     <Space.Compact size="small"><Button id="compact" icon={icon()} /></Space.Compact>
     {(["small", "middle", "large"] as const).map(size => <div key={size} id={"tabs-" + size}>

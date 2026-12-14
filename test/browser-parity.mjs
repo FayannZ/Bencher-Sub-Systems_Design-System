@@ -154,6 +154,28 @@ try {
       await cycle.evaluate(button => button.click());
       await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => resolve())));
     }
+    // Compare actual centers, including the item hit area and the caption's line box.
+    const segmented = page.locator("#segmented-icons");
+    const slots = await segmented.locator("[data-bencher-icon]").evaluateAll(icons => icons.map(icon => {
+      const box = icon.getBoundingClientRect();
+      const item = icon.closest("label").getBoundingClientRect();
+      const text = icon.parentElement.nextElementSibling;
+      const center = rect => rect.top + rect.height / 2;
+      return {
+        id: icon.id,
+        size: [box.width, box.height],
+        offset: center(box) - center(item),
+        textOffset: text && center(box) - center(text.getBoundingClientRect()),
+        clipped: text && text.scrollWidth > text.clientWidth && getComputedStyle(text).textOverflow === "ellipsis",
+      };
+    }));
+    assert.equal(slots.length, 8);
+    for (const [i, slot] of slots.entries()) {
+      assert.equal(slot.offset, 0, mode + " Segmented icon offset " + i);
+      assert.equal(slot.textOffset, slot.id === "segment-only" ? null : 0);
+      assert.deepEqual(slot.size, slot.id === "segment-long" ? [16, 16] : [20, 20]);
+    }
+    assert.ok(slots.find(slot => slot.id === "segment-long")?.clipped, "Block Segmented must still ellipsize long labels");
     const nativeIcons = page.locator("#native-icons");
     // Check what the installed AntD components really paint, including glyphs emitted by AntD itself.
     for (const [selector, target] of [
@@ -188,7 +210,7 @@ try {
     await nativeIcons.getByText("Restore").evaluate(el => el.click());
     await nativeIcons.locator(".ant-alert:not(.ant-alert-with-description)").waitFor({ state: "visible" });
     assert.deepEqual(errors, []);
-    console.log(mode, actual.length, "Button variants and", Object.keys(expected).length, "component measurements passed");
+    console.log(mode, actual.length, "Button variants,", slots.length, "Segmented icons and", Object.keys(expected).length, "component measurements passed");
     await page.close();
   }
 } finally {
