@@ -3052,14 +3052,14 @@
                     "opacity": 1,
                     "blendMode": "NORMAL",
                     "color": {
-                      "r": 0.08627451211214066,
-                      "g": 0.46666666865348816,
+                      "r": 0.09019608050584793,
+                      "g": 0.4117647111415863,
                       "b": 1
                     },
                     "boundVariables": {
                       "color": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:2d773f54beff85ecacf8543a93e4942d2ef10bad/4213:3"
+                        "id": "VariableID:187:167925"
                       }
                     }
                   }
@@ -3771,14 +3771,14 @@
           "opacity": 1,
           "blendMode": "NORMAL",
           "color": {
-            "r": 0.08627451211214066,
-            "g": 0.46666666865348816,
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
             "b": 1
           },
           "boundVariables": {
             "color": {
               "type": "VARIABLE_ALIAS",
-              "id": "VariableID:2d773f54beff85ecacf8543a93e4942d2ef10bad/4213:3"
+              "id": "VariableID:187:167925"
             }
           }
         }
@@ -3790,7 +3790,7 @@
         "fills": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2d773f54beff85ecacf8543a93e4942d2ef10bad/4213:3"
+            "id": "VariableID:187:167925"
           }
         ],
         "fontSize": [

@@ -58,6 +58,35 @@ for (const [mode, config] of [["Light", bencherTheme], ["Dark", bencherDarkTheme
   });
 }
 
+test("brand aliases resolve to the same primary in both Figma theme tables", () => {
+  const { variables, collection } = JSON.parse(readFileSync(new URL("../tokens/brand.json", import.meta.url)));
+  const byId = new Map(variables.map(v => [v.id, v]));
+  const value = v => v.valuesByMode[collection.defaultModeId];
+  const base = variables.find(v => v.name === "identity/blue");
+  const { r, g, b } = value(base);
+  const primary = new FastColor({ r: Math.round(r * 255), g: Math.round(g * 255), b: Math.round(b * 255) });
+  const aliases = new Set();
+  for (const variable of variables) {
+    let current = variable;
+    const seen = new Set();
+    while (value(current).type === "VARIABLE_ALIAS") {
+      assert.ok(!seen.has(current.id), "Circular brand alias " + variable.name);
+      seen.add(current.id);
+      current = byId.get(value(current).id);
+      assert.ok(current, "Missing brand alias target " + variable.name);
+    }
+    if (current !== base) continue;
+    aliases.add(variable.name);
+    if (!definitions.has(variable.name)) continue;
+    for (const mode of ["Light", "Dark"]) {
+      compare(resolve(variable.name, mode), primary.toHexString(), mode + " " + variable.name);
+    }
+  }
+  for (const name of ["colorPrimaryBase", "colorPrimary", "colorPrimaryText", "colorLink", "blue/6"]) {
+    assert.ok(aliases.has(name), name + " must follow identity/blue");
+  }
+});
+
 test("published brand variables and type classes match all Figma brand modes and text styles", () => {
   const json = path => JSON.parse(readFileSync(new URL("../" + path, import.meta.url)));
   const { variables, collection } = json("tokens/brand.json");
@@ -67,6 +96,7 @@ test("published brand variables and type classes match all Figma brand modes and
   for (const variable of variables) {
     const value = variable.valuesByMode[collection.defaultModeId];
     const actual = properties.get(key(variable.name));
+    if (variable.codeSyntax.WEB) assert.equal(variable.codeSyntax.WEB, "var(" + key(variable.name) + ")");
     if (value.type === "VARIABLE_ALIAS") {
       assert.equal(actual, "var(" + key(variables.find(v => v.id === value.id).name) + ")");
     } else if (variable.type === "COLOR") {

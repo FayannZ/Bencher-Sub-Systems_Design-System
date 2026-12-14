@@ -45,8 +45,8 @@
 <path d="M110 420H670V466H110V420Z"/>
 </mask>
 <path d="M670 466V465H110V466V467H670V466Z" fill="#F0F0F0" mask="url(#path-34-inside-1_2_75719)"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="110" y="447.977">Tab 1</tspan></text>
-<line x1="110" y1="465" x2="145" y2="465" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="110" y="447.977">Tab 1</tspan></text>
+<line x1="110" y1="465" x2="145" y2="465" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="177" y="447.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="246" y="447.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="315" y="447.977">Tab 4</tspan></text>
@@ -56,8 +56,8 @@
 </mask>
 <path d="M670 1572V1571H110V1572V1573H670V1572Z" fill="#F0F0F0" mask="url(#path-42-inside-2_2_75719)"/>
 <g clip-path="url(#clip3_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="234.5" y="1553.98">Tab 1</tspan></text>
-<line x1="234.5" y1="1571" x2="269.5" y2="1571" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="234.5" y="1553.98">Tab 1</tspan></text>
+<line x1="234.5" y1="1571" x2="269.5" y2="1571" stroke-width="2" stroke="#1769FF"/>
 </g>
 <g clip-path="url(#clip4_2_75719)">
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="301.5" y="1553.98">Tab 2</tspan></text>
@@ -76,7 +76,7 @@
 </mask>
 <path d="M1315 460V459H755V460V461H1315V460Z" fill="#F0F0F0" mask="url(#path-50-inside-3_2_75719)"/>
 <path d="M755 428C755 423.582 758.582 420 763 420H816C820.418 420 824 423.582 824 428V460H755V428Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="445.477">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="445.477">Tab 1</tspan></text>
 <mask id="path-54-inside-4_2_75719" fill="white">
 <path d="M826 428C826 423.582 829.582 420 834 420H889C893.418 420 897 423.582 897 428V460H826V428Z"/>
 </mask>
@@ -106,7 +106,7 @@
 </mask>
 <path d="M1315 1566V1565H755V1566V1567H1315V1566Z" fill="#F0F0F0" mask="url(#path-66-inside-8_2_75719)"/>
 <path d="M854.5 1534C854.5 1529.58 858.082 1526 862.5 1526H915.5C919.918 1526 923.5 1529.58 923.5 1534V1566H854.5V1534Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="871.5" y="1551.48">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="871.5" y="1551.48">Tab 1</tspan></text>
 <mask id="path-70-inside-9_2_75719" fill="white">
 <path d="M925.5 1534C925.5 1529.58 929.082 1526 933.5 1526H988.5C992.918 1526 996.5 1529.58 996.5 1534V1566H925.5V1534Z"/>
 </mask>
@@ -131,14 +131,14 @@
 <path d="M1144.5 1534C1144.5 1529.58 1148.08 1526 1152.5 1526H1207.5C1211.92 1526 1215.5 1529.58 1215.5 1534V1566H1144.5V1534Z" fill="black" fill-opacity="0.02"/>
 <path d="M1215.5 1566V1567H1216.5V1566H1215.5ZM1144.5 1566H1143.5V1567H1144.5V1566ZM1152.5 1526V1527H1207.5V1526V1525H1152.5V1526ZM1215.5 1534H1214.5V1566H1215.5H1216.5V1534H1215.5ZM1215.5 1566V1565H1144.5V1566V1567H1215.5V1566ZM1144.5 1566H1145.5V1534H1144.5H1143.5V1566H1144.5ZM1207.5 1526V1527C1211.37 1527 1214.5 1530.13 1214.5 1534H1215.5H1216.5C1216.5 1529.03 1212.47 1525 1207.5 1525V1526ZM1152.5 1526V1525C1147.53 1525 1143.5 1529.03 1143.5 1534H1144.5H1145.5C1145.5 1530.13 1148.63 1527 1152.5 1527V1526Z" fill="#F0F0F0" mask="url(#path-79-inside-12_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1161.5" y="1550.98">Tab 5</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="136.403" y="875.977">Tab 1</tspan></text>
-<line x1="194" y1="852" x2="194" y2="890" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="136.403" y="875.977">Tab 1</tspan></text>
+<line x1="194" y1="852" x2="194" y2="890" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.426" y="929.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.262" y="983.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.146" y="1037.98">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.323" y="1091.98">Tab 5</tspan></text>
 <path d="M755 860C755 855.582 758.582 852 763 852H826V892H763C758.582 892 755 888.418 755 884V860Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="775" y="876.977">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="775" y="876.977">Tab 1</tspan></text>
 <mask id="path-92-inside-13_2_75719" fill="white">
 <path d="M755 902C755 897.582 758.582 894 763 894H826V934H763C758.582 934 755 930.418 755 926V902Z"/>
 </mask>
@@ -163,14 +163,14 @@
 <path d="M755 1028C755 1023.58 758.582 1020 763 1020H826V1060H763C758.582 1060 755 1056.42 755 1052V1028Z" fill="black" fill-opacity="0.02"/>
 <path d="M826 1020H827V1019H826V1020ZM826 1060V1061H827V1060H826ZM763 1020V1021H826V1020V1019H763V1020ZM826 1020H825V1060H826H827V1020H826ZM826 1060V1059H763V1060V1061H826V1060ZM755 1052H756V1028H755H754V1052H755ZM763 1060V1059C759.134 1059 756 1055.87 756 1052H755H754C754 1056.97 758.029 1061 763 1061V1060ZM763 1020V1019C758.029 1019 754 1023.03 754 1028H755H756C756 1024.13 759.134 1021 763 1021V1020Z" fill="#F0F0F0" mask="url(#path-101-inside-16_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="1044.98">Tab 5</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.403" y="1184.98">Tab 1</tspan></text>
-<line x1="111" y1="1161" x2="111" y2="1199" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.403" y="1184.98">Tab 1</tspan></text>
+<line x1="111" y1="1161" x2="111" y2="1199" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.426" y="1238.98">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.262" y="1292.98">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.146" y="1346.98">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="134.323" y="1400.98">Tab 5</tspan></text>
 <path d="M755 1161H818C822.418 1161 826 1164.58 826 1169V1193C826 1197.42 822.418 1201 818 1201H755V1161Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="771" y="1185.98">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="771" y="1185.98">Tab 1</tspan></text>
 <mask id="path-114-inside-17_2_75719" fill="white">
 <path d="M755 1203H818C822.418 1203 826 1206.58 826 1211V1235C826 1239.42 822.418 1243 818 1243H755V1203Z"/>
 </mask>
@@ -196,15 +196,15 @@
 <path d="M755 1329V1328H754V1329H755ZM755 1369H754V1370H755V1369ZM755 1329V1330H818V1329V1328H755V1329ZM826 1337H825V1361H826H827V1337H826ZM818 1369V1368H755V1369V1370H818V1369ZM755 1369H756V1329H755H754V1369H755ZM826 1361H825C825 1364.87 821.866 1368 818 1368V1369V1370C822.971 1370 827 1365.97 827 1361H826ZM818 1329V1330C821.866 1330 825 1333.13 825 1337H826H827C827 1332.03 822.971 1328 818 1328V1329Z" fill="#F0F0F0" mask="url(#path-123-inside-20_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="1353.98">Tab 5</tspan></text>
 <g clip-path="url(#clip8_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="260.903" y="875.977">Tab 1</tspan></text>
-<line x1="318.5" y1="852" x2="318.5" y2="890" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="260.903" y="875.977">Tab 1</tspan></text>
+<line x1="318.5" y1="852" x2="318.5" y2="890" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.926" y="929.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.762" y="983.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.646" y="1037.98">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.823" y="1091.98">Tab 5</tspan></text>
 <path d="M879.5 858C879.5 854.686 882.186 852 885.5 852H950.5V888H885.5C882.186 888 879.5 885.314 879.5 882V858Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="899.5" y="874.977">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="899.5" y="874.977">Tab 1</tspan></text>
 <path d="M885.5 890.5H950V925.5H885.5C882.462 925.5 880 923.038 880 920V896C880 892.962 882.462 890.5 885.5 890.5Z" fill="black" fill-opacity="0.02"/>
 <path d="M885.5 890.5H950V925.5H885.5C882.462 925.5 880 923.038 880 920V896C880 892.962 882.462 890.5 885.5 890.5Z" stroke="#F0F0F0"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="896.5" y="912.977">Tab 2</tspan></text>
@@ -218,15 +218,15 @@
 <path d="M885.5 1004.5H950V1039.5H885.5C882.462 1039.5 880 1037.04 880 1034V1010C880 1006.96 882.462 1004.5 885.5 1004.5Z" stroke="#F0F0F0"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="896.5" y="1026.98">Tab 5</tspan></text>
 <g clip-path="url(#clip9_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.903" y="1184.98">Tab 1</tspan></text>
-<line x1="235.5" y1="1161" x2="235.5" y2="1199" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.903" y="1184.98">Tab 1</tspan></text>
+<line x1="235.5" y1="1161" x2="235.5" y2="1199" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.926" y="1238.98">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.762" y="1292.98">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.646" y="1346.98">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="258.823" y="1400.98">Tab 5</tspan></text>
 <path d="M879.5 1161H944.5C947.814 1161 950.5 1163.69 950.5 1167V1191C950.5 1194.31 947.814 1197 944.5 1197H879.5V1161Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="895.5" y="1183.98">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="895.5" y="1183.98">Tab 1</tspan></text>
 <path d="M944.5 1199.5C947.538 1199.5 950 1201.96 950 1205V1229C950 1232.04 947.538 1234.5 944.5 1234.5H880V1199.5H944.5Z" fill="black" fill-opacity="0.02"/>
 <path d="M944.5 1199.5C947.538 1199.5 950 1201.96 950 1205V1229C950 1232.04 947.538 1234.5 944.5 1234.5H880V1199.5H944.5Z" stroke="#F0F0F0"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="896.5" y="1221.98">Tab 2</tspan></text>
@@ -239,14 +239,14 @@
 <path d="M944.5 1313.5C947.538 1313.5 950 1315.96 950 1319V1343C950 1346.04 947.538 1348.5 944.5 1348.5H880V1313.5H944.5Z" fill="black" fill-opacity="0.02"/>
 <path d="M944.5 1313.5C947.538 1313.5 950 1315.96 950 1319V1343C950 1346.04 947.538 1348.5 944.5 1348.5H880V1313.5H944.5Z" stroke="#F0F0F0"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="896.5" y="1335.98">Tab 5</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="385.461" y="877.687">Tab 1</tspan></text>
-<line x1="448" y1="852" x2="448" y2="892" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="385.461" y="877.687">Tab 1</tspan></text>
+<line x1="448" y1="852" x2="448" y2="892" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.344" y="933.687">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.156" y="989.687">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.023" y="1045.69">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.227" y="1101.69">Tab 5</tspan></text>
 <path d="M1004 860C1004 855.582 1007.58 852 1012 852H1080V892H1012C1007.58 892 1004 888.418 1004 884V860Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="1024" y="878.687">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="1024" y="878.687">Tab 1</tspan></text>
 <mask id="path-172-inside-21_2_75719" fill="white">
 <path d="M1004 902C1004 897.582 1007.58 894 1012 894H1080V934H1012C1007.58 934 1004 930.418 1004 926V902Z"/>
 </mask>
@@ -272,15 +272,15 @@
 <path d="M1080 1020H1081V1019H1080V1020ZM1080 1060V1061H1081V1060H1080ZM1012 1020V1021H1080V1020V1019H1012V1020ZM1080 1020H1079V1060H1080H1081V1020H1080ZM1080 1060V1059H1012V1060V1061H1080V1060ZM1004 1052H1005V1028H1004H1003V1052H1004ZM1012 1060V1059C1008.13 1059 1005 1055.87 1005 1052H1004H1003C1003 1056.97 1007.03 1061 1012 1061V1060ZM1012 1020V1019C1007.03 1019 1003 1023.03 1003 1028H1004H1005C1005 1024.13 1008.13 1021 1012 1021V1020Z" fill="#F0F0F0" mask="url(#path-181-inside-24_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="1021" y="1046.69">Tab 5</tspan></text>
 <g clip-path="url(#clip10_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.461" y="1186.69">Tab 1</tspan></text>
-<line x1="360" y1="1161" x2="360" y2="1201" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.461" y="1186.69">Tab 1</tspan></text>
+<line x1="360" y1="1161" x2="360" y2="1201" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.344" y="1242.69">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.156" y="1298.69">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.023" y="1354.69">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="383.227" y="1410.69">Tab 5</tspan></text>
 <path d="M1004 1161H1072C1076.42 1161 1080 1164.58 1080 1169V1193C1080 1197.42 1076.42 1201 1072 1201H1004V1161Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="1020" y="1187.69">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="1020" y="1187.69">Tab 1</tspan></text>
 <mask id="path-194-inside-25_2_75719" fill="white">
 <path d="M1004 1203H1072C1076.42 1203 1080 1206.58 1080 1211V1235C1080 1239.42 1076.42 1243 1072 1243H1004V1203Z"/>
 </mask>
@@ -305,15 +305,15 @@
 <path d="M1004 1329H1072C1076.42 1329 1080 1332.58 1080 1337V1361C1080 1365.42 1076.42 1369 1072 1369H1004V1329Z" fill="black" fill-opacity="0.02"/>
 <path d="M1004 1329V1328H1003V1329H1004ZM1004 1369H1003V1370H1004V1369ZM1004 1329V1330H1072V1329V1328H1004V1329ZM1080 1337H1079V1361H1080H1081V1337H1080ZM1072 1369V1368H1004V1369V1370H1072V1369ZM1004 1369H1005V1329H1004H1003V1369H1004ZM1080 1361H1079C1079 1364.87 1075.87 1368 1072 1368V1369V1370C1076.97 1370 1081 1365.97 1081 1361H1080ZM1072 1329V1330C1075.87 1330 1079 1333.13 1079 1337H1080H1081C1081 1332.03 1076.97 1328 1072 1328V1329Z" fill="#F0F0F0" mask="url(#path-203-inside-28_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="1021" y="1355.69">Tab 5</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="110" y="661.977">Tab 1</tspan></text>
-<line x1="110" y1="635" x2="145" y2="635" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="110" y="661.977">Tab 1</tspan></text>
+<line x1="110" y1="635" x2="145" y2="635" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="177" y="661.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="246" y="661.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="315" y="661.977">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="384" y="661.977">Tab 5</tspan></text>
 <g clip-path="url(#clip11_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="234.5" y="1767.98">Tab 1</tspan></text>
-<line x1="234.5" y1="1741" x2="269.5" y2="1741" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="234.5" y="1767.98">Tab 1</tspan></text>
+<line x1="234.5" y1="1741" x2="269.5" y2="1741" stroke-width="2" stroke="#1769FF"/>
 </g>
 <g clip-path="url(#clip12_2_75719)">
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="301.5" y="1767.98">Tab 2</tspan></text>
@@ -328,7 +328,7 @@
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="508.5" y="1767.98">Tab 5</tspan></text>
 </g>
 <path d="M755 634H824V666C824 670.418 820.418 674 816 674H763C758.582 674 755 670.418 755 666V634Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="658.477">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="658.477">Tab 1</tspan></text>
 <mask id="path-223-inside-29_2_75719" fill="white">
 <path d="M826 634H897V666C897 670.418 893.418 674 889 674H834C829.582 674 826 670.418 826 666V634Z"/>
 </mask>
@@ -354,7 +354,7 @@
 <path d="M1045 634V633H1044V634H1045ZM1116 634H1117V633H1116V634ZM1045 634V635H1116V634V633H1045V634ZM1116 634H1115V666H1116H1117V634H1116ZM1108 674V673H1053V674V675H1108V674ZM1045 666H1046V634H1045H1044V666H1045ZM1053 674V673C1049.13 673 1046 669.866 1046 666H1045H1044C1044 670.971 1048.03 675 1053 675V674ZM1116 666H1115C1115 669.866 1111.87 673 1108 673V674V675C1112.97 675 1117 670.971 1117 666H1116Z" fill="#F0F0F0" mask="url(#path-232-inside-32_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1062" y="658.977">Tab 5</tspan></text>
 <path d="M854.5 1740H923.5V1772C923.5 1776.42 919.918 1780 915.5 1780H862.5C858.082 1780 854.5 1776.42 854.5 1772V1740Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="871.5" y="1764.48">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="871.5" y="1764.48">Tab 1</tspan></text>
 <mask id="path-238-inside-33_2_75719" fill="white">
 <path d="M925.5 1740H996.5V1772C996.5 1776.42 992.918 1780 988.5 1780H933.5C929.082 1780 925.5 1776.42 925.5 1772V1740Z"/>
 </mask>
@@ -383,8 +383,8 @@
 <path d="M110 486H670V524H110V486Z"/>
 </mask>
 <path d="M670 524V523H110V524V525H670V524Z" fill="#F0F0F0" mask="url(#path-250-inside-37_2_75719)"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="110" y="509.977">Tab 1</tspan></text>
-<line x1="110" y1="523" x2="145" y2="523" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="110" y="509.977">Tab 1</tspan></text>
+<line x1="110" y1="523" x2="145" y2="523" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="177" y="509.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="246" y="509.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="315" y="509.977">Tab 4</tspan></text>
@@ -394,8 +394,8 @@
 </mask>
 <path d="M670 1630V1629H110V1630V1631H670V1630Z" fill="#F0F0F0" mask="url(#path-258-inside-38_2_75719)"/>
 <g clip-path="url(#clip16_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="234.5" y="1615.98">Tab 1</tspan></text>
-<line x1="234.5" y1="1629" x2="269.5" y2="1629" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="234.5" y="1615.98">Tab 1</tspan></text>
+<line x1="234.5" y1="1629" x2="269.5" y2="1629" stroke-width="2" stroke="#1769FF"/>
 </g>
 <g clip-path="url(#clip17_2_75719)">
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="301.5" y="1615.98">Tab 2</tspan></text>
@@ -418,7 +418,7 @@
 </mask>
 <path d="M755 492C755 488.686 757.686 486 761 486H818C821.314 486 824 488.686 824 492V522H755V492Z" fill="white"/>
 <path d="M754 492C754 488.134 757.134 485 761 485H818C821.866 485 825 488.134 825 492H823C823 489.239 820.761 487 818 487H761C758.239 487 756 489.239 756 492H754ZM824 522H755H824ZM754 522V492C754 488.134 757.134 485 761 485V487C758.239 487 756 489.239 756 492V522H754ZM818 485C821.866 485 825 488.134 825 492V522H823V492C823 489.239 820.761 487 818 487V485Z" fill="#F0F0F0" mask="url(#path-268-inside-40_2_75719)"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="509.477">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="509.477">Tab 1</tspan></text>
 <path d="M832 486.5H891C894.038 486.5 896.5 488.962 896.5 492V521.5H826.5V492C826.5 488.962 828.962 486.5 832 486.5Z" fill="black" fill-opacity="0.02"/>
 <path d="M832 486.5H891C894.038 486.5 896.5 488.962 896.5 492V521.5H826.5V492C826.5 488.962 828.962 486.5 832 486.5Z" stroke="#F0F0F0"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="843" y="508.977">Tab 2</tspan></text>
@@ -440,7 +440,7 @@
 </mask>
 <path d="M854.5 1598C854.5 1594.69 857.186 1592 860.5 1592H917.5C920.814 1592 923.5 1594.69 923.5 1598V1628H854.5V1598Z" fill="white"/>
 <path d="M853.5 1598C853.5 1594.13 856.634 1591 860.5 1591H917.5C921.366 1591 924.5 1594.13 924.5 1598H922.5C922.5 1595.24 920.261 1593 917.5 1593H860.5C857.739 1593 855.5 1595.24 855.5 1598H853.5ZM923.5 1628H854.5H923.5ZM853.5 1628V1598C853.5 1594.13 856.634 1591 860.5 1591V1593C857.739 1593 855.5 1595.24 855.5 1598V1628H853.5ZM917.5 1591C921.366 1591 924.5 1594.13 924.5 1598V1628H922.5V1598C922.5 1595.24 920.261 1593 917.5 1593V1591Z" fill="#F0F0F0" mask="url(#path-281-inside-42_2_75719)"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="871.5" y="1615.48">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="871.5" y="1615.48">Tab 1</tspan></text>
 <path d="M931.5 1592.5H990.5C993.538 1592.5 996 1594.96 996 1598V1627.5H926V1598C926 1594.96 928.462 1592.5 931.5 1592.5Z" fill="black" fill-opacity="0.02"/>
 <path d="M931.5 1592.5H990.5C993.538 1592.5 996 1594.96 996 1598V1627.5H926V1598C926 1594.96 928.462 1592.5 931.5 1592.5Z" stroke="#F0F0F0"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="942.5" y="1614.98">Tab 2</tspan></text>
@@ -453,15 +453,15 @@
 <path d="M1150.5 1592.5H1209.5C1212.54 1592.5 1215 1594.96 1215 1598V1627.5H1145V1598C1145 1594.96 1147.46 1592.5 1150.5 1592.5Z" fill="black" fill-opacity="0.02"/>
 <path d="M1150.5 1592.5H1209.5C1212.54 1592.5 1215 1594.96 1215 1598V1627.5H1145V1598C1145 1594.96 1147.46 1592.5 1150.5 1592.5Z" stroke="#F0F0F0"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1161.5" y="1614.98">Tab 5</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="110" y="723.977">Tab 1</tspan></text>
-<line x1="110" y1="701" x2="145" y2="701" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="110" y="723.977">Tab 1</tspan></text>
+<line x1="110" y1="701" x2="145" y2="701" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="177" y="723.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="246" y="723.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="315" y="723.977">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="384" y="723.977">Tab 5</tspan></text>
 <g clip-path="url(#clip21_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="234.5" y="1829.98">Tab 1</tspan></text>
-<line x1="234.5" y1="1807" x2="269.5" y2="1807" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="234.5" y="1829.98">Tab 1</tspan></text>
+<line x1="234.5" y1="1807" x2="269.5" y2="1807" stroke-width="2" stroke="#1769FF"/>
 </g>
 <g clip-path="url(#clip22_2_75719)">
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="301.5" y="1829.98">Tab 2</tspan></text>
@@ -476,7 +476,7 @@
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="508.5" y="1829.98">Tab 5</tspan></text>
 </g>
 <path d="M755 700H824V732C824 736.418 820.418 740 816 740H763C758.582 740 755 736.418 755 732V700Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="724.477">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="772" y="724.477">Tab 1</tspan></text>
 <mask id="path-309-inside-43_2_75719" fill="white">
 <path d="M826 700H897V732C897 736.418 893.418 740 889 740H834C829.582 740 826 736.418 826 732V700Z"/>
 </mask>
@@ -502,7 +502,7 @@
 <path d="M1045 700V699H1044V700H1045ZM1116 700H1117V699H1116V700ZM1045 700V701H1116V700V699H1045V700ZM1116 700H1115V732H1116H1117V700H1116ZM1108 740V739H1053V740V741H1108V740ZM1045 732H1046V700H1045H1044V732H1045ZM1053 740V739C1049.13 739 1046 735.866 1046 732H1045H1044C1044 736.971 1048.03 741 1053 741V740ZM1116 732H1115C1115 735.866 1111.87 739 1108 739V740V741C1112.97 741 1117 736.971 1117 732H1116Z" fill="#F0F0F0" mask="url(#path-318-inside-46_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1062" y="724.977">Tab 5</tspan></text>
 <path d="M854.5 1806H923.5V1838C923.5 1842.42 919.918 1846 915.5 1846H862.5C858.082 1846 854.5 1842.42 854.5 1838V1806Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="871.5" y="1830.48">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="871.5" y="1830.48">Tab 1</tspan></text>
 <mask id="path-324-inside-47_2_75719" fill="white">
 <path d="M925.5 1806H996.5V1838C996.5 1842.42 992.918 1846 988.5 1846H933.5C929.082 1846 925.5 1842.42 925.5 1838V1806Z"/>
 </mask>
@@ -532,8 +532,8 @@
 </mask>
 <path d="M670 600V599H110V600V601H670V600Z" fill="#F0F0F0" mask="url(#path-336-inside-51_2_75719)"/>
 <g clip-path="url(#clip26_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="110" y="577.687">Tab 1</tspan></text>
-<line x1="109.628" y1="599" x2="150" y2="599" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="110" y="577.687">Tab 1</tspan></text>
+<line x1="109.628" y1="599" x2="150" y2="599" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="182" y="577.687">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="256" y="577.687">Tab 3</tspan></text>
@@ -544,8 +544,8 @@
 </mask>
 <path d="M670 1706V1705H110V1706V1707H670V1706Z" fill="#F0F0F0" mask="url(#path-344-inside-52_2_75719)"/>
 <g clip-path="url(#clip27_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="222" y="1683.69">Tab 1</tspan></text>
-<line x1="221.628" y1="1705" x2="262" y2="1705" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="222" y="1683.69">Tab 1</tspan></text>
+<line x1="221.628" y1="1705" x2="262" y2="1705" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="294" y="1683.69">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="368" y="1683.69">Tab 3</tspan></text>
@@ -556,7 +556,7 @@
 </mask>
 <path d="M1315 584V583H755V584V585H1315V584Z" fill="#F0F0F0" mask="url(#path-352-inside-53_2_75719)"/>
 <path d="M755 552C755 547.582 758.582 544 763 544H821C825.418 544 829 547.582 829 552V584H755V552Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="772" y="571.187">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="772" y="571.187">Tab 1</tspan></text>
 <mask id="path-356-inside-54_2_75719" fill="white">
 <path d="M831 552C831 547.582 834.582 544 839 544H899C903.418 544 907 547.582 907 552V584H831V552Z"/>
 </mask>
@@ -586,7 +586,7 @@
 </mask>
 <path d="M1315 1690V1689H755V1690V1691H1315V1690Z" fill="#F0F0F0" mask="url(#path-368-inside-58_2_75719)"/>
 <path d="M842 1658C842 1653.58 845.582 1650 850 1650H908C912.418 1650 916 1653.58 916 1658V1690H842V1658Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="859" y="1677.19">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="859" y="1677.19">Tab 1</tspan></text>
 <mask id="path-372-inside-59_2_75719" fill="white">
 <path d="M918 1658C918 1653.58 921.582 1650 926 1650H986C990.418 1650 994 1653.58 994 1658V1690H918V1658Z"/>
 </mask>
@@ -612,23 +612,23 @@
 <path d="M1228 1690V1691H1229V1690H1228ZM1152 1690H1151V1691H1152V1690ZM1160 1650V1651H1220V1650V1649H1160V1650ZM1228 1658H1227V1690H1228H1229V1658H1228ZM1228 1690V1689H1152V1690V1691H1228V1690ZM1152 1690H1153V1658H1152H1151V1690H1152ZM1220 1650V1651C1223.87 1651 1227 1654.13 1227 1658H1228H1229C1229 1653.03 1224.97 1649 1220 1649V1650ZM1160 1650V1649C1155.03 1649 1151 1653.03 1151 1658H1152H1153C1153 1654.13 1156.13 1651 1160 1651V1650Z" fill="#F0F0F0" mask="url(#path-381-inside-62_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="1169" y="1676.69">Tab 5</tspan></text>
 <g clip-path="url(#clip28_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="110" y="791.687">Tab 1</tspan></text>
-<line x1="109.628" y1="759" x2="150" y2="759" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="110" y="791.687">Tab 1</tspan></text>
+<line x1="109.628" y1="759" x2="150" y2="759" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="182" y="791.687">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="256" y="791.687">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="330" y="791.687">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="404" y="791.687">Tab 5</tspan></text>
 <g clip-path="url(#clip29_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="222" y="1897.69">Tab 1</tspan></text>
-<line x1="221.628" y1="1865" x2="262" y2="1865" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="222" y="1897.69">Tab 1</tspan></text>
+<line x1="221.628" y1="1865" x2="262" y2="1865" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="294" y="1897.69">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="368" y="1897.69">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="442" y="1897.69">Tab 4</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="516" y="1897.69">Tab 5</tspan></text>
 <path d="M755 758H829V790C829 794.418 825.418 798 821 798H763C758.582 798 755 794.418 755 790V758Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="772" y="784.187">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="772" y="784.187">Tab 1</tspan></text>
 <mask id="path-401-inside-63_2_75719" fill="white">
 <path d="M831 758H907V790C907 794.418 903.418 798 899 798H839C834.582 798 831 794.418 831 790V758Z"/>
 </mask>
@@ -654,7 +654,7 @@
 <path d="M1065 758V757H1064V758H1065ZM1141 758H1142V757H1141V758ZM1065 758V759H1141V758V757H1065V758ZM1141 758H1140V790H1141H1142V758H1141ZM1133 798V797H1073V798V799H1133V798ZM1065 790H1066V758H1065H1064V790H1065ZM1073 798V797C1069.13 797 1066 793.866 1066 790H1065H1064C1064 794.971 1068.03 799 1073 799V798ZM1141 790H1140C1140 793.866 1136.87 797 1133 797V798V799C1137.97 799 1142 794.971 1142 790H1141Z" fill="#F0F0F0" mask="url(#path-410-inside-66_2_75719)"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="1082" y="784.687">Tab 5</tspan></text>
 <path d="M842 1864H916V1896C916 1900.42 912.418 1904 908 1904H850C845.582 1904 842 1900.42 842 1896V1864Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="859" y="1890.19">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="859" y="1890.19">Tab 1</tspan></text>
 <mask id="path-416-inside-67_2_75719" fill="white">
 <path d="M918 1864H994V1896C994 1900.42 990.418 1904 986 1904H926C921.582 1904 918 1900.42 918 1896V1864Z"/>
 </mask>
@@ -686,8 +686,8 @@
 <path d="M1435 420H1995V466H1435V420Z"/>
 </mask>
 <path d="M1995 466V465H1435V466V467H1995V466Z" fill="#F0F0F0" mask="url(#path-429-inside-71_2_75719)"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1435" y="447.977">Tab 1</tspan></text>
-<line x1="1435" y1="465" x2="1470" y2="465" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1435" y="447.977">Tab 1</tspan></text>
+<line x1="1435" y1="465" x2="1470" y2="465" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1502" y="447.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1571" y="447.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1640" y="447.977">Tab 4</tspan></text>
@@ -706,7 +706,7 @@
 </mask>
 <path d="M2640 460V459H2080V460V461H2640V460Z" fill="#F0F0F0" mask="url(#path-439-inside-72_2_75719)"/>
 <path d="M2080 428C2080 423.582 2083.58 420 2088 420H2141C2145.42 420 2149 423.582 2149 428V460H2080V428Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2097" y="445.477">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2097" y="445.477">Tab 1</tspan></text>
 <mask id="path-443-inside-73_2_75719" fill="white">
 <path d="M2151 428C2151 423.582 2154.58 420 2159 420H2214C2218.42 420 2222 423.582 2222 428V460H2151V428Z"/>
 </mask>
@@ -751,8 +751,8 @@
 <path d="M1435 618H1995V664H1435V618Z"/>
 </mask>
 <path d="M1995 664V663H1435V664V665H1995V664Z" fill="#F0F0F0" mask="url(#path-459-inside-77_2_75719)"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1435" y="645.977">Tab 1</tspan></text>
-<line x1="1435" y1="663" x2="1470" y2="663" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1435" y="645.977">Tab 1</tspan></text>
+<line x1="1435" y1="663" x2="1470" y2="663" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1502" y="645.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1571" y="645.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1640" y="645.977">Tab 4</tspan></text>
@@ -771,7 +771,7 @@
 </mask>
 <path d="M2640 658V657H2080V658V659H2640V658Z" fill="#F0F0F0" mask="url(#path-469-inside-78_2_75719)"/>
 <path d="M2080 626C2080 621.582 2083.58 618 2088 618H2141C2145.42 618 2149 621.582 2149 626V658H2080V626Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2097" y="643.477">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2097" y="643.477">Tab 1</tspan></text>
 <mask id="path-473-inside-79_2_75719" fill="white">
 <path d="M2151 626C2151 621.582 2154.58 618 2159 618H2214C2218.42 618 2222 621.582 2222 626V658H2151V626Z"/>
 </mask>
@@ -798,8 +798,8 @@
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2387" y="642.977">Tab 5</tspan></text>
 </g>
 <g clip-path="url(#clip38_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1461.4" y="716.977">Tab 1</tspan></text>
-<line x1="1519" y1="693" x2="1519" y2="731" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1461.4" y="716.977">Tab 1</tspan></text>
+<line x1="1519" y1="693" x2="1519" y2="731" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1459.43" y="770.977">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1459.26" y="824.977">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1459.15" y="878.977">Tab 4</tspan></text>
@@ -814,7 +814,7 @@
 </g>
 <g clip-path="url(#clip40_2_75719)">
 <path d="M2080 701C2080 696.582 2083.58 693 2088 693H2151V733H2088C2083.58 733 2080 729.418 2080 725V701Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2100" y="717.977">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2100" y="717.977">Tab 1</tspan></text>
 <mask id="path-497-inside-83_2_75719" fill="white">
 <path d="M2080 743C2080 738.582 2083.58 735 2088 735H2151V775H2088C2083.58 775 2080 771.418 2080 767V743Z"/>
 </mask>
@@ -855,8 +855,8 @@
 <text fill="#EB2F96" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1647.5" y="1005.98">Slot</tspan></text>
 </g>
 </g>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1934.4" y="999.977">Tab 1</tspan></text>
-<line x1="1911" y1="976" x2="1911" y2="1014" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1934.4" y="999.977">Tab 1</tspan></text>
+<line x1="1911" y1="976" x2="1911" y2="1014" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1934.43" y="1053.98">Tab 2</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1934.26" y="1107.98">Tab 3</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1934.15" y="1161.98">Tab 4</tspan></text>
@@ -871,7 +871,7 @@
 </g>
 </g>
 <path d="M2569 976H2632C2636.42 976 2640 979.582 2640 984V1008C2640 1012.42 2636.42 1016 2632 1016H2569V976Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2585" y="1000.98">Tab 1</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="2585" y="1000.98">Tab 1</tspan></text>
 <mask id="path-525-inside-87_2_75719" fill="white">
 <path d="M2569 1018H2632C2636.42 1018 2640 1021.58 2640 1026V1050C2640 1054.42 2636.42 1058 2632 1058H2569V1018Z"/>
 </mask>
@@ -921,12 +921,12 @@
 <text fill="#4096FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3171.25" y="622.977">Tab</tspan></text>
 </g>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3306" y="622.977">Tab</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3454" y="306.977">Tab</tspan></text>
-<line x1="3454" y1="324" x2="3478" y2="324" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3454" y="306.977">Tab</tspan></text>
+<line x1="3454" y1="324" x2="3478" y2="324" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3606" y="306.977">Tab</tspan></text>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3606" y="622.977">Tab</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3454" y="622.977">Tab</tspan></text>
-<line x1="3454" y1="596" x2="3478" y2="596" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3454" y="622.977">Tab</tspan></text>
+<line x1="3454" y1="596" x2="3478" y2="596" stroke-width="2" stroke="#1769FF"/>
 <g clip-path="url(#clip50_2_75719)">
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3060.5" y="376.977">Tab</tspan></text>
 </g>
@@ -941,13 +941,13 @@
 <text fill="#4096FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3171.25" y="679.227">Tab</tspan></text>
 </g>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3306" y="679.227">Tab</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3454" y="376.977">Tab</tspan></text>
-<line x1="3454" y1="390" x2="3478" y2="390" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3454" y="376.977">Tab</tspan></text>
+<line x1="3454" y1="390" x2="3478" y2="390" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3606" y="376.977">Tab</tspan></text>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3606" y="679.227">Tab</tspan></text>
 <g clip-path="url(#clip54_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3454" y="679.227">Tab</tspan></text>
-<line x1="3454" y1="656.25" x2="3478" y2="656.25" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3454" y="679.227">Tab</tspan></text>
+<line x1="3454" y1="656.25" x2="3478" y2="656.25" stroke-width="2" stroke="#1769FF"/>
 </g>
 <g clip-path="url(#clip55_2_75719)">
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3060.5" y="452.687">Tab</tspan></text>
@@ -964,51 +964,51 @@
 </g>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3306" y="739.187">Tab</tspan></text>
 <g clip-path="url(#clip59_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3454" y="452.687">Tab</tspan></text>
-<line x1="3453.63" y1="474" x2="3482" y2="474" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3454" y="452.687">Tab</tspan></text>
+<line x1="3453.63" y1="474" x2="3482" y2="474" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3606" y="452.687">Tab</tspan></text>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3606" y="739.187">Tab</tspan></text>
 <g clip-path="url(#clip60_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3454" y="739.187">Tab</tspan></text>
-<line x1="3453.63" y1="706.5" x2="3482" y2="706.5" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3454" y="739.187">Tab</tspan></text>
+<line x1="3453.63" y1="706.5" x2="3482" y2="706.5" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3084.62" y="883.977">Tab</tspan></text>
 <text fill="#4096FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3195.37" y="883.977">Tab</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3330.12" y="883.977">Tab</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3478.12" y="887.977">Tab</tspan></text>
-<line x1="3525" y1="864" x2="3525" y2="902" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3478.12" y="887.977">Tab</tspan></text>
+<line x1="3525" y1="864" x2="3525" y2="902" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3630.12" y="887.977">Tab</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3084.62" y="955.977">Tab</tspan></text>
 <text fill="#4096FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3195.37" y="955.977">Tab</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3330.12" y="955.977">Tab</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3478.12" y="959.977">Tab</tspan></text>
-<line x1="3525" y1="936" x2="3525" y2="974" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3478.12" y="959.977">Tab</tspan></text>
+<line x1="3525" y1="936" x2="3525" y2="974" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3630.12" y="959.977">Tab</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3084.92" y="1029.69">Tab</tspan></text>
 <text fill="#4096FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3195.67" y="1029.69">Tab</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3330.42" y="1029.69">Tab</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3478.42" y="1033.69">Tab</tspan></text>
-<line x1="3529" y1="1008" x2="3529" y2="1048" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3478.42" y="1033.69">Tab</tspan></text>
+<line x1="3529" y1="1008" x2="3529" y2="1048" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3630.42" y="1033.69">Tab</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3084.62" y="1187.98">Tab</tspan></text>
 <text fill="#4096FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3195.37" y="1187.98">Tab</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3330.12" y="1187.98">Tab</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3478.12" y="1199.98">Tab</tspan></text>
-<line x1="3455" y1="1176" x2="3455" y2="1214" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3478.12" y="1199.98">Tab</tspan></text>
+<line x1="3455" y1="1176" x2="3455" y2="1214" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3630.12" y="1199.98">Tab</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3084.62" y="1255.98">Tab</tspan></text>
 <text fill="#4096FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3195.37" y="1255.98">Tab</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3330.12" y="1255.98">Tab</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3478.12" y="1267.98">Tab</tspan></text>
-<line x1="3455" y1="1244" x2="3455" y2="1282" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3478.12" y="1267.98">Tab</tspan></text>
+<line x1="3455" y1="1244" x2="3455" y2="1282" stroke-width="2" stroke="#1769FF"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3630.12" y="1267.98">Tab</tspan></text>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3084.92" y="1325.69">Tab</tspan></text>
 <text fill="#4096FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3195.67" y="1325.69">Tab</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3330.42" y="1325.69">Tab</tspan></text>
 <g clip-path="url(#clip61_2_75719)">
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3478.42" y="1337.69">Tab</tspan></text>
-<line x1="3455" y1="1312" x2="3455" y2="1352" stroke-width="2" stroke="#1677FF"/>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3478.42" y="1337.69">Tab</tspan></text>
+<line x1="3455" y1="1312" x2="3455" y2="1352" stroke-width="2" stroke="#1769FF"/>
 </g>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3630.42" y="1337.69">Tab</tspan></text>
 <path d="M3783 262C3783 257.582 3786.58 254 3791 254H4227C4231.42 254 4235 257.582 4235 262V1039C4235 1043.42 4231.42 1047 4227 1047H3791C3786.58 1047 3783 1043.42 3783 1039V262Z" fill="#EEE1FF" fill-opacity="0.01"/>
@@ -1094,13 +1094,13 @@
 <path d="M4063.5 875V874H4062.5V875H4063.5ZM4063.5 915H4062.5V916H4063.5V915ZM4063.5 875V876H4113.5V875V874H4063.5V875ZM4121.5 883H4120.5V907H4121.5H4122.5V883H4121.5ZM4113.5 915V914H4063.5V915V916H4113.5V915ZM4063.5 915H4064.5V875H4063.5H4062.5V915H4063.5ZM4121.5 907H4120.5C4120.5 910.866 4117.37 914 4113.5 914V915V916C4118.47 916 4122.5 911.971 4122.5 907H4121.5ZM4113.5 875V876C4117.37 876 4120.5 879.134 4120.5 883H4121.5H4122.5C4122.5 878.029 4118.47 874 4113.5 874V875Z" fill="#F0F0F0" mask="url(#path-655-inside-102_2_75719)"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="4080.5" y="899.977">Tab</tspan></text>
 <path d="M3928 282C3928 277.582 3931.58 274 3936 274H3978C3982.42 274 3986 277.582 3986 282V314H3928V282Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="299.477">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="299.477">Tab</tspan></text>
 <path d="M3928 475H3986V507C3986 511.418 3982.42 515 3978 515H3936C3931.58 515 3928 511.418 3928 507V475Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="499.477">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="499.477">Tab</tspan></text>
 <path d="M3928 670C3928 665.582 3931.58 662 3936 662H3985V702H3936C3931.58 702 3928 698.418 3928 694V670Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="686.977">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="686.977">Tab</tspan></text>
 <path d="M3928 875H3977C3981.42 875 3985 878.582 3985 883V907C3985 911.418 3981.42 915 3977 915H3928V875Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3944" y="899.977">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3944" y="899.977">Tab</tspan></text>
 <mask id="path-666-inside-103_2_75719" fill="white">
 <path d="M3803 394C3803 389.582 3806.58 386 3811 386H3857C3861.42 386 3865 389.582 3865 394V426H3803V394Z"/>
 </mask>
@@ -1182,13 +1182,13 @@
 <path d="M4063.5 987V986H4062.5V987H4063.5ZM4063.5 1027H4062.5V1028H4063.5V1027ZM4063.5 987V988H4117.5V987V986H4063.5V987ZM4125.5 995H4124.5V1019H4125.5H4126.5V995H4125.5ZM4117.5 1027V1026H4063.5V1027V1028H4117.5V1027ZM4063.5 1027H4064.5V987H4063.5H4062.5V1027H4063.5ZM4125.5 1019H4124.5C4124.5 1022.87 4121.37 1026 4117.5 1026V1027V1028C4122.47 1028 4126.5 1023.97 4126.5 1019H4125.5ZM4117.5 987V988C4121.37 988 4124.5 991.134 4124.5 995H4125.5H4126.5C4126.5 990.029 4122.47 986 4117.5 986V987Z" fill="#F0F0F0" mask="url(#path-703-inside-114_2_75719)"/>
 <text fill="black" fill-opacity="0.25" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="4080.5" y="1013.69">Tab</tspan></text>
 <path d="M3928 394C3928 389.582 3931.58 386 3936 386H3982C3986.42 386 3990 389.582 3990 394V426H3928V394Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3945" y="413.187">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3945" y="413.187">Tab</tspan></text>
 <path d="M3928 587H3990V619C3990 623.418 3986.42 627 3982 627H3936C3931.58 627 3928 623.418 3928 619V587Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3945" y="613.187">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3945" y="613.187">Tab</tspan></text>
 <path d="M3928 782C3928 777.582 3931.58 774 3936 774H3989V814H3936C3931.58 814 3928 810.418 3928 806V782Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3945" y="800.687">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3945" y="800.687">Tab</tspan></text>
 <path d="M3928 987H3981C3985.42 987 3989 990.582 3989 995V1019C3989 1023.42 3985.42 1027 3981 1027H3928V987Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3944" y="1013.69">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="3944" y="1013.69">Tab</tspan></text>
 <path d="M3809 332.5H3855C3858.04 332.5 3860.5 334.962 3860.5 338V367.5H3803.5V338C3803.5 334.962 3805.96 332.5 3809 332.5Z" fill="black" fill-opacity="0.02"/>
 <path d="M3809 332.5H3855C3858.04 332.5 3860.5 334.962 3860.5 338V367.5H3803.5V338C3803.5 334.962 3805.96 332.5 3809 332.5Z" stroke="#F0F0F0"/>
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3820" y="354.977">Tab</tspan></text>
@@ -1238,13 +1238,13 @@
 </mask>
 <path d="M3928 338C3928 334.686 3930.69 332 3934 332H3980C3983.31 332 3986 334.686 3986 338V368H3928V338Z" fill="white"/>
 <path d="M3927 338C3927 334.134 3930.13 331 3934 331H3980C3983.87 331 3987 334.134 3987 338H3985C3985 335.239 3982.76 333 3980 333H3934C3931.24 333 3929 335.239 3929 338H3927ZM3986 368H3928H3986ZM3927 368V338C3927 334.134 3930.13 331 3934 331V333C3931.24 333 3929 335.239 3929 338V368H3927ZM3980 331C3983.87 331 3987 334.134 3987 338V368H3985V338C3985 335.239 3982.76 333 3980 333V331Z" fill="#F0F0F0" mask="url(#path-742-inside-115_2_75719)"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="355.477">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="355.477">Tab</tspan></text>
 <path d="M3928 533H3986V563C3986 566.314 3983.31 569 3980 569H3934C3930.69 569 3928 566.314 3928 563V533Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="555.477">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="555.477">Tab</tspan></text>
 <path d="M3928 726C3928 722.686 3930.69 720 3934 720H3985V756H3934C3930.69 756 3928 753.314 3928 750V726Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="742.977">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3945" y="742.977">Tab</tspan></text>
 <path d="M3928 933H3979C3982.31 933 3985 935.686 3985 939V963C3985 966.314 3982.31 969 3979 969H3928V933Z" fill="white"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3944" y="955.977">Tab</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="3944" y="955.977">Tab</tspan></text>
 <defs>
 <filter id="filter0_i_2_75719" x="1435" y="482" width="560" height="50" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>

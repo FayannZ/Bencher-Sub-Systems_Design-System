@@ -109,12 +109,29 @@ function GridExample() {
     </Row>
   </section>;
 }
+function PrimaryExamples() {
+  return <section id="brand-primary">
+    <span className="brand-identity" style={{ color: "var(--bencher-identity-blue)" }} />
+    <span className="brand-base" style={{ color: "var(--bencher-colorPrimaryBase)" }} />
+    <span className="workspace-primary" style={{ color: "var(--ws-color-primary)" }} />
+    <Button type="primary">Continue</Button>
+    <Typography.Link href="#docs">Docs</Typography.Link>
+    <Input aria-label="Focus border" />
+    <Tabs items={[{ key: "selected", label: "Selected" }]} />
+    <Menu selectedKeys={["first"]} items={[{ key: "first", label: "First" }]} />
+    <Switch defaultChecked />
+    <Checkbox defaultChecked>Selected</Checkbox>
+    <Pagination total={20} defaultCurrent={1} />
+  </section>;
+}
+
 function App() {
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
   return <ConfigProvider theme={dark ? bencherDarkTheme : bencherTheme}><Examples />
     <Effects mode={dark ? "dark" : "light"} />
     <GridExample />
+    <PrimaryExamples />
     {window.variants.map(({ id, color, variant, shape, size, disabled, only, state }) =>
       <Button key={id} data-id={id} data-state={state} color={color} variant={variant} size={size}
         shape={shape} disabled={disabled} startIcon={icon(only ? {size: "var(--ant-button-only-icon-size" +

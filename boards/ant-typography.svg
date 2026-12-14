@@ -6,8 +6,8 @@
 <path d="M52.3449 44.3431C52.3449 45.4998 51.4072 46.4375 50.2505 46.4375C49.0938 46.4375 48.1561 45.4998 48.1561 44.3431C48.1561 43.1864 49.0938 42.2487 50.2505 42.2487C51.4072 42.2487 52.3449 43.1864 52.3449 44.3431Z" fill="white"/>
 <path d="M57.9722 48.969C57.9722 50.1257 57.0345 51.0634 55.8778 51.0634C54.7211 51.0634 53.7834 50.1257 53.7834 48.969C53.7834 47.8123 54.7211 46.8746 55.8778 46.8746C57.0345 46.8746 57.9722 47.8123 57.9722 48.969Z" fill="white"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="16" letter-spacing="0em"><tspan x="76" y="57.6875">antuikit.com</tspan></text>
-<text fill="white" fill-opacity="0.65" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="221.031" y="119.375">- Text, Title, Paragraph, Link,</tspan></text>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="40" y="119.375">Typography </tspan></text>
+<text fill="white" fill-opacity="0.65" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="221.031" y="119.375">- Text, Title, Paragraph, Link,</tspan></text>
 <text fill="#EBEBEB" fill-opacity="0.9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="40" y="167.977">The Typography component provides a consistent system for displaying text content. It includes elements like Title, </tspan><tspan x="40" y="189.977">Paragraph, Text, and Link, offering control over hierarchy, readability, and emphasis through various styles and presets.</tspan></text>
 <path d="M40 252C40 247.582 43.5817 244 48 244H255C259.418 244 263 247.582 263 252V266C263 270.418 259.418 274 255 274H48C43.5817 274 40 270.418 40 266V252Z" fill="white" fill-opacity="0.12"/>
 <g clip-path="url(#clip1_2_10)">
@@ -304,10 +304,10 @@
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1679" y="919.977">Bencher AI</tspan></text>
 <path d="M1164 1052C1164 1047.58 1167.58 1044 1172 1044H1456C1460.42 1044 1464 1047.58 1464 1052V1246C1464 1250.42 1460.42 1254 1456 1254H1172C1167.58 1254 1164 1250.42 1164 1246V1052Z" fill="#EEE1FF" fill-opacity="0.01"/>
 <path d="M1164 1052C1164 1047.58 1167.58 1044 1172 1044H1456C1460.42 1044 1464 1047.58 1464 1052V1246C1464 1250.42 1460.42 1254 1456 1254H1172C1167.58 1254 1164 1250.42 1164 1246V1052Z" stroke="#222529" stroke-dasharray="10 5"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1188" y="1083.98">Bencher AI</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1188" y="1083.98">Bencher AI</tspan></text>
 <text fill="#69B1FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1188" y="1153.98">Bencher AI</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" letter-spacing="0em"><tspan x="1188" y="1223.98">Bencher AI</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="1327" y="1083.98">Bencher AI</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="1327" y="1083.98">Bencher AI</tspan></text>
 <text fill="#69B1FF" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="1327" y="1153.98">Bencher AI</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="1327" y="1223.98">Bencher AI</tspan></text>
 <rect width="2900" height="2017" transform="translate(90 2410)" fill="white"/>
@@ -581,10 +581,10 @@
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="SF Pro" font-size="21" font-weight="bold" letter-spacing="0em"><tspan x="1390" y="2529.96">Link</tspan></text>
 <rect x="1390" y="2550" width="305" height="210" rx="8" fill="#EEE1FF" fill-opacity="0.01"/>
 <rect x="1390" y="2550" width="305" height="210" rx="8" stroke="#222529" stroke-dasharray="10 5"/>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1414" y="2590.6">&#x4e13;&#x5bb6;&#x4f5c;&#x4e1a;&#x5e73;&#x53f0;</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1414" y="2590.6">&#x4e13;&#x5bb6;&#x4f5c;&#x4e1a;&#x5e73;&#x53f0;</tspan></text>
 <text fill="#69B1FF" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1414" y="2660.6">&#x4e13;&#x5bb6;&#x4f5c;&#x4e1a;&#x5e73;&#x53f0;</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1414" y="2730.6">&#x4e13;&#x5bb6;&#x4f5c;&#x4e1a;&#x5e73;&#x53f0;</tspan></text>
-<text fill="#1677FF" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="1554" y="2590.6">&#x4e13;&#x5bb6;&#x4f5c;&#x4e1a;&#x5e73;&#x53f0;</tspan></text>
+<text fill="#1769FF" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="1554" y="2590.6">&#x4e13;&#x5bb6;&#x4f5c;&#x4e1a;&#x5e73;&#x53f0;</tspan></text>
 <text fill="#69B1FF" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="1554" y="2660.6">&#x4e13;&#x5bb6;&#x4f5c;&#x4e1a;&#x5e73;&#x53f0;</tspan></text>
 <text fill="#0958D9" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" font-weight="bold" letter-spacing="0em"><tspan x="1554" y="2730.6">&#x4e13;&#x5bb6;&#x4f5c;&#x4e1a;&#x5e73;&#x53f0;</tspan></text>
 <path d="M3730 16C3730 7.16343 3737.16 0 3746 0H5154C5162.84 0 5170 7.16344 5170 16V574C5170 582.837 5162.84 590 5154 590H3746C3737.16 590 3730 582.837 3730 574V16Z" fill="#7A13AA"/>
@@ -599,14 +599,14 @@
 <path d="M3820 262C3820 257.582 3823.58 254 3828 254H3870C3874.42 254 3878 257.582 3878 262V492C3878 496.418 3874.42 500 3870 500H3828C3823.58 500 3820 496.418 3820 492V262Z" stroke="#222529" stroke-dasharray="10 5"/>
 <g clip-path="url(#clip23_2_10)">
 <g clip-path="url(#clip24_2_10)">
-<path d="M3849.83 278.667H3855.67C3856.31 278.667 3856.83 279.189 3856.83 279.833V285.667C3856.83 286.311 3856.31 286.833 3855.67 286.833H3849.83C3849.19 286.833 3848.67 286.311 3848.67 285.667V279.833C3848.67 279.189 3849.19 278.667 3849.83 278.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
-<path d="M3846.33 283.333C3845.69 283.333 3845.17 282.808 3845.17 282.167V276.333C3845.17 275.692 3845.69 275.167 3846.33 275.167H3852.17C3852.81 275.167 3853.33 275.692 3853.33 276.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
+<path d="M3849.83 278.667H3855.67C3856.31 278.667 3856.83 279.189 3856.83 279.833V285.667C3856.83 286.311 3856.31 286.833 3855.67 286.833H3849.83C3849.19 286.833 3848.67 286.311 3848.67 285.667V279.833C3848.67 279.189 3849.19 278.667 3849.83 278.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
+<path d="M3846.33 283.333C3845.69 283.333 3845.17 282.808 3845.17 282.167V276.333C3845.17 275.692 3845.69 275.167 3846.33 275.167H3852.17C3852.81 275.167 3853.33 275.692 3853.33 276.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
 </g>
 </g>
 <g clip-path="url(#clip25_2_10)">
 <g clip-path="url(#clip26_2_10)">
-<path d="M3849.83 342.667H3855.67C3856.31 342.667 3856.83 343.189 3856.83 343.833V349.667C3856.83 350.311 3856.31 350.833 3855.67 350.833H3849.83C3849.19 350.833 3848.67 350.311 3848.67 349.667V343.833C3848.67 343.189 3849.19 342.667 3849.83 342.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
-<path d="M3846.33 347.333C3845.69 347.333 3845.17 346.808 3845.17 346.167V340.333C3845.17 339.692 3845.69 339.167 3846.33 339.167H3852.17C3852.81 339.167 3853.33 339.692 3853.33 340.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
+<path d="M3849.83 342.667H3855.67C3856.31 342.667 3856.83 343.189 3856.83 343.833V349.667C3856.83 350.311 3856.31 350.833 3855.67 350.833H3849.83C3849.19 350.833 3848.67 350.311 3848.67 349.667V343.833C3848.67 343.189 3849.19 342.667 3849.83 342.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
+<path d="M3846.33 347.333C3845.69 347.333 3845.17 346.808 3845.17 346.167V340.333C3845.17 339.692 3845.69 339.167 3846.33 339.167H3852.17C3852.81 339.167 3853.33 339.692 3853.33 340.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
 </g>
 </g>
 <g filter="url(#filter0_ddd_2_10)">
@@ -620,8 +620,8 @@
 </g>
 <g clip-path="url(#clip28_2_10)">
 <g clip-path="url(#clip29_2_10)">
-<path d="M3849.83 406.667H3855.67C3856.31 406.667 3856.83 407.189 3856.83 407.833V413.667C3856.83 414.311 3856.31 414.833 3855.67 414.833H3849.83C3849.19 414.833 3848.67 414.311 3848.67 413.667V407.833C3848.67 407.189 3849.19 406.667 3849.83 406.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
-<path d="M3846.33 411.333C3845.69 411.333 3845.17 410.808 3845.17 410.167V404.333C3845.17 403.692 3845.69 403.167 3846.33 403.167H3852.17C3852.81 403.167 3853.33 403.692 3853.33 404.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
+<path d="M3849.83 406.667H3855.67C3856.31 406.667 3856.83 407.189 3856.83 407.833V413.667C3856.83 414.311 3856.31 414.833 3855.67 414.833H3849.83C3849.19 414.833 3848.67 414.311 3848.67 413.667V407.833C3848.67 407.189 3849.19 406.667 3849.83 406.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
+<path d="M3846.33 411.333C3845.69 411.333 3845.17 410.808 3845.17 410.167V404.333C3845.17 403.692 3845.69 403.167 3846.33 403.167H3852.17C3852.81 403.167 3853.33 403.692 3853.33 404.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
 </g>
 </g>
 <g filter="url(#filter2_ddd_2_10)">
@@ -635,8 +635,8 @@
 </g>
 <g clip-path="url(#clip31_2_10)">
 <g clip-path="url(#clip32_2_10)">
-<path d="M3849.83 470.667H3855.67C3856.31 470.667 3856.83 471.189 3856.83 471.833V477.667C3856.83 478.311 3856.31 478.833 3855.67 478.833H3849.83C3849.19 478.833 3848.67 478.311 3848.67 477.667V471.833C3848.67 471.189 3849.19 470.667 3849.83 470.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
-<path d="M3846.33 475.333C3845.69 475.333 3845.17 474.808 3845.17 474.167V468.333C3845.17 467.692 3845.69 467.167 3846.33 467.167H3852.17C3852.81 467.167 3853.33 467.692 3853.33 468.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
+<path d="M3849.83 470.667H3855.67C3856.31 470.667 3856.83 471.189 3856.83 471.833V477.667C3856.83 478.311 3856.31 478.833 3855.67 478.833H3849.83C3849.19 478.833 3848.67 478.311 3848.67 477.667V471.833C3848.67 471.189 3849.19 470.667 3849.83 470.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
+<path d="M3846.33 475.333C3845.69 475.333 3845.17 474.808 3845.17 474.167V468.333C3845.17 467.692 3845.69 467.167 3846.33 467.167H3852.17C3852.81 467.167 3853.33 467.692 3853.33 468.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
 </g>
 </g>
 <g filter="url(#filter4_ddd_2_10)">
@@ -652,14 +652,14 @@
 <path d="M3958 262C3958 257.582 3961.58 254 3966 254H4008C4012.42 254 4016 257.582 4016 262V428C4016 432.418 4012.42 436 4008 436H3966C3961.58 436 3958 432.418 3958 428V262Z" stroke="#222529" stroke-dasharray="10 5"/>
 <g clip-path="url(#clip34_2_10)">
 <g clip-path="url(#clip35_2_10)">
-<path d="M3994.35 277.974C3994.66 277.665 3994.83 277.247 3994.83 276.811C3994.83 276.375 3994.66 275.957 3994.35 275.648C3994.04 275.34 3993.63 275.166 3993.19 275.166C3992.75 275.166 3992.33 275.34 3992.03 275.648L3984.24 283.435C3984.11 283.57 3984.01 283.736 3983.95 283.919L3983.18 286.458C3983.16 286.508 3983.16 286.562 3983.18 286.613C3983.19 286.664 3983.22 286.71 3983.25 286.748C3983.29 286.785 3983.34 286.811 3983.39 286.824C3983.44 286.837 3983.49 286.836 3983.54 286.82L3986.08 286.05C3986.26 285.995 3986.43 285.895 3986.57 285.761L3994.35 277.974Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
-<path d="M3990.75 276.917L3993.08 279.25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
+<path d="M3994.35 277.974C3994.66 277.665 3994.83 277.247 3994.83 276.811C3994.83 276.375 3994.66 275.957 3994.35 275.648C3994.04 275.34 3993.63 275.166 3993.19 275.166C3992.75 275.166 3992.33 275.34 3992.03 275.648L3984.24 283.435C3984.11 283.57 3984.01 283.736 3983.95 283.919L3983.18 286.458C3983.16 286.508 3983.16 286.562 3983.18 286.613C3983.19 286.664 3983.22 286.71 3983.25 286.748C3983.29 286.785 3983.34 286.811 3983.39 286.824C3983.44 286.837 3983.49 286.836 3983.54 286.82L3986.08 286.05C3986.26 285.995 3986.43 285.895 3986.57 285.761L3994.35 277.974Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
+<path d="M3990.75 276.917L3993.08 279.25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
 </g>
 </g>
 <g clip-path="url(#clip36_2_10)">
 <g clip-path="url(#clip37_2_10)">
-<path d="M3994.35 341.974C3994.66 341.665 3994.83 341.247 3994.83 340.811C3994.83 340.375 3994.66 339.957 3994.35 339.648C3994.04 339.34 3993.63 339.166 3993.19 339.166C3992.75 339.166 3992.33 339.34 3992.03 339.648L3984.24 347.435C3984.11 347.57 3984.01 347.736 3983.95 347.919L3983.18 350.458C3983.16 350.508 3983.16 350.562 3983.18 350.613C3983.19 350.664 3983.22 350.71 3983.25 350.748C3983.29 350.785 3983.34 350.811 3983.39 350.824C3983.44 350.837 3983.49 350.836 3983.54 350.82L3986.08 350.05C3986.26 349.995 3986.43 349.895 3986.57 349.761L3994.35 341.974Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
-<path d="M3990.75 340.917L3993.08 343.25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
+<path d="M3994.35 341.974C3994.66 341.665 3994.83 341.247 3994.83 340.811C3994.83 340.375 3994.66 339.957 3994.35 339.648C3994.04 339.34 3993.63 339.166 3993.19 339.166C3992.75 339.166 3992.33 339.34 3992.03 339.648L3984.24 347.435C3984.11 347.57 3984.01 347.736 3983.95 347.919L3983.18 350.458C3983.16 350.508 3983.16 350.562 3983.18 350.613C3983.19 350.664 3983.22 350.71 3983.25 350.748C3983.29 350.785 3983.34 350.811 3983.39 350.824C3983.44 350.837 3983.49 350.836 3983.54 350.82L3986.08 350.05C3986.26 349.995 3986.43 349.895 3986.57 349.761L3994.35 341.974Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
+<path d="M3990.75 340.917L3993.08 343.25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
 </g>
 </g>
 <g filter="url(#filter6_ddd_2_10)">
@@ -673,8 +673,8 @@
 </g>
 <g clip-path="url(#clip39_2_10)">
 <g clip-path="url(#clip40_2_10)">
-<path d="M3994.35 405.974C3994.66 405.665 3994.83 405.247 3994.83 404.811C3994.83 404.375 3994.66 403.957 3994.35 403.648C3994.04 403.34 3993.63 403.166 3993.19 403.166C3992.75 403.166 3992.33 403.34 3992.03 403.648L3984.24 411.435C3984.11 411.57 3984.01 411.736 3983.95 411.919L3983.18 414.458C3983.16 414.508 3983.16 414.562 3983.18 414.613C3983.19 414.664 3983.22 414.71 3983.25 414.748C3983.29 414.785 3983.34 414.811 3983.39 414.824C3983.44 414.837 3983.49 414.836 3983.54 414.82L3986.08 414.05C3986.26 413.995 3986.43 413.895 3986.57 413.761L3994.35 405.974Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
-<path d="M3990.75 404.917L3993.08 407.25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1677FF"/>
+<path d="M3994.35 405.974C3994.66 405.665 3994.83 405.247 3994.83 404.811C3994.83 404.375 3994.66 403.957 3994.35 403.648C3994.04 403.34 3993.63 403.166 3993.19 403.166C3992.75 403.166 3992.33 403.34 3992.03 403.648L3984.24 411.435C3984.11 411.57 3984.01 411.736 3983.95 411.919L3983.18 414.458C3983.16 414.508 3983.16 414.562 3983.18 414.613C3983.19 414.664 3983.22 414.71 3983.25 414.748C3983.29 414.785 3983.34 414.811 3983.39 414.824C3983.44 414.837 3983.49 414.836 3983.54 414.82L3986.08 414.05C3986.26 413.995 3986.43 413.895 3986.57 413.761L3994.35 405.974Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
+<path d="M3990.75 404.917L3993.08 407.25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1769FF"/>
 </g>
 </g>
 <g filter="url(#filter8_ddd_2_10)">

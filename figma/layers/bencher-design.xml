@@ -284,7 +284,7 @@
     <rounded-rectangle id="2:75555" name="Overview separator" x="48" y="575" width="1248" height="1" />
     <text id="2:75556" name="Index" x="48" y="599" width="174" height="18" />
     <text id="2:75557" name="Foundations heading" x="48" y="623" width="420" height="45" />
-    <text id="2:75558" name="Foundation boundary" x="48" y="677" width="517" height="23" />
+    <text id="2:75558" name="Foundation boundary" x="48" y="677" width="489" height="23" />
     <frame id="2:75559" name="Foundation cards" x="48" y="725" width="1248" height="260">
       <frame id="2:75560" name="色彩 Palette" x="0" y="0" width="400" height="260">
         <text id="2:75563" name="Card index" x="20" y="18" width="103" height="18" />
@@ -301,7 +301,7 @@
         <rounded-rectangle id="2:75578" name="官方标记" x="299" y="97" width="80" height="49" />
         <text id="2:75579" name="Role 3" x="299" y="153" width="56" height="23" />
         <text id="2:75580" name="Hex 3" x="299" y="181" width="55" height="18" />
-        <text id="2:75581" name="Palette scope" x="20" y="218" width="183" height="23" />
+        <text id="2:75581" name="Palette scope" x="20" y="218" width="155" height="23" />
       </frame>
       <frame id="2:75561" name="网格行为 Motion" x="424" y="0" width="400" height="260">
         <text id="2:75565" name="Card index" x="20" y="18" width="158" height="18" />

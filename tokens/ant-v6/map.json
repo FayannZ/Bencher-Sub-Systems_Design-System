@@ -67,8 +67,8 @@
           "label": "colorPrimaryBase",
           "description": "The brand color is one of the most intuitive visual elements that reflects product characteristics and communication concepts, and is used for the main color tone, main buttons, main icons, main text, etc. of the product.",
           "values": {
-            "Light": "#1677ff",
-            "Dark": "#1668dc"
+            "Light": "#1769ff",
+            "Dark": "#1769ff"
           }
         },
         {
@@ -97,8 +97,8 @@
           "label": "colorPrimaryText",
           "description": "Text color under the main color gradient.",
           "values": {
-            "Light": "#1677ff",
-            "Dark": "#1668dc"
+            "Light": "#1769ff",
+            "Dark": "#1769ff"
           }
         },
         {

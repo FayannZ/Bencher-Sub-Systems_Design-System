@@ -1,11 +1,11 @@
 /* Bencher · Brand — Figma variables and text styles. */
 :root {
-  --bencher-identity-blue: #1f6fff;
+  --bencher-identity-blue: #1769ff;
   --bencher-identity-navy: #153a78;
   --bencher-identity-cream: #f4ead5;
   --bencher-hero-surface: #171717;
   --bencher-hero-grid-line: #444441;
-  --bencher-hero-highlight: #1769ff;
+  --bencher-hero-highlight: var(--bencher-identity-blue);
   --bencher-hero-content: #ffffff;
   --bencher-hero-content-secondary: #c2c2bd;
   --bencher-hero-cell-px: 48px;
@@ -19,6 +19,30 @@
   --bencher-typography-h1-line-height: 40px;
   --bencher-typography-h2-font-size: 28px;
   --bencher-typography-h2-line-height: 36px;
+  --bencher-colorPrimaryBase: var(--bencher-identity-blue);
+  --bencher-colorPrimary: var(--bencher-colorPrimaryBase);
+  --bencher-colorPrimaryText: var(--bencher-colorPrimary);
+  --bencher-colorLink: var(--bencher-colorPrimary);
+  --bencher-Menu-darkItemSelectedBg: var(--bencher-colorPrimary);
+  --bencher-Menu-horizontalItemHoverColor: var(--bencher-colorPrimary);
+  --bencher-Menu-horizontalItemSelectedColor: var(--bencher-colorPrimary);
+  --bencher-Menu-itemSelectedColor: var(--bencher-colorPrimary);
+  --bencher-Menu-subMenuItemSelectedColor: var(--bencher-colorPrimary);
+  --bencher-Tabs-inkBarColor: var(--bencher-colorPrimary);
+  --bencher-Tabs-itemSelectedColor: var(--bencher-colorPrimary);
+  --bencher-AutoComplete-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-Input-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-DatePicker-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-InputNumber-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-InputNumber-handleHoverColor: var(--bencher-colorPrimary);
+  --bencher-Mentions-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-Radio-buttonSolidCheckedBg: var(--bencher-colorPrimary);
+  --bencher-Select-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-Slider-handleActiveColor: var(--bencher-colorPrimary);
+  --bencher-TimePicker-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-Tree-directoryNodeSelectedBg: var(--bencher-colorPrimary);
+  --bencher-blue-6: var(--bencher-colorPrimaryBase);
+  --bencher-Pagination-itemActiveColor: var(--bencher-colorPrimary);
 }
 
 .bencher-display-h0-latin {

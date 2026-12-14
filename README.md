@@ -5,7 +5,7 @@ Bencher 子系统设计规范。图层、组件和图标资源同步于 2026-12-
 ## 在项目中使用
 
 - WorkSpace 使用 React 组件、Ant Design 6 主题和公共 CSS 的方式见下节。
-- 引入 [bencher.css](styles/bencher.css) 即可使用 19 个品牌 CSS 变量和 10 个字阶类。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
+- 引入 [bencher.css](styles/bencher.css) 即可使用 43 个品牌 CSS 变量和 10 个字阶类。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
 - 从 [图标索引](assets/icons/index.json) 查找 5,241 个 Lucide 原稿变体（2,133 outlined、1,658 solid、1,450 duotone）及旧名称使用的兼容图形。品牌标志和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
 - 查阅 [Ant v6 规范表](tokens/ant-v6/) 中的 Seed、Map、Alias、Components、Colors、Responsive 和 Text Styles。JSON 保留原表中的明暗值、响应式列和别名，颜色透明度独立记录。
 
@@ -104,7 +104,7 @@ AntD 的 `Row` 和 `Col` 始终按 24 个逻辑单位划分。[Grid 预设](toke
 | `--ws-shadow-medium` | 随明暗模式切换的双层阴影，可直接赋给 `box-shadow` |
 | `--ws-blur-small`、`--ws-blur-small-fill` | 半透明蒙层的 `backdrop-filter` 和 `background-color` |
 
-默认使用亮色。暗色时向 `ConfigProvider` 传入同一主题入口导出的 `bencherDarkTheme`，同时在 `<html>` 设置 `data-bencher-theme="dark"`，使自定义 CSS 和弹层使用一致的模式。品牌 Hero 使用独立的 `--bencher-*` 变量。[全部公共变量](styles/tokens.css)
+默认使用亮色。暗色时向 `ConfigProvider` 传入同一主题入口导出的 `bencherDarkTheme`，同时在 `<html>` 设置 `data-bencher-theme="dark"`，使自定义 CSS 和弹层使用一致的模式。品牌蓝 `--bencher-identity-blue`、`--bencher-colorPrimaryBase`、`--ws-color-primary` 和 AntD 的 `colorPrimary` 在明暗两种模式下均为 `#1769FF`。组件选中态和焦点边框引用主色，悬停、按下和浅色背景沿用各自的状态变量。[全部公共变量](styles/tokens.css)
 
 ### 阴影与背景模糊
 
@@ -221,7 +221,7 @@ export function ClosedJob() {
 
 ## 设计资源索引
 
-共 29 页，记录 226,364 个图层节点，其中 21,137 个图层自身设为隐藏。123 个组件集含 2,728 个变体，另有 5,344 个独立组件，共 8,072 个变体或独立组件。组件总览、阴影和间距规范画板使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
+共 29 页，记录 226,402 个图层节点，其中 21,137 个图层自身设为隐藏。123 个组件集含 2,728 个变体，另有 5,344 个独立组件，共 8,072 个变体或独立组件。组件总览、阴影和间距规范画板使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 

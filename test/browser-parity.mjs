@@ -75,6 +75,30 @@ try {
     await page.addInitScript(data => { window.variants = data; }, variants);
     await page.goto(pathToFileURL(join(dir, "index.html")).href + "#" + mode);
     await page.locator("[data-id]").last().waitFor({ state: "attached" });
+    const primary = page.locator("#brand-primary");
+    const input = primary.locator("input.ant-input");
+    await input.focus();
+    const buttonPaint = buttons.styles[buttons.nodes.get("2:49710").style].fills[0].color;
+    const rgb = [buttonPaint.r, buttonPaint.g, buttonPaint.b].map(v => Math.round(v * 255));
+    const expectedPrimary = "rgb(" + rgb.join(", ") + ")";
+    for (const [selector, field] of [
+      [".brand-base", "color"], [".brand-identity", "color"], [".workspace-primary", "color"],
+      [".ant-btn-primary", "backgroundColor"], ["a.ant-typography", "color"],
+      ["input.ant-input", "borderTopColor"], [".ant-tabs-ink-bar", "backgroundColor"],
+      [".ant-tabs-tab-active .ant-tabs-tab-btn", "color"], [".ant-menu-item-selected", "color"],
+      [".ant-switch-checked", "backgroundColor"], [".ant-checkbox-checked", "backgroundColor"],
+      [".ant-pagination-item-active a", "color"],
+    ]) {
+      const target = primary.locator(selector);
+      await page.waitForFunction(({ selector, field, expectedPrimary }) => {
+        const el = document.querySelector("#brand-primary " + selector);
+        return el && getComputedStyle(el)[field] === expectedPrimary;
+      }, { selector, field, expectedPrimary }, { timeout: 4000 });
+      assert.equal(await target.evaluate((el, prop) => getComputedStyle(el)[prop], field),
+        expectedPrimary, mode + " " + selector + " " + field);
+    }
+    await input.blur();
+
     const effects = await page.locator("#effects > div").evaluateAll(rows =>
       rows.map(row => [...row.children].map(el => {
         const { boxShadow, backdropFilter, backgroundColor } = getComputedStyle(el);

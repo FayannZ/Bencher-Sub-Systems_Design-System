@@ -118,13 +118,13 @@
             <text id="2:27704" name="The brand color is one of the most intuitive visual elements that reflects product characteristics and communication concepts, and is used for the main color tone, main buttons, main icons, main text, etc. of the product." x="28" y="0" width="323.3333435058594" height="80" />
           </frame>
         </frame>
-        <frame id="2:27705" name="#1677ff" x="383.3333435058594" y="0" width="383.33331298828125" height="128">
+        <frame id="2:27705" name="#1769FF" x="383.3333435058594" y="0" width="383.33331298828125" height="128">
           <frame id="2:27706" name="ColorSample" x="16" y="12" width="20" height="20" />
-          <text id="2:27709" name="#1677ff" x="48" y="12" width="51" height="20" />
+          <text id="2:27709" name="#1769FF" x="48" y="12" width="58" height="20" />
         </frame>
-        <frame id="2:27710" name="#1668dc" x="766.6666259765625" y="0" width="383.33331298828125" height="128">
+        <frame id="2:27710" name="#1769FF" x="766.6666259765625" y="0" width="383.33331298828125" height="128">
           <frame id="2:27711" name="ColorSample" x="16" y="12" width="20" height="20" />
-          <text id="2:27714" name="#1668dc" x="48" y="12" width="59" height="20" />
+          <text id="2:27714" name="#1769FF" x="48" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:27715" name="colorPrimaryActive" x="0" y="529" width="1150" height="64">
@@ -175,13 +175,13 @@
             <text id="2:27770" name="Text color under the main color gradient." x="28" y="0" width="323.3333435058594" height="16" />
           </frame>
         </frame>
-        <frame id="2:27771" name="#1677ff" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
+        <frame id="2:27771" name="#1769FF" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
           <frame id="2:27772" name="ColorSample" x="16" y="12" width="20" height="20" />
-          <text id="2:27775" name="#1677ff" x="48" y="12" width="51" height="20" />
+          <text id="2:27775" name="#1769FF" x="48" y="12" width="58" height="20" />
         </frame>
-        <frame id="2:27776" name="#1668dc" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
+        <frame id="2:27776" name="#1769FF" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:27777" name="ColorSample" x="16" y="12" width="20" height="20" />
-          <text id="2:27780" name="#1668dc" x="48" y="12" width="59" height="20" />
+          <text id="2:27780" name="#1769FF" x="48" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:27781" name="colorPrimaryTextActive" x="0" y="721" width="1150" height="64">
@@ -2744,12 +2744,14 @@
           <frame id="2:29795" name="colorPrimaryBase" x="48" y="12" width="130" height="20">
             <text id="2:29796" name="colorPrimaryBase" x="6" y="0" width="118" height="20" />
           </frame>
+          <text id="187:167946" name="Resolved primary · HEX" x="190" y="12" width="58" height="20" />
         </frame>
         <frame id="2:29797" name="colorPrimaryBase" x="766.6666259765625" y="0" width="383.33331298828125" height="128">
           <frame id="2:29798" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:29801" name="colorPrimaryBase" x="48" y="12" width="130" height="20">
             <text id="2:29802" name="colorPrimaryBase" x="6" y="0" width="118" height="20" />
           </frame>
+          <text id="187:167947" name="Resolved primary · HEX" x="190" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:29803" name="colorSuccess" x="0" y="129" width="1150" height="96">
@@ -3331,13 +3333,13 @@
             <text id="2:30297" name="Control the color of hyperlink." x="28" y="0" width="323.3333435058594" height="16" />
           </frame>
         </frame>
-        <frame id="2:30298" name="#1677ff" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
+        <frame id="2:30298" name="#1769FF" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
           <frame id="2:30299" name="ColorSample" x="16" y="12" width="20" height="20" />
-          <text id="2:30302" name="#1677ff" x="48" y="12" width="51" height="20" />
+          <text id="2:30302" name="#1769FF" x="48" y="12" width="58" height="20" />
         </frame>
-        <frame id="2:30303" name="#1668dc" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
+        <frame id="2:30303" name="#1769FF" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:30304" name="ColorSample" x="16" y="12" width="20" height="20" />
-          <text id="2:30307" name="#1668dc" x="48" y="12" width="59" height="20" />
+          <text id="2:30307" name="#1769FF" x="48" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:30308" name="colorSplit" x="0" y="65" width="1150" height="80">
@@ -9497,12 +9499,14 @@
           <frame id="2:35339" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35340" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167948" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:35341" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:35342" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:35345" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35346" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167949" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:35347" name="Menu/darkItemSelectedColor" x="0" y="1440" width="1150" height="64">
@@ -9699,12 +9703,14 @@
           <frame id="2:35533" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35534" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167950" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:35535" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:35536" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:35539" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35540" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167951" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:35541" name="Menu/horizontalItemSelectedBg" x="0" y="2096" width="1150" height="80">
@@ -9745,12 +9751,14 @@
           <frame id="2:35581" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35582" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167952" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:35583" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:35584" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:35587" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35588" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167953" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:35589" name="Menu/horizontalLineHeight" x="0" y="2240" width="1150" height="64">
@@ -10086,12 +10094,14 @@
           <frame id="2:35887" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35888" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167954" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:35889" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:35890" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:35893" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35894" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167955" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:35895" name="Menu/popupBg" x="0" y="3244" width="1150" height="64">
@@ -10176,12 +10186,14 @@
           <frame id="2:35974" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35975" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167956" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:35976" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:35977" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:35980" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:35981" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167957" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:35982" name="Menu/zIndexPopup" x="0" y="3500" width="1150" height="64">
@@ -10952,12 +10964,14 @@
           <frame id="2:36611" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:36612" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167958" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:36613" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:36614" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:36617" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:36618" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167959" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:36619" name="Tabs/itemActiveColor" x="0" y="1056" width="1150" height="64">
@@ -11044,12 +11058,14 @@
           <frame id="2:36707" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:36708" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167960" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:36709" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:36710" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:36713" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:36714" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167961" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:36715" name="Tabs/titleFontSize" x="0" y="1312" width="1150" height="64">
@@ -11186,12 +11202,14 @@
           <frame id="2:36818" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:36819" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167962" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:36820" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:36821" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:36824" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:36825" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167963" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:36826" name="AutoComplete/activeOutlineColor" x="0" y="96" width="1150" height="64">
@@ -11877,12 +11895,14 @@
           <frame id="2:37441" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:37442" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167964" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:37443" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:37444" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:37447" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:37448" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167965" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:37449" name="Input/activeShadow" x="0" y="160" width="1150" height="64">
@@ -12213,12 +12233,14 @@
           <frame id="2:37726" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:37727" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167966" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:37728" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:37729" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:37732" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:37733" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167967" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:37734" name="DatePicker/activeShadow" x="0" y="160" width="1150" height="64">
@@ -13203,12 +13225,14 @@
           <frame id="2:38583" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:38584" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167968" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:38585" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:38586" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:38589" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:38590" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167969" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:38591" name="InputNumber/activeShadow" x="0" y="160" width="1150" height="64">
@@ -13405,12 +13429,14 @@
           <frame id="2:38777" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:38778" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167970" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:38779" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:38780" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:38783" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:38784" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167971" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:38785" name="InputNumber/handleVisible" x="0" y="800" width="1150" height="64">
@@ -13718,12 +13744,14 @@
           <frame id="2:39038" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:39039" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167972" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:39040" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:39041" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:39044" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:39045" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167973" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:39046" name="Mentions/activeShadow" x="0" y="160" width="1150" height="64">
@@ -14237,12 +14265,14 @@
           <frame id="2:39495" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:39496" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167974" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:39497" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:39498" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:39501" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:39502" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167975" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:39503" name="Radio/buttonSolidCheckedColor" x="0" y="560" width="1150" height="64">
@@ -14478,12 +14508,14 @@
           <frame id="2:39714" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:39715" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167976" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:39716" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:39717" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:39720" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:39721" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167977" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:39722" name="Select/activeOutlineColor" x="0" y="96" width="1150" height="64">
@@ -15065,12 +15097,14 @@
           <frame id="2:40254" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:40255" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167978" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:40256" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:40257" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:40260" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:40261" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167979" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:40262" name="Slider/handleActiveOutlineColor" x="0" y="352" width="1150" height="64">
@@ -15617,12 +15651,14 @@
           <frame id="2:40745" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:40746" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167980" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:40747" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:40748" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:40751" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:40752" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167981" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:40753" name="TimePicker/activeShadow" x="0" y="160" width="1150" height="64">
@@ -19298,12 +19334,14 @@
           <frame id="2:43946" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:43947" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167982" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
         <frame id="2:43948" name="colorPrimary" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
           <frame id="2:43949" name="ColorSample" x="16" y="12" width="20" height="20" />
           <frame id="2:43952" name="colorPrimary" x="48" y="12" width="97" height="20">
             <text id="2:43953" name="colorPrimary" x="6" y="0" width="85" height="20" />
           </frame>
+          <text id="187:167983" name="Resolved primary · HEX" x="157" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:43954" name="Tree/directoryNodeSelectedColor" x="0" y="96" width="1150" height="64">
@@ -21801,13 +21839,13 @@
             <text id="2:46612" name="6" x="28" y="0" width="9" height="20" />
           </frame>
         </frame>
-        <frame id="2:46613" name="#1677ff" x="383.3333740234375" y="0" width="383.33331298828125" height="44">
+        <frame id="2:46613" name="#1769FF" x="383.3333740234375" y="0" width="383.33331298828125" height="44">
           <frame id="2:46614" name="ColorSample" x="16" y="12" width="20" height="20" />
-          <text id="2:46617" name="#1677ff" x="48" y="12" width="51" height="20" />
+          <text id="2:46617" name="#1769FF" x="48" y="12" width="58" height="20" />
         </frame>
-        <frame id="2:46618" name="#1668dc" x="766.6666259765625" y="0" width="383.33331298828125" height="44">
+        <frame id="2:46618" name="#1769FF" x="766.6666259765625" y="0" width="383.33331298828125" height="44">
           <frame id="2:46619" name="ColorSample" x="16" y="12" width="20" height="20" />
-          <text id="2:46622" name="#1668dc" x="48" y="12" width="59" height="20" />
+          <text id="2:46622" name="#1769FF" x="48" y="12" width="58" height="20" />
         </frame>
       </frame>
       <frame id="2:46623" name="blue/7" x="0" y="296" width="1150" height="44">

@@ -32,7 +32,7 @@
   --ws-control-height: 32px;
   --ws-control-height-lg: 40px;
   --ws-sidebar-width: 256px;
-  --ws-color-primary: #1677ff;
+  --ws-color-primary: #1769ff;
   --ws-color-primary-hover: #4096ff;
   --ws-color-primary-active: #0958d9;
   --ws-color-success: #52c41a;
@@ -77,7 +77,6 @@
 }
 
 [data-bencher-theme="dark"] {
-  --ws-color-primary: #1668dc;
   --ws-color-primary-hover: #3c89e8;
   --ws-color-primary-active: #1554ad;
   --ws-color-success: #73d13d;
