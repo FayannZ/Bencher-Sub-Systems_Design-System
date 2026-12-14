@@ -1,6 +1,7 @@
 // Keep the native components, compound members, hooks and their TypeScript types together.
 export * from "antd";
 export { bencherEffects } from "./generated/effects.js";
+export { bencherSpacing, type BencherSpacing } from "./generated/spacing.js";
 export type { BlurLevel, ShadowLevel } from "./generated/effects.js";
 export { Table as DataTable } from "antd";
 export type { TableColumnsType as DataTableColumns, TableProps as DataTableProps } from "antd";

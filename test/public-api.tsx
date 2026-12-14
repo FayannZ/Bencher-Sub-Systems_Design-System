@@ -1,7 +1,7 @@
 import { createRef } from "react";
 import { ConfigProvider, Empty, EmptyImage, emptyImages, Form, Input, Modal, DatePicker, Icon, type ThemeConfig } from "@bencher/design-system";
 import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
-import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
+import { bencherTheme, bencherDarkTheme, bencherSpacing, type BencherSpacing } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
 
 type Task = { id: number; title: string };
@@ -10,11 +10,12 @@ const columns: DataTableColumns<Task> = [
   { title: "任务", render: (_, task) => task.title.toUpperCase() },
 ];
 const themes: ThemeConfig[] = [bencherTheme, bencherDarkTheme];
+const spacing: BencherSpacing = bencherSpacing;
 
 export const screen = (
   <ConfigProvider theme={themes[0]}>
     <PageLayout header="任务管理" sidebar="项目" siderProps={{ width: 224 }}>
-      <Row gutter="var(--ws-grid-gutter)">
+      <Row gutter={["var(--ws-grid-gutter)", spacing.region.cards]}>
         <Col xs={24} md={12} lg={16}>
           <DataTable<Task> columns={columns} dataSource={rows} rowKey={task => task.id} />
         </Col>

@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
-import { bencherEffects, type ShadowLevel, type BlurLevel } from "@bencher/design-system";
+import { bencherEffects, bencherSpacing, type ShadowLevel, type BlurLevel } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
 
@@ -95,11 +95,20 @@ function Effects({ mode }: { mode: "light" | "dark" }) {
     </div>)}
   </section>;
 }
+function GridExample() {
+  return <section id="spacing-grid" style={{ paddingInline: "var(--ws-grid-page-margin)" }}>
+    <Row gutter={["var(--ws-grid-gutter)", bencherSpacing.region.cards]}>
+      <Col xs={24} md={12} lg={16}><div data-panel>Primary</div></Col>
+      <Col xs={24} md={12} lg={8}><div data-panel>Secondary</div></Col>
+    </Row>
+  </section>;
+}
 function App() {
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
   return <ConfigProvider theme={dark ? bencherDarkTheme : bencherTheme}><Examples />
     <Effects mode={dark ? "dark" : "light"} />
+    <GridExample />
     {window.variants.map(({ id, color, variant, shape, size, disabled, only, state }) =>
       <Button key={id} data-id={id} data-state={state} color={color} variant={variant} size={size}
         shape={shape} disabled={disabled} startIcon={icon(only ? {size: "var(--ant-button-only-icon-size" +

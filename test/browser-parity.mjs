@@ -17,7 +17,10 @@ for (const [name, color] of [["Button", "primary"], ["Default Button", "default"
     const only = values["Icon Only"] === "True";
     variants.push({ id, color, variant: values.Variant, shape: values.Shape, size: values.Size, disabled: values.Disabled === "True",
       only, state: values.State, expected: { slots: slots.map(n => n.width), height: node.height,
-        ...(only ? { width: node.width } : { font: buttons.firstText(node).fontSize }) } });
+        ...(only ? { width: node.width } : {
+          font: buttons.firstText(node).fontSize,
+          gaps: [buttons.styles[node.style].itemSpacing, buttons.styles[node.style].itemSpacing],
+        }) } });
   }
 }
 
@@ -89,11 +92,18 @@ try {
       for (let i = 0; i < nodeIds.length; i += 40) await Promise.all(nodeIds.slice(i, i + 40).map(nodeId =>
         cdp.send("CSS.forcePseudoState", { nodeId, forcedPseudoClasses: state === "active" ? ["active", "hover"] : ["hover"] })));
     }
-    const actual = await page.locator("[data-id]").evaluateAll(nodes => nodes.map(node => ({
-      id: node.dataset.id, slots: [...node.querySelectorAll("[data-bencher-icon]")].map(n => n.getBoundingClientRect().width),
-      height: node.getBoundingClientRect().height,
-      ...(!node.textContent ? { width: node.getBoundingClientRect().width } : { font: parseFloat(getComputedStyle(node).fontSize) }),
-    })));
+    const actual = await page.locator("[data-id]").evaluateAll(nodes => nodes.map(node => {
+      const icons = [...node.querySelectorAll("[data-bencher-icon]")].map(n => n.getBoundingClientRect());
+      const { width, height } = node.getBoundingClientRect();
+      const metrics = { id: node.dataset.id, slots: icons.map(icon => icon.width), height };
+      if (!node.textContent) return { ...metrics, width };
+      const text = document.createTreeWalker(node, NodeFilter.SHOW_TEXT).nextNode();
+      const range = document.createRange();
+      range.selectNodeContents(text);
+      const label = range.getBoundingClientRect();
+      const gaps = [label.left - icons[0].right, icons[1].left - label.right].map(Math.round);
+      return { ...metrics, font: parseFloat(getComputedStyle(node).fontSize), gaps };
+    }));
     const mismatches = [];
     assert.equal(actual.length, variants.length);
     for (let i = 0; i < actual.length; i++) {
@@ -155,10 +165,13 @@ try {
         const label = range.getBoundingClientRect();
         return [...button.querySelectorAll("[data-bencher-glyph]")].map(el => {
           const rect = el.getBoundingClientRect();
-          return [rect.width, rect.height, rect.right <= label.left ? "start" : rect.left >= label.right ? "end" : "overlap"];
+          const start = rect.right <= label.left;
+          const gap = start ? label.left - rect.right : rect.left - label.right;
+          return [rect.width, rect.height, start ? "start" : "end", Math.round(gap)];
         });
       });
-      assert.deepEqual(positions, glyphs.map(glyph => [expected.compact, expected.compact, glyph === start ? "start" : "end"]));
+      const gap = await cycle.evaluate(el => parseFloat(getComputedStyle(el).getPropertyValue("--ws-spacing-inline-icon-text")));
+      assert.deepEqual(positions, glyphs.map(glyph => [expected.compact, expected.compact, glyph === start ? "start" : "end", gap]));
       // The modal fixture is intentionally open, so dispatch to this specific control.
       await cycle.evaluate(button => button.click());
       await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => resolve())));
@@ -218,8 +231,32 @@ try {
     await nativeIcons.locator(".ant-alert:not(.ant-alert-with-description)").waitFor({ state: "detached" });
     await nativeIcons.getByText("Restore").evaluate(el => el.click());
     await nativeIcons.locator(".ant-alert:not(.ant-alert-with-description)").waitFor({ state: "visible" });
+    // Resize an installed consumer across the boundaries, including both AntD mobile breakpoints.
+    for (const width of [480, 576, 767, 768, 991, 992, 1199, 1200, 1440]) {
+      await page.setViewportSize({ width, height: 800 });
+      const actualGrid = await page.locator("#spacing-grid").evaluate(container => {
+        const box = container.getBoundingClientRect();
+        const [a, b] = [...container.querySelectorAll("[data-panel]")].map(el => el.getBoundingClientRect());
+        const css = getComputedStyle(container);
+        const gutter = parseFloat(css.getPropertyValue("--ws-grid-gutter"));
+        const stacked = b.top >= a.bottom;
+        return {
+          columns: Number(css.getPropertyValue("--ws-grid-columns")),
+          gutter, left: Math.round(a.left - box.left), right: Math.round(box.right - b.right),
+          span: Math.round(24 * (a.width + gutter) / (box.width - 2 * (a.left - box.left) + gutter)),
+          stacked, gap: Math.round(stacked ? b.top - a.bottom : b.left - a.right),
+        };
+      });
+      const margin = width >= 992 ? 24 : 16;
+      const gutter = width >= 992 ? 16 : width >= 768 ? 12 : 8;
+      assert.deepEqual(actualGrid, {
+        columns: width >= 1200 ? 24 : width >= 768 ? 12 : 6,
+        gutter, left: margin, right: margin, span: width >= 992 ? 16 : width >= 768 ? 12 : 24,
+        stacked: width < 768, gap: width < 768 ? 16 : gutter,
+      }, mode + " grid at " + width);
+    }
     assert.deepEqual(errors, []);
-    console.log(mode, effects.length, "effects,", actual.length, "Button variants,", slots.length, "Segmented icons and", Object.keys(expected).length, "component measurements passed");
+    console.log(mode, "9 grid viewports,", effects.length, "effects,", actual.length, "Button variants,", slots.length, "Segmented icons and", Object.keys(expected).length, "component measurements passed");
     await page.close();
   }
 } finally {

@@ -46,7 +46,16 @@ const SlottedButton = forwardRef(function Button({ startIcon, endIcon, icon, chi
                 }),
                 ...custom?.root,
             };
-            return { ...custom, root, icon: { fontSize: "var(--bencher-icon-size)", ...custom?.icon } };
+            // AntD wraps the label and trailing slot together when both icons are present.
+            // Give that wrapper the same gap as the outer button, including theme overrides.
+            return {
+                ...custom,
+                root,
+                icon: { fontSize: "var(--bencher-icon-size)", ...custom?.icon },
+                ...(both && {
+                    content: { display: "inline-flex", alignItems: "center", columnGap: "inherit", ...custom?.content },
+                }),
+            };
         }, children: both ? _jsxs(_Fragment, { children: [children, _jsx("span", { style: endSlotStyle, children: endIcon })] }) : children }));
 });
 export const Button = Object.assign(SlottedButton, { Group: AntButton.Group });

@@ -3,6 +3,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 import { metrics, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
 import { bencherEffects } from "./surface-effects.mjs";
+import { bencherSpacing, gridLength, spacingCss } from "./spacing.mjs";
 
 const root = new URL("../", import.meta.url);
 function readRows(table) {
@@ -155,10 +156,14 @@ const gridBlocks = [...grid.presets].sort((a, b) =>
   const page = gridStyles.get(preset.pageStyleId);
   const stretch = gridStyles.get(preset.stretchStyleId);
   const minWidth = grid.breakpoints[preset.breakpoint];
+  const gutter = gridLength(page, "gutterSize");
+  if (gutter !== gridLength(stretch, "gutterSize") || stretch.offset !== 0 || stretch.count !== page.count) {
+    throw new Error("Incompatible Page and Stretch grids for " + preset.device);
+  }
   const block = cssBlock(":root", [
     ["grid-columns", page.count],
-    ["grid-gutter", `${page.gutterSize}px`],
-    ["grid-page-margin", `${page.offset}px`],
+    ["grid-gutter", gutter],
+    ["grid-page-margin", gridLength(page, "offset")],
     ["grid-stretch-margin", `${stretch.offset}px`],
   ]);
   return minWidth === 0 ? block : `@media (min-width: ${minWidth}px) {\n${block.replace(/^/gm, "  ")}\n}`;
@@ -168,11 +173,17 @@ writeFileSync(new URL("styles/tokens.css", root), [
   "/* Generated from Figma tokens, grid and effects by npm run build. */",
   cssBlock(':root, [data-bencher-theme="light"]', Object.entries(light)),
   cssBlock('[data-bencher-theme="dark"]', changedInDark),
+  "/* Figma spacing scale and semantic aliases. */",
+  cssBlock(":root", [...spacingCss]),
   "/* Responsive layout presets from tokens/grid.json. */",
   ...gridBlocks,
 ].join("\n\n") + "\n");
 
 mkdirSync(new URL("src/generated/", root), { recursive: true });
+writeFileSync(new URL("src/generated/spacing.ts", root),
+  "// Generated from tokens/spacing.json. Numeric lengths in CSS pixels.\n" +
+  "export const bencherSpacing = " + JSON.stringify(bencherSpacing, null, 2) + " as const;\n" +
+  "export type BencherSpacing = typeof bencherSpacing;\n");
 writeFileSync(new URL("src/generated/effects.ts", root),
   "// Generated from tokens/effects.json and the corresponding Figma samples.\n" +
   "export const bencherEffects = " + JSON.stringify(bencherEffects, null, 2) + " as const;\n" +

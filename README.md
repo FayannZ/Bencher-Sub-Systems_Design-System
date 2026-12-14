@@ -51,7 +51,45 @@ export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }
 
 `Button` 和 `DataTable` 沿用 AntD Button 和 Table 的交互与类型，保留尺寸、状态、ref、表格行类型以及排序、分页和选择事件。`PageLayout` 用 AntD Layout 组合可选的 `header`、`sidebar`、`footer` 和主内容，默认使用浅色布局变体。通过 `headerProps` 和 `siderProps` 可配置页头和侧栏。在已有页面外壳中可单独导入按钮和表格。
 
-从同一入口导入 `Row` 和 `Col` 即可使用 24 个逻辑栏。按设计稿配置主区与辅区时，可以给 `Row` 传入 `gutter="var(--ws-grid-gutter)"`，两个 `Col` 分别使用 `xs={24} md={12} lg={16}` 和 `xs={24} md={12} lg={8}`。页面容器可使用 `padding-inline: var(--ws-grid-page-margin)`。视觉栏数、栏间距和页边距随视口在 768、992 和 1200 px 切换。Figma 的 480、768、1024 和 1440 px 是四张示例画板的宽度。[Grid 预设和断点](tokens/grid.json)
+### 间距与响应式栅格
+
+[Spacing 画板](boards/spacing.png) 为 13 类场景定义了 89 条间距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。
+
+| 场景 | CSS | TypeScript | 默认值 |
+| --- | --- | --- | --- |
+| 标题与副标题 | `--ws-spacing-content-title-subtitle` | `bencherSpacing.content["title-subtitle"]` | 4 px |
+| 功能图标与文字 | `--ws-spacing-inline-icon-text` | `bencherSpacing.inline["icon-text"]` | 8 px |
+| 同级卡片换行 | `--ws-spacing-region-cards` | `bencherSpacing.region.cards` | 16 px |
+| 流式页头与主体 | `--ws-spacing-shell-header-body` | `bencherSpacing.shell["header-body"]` | 24 px |
+
+在栅格内，主区和辅区的横向距离由栏距承担，卡片不再叠加横向间距。手机上两块面板换行，纵向仍留 16 px。外层页面用 Page 页边距，内层 Stretch 使用 0 px 边距。
+
+```tsx
+import { Col, Row, bencherSpacing } from "@bencher/design-system";
+import "@bencher/design-system/styles.css";
+
+export function Workspace() {
+  return (
+    <main style={{ paddingInline: "var(--ws-grid-page-margin)" }}>
+      <Row gutter={["var(--ws-grid-gutter)", bencherSpacing.region.cards]}>
+        <Col xs={24} md={12} lg={16}>主区</Col>
+        <Col xs={24} md={12} lg={8}>辅区</Col>
+      </Row>
+    </main>
+  );
+}
+```
+
+AntD 的 `Row` 和 `Col` 始终按 24 个逻辑单位划分。[Grid 预设](tokens/grid.json) 的视觉栏数、横向栏距和单侧页边距由视口宽度决定。Figma 手动选择预设，CSS 自动切换。
+
+| 视口宽度 | 视觉栏数 | 栏距 | 单侧页边距 |
+| --- | ---: | ---: | ---: |
+| < 768 px | 6 | 8 px | 16 px |
+| 768–991 px | 12 | 12 px | 16 px |
+| 992–1199 px | 12 | 16 px | 24 px |
+| ≥ 1200 px | 24 | 16 px | 24 px |
+
+### 主题与公共变量
 
 | 公共 CSS 变量示例 | 用途 |
 | --- | --- |
@@ -171,7 +209,7 @@ export function ClosedJob() {
 
 ## 设计资源索引
 
-共 28 页，记录 223,955 个图层节点，其中 21,136 个图层自身设为隐藏。122 个组件集含 2,724 个变体，另有 5,344 个独立组件，共 8,068 个变体或独立组件。组件总览与阴影规范画板使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
+共 29 页，记录 225,665 个图层节点，其中 21,137 个图层自身设为隐藏。122 个组件集含 2,724 个变体，另有 5,344 个独立组件，共 8,068 个变体或独立组件。组件总览、阴影和间距规范画板使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 
@@ -193,6 +231,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [02 · 品牌组件 Brand components](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-2) | [SVG](boards/brand-components.svg) | [2 组](components/brand-components.json) |
 | [03 · 字阶 Typography](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-3) | [SVG](boards/typography.svg) | — |
 | [04 · 阴影 Shadow](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=148-774) | [PNG](boards/shadow.png) | [14 个阴影、10 个模糊样式](tokens/effects.json) |
+| [05 · 间距 Spacing](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=162-760) | [PNG](boards/spacing.png) | [42 个基础值、89 个场景变量](tokens/spacing.json) |
 | [Ant v6 · Components overview](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-4) | [PNG](boards/ant-components-overview.png) | [1 组](components/ant-components-overview.json) |
 | [Ant v6 · Variables & tokens](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-5) | [SVG](boards/ant-variables-tokens.svg) | [85 组](components/ant-variables-tokens.json) |
 | [Ant v6 · Layout](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-6) | [SVG](boards/ant-layout.svg) | [7 组](components/ant-layout.json) |

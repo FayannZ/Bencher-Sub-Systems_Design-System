@@ -45,6 +45,8 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
 
 test("grid presets use viewport breakpoints and the matching Page and Stretch styles", () => {
   const grid = JSON.parse(readFileSync(new URL("../tokens/grid.json", import.meta.url)));
+  const spacing = JSON.parse(readFileSync(new URL("../tokens/spacing.json", import.meta.url)));
+  const variables = new Map(spacing.variables.map(v => [v.id, v]));
   const styles = new Map(grid.styles.map(style => [style.id, style.layoutGrids[0]]));
   const runtime = antd.getDesignToken(bencherTheme);
   const blocks = new Map();
@@ -59,8 +61,16 @@ test("grid presets use viewport breakpoints and the matching Page and Stretch st
     const page = styles.get(preset.pageStyleId);
     const stretch = styles.get(preset.stretchStyleId);
     assert.equal(cssValue(block, "grid-columns"), String(page.count));
-    assert.equal(cssValue(block, "grid-gutter"), page.gutterSize + "px");
-    assert.equal(cssValue(block, "grid-page-margin"), page.offset + "px");
+    for (const [field, key] of [["gutterSize", "grid-gutter"], ["offset", "grid-page-margin"]]) {
+      const semantic = variables.get(page.boundVariables[field].id);
+      assert.equal(cssValue(block, key), semantic.codeSyntax.WEB);
+      const target = variables.get(Object.values(semantic.valuesByMode)[0].id);
+      const scaleKey = target.codeSyntax.WEB.slice("var(--ws-".length, -1);
+      assert.equal(cssValue(css, scaleKey), page[field] + "px");
+    }
+    assert.deepEqual(stretch.boundVariables.gutterSize, page.boundVariables.gutterSize);
+    assert.equal(stretch.gutterSize, page.gutterSize);
+    assert.equal(stretch.offset, 0);
     assert.equal(cssValue(block, "grid-stretch-margin"), stretch.offset + "px");
   }
 });

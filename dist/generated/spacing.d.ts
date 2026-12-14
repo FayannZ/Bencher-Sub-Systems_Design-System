@@ -1,0 +1,162 @@
+export declare const bencherSpacing: {
+    readonly scale: {
+        readonly "0": 0;
+        readonly "1": 1;
+        readonly "2": 2;
+        readonly "4": 4;
+        readonly "6": 6;
+        readonly "8": 8;
+        readonly "10": 10;
+        readonly "12": 12;
+        readonly "14": 14;
+        readonly "16": 16;
+        readonly "18": 18;
+        readonly "20": 20;
+        readonly "24": 24;
+        readonly "28": 28;
+        readonly "32": 32;
+        readonly "36": 36;
+        readonly "40": 40;
+        readonly "44": 44;
+        readonly "48": 48;
+        readonly "56": 56;
+        readonly "64": 64;
+        readonly "72": 72;
+        readonly "80": 80;
+        readonly "88": 88;
+        readonly "96": 96;
+        readonly "112": 112;
+        readonly "128": 128;
+        readonly "144": 144;
+        readonly "160": 160;
+        readonly "176": 176;
+        readonly "192": 192;
+        readonly "208": 208;
+        readonly "224": 224;
+        readonly "240": 240;
+        readonly "256": 256;
+        readonly "288": 288;
+        readonly "320": 320;
+        readonly "352": 352;
+        readonly "384": 384;
+        readonly "416": 416;
+        readonly "448": 448;
+        readonly "480": 480;
+    };
+    readonly inline: {
+        readonly unit: 2;
+        readonly mark: 4;
+        readonly suffix: 4;
+        readonly "icon-text": 8;
+        readonly badge: 8;
+        readonly identity: 8;
+        readonly meta: 8;
+    };
+    readonly content: {
+        readonly "title-subtitle": 4;
+        readonly "label-value": 4;
+        readonly caption: 8;
+        readonly paragraph: 12;
+        readonly "heading-body": 16;
+        readonly media: 16;
+        readonly "empty-action": 16;
+    };
+    readonly controls: {
+        readonly joined: 0;
+        readonly chips: 4;
+        readonly actions: 8;
+        readonly options: 8;
+        readonly choices: 16;
+        readonly filters: 12;
+        readonly groups: 16;
+    };
+    readonly form: {
+        readonly label: 8;
+        readonly "label-side": 8;
+        readonly hint: 4;
+        readonly pair: 8;
+        readonly row: 16;
+        readonly field: 24;
+        readonly section: 32;
+    };
+    readonly nav: {
+        readonly crumb: 8;
+        readonly "menu-icon": 10;
+        readonly item: 4;
+        readonly group: 16;
+        readonly indent: 24;
+        readonly tabs: 32;
+        readonly "tab-card": 2;
+    };
+    readonly data: {
+        readonly toolbar: 16;
+        readonly rows: 0;
+        readonly cell: 8;
+        readonly legend: 16;
+        readonly pager: 16;
+        readonly timeline: 20;
+        readonly siblings: 12;
+    };
+    readonly region: {
+        readonly cards: 16;
+        readonly stack: 8;
+        readonly blocks: 24;
+        readonly sections: 32;
+        readonly divider: 16;
+        readonly "tabs-body": 16;
+        readonly "empty-art": 24;
+    };
+    readonly shell: {
+        readonly seam: 0;
+        readonly "header-body": 24;
+        readonly "body-footer": 24;
+        readonly top: 24;
+        readonly bottom: 32;
+        readonly feature: 48;
+        readonly split: 16;
+    };
+    readonly inset: {
+        readonly card: 24;
+        readonly "card-sm": 12;
+        readonly panel: 16;
+        readonly "bar-y": 12;
+        readonly "nav-x": 16;
+        readonly "alert-x": 12;
+        readonly "alert-y": 8;
+    };
+    readonly cell: {
+        readonly default: 16;
+        readonly "medium-x": 8;
+        readonly "medium-y": 12;
+        readonly small: 8;
+        readonly "list-y": 12;
+        readonly "list-sm-y": 8;
+        readonly "list-sm-x": 16;
+    };
+    readonly overlay: {
+        readonly "dialog-x": 24;
+        readonly "dialog-y": 20;
+        readonly "title-body": 8;
+        readonly "body-actions": 12;
+        readonly drawer: 24;
+        readonly popover: 12;
+        readonly menu: 4;
+    };
+    readonly offset: {
+        readonly dropdown: 4;
+        readonly tooltip: 8;
+        readonly notice: 16;
+        readonly toast: 8;
+        readonly screen: 24;
+        readonly compact: 16;
+        readonly collision: 8;
+    };
+    readonly grid: {
+        readonly margin: 24;
+        readonly "margin-sm": 16;
+        readonly gutter: 16;
+        readonly "gutter-md": 12;
+        readonly "gutter-sm": 8;
+    };
+};
+export type BencherSpacing = typeof bencherSpacing;

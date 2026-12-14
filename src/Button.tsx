@@ -58,7 +58,16 @@ const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(fu
           }),
           ...custom?.root,
         } as CSSProperties;
-        return { ...custom, root, icon: { fontSize: "var(--bencher-icon-size)", ...custom?.icon } };
+        // AntD wraps the label and trailing slot together when both icons are present.
+        // Give that wrapper the same gap as the outer button, including theme overrides.
+        return {
+          ...custom,
+          root,
+          icon: { fontSize: "var(--bencher-icon-size)", ...custom?.icon },
+          ...(both && {
+            content: { display: "inline-flex", alignItems: "center", columnGap: "inherit", ...custom?.content },
+          }),
+        };
       }}
     >
       {both ? <>{children}<span style={endSlotStyle}>{endIcon}</span></> : children}

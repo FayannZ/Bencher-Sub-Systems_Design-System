@@ -182,7 +182,7 @@
   </frame>
   <frame id="33:31405" name="四种设备的跨栏示例" x="0" y="1185" width="1536" height="766">
     <text id="33:31406" name="Index" x="48" y="24" width="229" height="18" />
-    <text id="33:31407" name="Guide" x="48" y="52" width="736" height="23" />
+    <text id="33:31407" name="Guide" x="48" y="52" width="773" height="23" />
     <text id="33:31408" name="Desktop label" x="48" y="91" width="269" height="18" />
     <frame id="33:31409" name="Desktop · Page grid" x="48" y="116" width="1440" height="130">
       <frame id="33:31410" name="Visible visual-column diagram" x="0" y="0" width="1440" height="44">
@@ -286,17 +286,19 @@
         <rounded-rectangle id="33:31496" name="Visual column 5" x="320" y="11" width="68" height="32" />
         <rounded-rectangle id="33:31497" name="Visual column 6" x="396" y="11" width="68" height="32" />
       </frame>
-      <frame id="33:31498" name="主要区 · span 24" x="16" y="58" width="448" height="52">
-        <rounded-rectangle id="33:31499" name="Column start" x="0" y="0" width="3" height="52" />
-        <text id="33:31500" name="Region name" x="13" y="5" width="42" height="23" />
-        <text id="33:31501" name="Logical span label" x="13" y="28" width="190" height="18" />
+      <frame id="167:824" name="同级面板 · region/cards" x="16" y="58" width="448" height="120">
+        <frame id="33:31498" name="主要区 · span 24" x="0" y="0" width="448" height="52">
+          <rounded-rectangle id="33:31499" name="Column start" x="0" y="0" width="3" height="52" />
+          <text id="33:31500" name="Region name" x="13" y="5" width="42" height="23" />
+          <text id="33:31501" name="Logical span label" x="13" y="28" width="190" height="18" />
+        </frame>
+        <frame id="33:31502" name="辅助区 · span 24" x="0" y="68" width="448" height="52">
+          <rounded-rectangle id="33:31503" name="Column start" x="0" y="0" width="3" height="52" />
+          <text id="33:31504" name="Region name" x="13" y="5" width="42" height="23" />
+          <text id="33:31505" name="Logical span label" x="13" y="28" width="190" height="18" />
+        </frame>
       </frame>
-      <frame id="33:31502" name="辅助区 · span 24" x="16" y="122" width="448" height="52">
-        <rounded-rectangle id="33:31503" name="Column start" x="0" y="0" width="3" height="52" />
-        <text id="33:31504" name="Region name" x="13" y="5" width="42" height="23" />
-        <text id="33:31505" name="Logical span label" x="13" y="28" width="190" height="18" />
-      </frame>
-      <text id="33:31506" name="Stacking note" x="16" y="183" width="210" height="23" />
+      <text id="33:31506" name="Stacking note" x="16" y="186" width="305" height="23" />
     </frame>
     <text id="33:31507" name="Reference caption" x="48" y="730" width="357" height="23" />
   </frame>

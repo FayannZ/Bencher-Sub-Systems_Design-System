@@ -64,7 +64,16 @@
           "alignment": "STRETCH",
           "count": 24,
           "offset": 24,
-          "boundVariables": {}
+          "boundVariables": {
+            "offset": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:889"
+            },
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:891"
+            }
+          }
         }
       ]
     },
@@ -87,7 +96,12 @@
           "alignment": "STRETCH",
           "count": 24,
           "offset": 0,
-          "boundVariables": {}
+          "boundVariables": {
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:891"
+            }
+          }
         }
       ]
     },
@@ -110,7 +124,16 @@
           "alignment": "STRETCH",
           "count": 12,
           "offset": 24,
-          "boundVariables": {}
+          "boundVariables": {
+            "offset": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:889"
+            },
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:891"
+            }
+          }
         }
       ]
     },
@@ -133,7 +156,12 @@
           "alignment": "STRETCH",
           "count": 12,
           "offset": 0,
-          "boundVariables": {}
+          "boundVariables": {
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:891"
+            }
+          }
         }
       ]
     },
@@ -156,7 +184,16 @@
           "alignment": "STRETCH",
           "count": 12,
           "offset": 16,
-          "boundVariables": {}
+          "boundVariables": {
+            "offset": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:890"
+            },
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:892"
+            }
+          }
         }
       ]
     },
@@ -179,7 +216,12 @@
           "alignment": "STRETCH",
           "count": 12,
           "offset": 0,
-          "boundVariables": {}
+          "boundVariables": {
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:892"
+            }
+          }
         }
       ]
     },
@@ -202,7 +244,16 @@
           "alignment": "STRETCH",
           "count": 6,
           "offset": 16,
-          "boundVariables": {}
+          "boundVariables": {
+            "offset": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:890"
+            },
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:893"
+            }
+          }
         }
       ]
     },
@@ -225,7 +276,12 @@
           "alignment": "STRETCH",
           "count": 6,
           "offset": 0,
-          "boundVariables": {}
+          "boundVariables": {
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:893"
+            }
+          }
         }
       ]
     }

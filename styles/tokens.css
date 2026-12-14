@@ -105,20 +105,156 @@
   --ws-blur-xlarge-fill: rgba(52, 64, 84, 0.2);
 }
 
+/* Figma spacing scale and semantic aliases. */
+
+:root {
+  --ws-spacing-scale-0: 0px;
+  --ws-spacing-scale-1: 1px;
+  --ws-spacing-scale-2: 2px;
+  --ws-spacing-scale-4: 4px;
+  --ws-spacing-scale-6: 6px;
+  --ws-spacing-scale-8: 8px;
+  --ws-spacing-scale-10: 10px;
+  --ws-spacing-scale-12: 12px;
+  --ws-spacing-scale-14: 14px;
+  --ws-spacing-scale-16: 16px;
+  --ws-spacing-scale-18: 18px;
+  --ws-spacing-scale-20: 20px;
+  --ws-spacing-scale-24: 24px;
+  --ws-spacing-scale-28: 28px;
+  --ws-spacing-scale-32: 32px;
+  --ws-spacing-scale-36: 36px;
+  --ws-spacing-scale-40: 40px;
+  --ws-spacing-scale-44: 44px;
+  --ws-spacing-scale-48: 48px;
+  --ws-spacing-scale-56: 56px;
+  --ws-spacing-scale-64: 64px;
+  --ws-spacing-scale-72: 72px;
+  --ws-spacing-scale-80: 80px;
+  --ws-spacing-scale-88: 88px;
+  --ws-spacing-scale-96: 96px;
+  --ws-spacing-scale-112: 112px;
+  --ws-spacing-scale-128: 128px;
+  --ws-spacing-scale-144: 144px;
+  --ws-spacing-scale-160: 160px;
+  --ws-spacing-scale-176: 176px;
+  --ws-spacing-scale-192: 192px;
+  --ws-spacing-scale-208: 208px;
+  --ws-spacing-scale-224: 224px;
+  --ws-spacing-scale-240: 240px;
+  --ws-spacing-scale-256: 256px;
+  --ws-spacing-scale-288: 288px;
+  --ws-spacing-scale-320: 320px;
+  --ws-spacing-scale-352: 352px;
+  --ws-spacing-scale-384: 384px;
+  --ws-spacing-scale-416: 416px;
+  --ws-spacing-scale-448: 448px;
+  --ws-spacing-scale-480: 480px;
+  --ws-spacing-inline-unit: var(--ws-spacing-scale-2);
+  --ws-spacing-inline-mark: var(--ws-spacing-scale-4);
+  --ws-spacing-inline-suffix: var(--ws-spacing-scale-4);
+  --ws-spacing-inline-icon-text: var(--ws-spacing-scale-8);
+  --ws-spacing-inline-badge: var(--ws-spacing-scale-8);
+  --ws-spacing-inline-identity: var(--ws-spacing-scale-8);
+  --ws-spacing-inline-meta: var(--ws-spacing-scale-8);
+  --ws-spacing-content-title-subtitle: var(--ws-spacing-scale-4);
+  --ws-spacing-content-label-value: var(--ws-spacing-scale-4);
+  --ws-spacing-content-caption: var(--ws-spacing-scale-8);
+  --ws-spacing-content-paragraph: var(--ws-spacing-scale-12);
+  --ws-spacing-content-heading-body: var(--ws-spacing-scale-16);
+  --ws-spacing-content-media: var(--ws-spacing-scale-16);
+  --ws-spacing-content-empty-action: var(--ws-spacing-scale-16);
+  --ws-spacing-controls-joined: var(--ws-spacing-scale-0);
+  --ws-spacing-controls-chips: var(--ws-spacing-scale-4);
+  --ws-spacing-controls-actions: var(--ws-spacing-scale-8);
+  --ws-spacing-controls-options: var(--ws-spacing-scale-8);
+  --ws-spacing-controls-choices: var(--ws-spacing-scale-16);
+  --ws-spacing-controls-filters: var(--ws-spacing-scale-12);
+  --ws-spacing-controls-groups: var(--ws-spacing-scale-16);
+  --ws-spacing-form-label: var(--ws-spacing-scale-8);
+  --ws-spacing-form-label-side: var(--ws-spacing-scale-8);
+  --ws-spacing-form-hint: var(--ws-spacing-scale-4);
+  --ws-spacing-form-pair: var(--ws-spacing-scale-8);
+  --ws-spacing-form-row: var(--ws-spacing-scale-16);
+  --ws-spacing-form-field: var(--ws-spacing-scale-24);
+  --ws-spacing-form-section: var(--ws-spacing-scale-32);
+  --ws-spacing-nav-crumb: var(--ws-spacing-scale-8);
+  --ws-spacing-nav-menu-icon: var(--ws-spacing-scale-10);
+  --ws-spacing-nav-item: var(--ws-spacing-scale-4);
+  --ws-spacing-nav-group: var(--ws-spacing-scale-16);
+  --ws-spacing-nav-indent: var(--ws-spacing-scale-24);
+  --ws-spacing-nav-tabs: var(--ws-spacing-scale-32);
+  --ws-spacing-nav-tab-card: var(--ws-spacing-scale-2);
+  --ws-spacing-data-toolbar: var(--ws-spacing-scale-16);
+  --ws-spacing-data-rows: var(--ws-spacing-scale-0);
+  --ws-spacing-data-cell: var(--ws-spacing-scale-8);
+  --ws-spacing-data-legend: var(--ws-spacing-scale-16);
+  --ws-spacing-data-pager: var(--ws-spacing-scale-16);
+  --ws-spacing-data-timeline: var(--ws-spacing-scale-20);
+  --ws-spacing-data-siblings: var(--ws-spacing-scale-12);
+  --ws-spacing-region-cards: var(--ws-spacing-scale-16);
+  --ws-spacing-region-stack: var(--ws-spacing-scale-8);
+  --ws-spacing-region-blocks: var(--ws-spacing-scale-24);
+  --ws-spacing-region-sections: var(--ws-spacing-scale-32);
+  --ws-spacing-region-divider: var(--ws-spacing-scale-16);
+  --ws-spacing-region-tabs-body: var(--ws-spacing-scale-16);
+  --ws-spacing-region-empty-art: var(--ws-spacing-scale-24);
+  --ws-spacing-shell-seam: var(--ws-spacing-scale-0);
+  --ws-spacing-shell-header-body: var(--ws-spacing-scale-24);
+  --ws-spacing-shell-body-footer: var(--ws-spacing-scale-24);
+  --ws-spacing-shell-top: var(--ws-spacing-scale-24);
+  --ws-spacing-shell-bottom: var(--ws-spacing-scale-32);
+  --ws-spacing-shell-feature: var(--ws-spacing-scale-48);
+  --ws-spacing-shell-split: var(--ws-spacing-scale-16);
+  --ws-spacing-inset-card: var(--ws-spacing-scale-24);
+  --ws-spacing-inset-card-sm: var(--ws-spacing-scale-12);
+  --ws-spacing-inset-panel: var(--ws-spacing-scale-16);
+  --ws-spacing-inset-bar-y: var(--ws-spacing-scale-12);
+  --ws-spacing-inset-nav-x: var(--ws-spacing-scale-16);
+  --ws-spacing-inset-alert-x: var(--ws-spacing-scale-12);
+  --ws-spacing-inset-alert-y: var(--ws-spacing-scale-8);
+  --ws-spacing-cell-default: var(--ws-spacing-scale-16);
+  --ws-spacing-cell-medium-x: var(--ws-spacing-scale-8);
+  --ws-spacing-cell-medium-y: var(--ws-spacing-scale-12);
+  --ws-spacing-cell-small: var(--ws-spacing-scale-8);
+  --ws-spacing-cell-list-y: var(--ws-spacing-scale-12);
+  --ws-spacing-cell-list-sm-y: var(--ws-spacing-scale-8);
+  --ws-spacing-cell-list-sm-x: var(--ws-spacing-scale-16);
+  --ws-spacing-overlay-dialog-x: var(--ws-spacing-scale-24);
+  --ws-spacing-overlay-dialog-y: var(--ws-spacing-scale-20);
+  --ws-spacing-overlay-title-body: var(--ws-spacing-scale-8);
+  --ws-spacing-overlay-body-actions: var(--ws-spacing-scale-12);
+  --ws-spacing-overlay-drawer: var(--ws-spacing-scale-24);
+  --ws-spacing-overlay-popover: var(--ws-spacing-scale-12);
+  --ws-spacing-overlay-menu: var(--ws-spacing-scale-4);
+  --ws-spacing-offset-dropdown: var(--ws-spacing-scale-4);
+  --ws-spacing-offset-tooltip: var(--ws-spacing-scale-8);
+  --ws-spacing-offset-notice: var(--ws-spacing-scale-16);
+  --ws-spacing-offset-toast: var(--ws-spacing-scale-8);
+  --ws-spacing-offset-screen: var(--ws-spacing-scale-24);
+  --ws-spacing-offset-compact: var(--ws-spacing-scale-16);
+  --ws-spacing-offset-collision: var(--ws-spacing-scale-8);
+  --ws-spacing-grid-margin: var(--ws-spacing-scale-24);
+  --ws-spacing-grid-margin-sm: var(--ws-spacing-scale-16);
+  --ws-spacing-grid-gutter: var(--ws-spacing-scale-16);
+  --ws-spacing-grid-gutter-md: var(--ws-spacing-scale-12);
+  --ws-spacing-grid-gutter-sm: var(--ws-spacing-scale-8);
+}
+
 /* Responsive layout presets from tokens/grid.json. */
 
 :root {
   --ws-grid-columns: 6;
-  --ws-grid-gutter: 8px;
-  --ws-grid-page-margin: 16px;
+  --ws-grid-gutter: var(--ws-spacing-grid-gutter-sm);
+  --ws-grid-page-margin: var(--ws-spacing-grid-margin-sm);
   --ws-grid-stretch-margin: 0px;
 }
 
 @media (min-width: 768px) {
   :root {
     --ws-grid-columns: 12;
-    --ws-grid-gutter: 12px;
-    --ws-grid-page-margin: 16px;
+    --ws-grid-gutter: var(--ws-spacing-grid-gutter-md);
+    --ws-grid-page-margin: var(--ws-spacing-grid-margin-sm);
     --ws-grid-stretch-margin: 0px;
   }
 }
@@ -126,8 +262,8 @@
 @media (min-width: 992px) {
   :root {
     --ws-grid-columns: 12;
-    --ws-grid-gutter: 16px;
-    --ws-grid-page-margin: 24px;
+    --ws-grid-gutter: var(--ws-spacing-grid-gutter);
+    --ws-grid-page-margin: var(--ws-spacing-grid-margin);
     --ws-grid-stretch-margin: 0px;
   }
 }
@@ -135,8 +271,8 @@
 @media (min-width: 1200px) {
   :root {
     --ws-grid-columns: 24;
-    --ws-grid-gutter: 16px;
-    --ws-grid-page-margin: 24px;
+    --ws-grid-gutter: var(--ws-spacing-grid-gutter);
+    --ws-grid-page-margin: var(--ws-spacing-grid-margin);
     --ws-grid-stretch-margin: 0px;
   }
 }

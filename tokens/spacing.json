@@ -1,0 +1,2577 @@
+{
+  "pageId": "162:760",
+  "source": "https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66",
+  "collections": [
+    {
+      "id": "VariableCollectionId:162:761",
+      "key": "224719616378c892092dfb20b70a106854b852b4",
+      "name": "Bencher · Spacing Scale",
+      "modes": [
+        {
+          "name": "Value",
+          "modeId": "162:0"
+        }
+      ],
+      "defaultModeId": "162:0",
+      "variableIds": [
+        "VariableID:162:762",
+        "VariableID:162:763",
+        "VariableID:162:764",
+        "VariableID:162:765",
+        "VariableID:162:766",
+        "VariableID:162:767",
+        "VariableID:162:768",
+        "VariableID:162:769",
+        "VariableID:162:770",
+        "VariableID:162:771",
+        "VariableID:162:772",
+        "VariableID:162:773",
+        "VariableID:162:774",
+        "VariableID:162:775",
+        "VariableID:162:776",
+        "VariableID:162:777",
+        "VariableID:162:778",
+        "VariableID:162:779",
+        "VariableID:162:780",
+        "VariableID:162:781",
+        "VariableID:162:782",
+        "VariableID:162:783",
+        "VariableID:162:784",
+        "VariableID:162:785",
+        "VariableID:162:786",
+        "VariableID:162:787",
+        "VariableID:162:788",
+        "VariableID:162:789",
+        "VariableID:162:790",
+        "VariableID:162:791",
+        "VariableID:162:792",
+        "VariableID:162:793",
+        "VariableID:162:794",
+        "VariableID:162:795",
+        "VariableID:162:796",
+        "VariableID:162:797",
+        "VariableID:162:798",
+        "VariableID:162:799",
+        "VariableID:162:800",
+        "VariableID:162:801",
+        "VariableID:162:802",
+        "VariableID:162:803"
+      ]
+    },
+    {
+      "id": "VariableCollectionId:162:804",
+      "key": "aba7b863e770fd395922e078fc09763f22d347e2",
+      "name": "Bencher · Spacing",
+      "modes": [
+        {
+          "name": "Value",
+          "modeId": "162:1"
+        }
+      ],
+      "defaultModeId": "162:1",
+      "variableIds": [
+        "VariableID:162:805",
+        "VariableID:162:806",
+        "VariableID:162:807",
+        "VariableID:162:808",
+        "VariableID:162:809",
+        "VariableID:162:810",
+        "VariableID:162:811",
+        "VariableID:162:812",
+        "VariableID:162:813",
+        "VariableID:162:814",
+        "VariableID:162:815",
+        "VariableID:162:816",
+        "VariableID:162:817",
+        "VariableID:162:818",
+        "VariableID:162:819",
+        "VariableID:162:820",
+        "VariableID:162:821",
+        "VariableID:162:822",
+        "VariableID:162:823",
+        "VariableID:162:824",
+        "VariableID:162:825",
+        "VariableID:162:826",
+        "VariableID:162:827",
+        "VariableID:162:828",
+        "VariableID:162:829",
+        "VariableID:162:830",
+        "VariableID:162:831",
+        "VariableID:162:832",
+        "VariableID:162:833",
+        "VariableID:162:834",
+        "VariableID:162:835",
+        "VariableID:162:836",
+        "VariableID:162:837",
+        "VariableID:162:838",
+        "VariableID:162:839",
+        "VariableID:162:840",
+        "VariableID:162:841",
+        "VariableID:162:842",
+        "VariableID:162:843",
+        "VariableID:162:844",
+        "VariableID:162:845",
+        "VariableID:162:846",
+        "VariableID:162:847",
+        "VariableID:162:848",
+        "VariableID:162:849",
+        "VariableID:162:850",
+        "VariableID:162:851",
+        "VariableID:162:852",
+        "VariableID:162:853",
+        "VariableID:162:854",
+        "VariableID:162:855",
+        "VariableID:162:856",
+        "VariableID:162:857",
+        "VariableID:162:858",
+        "VariableID:162:859",
+        "VariableID:162:860",
+        "VariableID:162:861",
+        "VariableID:162:862",
+        "VariableID:162:863",
+        "VariableID:162:864",
+        "VariableID:162:865",
+        "VariableID:162:866",
+        "VariableID:162:867",
+        "VariableID:162:868",
+        "VariableID:162:869",
+        "VariableID:162:870",
+        "VariableID:162:871",
+        "VariableID:162:872",
+        "VariableID:162:873",
+        "VariableID:162:874",
+        "VariableID:162:875",
+        "VariableID:162:876",
+        "VariableID:162:877",
+        "VariableID:162:878",
+        "VariableID:162:879",
+        "VariableID:162:880",
+        "VariableID:162:881",
+        "VariableID:162:882",
+        "VariableID:162:883",
+        "VariableID:162:884",
+        "VariableID:162:885",
+        "VariableID:162:886",
+        "VariableID:162:887",
+        "VariableID:162:888",
+        "VariableID:162:889",
+        "VariableID:162:890",
+        "VariableID:162:891",
+        "VariableID:162:892",
+        "VariableID:162:893"
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:162:762",
+      "key": "93f69312194b78f27eb70329cc063d790f2f45fe",
+      "name": "scale/0",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 0 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-0)"
+      },
+      "valuesByMode": {
+        "162:0": 0
+      }
+    },
+    {
+      "id": "VariableID:162:763",
+      "key": "2a7f90b9ca599c4b5f17caa87311d1c7a25f198e",
+      "name": "scale/1",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 1 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-1)"
+      },
+      "valuesByMode": {
+        "162:0": 1
+      }
+    },
+    {
+      "id": "VariableID:162:764",
+      "key": "1fc9e8395e405f3915b2cad44d1a51f65bab8eff",
+      "name": "scale/2",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 2 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-2)"
+      },
+      "valuesByMode": {
+        "162:0": 2
+      }
+    },
+    {
+      "id": "VariableID:162:765",
+      "key": "d4dfff8a5773f21e31bea70015ae2c5136c0c7f7",
+      "name": "scale/4",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 4 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-4)"
+      },
+      "valuesByMode": {
+        "162:0": 4
+      }
+    },
+    {
+      "id": "VariableID:162:766",
+      "key": "a95625556e6eb020e5bd8ef2fd73eb501886c2f3",
+      "name": "scale/6",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 6 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-6)"
+      },
+      "valuesByMode": {
+        "162:0": 6
+      }
+    },
+    {
+      "id": "VariableID:162:767",
+      "key": "ee0242b4b8b36874b49c00d7638cd71268ec5e51",
+      "name": "scale/8",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 8 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-8)"
+      },
+      "valuesByMode": {
+        "162:0": 8
+      }
+    },
+    {
+      "id": "VariableID:162:768",
+      "key": "3dd7bb66f42dacaa1c858aaf47738e25c2670eaa",
+      "name": "scale/10",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 10 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-10)"
+      },
+      "valuesByMode": {
+        "162:0": 10
+      }
+    },
+    {
+      "id": "VariableID:162:769",
+      "key": "df88daf87f6acf97560c3ce0634eed3d1e05b31a",
+      "name": "scale/12",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 12 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-12)"
+      },
+      "valuesByMode": {
+        "162:0": 12
+      }
+    },
+    {
+      "id": "VariableID:162:770",
+      "key": "bda6eb85834c8d7954ac75fbc842326f02ada50a",
+      "name": "scale/14",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 14 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-14)"
+      },
+      "valuesByMode": {
+        "162:0": 14
+      }
+    },
+    {
+      "id": "VariableID:162:771",
+      "key": "8cbf82fe2c58ad5abf6d0d97804f9f232d01c6c9",
+      "name": "scale/16",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 16 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-16)"
+      },
+      "valuesByMode": {
+        "162:0": 16
+      }
+    },
+    {
+      "id": "VariableID:162:772",
+      "key": "368d14fac6e62e175d0383d7885cb8d0579b320b",
+      "name": "scale/18",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 18 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-18)"
+      },
+      "valuesByMode": {
+        "162:0": 18
+      }
+    },
+    {
+      "id": "VariableID:162:773",
+      "key": "f35b563756a83fb44d22b573db56378a4b76bbdf",
+      "name": "scale/20",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 20 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-20)"
+      },
+      "valuesByMode": {
+        "162:0": 20
+      }
+    },
+    {
+      "id": "VariableID:162:774",
+      "key": "e043805cb94903913f6bd11182c4747309d4e5df",
+      "name": "scale/24",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 24 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-24)"
+      },
+      "valuesByMode": {
+        "162:0": 24
+      }
+    },
+    {
+      "id": "VariableID:162:775",
+      "key": "c068aa12f6509cd04938f515dc34c237d289cf34",
+      "name": "scale/28",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 28 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-28)"
+      },
+      "valuesByMode": {
+        "162:0": 28
+      }
+    },
+    {
+      "id": "VariableID:162:776",
+      "key": "3a5c800b3071ab7a4ed5feb96422c046f420a6cc",
+      "name": "scale/32",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 32 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-32)"
+      },
+      "valuesByMode": {
+        "162:0": 32
+      }
+    },
+    {
+      "id": "VariableID:162:777",
+      "key": "3d671c65340ca5fae7e844a2adaca04358cdaefc",
+      "name": "scale/36",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 36 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-36)"
+      },
+      "valuesByMode": {
+        "162:0": 36
+      }
+    },
+    {
+      "id": "VariableID:162:778",
+      "key": "d5b52a255a7a85540afa2c4b70964d94290c4fda",
+      "name": "scale/40",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 40 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-40)"
+      },
+      "valuesByMode": {
+        "162:0": 40
+      }
+    },
+    {
+      "id": "VariableID:162:779",
+      "key": "9e9faf2e656c3b182d076192f7380fea09f5fa58",
+      "name": "scale/44",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 44 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-44)"
+      },
+      "valuesByMode": {
+        "162:0": 44
+      }
+    },
+    {
+      "id": "VariableID:162:780",
+      "key": "c64841583a6693c9542faf7095d06db6d3cb3505",
+      "name": "scale/48",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 48 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-48)"
+      },
+      "valuesByMode": {
+        "162:0": 48
+      }
+    },
+    {
+      "id": "VariableID:162:781",
+      "key": "74a8796cd81cbcc3259f7fde3fe819ef47d84476",
+      "name": "scale/56",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 56 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-56)"
+      },
+      "valuesByMode": {
+        "162:0": 56
+      }
+    },
+    {
+      "id": "VariableID:162:782",
+      "key": "cf55f7d58b06d81abe8b1225593fc563026b9131",
+      "name": "scale/64",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 64 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-64)"
+      },
+      "valuesByMode": {
+        "162:0": 64
+      }
+    },
+    {
+      "id": "VariableID:162:783",
+      "key": "7919f178ef1f224c98b69a343ff1b6b3608d0629",
+      "name": "scale/72",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 72 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-72)"
+      },
+      "valuesByMode": {
+        "162:0": 72
+      }
+    },
+    {
+      "id": "VariableID:162:784",
+      "key": "969a727eb1e8305d7c77943e5cc632dde785fa4a",
+      "name": "scale/80",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 80 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-80)"
+      },
+      "valuesByMode": {
+        "162:0": 80
+      }
+    },
+    {
+      "id": "VariableID:162:785",
+      "key": "48b70e0bca63ab7088ceed81925c0435bb6e2888",
+      "name": "scale/88",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 88 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-88)"
+      },
+      "valuesByMode": {
+        "162:0": 88
+      }
+    },
+    {
+      "id": "VariableID:162:786",
+      "key": "ffe77e3e1f20a3f601aba0627ac01ea76baeb66c",
+      "name": "scale/96",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 96 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-96)"
+      },
+      "valuesByMode": {
+        "162:0": 96
+      }
+    },
+    {
+      "id": "VariableID:162:787",
+      "key": "5e91d8c596c8c1a489ef4cd01ae2e3764f94161b",
+      "name": "scale/112",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 112 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-112)"
+      },
+      "valuesByMode": {
+        "162:0": 112
+      }
+    },
+    {
+      "id": "VariableID:162:788",
+      "key": "aed1c517431fe74c7ef1957141959057c706583b",
+      "name": "scale/128",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 128 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-128)"
+      },
+      "valuesByMode": {
+        "162:0": 128
+      }
+    },
+    {
+      "id": "VariableID:162:789",
+      "key": "b317018825f437e3d5b8140f54d06e5f0405750a",
+      "name": "scale/144",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 144 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-144)"
+      },
+      "valuesByMode": {
+        "162:0": 144
+      }
+    },
+    {
+      "id": "VariableID:162:790",
+      "key": "698f714f34b8740a06cc87b13c16aaed809c2185",
+      "name": "scale/160",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 160 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-160)"
+      },
+      "valuesByMode": {
+        "162:0": 160
+      }
+    },
+    {
+      "id": "VariableID:162:791",
+      "key": "12f07a781a688a4840aa89bfa8ca3b6f6fdbd8b2",
+      "name": "scale/176",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 176 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-176)"
+      },
+      "valuesByMode": {
+        "162:0": 176
+      }
+    },
+    {
+      "id": "VariableID:162:792",
+      "key": "320668dc22fb03e7a950e7c0221aa569ad84c0b6",
+      "name": "scale/192",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 192 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-192)"
+      },
+      "valuesByMode": {
+        "162:0": 192
+      }
+    },
+    {
+      "id": "VariableID:162:793",
+      "key": "06e9a16ab82753d644ed83ecf72205ccac1f0245",
+      "name": "scale/208",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 208 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-208)"
+      },
+      "valuesByMode": {
+        "162:0": 208
+      }
+    },
+    {
+      "id": "VariableID:162:794",
+      "key": "d9df73d3adf970c17ad7bd3df042d3ab992a68c9",
+      "name": "scale/224",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 224 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-224)"
+      },
+      "valuesByMode": {
+        "162:0": 224
+      }
+    },
+    {
+      "id": "VariableID:162:795",
+      "key": "f0141f6e8ffb3b8f49ded5f9d69755fa37a460a3",
+      "name": "scale/240",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 240 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-240)"
+      },
+      "valuesByMode": {
+        "162:0": 240
+      }
+    },
+    {
+      "id": "VariableID:162:796",
+      "key": "d1b88d4abf2d9d38b965469796f1ca012bba980d",
+      "name": "scale/256",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 256 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-256)"
+      },
+      "valuesByMode": {
+        "162:0": 256
+      }
+    },
+    {
+      "id": "VariableID:162:797",
+      "key": "5a25a02629f092cc9b713865c2246f4f41523640",
+      "name": "scale/288",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 288 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-288)"
+      },
+      "valuesByMode": {
+        "162:0": 288
+      }
+    },
+    {
+      "id": "VariableID:162:798",
+      "key": "19f4fe5be77954702ad6947f2bab21d533fd8159",
+      "name": "scale/320",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 320 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-320)"
+      },
+      "valuesByMode": {
+        "162:0": 320
+      }
+    },
+    {
+      "id": "VariableID:162:799",
+      "key": "626bc7beafaf4ebc7d708a47446d4139cf33f560",
+      "name": "scale/352",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 352 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-352)"
+      },
+      "valuesByMode": {
+        "162:0": 352
+      }
+    },
+    {
+      "id": "VariableID:162:800",
+      "key": "bc8adab6bf314d07033a8f4872e52bda98de2cdf",
+      "name": "scale/384",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 384 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-384)"
+      },
+      "valuesByMode": {
+        "162:0": 384
+      }
+    },
+    {
+      "id": "VariableID:162:801",
+      "key": "5767638c0eed6251e11a76c20bc8cd2865644833",
+      "name": "scale/416",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 416 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-416)"
+      },
+      "valuesByMode": {
+        "162:0": 416
+      }
+    },
+    {
+      "id": "VariableID:162:802",
+      "key": "ef961c217050a6b831611e89ff2c88cfb7d297ad",
+      "name": "scale/448",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 448 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-448)"
+      },
+      "valuesByMode": {
+        "162:0": 448
+      }
+    },
+    {
+      "id": "VariableID:162:803",
+      "key": "4237a56c89d688bc4bfc3f17857a65fa969f24a0",
+      "name": "scale/480",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:761",
+      "description": "Tailwind Spacing UI Kit · 480 px。布局请优先选择 Bencher · Spacing 中的场景变量。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-scale-480)"
+      },
+      "valuesByMode": {
+        "162:0": 480
+      }
+    },
+    {
+      "id": "VariableID:162:805",
+      "key": "6e5b45e05eab1a9d7f89073c8ac64bb40eb811df",
+      "name": "inline/unit",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "数值与紧随的单位 · 2 px。12 GB、36 件。连续排版的百分号和标点按字形排版，间距为 0。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inline-unit)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:764"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:806",
+      "key": "b6db9e257ae70c8004cc8d7741d1f8a6f3f3a031",
+      "name": "inline/mark",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "必填星号与标签文字 · 4 px。必填星号、状态小圆点与所属标签之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inline-mark)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:807",
+      "key": "c495b5da7923b9e47c8d4ddc427037adb6f22903",
+      "name": "inline/suffix",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "文字与辅助图标 · 4 px。说明问号、下拉箭头、外链标记等附属符号。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inline-suffix)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:808",
+      "key": "a25f7936083ad5b4a8b71c7db52df33759b6cd5e",
+      "name": "inline/icon-text",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "功能图标与文字 · 8 px。按钮、链接或状态说明中的功能图标，左右同值。隐藏图标不留空位。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inline-icon-text)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:809",
+      "key": "c8936f9981721171d2a316ffbc21a0d3436594ff",
+      "name": "inline/badge",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "标题与计数或状态标签 · 8 px。标题旁的数量、版本或状态徽标，角标叠放除外。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inline-badge)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:810",
+      "key": "633be0b971cd9a14e1857851aa51eb5f5cf8e87e",
+      "name": "inline/identity",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "行内头像与姓名 · 8 px。单行人员选择、评论署名或紧凑头像标签。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inline-identity)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:811",
+      "key": "24806b2cecbafaa3e7755046daeaec5f6f55976a",
+      "name": "inline/meta",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "作者、日期等同级元信息 · 8 px。无分隔符时相邻元信息的间距。若有分隔符，间距取在分隔符两侧。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inline-meta)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:812",
+      "key": "2c47c287ec66041a2279c3870a101a6062fd8036",
+      "name": "content/title-subtitle",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "标题与副标题 · 4 px。同一标题组的一行解释、副标题或更新时间。正文另按标题到内容取值。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-content-title-subtitle)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:813",
+      "key": "814c88f8259fb53db4c824742215622f0c83f07a",
+      "name": "content/label-value",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "指标名称与主数值 · 4 px。上下堆叠的只读键值、统计数值与其标签。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-content-label-value)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:814",
+      "key": "0e475ea74b1f528f44d4b16e92c4b6b4846630ce",
+      "name": "content/caption",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "图表或图片与图注 · 8 px。图、代码块、附件预览与下方短说明。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-content-caption)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:815",
+      "key": "77f12ccc19165282dad2cba66f5def0971297a05",
+      "name": "content/paragraph",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "相邻正文段落 · 12 px。相同层级的两段正文，段内换行只用行高。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-content-paragraph)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:816",
+      "key": "8f972dab522022f84bf2e5fa345ff555bd810dd1",
+      "name": "content/heading-body",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "小标题组与正文或图表 · 16 px。从标题组末行量到正文、数据图或模块首项。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-content-heading-body)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:817",
+      "key": "4fea708e7409648f2ae85e651abce04fb1c325d9",
+      "name": "content/media",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "缩略图与多行摘要 · 16 px。横向媒体列表、附件或大头像与多行信息组。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-content-media)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:818",
+      "key": "f215f9c7d132426a9358b1773619e8e5c0faed6c",
+      "name": "content/empty-action",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "空态说明与引导操作 · 16 px。空状态、无搜索结果或错误提示文案与下一步按钮。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-content-empty-action)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:819",
+      "key": "668f95d0bf04fe2a13dc3a663e67a7a8cc515c03",
+      "name": "controls/joined",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "连体按钮或分段项 · 0 px。共用底板或边线的相邻分段、输入附加项。不要叠加独立按钮间距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-controls-joined)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:820",
+      "key": "714bfcfd904834374c53b20646a5fa5fe413c0f0",
+      "name": "controls/chips",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "紧凑标签或多选项 · 4 px。输入框内已选值、密集标签云的横向与换行间距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-controls-chips)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:821",
+      "key": "940cb00a3c5f1e167e183fd8197f35e97328c04b",
+      "name": "controls/actions",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "同组按钮或工具图标 · 8 px。同一优先级组的主次按钮、确认和取消、同组图标按钮。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-controls-actions)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:822",
+      "key": "4401564cfed00aea357c410e71131819765e8644",
+      "name": "controls/options",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "纵向单选或复选项 · 8 px。同一问题下的纵排选项，含各自说明时从说明末行开始量。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-controls-options)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:823",
+      "key": "72ffea69a6d55ce4776a402cbb9848e67f71abf3",
+      "name": "controls/choices",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "横向单选或复选项 · 16 px。横排选项组内两个可选项的外框之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-controls-choices)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:824",
+      "key": "3950b8cb7460a886f55c7e4d255b5e28a7e2b9b3",
+      "name": "controls/filters",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "独立筛选项或搜索框 · 12 px。横向工具栏中的两个独立筛选器，或搜索框与筛选器。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-controls-filters)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:825",
+      "key": "6603213ad83cfc91d3045b5b2ff8602890421066",
+      "name": "controls/groups",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "不同用途的操作组 · 16 px。如导出组与创建组。左右分布时作为最小距离。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-controls-groups)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:826",
+      "key": "c74df0ee3179c6f56b06625548c68b3a587ddf17",
+      "name": "form/label",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "上方标签与控件 · 8 px。垂直表单里标签下沿至输入框上沿，含 Ant Form 的既有留白。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-form-label)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:827",
+      "key": "fce770b002f0ad7c1f0bd10bb1735c3b3e7a2f1b",
+      "name": "form/label-side",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "左侧标签与控件 · 8 px。水平表单的标签列末端至控件列，冒号计入标签宽度。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-form-label-side)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:828",
+      "key": "ca8b6cb56ff8dbf91dccd65970f351d11487382d",
+      "name": "form/hint",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "控件与提示或错误 · 4 px。控件与首行校验、帮助文案。多条反馈使用同一说明组。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-form-hint)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:829",
+      "key": "abe36a00c02867cc56639d74baa770a97272bf6b",
+      "name": "form/pair",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "起止值等复合字段 · 8 px。同一逻辑字段里的起止、上下限；有连接符时在其两侧各取此值。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-form-pair)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:830",
+      "key": "dbce50c0c1ce3a9f62980528aa12a9bd837a3252",
+      "name": "form/row",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "同排独立字段 · 16 px。非栅格表单里两个无从属关系的字段，已套 Grid 时沿用栏距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-form-row)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:831",
+      "key": "a6e2dbe391fc6da928b98debb027dcb1dc5dc4f3",
+      "name": "form/field",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "上下两个独立字段 · 24 px。从上一个字段含错误或帮助文案的末端量起。已有 Form 间距时不再叠加。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-form-field)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:832",
+      "key": "6a26badeecf33ee9e3157b29176cae34acf5f5e4",
+      "name": "form/section",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "表单分组或步骤区块 · 32 px。例如基础信息与权限设置。组间值取代上一字段的末尾间距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-form-section)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:776"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:833",
+      "key": "74b0926dd1a8d014d4b2351c1ba2998d6b78a4fb",
+      "name": "nav/crumb",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "面包屑分隔符两侧 · 8 px。父级 / 子级路径中，分隔符与两侧文字各保留此间距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-nav-crumb)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:834",
+      "key": "ecb2f18d5101a8d2bad14f539d000d6952b31f11",
+      "name": "nav/menu-icon",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "菜单图标与项目名 · 10 px。Ant Menu 专用图文间距，优先于通用 inline/icon-text。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-nav-menu-icon)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:768"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:835",
+      "key": "b3b6549029509c53d306db8749a00188706ea7db",
+      "name": "nav/item",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "相邻侧栏菜单项 · 4 px。同组纵向菜单中两个高亮底板之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-nav-item)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:836",
+      "key": "a63398caf1777fd23996c84ed0c085cc2f420ddd",
+      "name": "nav/group",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "不同菜单组 · 16 px。同一侧栏下不同功能组的外框之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-nav-group)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:837",
+      "key": "c7676bfc2ef997e003c0d7bf3df89cf72f042b5f",
+      "name": "nav/indent",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "树节点每深入一级 · 24 px。树、文件夹或嵌套权限节点的起点偏移量，每级累加一次。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-nav-indent)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:838",
+      "key": "84ce44a1bc69d3a1ca9b26ec911edfc1e0a6629f",
+      "name": "nav/tabs",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "线型标签页之间 · 32 px。默认水平线型 Tabs 中相邻文字项之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-nav-tabs)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:776"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:839",
+      "key": "681efcf8dfa0f210b22921b1696cfd348944973d",
+      "name": "nav/tab-card",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "卡片型标签页之间 · 2 px。紧邻的卡片型 Tabs 外框之间，连体分段控件另用 controls/joined。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-nav-tab-card)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:764"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:840",
+      "key": "62c624ab3e48f88514639b90d628168948c58cb7",
+      "name": "data/toolbar",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "筛选工具栏与结果区 · 16 px。筛选条件或批量工具栏到表格、列表、结果卡片组。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-data-toolbar)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:841",
+      "key": "d43e0bcfa523d1a703b94e6a7dec7f9346364cd3",
+      "name": "data/rows",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "连续表格行或列表行 · 0 px。分隔线和单元格内边距已经形成行节奏，行外不再加空隙。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-data-rows)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:842",
+      "key": "918d3fcb38e46c679d40b1a05665b85e5bb8b56a",
+      "name": "data/cell",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "单元格内并列内容 · 8 px。同一个单元格中并列的值、状态和附加说明，操作按钮按 controls/actions。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-data-cell)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:843",
+      "key": "81b0739592bf82e4cf66fdd019c9454a9a162690",
+      "name": "data/legend",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "不同图例项之间 · 16 px。图表中两个独立图例项的横向距离，单个色标到文字按 inline/mark。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-data-legend)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:844",
+      "key": "c8f40edb1b7e0e921c46e7bef601f29db277632e",
+      "name": "data/pager",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "数据区与分页器 · 16 px。表格或列表末行到分页器整体。已有分页外边距时直接使用。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-data-pager)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:845",
+      "key": "9b42b4891509089bef3195d423cd73aca67b314a",
+      "name": "data/timeline",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "相邻时间线事件 · 20 px。相邻事件正文外框的纵向净距，不改变连接线与圆点的位置。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-data-timeline)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:773"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:846",
+      "key": "cf7cd63d689984ddf3c76c32052c35fecd5b5b94",
+      "name": "data/siblings",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "无边框的同级条目 · 12 px。无行底板、无分隔线且没有专用样式的同级内容条目。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-data-siblings)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:847",
+      "key": "0b7ef751933e44f5200eb12cdbbf14c8321eb8f7",
+      "name": "region/cards",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "同级卡片与卡片 · 16 px。非栅格下相邻卡片、面板或看板列，横纵同值。套用 Grid 时横向改用栏距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-region-cards)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:848",
+      "key": "b20c45a7830fbd6105393c9a33ea4206ee9243f7",
+      "name": "region/stack",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "一列中的紧凑任务卡 · 8 px。看板同一列内或紧凑移动列表里的纵向短任务卡。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-region-stack)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:849",
+      "key": "de3f6ef28cdc68d9901a8b1c47728dabc25fcfd2",
+      "name": "region/blocks",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "同一任务的独立模块 · 24 px。如概览区与明细区。仅用于没有专用规则的同任务模块。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-region-blocks)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:850",
+      "key": "211c93119c0781bdec95c510c173541157ba838b",
+      "name": "region/sections",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "不同任务的大分区 · 32 px。同一页内独立的分析、配置、记录等一级区块。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-region-sections)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:776"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:851",
+      "key": "30359c80d163f2f49c4320ef7e6c3130394c448d",
+      "name": "region/divider",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "独立分隔线每一侧 · 16 px。内容流中独立插入分隔线时每侧取此值，取代区块间距。容器边线不适用。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-region-divider)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:852",
+      "key": "119146a2a63ac46e5b86e6aa284588b13c1aa834",
+      "name": "region/tabs-body",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "页签栏与当前内容 · 16 px。Tabs 底边至当前面板首项，已有默认下边距时不重复加。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-region-tabs-body)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:853",
+      "key": "2d7ac15bd4fd109a9c123140aad8c1910c2177a6",
+      "name": "region/empty-art",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "空态插画与信息组 · 24 px。引导、加载失败或零数据时，插画与标题文案组之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-region-empty-art)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:854",
+      "key": "ab090383cc32bc9b168532c5d15cd04b8b930c71",
+      "name": "shell/seam",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "贴边的页头、主体、页脚 · 0 px。共享边线、背景或固定栏直接相接。侧栏、分栏和拖拽条也适用。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-shell-seam)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:855",
+      "key": "5e2788aae91a430a09e8cb0701dc944fe258c2c2",
+      "name": "shell/header-body",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "流式页头与主体 · 24 px。没有固定底板或公共边线时，页面标题组或操作栏到首个模块。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-shell-header-body)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:856",
+      "key": "5ad12ce55ef2859e9942ee6e0957726289701c1f",
+      "name": "shell/body-footer",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "流式主体与页尾操作 · 24 px。主体最后一组内容与页面级操作之间。固定底栏按 shell/seam。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-shell-body-footer)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:857",
+      "key": "453a204aa54430d7559baf4ea537a47672e85dbd",
+      "name": "shell/top",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "页面内容起始留白 · 24 px。主内容区顶部至第一项，不含系统安全区或固定栏高度。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-shell-top)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:858",
+      "key": "78cd791b43e9a060e5bb1eef9dc876a2acad5d8c",
+      "name": "shell/bottom",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "页面内容收尾留白 · 32 px。长页面内容末端到滚动容器下沿，避免末行贴底。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-shell-bottom)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:776"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:859",
+      "key": "66fc24f85bcffbc98c08fc4c4a8004eff1f764c3",
+      "name": "shell/feature",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "独立引导区与工作区 · 48 px。仅用于全页新手引导、导入空态等强分区，不用于普通业务模块。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-shell-feature)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:780"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:860",
+      "key": "98e61d27906db4a50e4661a21d3496171fb952e4",
+      "name": "shell/split",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "分屏主从面板之间 · 16 px。不贴边的主从面板且未落栅格时使用。可拖动的分界线按 shell/seam。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-shell-split)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:861",
+      "key": "501823ae563c3abe8d1c10156553c8e56ae49614",
+      "name": "inset/card",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "标准卡片四边 · 24 px。标准 Card 内容区每侧。已有组件内边距时不再套一层。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-card)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:862",
+      "key": "c11c636814936f1d882ffaa0e66f82d47f969bc8",
+      "name": "inset/card-sm",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "小卡片四边 · 12 px。Card 小尺寸、紧凑概览或窄列内的卡片。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-card-sm)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:863",
+      "key": "7548aa5e5bb37dc501c6f8041f166d09b3010dae",
+      "name": "inset/panel",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "普通面板四边 · 16 px。没有专用规则的工具面板、分栏子面板、内嵌说明区。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-panel)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:864",
+      "key": "3e6269e243cdb6e0bbb364997dfacc9e58af6423",
+      "name": "inset/bar-y",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "工具栏上下 · 12 px。独立带底色工具栏的上下内边距，左右沿所在容器对齐线。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-bar-y)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:865",
+      "key": "c7842cef10b36914e3bd75d4848779e4bff1b374",
+      "name": "inset/nav-x",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "菜单项左右 · 16 px。默认侧栏菜单项内容到每侧内边缘，深层树另计缩进。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-nav-x)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:866",
+      "key": "e982a8f466851c0b4375f89b234a51caaa07a84b",
+      "name": "inset/alert-x",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "单行提示条左右 · 12 px。默认单行 Alert 两端至内容。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-alert-x)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:867",
+      "key": "8223921e8b7e743b5619836c4ac66b1b754d58ac",
+      "name": "inset/alert-y",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "单行提示条上下 · 8 px。默认单行 Alert 顶部和底部至内容。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-alert-y)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:868",
+      "key": "debe0e1e53a74dabcd1032cb454b88fb5666db6f",
+      "name": "cell/default",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "默认表格单元格四边 · 16 px。默认数据表格的水平与垂直内边距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-cell-default)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:869",
+      "key": "3c5a02d4b0561478ec45c1b4b92b93691bbc35d4",
+      "name": "cell/medium-x",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "中号单元格左右 · 8 px。中等密度表格的左右内边距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-cell-medium-x)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:870",
+      "key": "f03d5306b50ff73b042653ace5d767842fbb87ac",
+      "name": "cell/medium-y",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "中号单元格上下 · 12 px。中等密度表格的上下内边距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-cell-medium-y)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:871",
+      "key": "a251b8ca43e6af616a6e0f0386d4fcfd7906b9f7",
+      "name": "cell/small",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "小号单元格四边 · 8 px。高密度表格的每侧内边距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-cell-small)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:872",
+      "key": "0145575794000e844a2ced6417b347f1d177bb00",
+      "name": "cell/list-y",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "标准列表行上下 · 12 px。有分隔线的标准列表行，每行各自提供上下留白。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-cell-list-y)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:873",
+      "key": "f7516689d0d3c8d058adc9330e17ddc6181f9b6a",
+      "name": "cell/list-sm-y",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "紧凑列表行上下 · 8 px。紧凑列表每行各自提供的上下留白。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-cell-list-sm-y)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:874",
+      "key": "3f9b262369f13677bfad9a092ca3df3561539fbb",
+      "name": "cell/list-sm-x",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "紧凑列表行左右 · 16 px。独立紧凑列表每行的左右内边距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-cell-list-sm-x)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:875",
+      "key": "dfb66ab46ca196f3a3a3314f24a5cdd27fa00192",
+      "name": "overlay/dialog-x",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "对话框左右 · 24 px。内容对齐到标题与操作栏的左右边界。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-overlay-dialog-x)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:876",
+      "key": "7590fde1841a4a16d05411f756d38dee5ac7891f",
+      "name": "overlay/dialog-y",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "对话框上下 · 20 px。自由排布的对话框顶边至标题、末行至底边。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-overlay-dialog-y)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:773"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:877",
+      "key": "df67786b2d1a58ce4cc40f720f342559c5f4a2b9",
+      "name": "overlay/title-body",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "弹窗标题与正文 · 8 px。无分隔线的对话框标题组到内容首项。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-overlay-title-body)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:878",
+      "key": "5a4690c5eeb52ebe221840ccaf9de5fe8eabf879",
+      "name": "overlay/body-actions",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "弹窗正文与操作栏 · 12 px。无分隔线的对话框正文到按钮组。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-overlay-body-actions)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:879",
+      "key": "19edfaaa549fa7e4d2c95e8aa4868faae4cb3c0f",
+      "name": "overlay/drawer",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "抽屉主体四边 · 24 px。独立滚动的抽屉内容区内边距，固定头尾不另加外部间距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-overlay-drawer)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:880",
+      "key": "443d0c931d7c438d119dcbacf5778c917d9d585b",
+      "name": "overlay/popover",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "气泡卡片四边 · 12 px。带说明或轻操作的 Popover 内容内边距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-overlay-popover)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:881",
+      "key": "98369ffc62e7bda59f2a355c408871347f78008c",
+      "name": "overlay/menu",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "下拉面板四边 · 4 px。菜单面板内壁到首尾及两侧的选项底板，不含选项自身留白。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-overlay-menu)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:882",
+      "key": "3350baacd177474cf594e7214ede937a4f3e1fa5",
+      "name": "offset/dropdown",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "控件与下拉面板 · 4 px。Select、日期选择或菜单触发器至无箭头面板最近边缘。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-offset-dropdown)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:883",
+      "key": "4db1ad322a3b760017889cd1cefd4b5498463e71",
+      "name": "offset/tooltip",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "锚点与提示气泡 · 8 px。指向性浮层的主体至目标最近边缘，箭头占用这段空间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-offset-tooltip)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:884",
+      "key": "9e412f35c82cf0c214580ab3bbe72aa95d81eede",
+      "name": "offset/notice",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "相邻通知卡片 · 16 px。同一角落依次堆叠的通知卡片外框之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-offset-notice)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:885",
+      "key": "b65cdec37de5ce8599898a2f390944befad84c2a",
+      "name": "offset/toast",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "相邻轻提示 · 8 px。连续短消息或 Toast 外框之间，不包含阴影。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-offset-toast)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:886",
+      "key": "24a588c78207b6ffe31e28d5a37524bb7232f479",
+      "name": "offset/screen",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "桌面浮层距视口边缘 · 24 px。桌面右上通知、悬浮工具及可移动浮窗的最小边距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-offset-screen)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:887",
+      "key": "54f7a2a90acaa45cf432fc99def24ac1bf7e563e",
+      "name": "offset/compact",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "窄屏浮层距安全边缘 · 16 px。小于 992 px 的视口，扣除设备安全区后的最小边距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-offset-compact)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:888",
+      "key": "16ece36c32a1f4e72e6a36d0a9bea549978bcad2",
+      "name": "offset/collision",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "锚定浮层防碰撞 · 8 px。带锚点的浮层距可视区域最小边距。空间不足优先翻转或平移。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-offset-collision)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:889",
+      "key": "e504781c12b5cf5197538963b230cec60be99135",
+      "name": "grid/margin",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "桌面页面左右边距 · 24 px。视口宽度 ≥ 992 px，页面左右各 24 px。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-grid-margin)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:774"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:890",
+      "key": "5d30e96acc7d37222c228164987fb3a1751e4e1a",
+      "name": "grid/margin-sm",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "平板与手机页面左右边距 · 16 px。视口宽度 &lt; 992 px，页面左右各 16 px。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-grid-margin-sm)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:891",
+      "key": "392d1d81a3f5e96ac589e506f8fff67c37ed8794",
+      "name": "grid/gutter",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "桌面栏间距 · 16 px。视口宽度 ≥ 992 px，相邻栅格列之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-grid-gutter)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:892",
+      "key": "61f4e68e60309461a5e02f633899448faaad3c84",
+      "name": "grid/gutter-md",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "平板栏间距 · 12 px。视口宽度为 768 至 991 px，相邻栅格列之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-grid-gutter-md)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:162:893",
+      "key": "0f3fdb24f8dbf769f17c1382e5b85299ea6e0a74",
+      "name": "grid/gutter-sm",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "手机栏间距 · 8 px。视口宽度 &lt; 768 px，相邻栅格列之间。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-grid-gutter-sm)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        }
+      }
+    }
+  ]
+}
