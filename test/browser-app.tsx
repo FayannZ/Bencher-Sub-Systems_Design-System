@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
+import { bencherEffects, type ShadowLevel, type BlurLevel } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
 
@@ -81,10 +82,24 @@ function Examples() {
       <Tabs size={size} type="card" items={[{ key: "1", label: "Tab", icon: icon() }]} /></div>)}
   </main>;
 }
+function Effects({ mode }: { mode: "light" | "dark" }) {
+  const { shadow, blur } = bencherEffects[mode];
+  return <section id="effects">
+    {(Object.keys(shadow) as ShadowLevel[]).map(level => <div key={"shadow-" + level}>
+      <div style={{ boxShadow: shadow[level] }} />
+      <div style={{ boxShadow: `var(--ws-shadow-${level})` }} />
+    </div>)}
+    {(Object.keys(blur) as BlurLevel[]).map(level => <div key={"blur-" + level}>
+      <div style={blur[level]} />
+      <div style={{ backdropFilter: `var(--ws-blur-${level})`, backgroundColor: `var(--ws-blur-${level}-fill)` }} />
+    </div>)}
+  </section>;
+}
 function App() {
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
   return <ConfigProvider theme={dark ? bencherDarkTheme : bencherTheme}><Examples />
+    <Effects mode={dark ? "dark" : "light"} />
     {window.variants.map(({ id, color, variant, shape, size, disabled, only, state }) =>
       <Button key={id} data-id={id} data-state={state} color={color} variant={variant} size={size}
         shape={shape} disabled={disabled} startIcon={icon(only ? {size: "var(--ant-button-only-icon-size" +

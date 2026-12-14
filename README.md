@@ -63,8 +63,39 @@ export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }
 | `--ws-button-only-icon-size-sm`、`--ws-button-only-icon-size`、`--ws-button-only-icon-size-lg` | 默认纯图标按钮的图标尺寸，依次为 14、16、18 px |
 | `--ws-control-height-sm`、`--ws-control-height` | 小号和常规控件高度 |
 | `--ws-shadow-elevated`、`--ws-shadow-button-primary` | 浮层和主按钮阴影 |
+| `--ws-shadow-medium` | 随明暗模式切换的双层阴影，可直接赋给 `box-shadow` |
+| `--ws-blur-small`、`--ws-blur-small-fill` | 半透明蒙层的 `backdrop-filter` 和 `background-color` |
 
 默认使用亮色。暗色时向 `ConfigProvider` 传入同一主题入口导出的 `bencherDarkTheme`，同时在 `<html>` 设置 `data-bencher-theme="dark"`，使自定义 CSS 和弹层使用一致的模式。品牌 Hero 使用独立的 `--bencher-*` 变量。[全部公共变量](styles/tokens.css)
+
+### 阴影与背景模糊
+
+[Shadow 与 Blur 画板](boards/shadow.png) 提供浅色和深色两组效果。每组有 7 档阴影（`xsmall`、`small`、`medium`、`large`、`xlarge`、`xxlarge`、`xxxlarge`）和 5 档模糊。新增效果供页面按需引用，AntD 的浮层和按钮继续使用原有组件规范。
+
+```css
+.panel {
+  box-shadow: var(--ws-shadow-medium);
+}
+
+.overlay {
+  background-color: var(--ws-blur-small-fill);
+  backdrop-filter: var(--ws-blur-small);
+}
+```
+
+TypeScript 可从包根入口或 `@bencher/design-system/theme` 导入 `bencherEffects`、`ShadowLevel` 和 `BlurLevel`。在 React 中，`style={{ boxShadow: bencherEffects.light.shadow.medium }}` 设置阴影，`style={bencherEffects.dark.blur.small}` 同时设置模糊与蒙层色。需要自动跟随 `data-bencher-theme` 时使用 CSS 变量。
+
+| 模糊等级 | Figma 面板值 | CSS backdrop-filter |
+| --- | ---: | --- |
+| none | 0 px | `none`，背景透明 |
+| small | 8 px | `blur(4px)` |
+| medium | 16 px | `blur(8px)` |
+| large | 24 px | `blur(12px)` |
+| xlarge | 40 px | `blur(20px)` |
+
+[效果样式](tokens/effects.json) 保留 Figma 原值。构建时按 Figma 的 CSS 导出顺序排列多层投影，将背景模糊值折半，并从[样例图层](figma/nodes/shadow.json)读取填充。浅色蒙层为 20% 白色，深色蒙层为 20% `#344054`。将蒙层放在要模糊的内容上方。
+
+设计改编自 Shawn Mahbub 的 [Shadows & Blurs](https://www.figma.com/community/file/1151805113017054107/shadows-blurs)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。Bencher 统一了命名和排版，并按正式样式校正了浅色 small 示例的绑定。
 
 ### 组件和图标
 
@@ -140,7 +171,7 @@ export function ClosedJob() {
 
 ## 设计资源索引
 
-共 27 页，记录 223,662 个图层节点，其中 21,136 个图层自身设为隐藏。122 个组件集含 2,724 个变体，另有 5,344 个独立组件，共 8,068 个变体或独立组件。含位图的组件总览使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
+共 28 页，记录 223,955 个图层节点，其中 21,136 个图层自身设为隐藏。122 个组件集含 2,724 个变体，另有 5,344 个独立组件，共 8,068 个变体或独立组件。组件总览与阴影规范画板使用 PNG。Icon 画板保留 Figma 导出的分区和文字，按原始节点坐标嵌入 5,241 个单独导出的 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 
@@ -161,6 +192,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [01 · Bencher Design](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=0-1) | [SVG](boards/bencher-design.svg) | — |
 | [02 · 品牌组件 Brand components](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-2) | [SVG](boards/brand-components.svg) | [2 组](components/brand-components.json) |
 | [03 · 字阶 Typography](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-3) | [SVG](boards/typography.svg) | — |
+| [04 · 阴影 Shadow](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=148-774) | [PNG](boards/shadow.png) | [14 个阴影、10 个模糊样式](tokens/effects.json) |
 | [Ant v6 · Components overview](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-4) | [PNG](boards/ant-components-overview.png) | [1 组](components/ant-components-overview.json) |
 | [Ant v6 · Variables & tokens](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-5) | [SVG](boards/ant-variables-tokens.svg) | [85 组](components/ant-variables-tokens.json) |
 | [Ant v6 · Layout](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-6) | [SVG](boards/ant-layout.svg) | [7 组](components/ant-layout.json) |

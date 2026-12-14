@@ -72,6 +72,15 @@ try {
     await page.addInitScript(data => { window.variants = data; }, variants);
     await page.goto(pathToFileURL(join(dir, "index.html")).href + "#" + mode);
     await page.locator("[data-id]").last().waitFor({ state: "attached" });
+    const effects = await page.locator("#effects > div").evaluateAll(rows =>
+      rows.map(row => [...row.children].map(el => {
+        const { boxShadow, backdropFilter, backgroundColor } = getComputedStyle(el);
+        return [boxShadow, backdropFilter, backgroundColor];
+      })));
+    assert.equal(effects.length, 12);
+    for (const [inline, css] of effects) assert.deepEqual(css, inline, mode + " CSS and TS effects");
+    assert.equal(effects.filter(([[shadow]]) => shadow !== "none").length, 7);
+    assert.equal(effects.filter(([[, filter]]) => filter !== "none").length, 4);
     const cdp = await page.context().newCDPSession(page);
     await cdp.send("DOM.enable"); await cdp.send("CSS.enable");
     const { root } = await cdp.send("DOM.getDocument");
@@ -210,7 +219,7 @@ try {
     await nativeIcons.getByText("Restore").evaluate(el => el.click());
     await nativeIcons.locator(".ant-alert:not(.ant-alert-with-description)").waitFor({ state: "visible" });
     assert.deepEqual(errors, []);
-    console.log(mode, actual.length, "Button variants,", slots.length, "Segmented icons and", Object.keys(expected).length, "component measurements passed");
+    console.log(mode, effects.length, "effects,", actual.length, "Button variants,", slots.length, "Segmented icons and", Object.keys(expected).length, "component measurements passed");
     await page.close();
   }
 } finally {

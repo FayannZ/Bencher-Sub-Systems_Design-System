@@ -1,5 +1,6 @@
 import { theme } from "antd";
 import { light, dark } from "./generated/theme-values.js";
+export { bencherEffects } from "./generated/effects.js";
 export const bencherTheme = light;
 export const bencherDarkTheme = {
     ...dark,

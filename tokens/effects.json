@@ -1,0 +1,686 @@
+{
+  "pageId": "148:774",
+  "source": "https://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+  "styles": [
+    {
+      "id": "S:92a58ba77fde2ec796814555daf9f93188f9972b,",
+      "key": "92a58ba77fde2ec796814555daf9f93188f9972b",
+      "name": "Shadow/Light/xsmall",
+      "description": "用于浅色表面\n1 · X 0  Y 1  Blur 2  Spread 0  #101828 5%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Light/xsmall\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 2,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.05000000074505806
+          },
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:c02f31c5c11fdcc359d16f42f14c153efd4b53f3,",
+      "key": "c02f31c5c11fdcc359d16f42f14c153efd4b53f3",
+      "name": "Shadow/Light/small",
+      "description": "用于浅色表面\n1 · X 0  Y 1  Blur 3  Spread 0  #101828 10%\n2 · X 0  Y 1  Blur 2  Spread 0  #101828 6%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Light/small\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 3,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.10000000149011612
+          },
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 2,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.05999999865889549
+          },
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:241e610b1b80f4ed32cfc9de2b8f52404fa4208d,",
+      "key": "241e610b1b80f4ed32cfc9de2b8f52404fa4208d",
+      "name": "Shadow/Light/medium",
+      "description": "用于浅色表面\n1 · X 0  Y 4  Blur 8  Spread -2  #101828 10%\n2 · X 0  Y 2  Blur 4  Spread -2  #101828 6%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Light/medium\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.10000000149011612
+          },
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 4,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.05999999865889549
+          },
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:b1cd21e6650fdcc40e2e2ad2555b16b0408096b7,",
+      "key": "b1cd21e6650fdcc40e2e2ad2555b16b0408096b7",
+      "name": "Shadow/Light/large",
+      "description": "用于浅色表面\n1 · X 0  Y 12  Blur 16  Spread -4  #101828 8%\n2 · X 0  Y 4  Blur 6  Spread -2  #101828 3%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Light/Large\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": 0,
+            "y": 12
+          },
+          "spread": -4,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 6,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.029999999329447746
+          },
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:9c5d358f7e912fea89a1148632aa5163ec34a071,",
+      "key": "9c5d358f7e912fea89a1148632aa5163ec34a071",
+      "name": "Shadow/Light/xlarge",
+      "description": "用于浅色表面\n1 · X 0  Y 20  Blur 24  Spread -6  #101828 8%\n2 · X 0  Y 8  Blur 8  Spread -4  #101828 3%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Light/xlarge\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 24,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": 0,
+            "y": 20
+          },
+          "spread": -6,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.029999999329447746
+          },
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "spread": -4,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:eae67f280ebaa7b7c7e6a7fd8f4cab06e183e52a,",
+      "key": "eae67f280ebaa7b7c7e6a7fd8f4cab06e183e52a",
+      "name": "Shadow/Light/xxlarge",
+      "description": "用于浅色表面\n1 · X 0  Y 24  Blur 48  Spread -12  #101828 18%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Light/xxlarge\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 48,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.18000000715255737
+          },
+          "offset": {
+            "x": 0,
+            "y": 24
+          },
+          "spread": -12,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:bc2dc5116684376f506432efd9e3db8625bc61b6,",
+      "key": "bc2dc5116684376f506432efd9e3db8625bc61b6",
+      "name": "Shadow/Light/xxxlarge",
+      "description": "用于浅色表面\n1 · X 0  Y 32  Blur 54  Spread -12  #101828 14%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Light/xxxlarge\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 54,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.14000000059604645
+          },
+          "offset": {
+            "x": 0,
+            "y": 32
+          },
+          "spread": -12,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:896d7dbe686ce29b8b8451eea42de166e1937b1b,",
+      "key": "896d7dbe686ce29b8b8451eea42de166e1937b1b",
+      "name": "Shadow/Dark/xsmall",
+      "description": "用于深色表面\n1 · X 0  Y 1  Blur 2  Spread 0  #000000 5%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Dark/xsmall\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 2,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:e4f53f7cbe64213ab899020452604295769c4759,",
+      "key": "e4f53f7cbe64213ab899020452604295769c4759",
+      "name": "Shadow/Dark/small",
+      "description": "用于深色表面\n1 · X 0  Y 1  Blur 3  Spread 0  #000000 10%\n2 · X 0  Y 1  Blur 2  Spread 0  #000000 6%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Dark/small\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 3,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.10000000149011612
+          },
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 2,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.05999999865889549
+          },
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:2aef2900ddbbc781a25694c496687215863b6d7f,",
+      "key": "2aef2900ddbbc781a25694c496687215863b6d7f",
+      "name": "Shadow/Dark/medium",
+      "description": "用于深色表面\n1 · X 0  Y 4  Blur 8  Spread -2  #000000 10%\n2 · X 0  Y 2  Blur 4  Spread -2  #000000 6%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Dark/medium\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.10000000149011612
+          },
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 4,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.05999999865889549
+          },
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:5d45a8a436cc16466bf7e02f4cf5ba7ea52c6a8d,",
+      "key": "5d45a8a436cc16466bf7e02f4cf5ba7ea52c6a8d",
+      "name": "Shadow/Dark/large",
+      "description": "用于深色表面\n1 · X 0  Y 12  Blur 16  Spread -4  #000000 8%\n2 · X 0  Y 4  Blur 6  Spread -2  #000000 3%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Dark/large\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": 0,
+            "y": 12
+          },
+          "spread": -4,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 6,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.029999999329447746
+          },
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:cd7fc713613892135ce5a020bcd77e4abad39ddb,",
+      "key": "cd7fc713613892135ce5a020bcd77e4abad39ddb",
+      "name": "Shadow/Dark/xlarge",
+      "description": "用于深色表面\n1 · X 0  Y 20  Blur 24  Spread -6  #000000 8%\n2 · X 0  Y 8  Blur 8  Spread -4  #000000 3%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Dark/xlarge\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 24,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": 0,
+            "y": 20
+          },
+          "spread": -6,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.029999999329447746
+          },
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "spread": -4,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:09284c82c4ea0a7cf5338c638a16febe73c695a7,",
+      "key": "09284c82c4ea0a7cf5338c638a16febe73c695a7",
+      "name": "Shadow/Dark/xxlarge",
+      "description": "用于深色表面\n1 · X 0  Y 24  Blur 48  Spread -12  #000000 18%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Dark/xxlarge\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 48,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.18000000715255737
+          },
+          "offset": {
+            "x": 0,
+            "y": 24
+          },
+          "spread": -12,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:0afacb02dd08c947e5029287e469f79626e063a8,",
+      "key": "0afacb02dd08c947e5029287e469f79626e063a8",
+      "name": "Shadow/Dark/xxxlarge",
+      "description": "用于深色表面\n1 · X 0  Y 32  Blur 54  Spread -12  #000000 14%\nShadows &amp; Blurs · Shawn Mahbub · Shadow/Dark/xxxlarge\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 54,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.14000000059604645
+          },
+          "offset": {
+            "x": 0,
+            "y": 32
+          },
+          "spread": -12,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:c61f0264f88f54e9b7186610ef33c84e3970f8d5,",
+      "key": "c61f0264f88f54e9b7186610ef33c84e3970f8d5",
+      "name": "Blur/Light/none",
+      "description": "图层模糊 0 px，保留原图。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Light/none\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "LAYER_BLUR",
+          "visible": true,
+          "radius": 0,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:cadfdb949c8427f85bc4a04f1dc0404a1eb54ccd,",
+      "key": "cadfdb949c8427f85bc4a04f1dc0404a1eb54ccd",
+      "name": "Blur/Light/small",
+      "description": "背景模糊 8 px。另设蒙层填充 #FFFFFF  20%。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Light/small\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:3b769b5d235cdad9632a5dbbddefb8b956ed4f27,",
+      "key": "3b769b5d235cdad9632a5dbbddefb8b956ed4f27",
+      "name": "Blur/Light/medium",
+      "description": "背景模糊 16 px。另设蒙层填充 #FFFFFF  20%。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Light/medium\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:721bbc94cc26d644e2dc622af4d69a95ad9d17c2,",
+      "key": "721bbc94cc26d644e2dc622af4d69a95ad9d17c2",
+      "name": "Blur/Light/large",
+      "description": "背景模糊 24 px。另设蒙层填充 #FFFFFF  20%。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Light/large\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "visible": true,
+          "radius": 24,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:6b0280ba308f0cf344738377e95be1b017cc2e3c,",
+      "key": "6b0280ba308f0cf344738377e95be1b017cc2e3c",
+      "name": "Blur/Light/xlarge",
+      "description": "背景模糊 40 px。另设蒙层填充 #FFFFFF  20%。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Light/xlarge\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "visible": true,
+          "radius": 40,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:6225ba32483759f22953e1a8ba3f2b920ffe4b76,",
+      "key": "6225ba32483759f22953e1a8ba3f2b920ffe4b76",
+      "name": "Blur/Dark/none",
+      "description": "图层模糊 0 px，保留原图。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Dark/none\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "LAYER_BLUR",
+          "visible": true,
+          "radius": 0,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:a11cd7e99f7277d8d319cb5b4e1a454b088b2d6b,",
+      "key": "a11cd7e99f7277d8d319cb5b4e1a454b088b2d6b",
+      "name": "Blur/Dark/small",
+      "description": "背景模糊 8 px。另设蒙层填充 #344054  20%。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Dark/small\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:c62c3dc6f1fd14e224af8fd2a49aeb04359b31b0,",
+      "key": "c62c3dc6f1fd14e224af8fd2a49aeb04359b31b0",
+      "name": "Blur/Dark/medium",
+      "description": "背景模糊 16 px。另设蒙层填充 #344054  20%。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Dark/medium\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:cd7f22eb5ee8feee325b0124afdb99b0e229bf57,",
+      "key": "cd7f22eb5ee8feee325b0124afdb99b0e229bf57",
+      "name": "Blur/Dark/large",
+      "description": "背景模糊 24 px。另设蒙层填充 #344054  20%。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Dark/large\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "visible": true,
+          "radius": 24,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    },
+    {
+      "id": "S:a07b7345495cca43af1afba5a9dc948fb7f55858,",
+      "key": "a07b7345495cca43af1afba5a9dc948fb7f55858",
+      "name": "Blur/Dark/xlarge",
+      "description": "背景模糊 40 px。另设蒙层填充 #344054  20%。\nShadows &amp; Blurs · Shawn Mahbub · Blur/Dark/xlarge\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "visible": true,
+          "radius": 40,
+          "boundVariables": {},
+          "blurType": "NORMAL"
+        }
+      ]
+    }
+  ]
+}

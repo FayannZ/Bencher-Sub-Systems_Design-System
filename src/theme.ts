@@ -1,6 +1,9 @@
 import { theme, type ThemeConfig } from "antd";
 import { light, dark } from "./generated/theme-values.js";
 
+export { bencherEffects } from "./generated/effects.js";
+export type { BlurLevel, ShadowLevel } from "./generated/effects.js";
+
 export const bencherTheme: ThemeConfig = light;
 export const bencherDarkTheme: ThemeConfig = {
   ...dark,

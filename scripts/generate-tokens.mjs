@@ -2,6 +2,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 import { metrics, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
+import { bencherEffects } from "./surface-effects.mjs";
 
 const root = new URL("../", import.meta.url);
 function readRows(table) {
@@ -129,6 +130,12 @@ function cssVariables(mode) {
     variables[property] = `${length}px`;
   }
   for (const [property, key] of Object.entries(values)) variables[property] = resolve(key, mode);
+  const surface = bencherEffects[mode.toLowerCase()];
+  for (const [level, shadow] of Object.entries(surface.shadow)) variables["shadow-" + level] = shadow;
+  for (const [level, blur] of Object.entries(surface.blur)) {
+    variables["blur-" + level] = blur.backdropFilter;
+    variables["blur-" + level + "-fill"] = blur.backgroundColor;
+  }
   return variables;
 }
 
@@ -158,7 +165,7 @@ const gridBlocks = [...grid.presets].sort((a, b) =>
 });
 const changedInDark = Object.entries(dark).filter(([key, value]) => value !== light[key]);
 writeFileSync(new URL("styles/tokens.css", root), [
-  `/* ${banner} */`,
+  "/* Generated from Figma tokens, grid and effects by npm run build. */",
   cssBlock(':root, [data-bencher-theme="light"]', Object.entries(light)),
   cssBlock('[data-bencher-theme="dark"]', changedInDark),
   "/* Responsive layout presets from tokens/grid.json. */",
@@ -166,6 +173,11 @@ writeFileSync(new URL("styles/tokens.css", root), [
 ].join("\n\n") + "\n");
 
 mkdirSync(new URL("src/generated/", root), { recursive: true });
+writeFileSync(new URL("src/generated/effects.ts", root),
+  "// Generated from tokens/effects.json and the corresponding Figma samples.\n" +
+  "export const bencherEffects = " + JSON.stringify(bencherEffects, null, 2) + " as const;\n" +
+  "export type ShadowLevel = keyof typeof bencherEffects.light.shadow;\n" +
+  "export type BlurLevel = keyof typeof bencherEffects.light.blur;\n");
 writeFileSync(new URL("src/generated/button-sizes.ts", root),
   "// Generated from Figma Button variants.\nexport const buttonSizes = " + JSON.stringify(buttonSizes, null, 2) + " as const;\n");
 writeFileSync(new URL("styles/button-states.css", root), "/* Generated from Figma Button variants. */\n" + buttonStateCss);

@@ -1,4 +1,6 @@
 export * from "antd";
+export { bencherEffects } from "./generated/effects.js";
+export type { BlurLevel, ShadowLevel } from "./generated/effects.js";
 export { Table as DataTable } from "antd";
 export type { TableColumnsType as DataTableColumns, TableProps as DataTableProps } from "antd";
 export { Button } from "./Button.js";
