@@ -17,6 +17,7 @@ for (const [name, color] of [["Button", "primary"], ["Default Button", "default"
     const only = values["Icon Only"] === "True";
     variants.push({ id, color, variant: values.Variant, shape: values.Shape, size: values.Size, disabled: values.Disabled === "True",
       only, state: values.State, expected: { slots: slots.map(n => n.width), height: node.height,
+        radius: values.Shape === "default" ? buttons.styles[node.style].cornerRadius : "full",
         ...(only ? { width: node.width } : {
           font: buttons.firstText(node).fontSize,
           gaps: [buttons.styles[node.style].itemSpacing, buttons.styles[node.style].itemSpacing],
@@ -132,6 +133,53 @@ try {
     for (const family of ["Inter", "Noto Sans SC"]) {
       assert.ok(fonts.some(f => f.isCustomFont && f.familyName.includes(family) && f.glyphCount), JSON.stringify(fonts));
     }
+    async function checkFace(selector, postscript) {
+      const { nodeId } = await cdp.send("DOM.querySelector", { nodeId: root.nodeId, selector });
+      const { fonts } = await cdp.send("CSS.getPlatformFontsForNode", { nodeId });
+      assert.ok(fonts.some(f => f.isCustomFont && f.postScriptName.includes(postscript) && f.glyphCount), selector + JSON.stringify(fonts));
+    }
+    await page.evaluate(() => document.fonts.ready);
+    await checkFace("#lang-large .bencher-btn-cjk", "NotoSansSC");
+    await checkFace("#lang-large .bencher-numeric", "GeistMono");
+    assert.equal(await page.locator("#lang-large .bencher-btn-cjk").evaluate(el => getComputedStyle(el).fontWeight), "600");
+    for (const face of ["Square", "Grid", "Circle", "Triangle", "Line"]) {
+      const selector = '[data-face="' + face + '"]';
+      await checkFace(selector, "GeistPixel-" + face);
+      const bounds = await page.locator(selector).boundingBox();
+      assert.deepEqual([Math.round(bounds.width), bounds.height], [283, 56]);
+    }
+    const inspected = await page.locator("#type-samples img").evaluateAll(async images => Promise.all(images.map(async img => {
+      await img.decode();
+      return [img.naturalWidth, img.naturalHeight, img.src];
+    })));
+    assert.equal(new Set(inspected.map(a => a[2])).size, 10);
+    for (const [width, height] of inspected) assert.deepEqual([width, height], [480, 232]);
+    const dateInput = page.locator("#native-icons .ant-picker input");
+    await dateInput.evaluate(el => { el.focus(); el.click(); });
+    await page.locator(".ant-picker-dropdown th").first().waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    for (const [selector, font] of [[".ant-picker-dropdown th", "Inter"], [".ant-picker-dropdown td .ant-picker-cell-inner", "GeistMono"]]) {
+      await checkFace(selector, font);
+      assert.equal(await page.locator(selector).first().evaluate(el => getComputedStyle(el).fontSize), "14px");
+    }
+    const calendar = await page.locator(".ant-picker-dropdown:visible .ant-picker-panel-container").first().evaluate(el => {
+      // The opening transition scales the screen rectangle but leaves layout intact.
+      const style = getComputedStyle(el);
+      return [parseFloat(style.width), parseFloat(style.height)];
+    });
+    assert.deepEqual(calendar, ["width", "height"].map(field => nodeValue("datepicker", "I2:83701;2:84000", field)));
+    const arrows = await page.locator(".ant-picker-header > button > span").evaluateAll(nodes => nodes.map(n => {
+      const style = getComputedStyle(n);
+      return [style.width, style.height, style.transform, style.maskImage];
+    }));
+    assert.equal(arrows.length, 4);
+    assert.equal(new Set(arrows.map(a => a[3])).size, 4);
+    for (const [w, h, transform, mask] of arrows) {
+      assert.deepEqual([w, h, transform], ["12px", "12px", "none"]);
+      assert.match(mask, /data:image\/svg\+xml/);
+    }
+    await dateInput.press("Escape");
+    await page.locator(".ant-picker-dropdown th").first().waitFor({ state: "hidden" });
     for (const [size, expected] of [["sm", [16, 0, 44, 14, 0]], ["md", [20, 24, 56, 16, 1]], ["lg", [24, 32, 68, 18, 1]]]) {
       const card = page.locator("#card-" + size);
       const actual = await card.evaluate(el => {
@@ -160,7 +208,9 @@ try {
     const actual = await page.locator("[data-id]").evaluateAll(nodes => nodes.map(node => {
       const icons = [...node.querySelectorAll("[data-bencher-icon]")].map(n => n.getBoundingClientRect());
       const { width, height } = node.getBoundingClientRect();
-      const metrics = { id: node.dataset.id, slots: icons.map(icon => icon.width), height };
+      const r = parseFloat(getComputedStyle(node).borderTopLeftRadius);
+      const metrics = { id: node.dataset.id, slots: icons.map(icon => icon.width), height,
+        radius: r >= height / 2 ? "full" : r };
       if (!node.textContent) return { ...metrics, width };
       const text = document.createTreeWalker(node, NodeFilter.SHOW_TEXT).nextNode();
       const range = document.createRange();

@@ -43,9 +43,11 @@ function cssValue(v, mode) {
   if (value.type === "VARIABLE_ALIAS") return ref(value.id);
   if (v.type === "COLOR") return color(value);
   if (v.type === "STRING") return JSON.stringify(value);
+  if (v.name.startsWith("fontWeight/")) return String(value);
   const unit = v.name.endsWith("-ms") ? "ms" : v.name === "hero/trail-limit" ? "" : "px";
   return value + unit;
 }
+export const buttonRadius = resolve(radius.variables.find(v => v.name === "Button/borderRadiusLG"));
 export const brandValue = (key, mode) => resolve(brand.variables.find(v => v.name === key), mode);
 export const cardValue = (key, mode) => resolve(card.variables.find(v => v.name === key), mode);
 const families = ["English", "Chinese"].map(lang => resolve(fonts.variables.find(v => v.name === "fontFamily/" + lang)));
@@ -58,6 +60,12 @@ function theme(mode) {
     resolve(v, mode);
     lines.push("  " + name(v) + ": " + cssValue(v, mode) + ";");
   }
+  lines.push("  --ws-button-radius-lg: " + buttonRadius + "px;");
+  for (const v of fonts.variables.filter(v => v.name.startsWith("fontStyle/Marketing/"))) {
+    const face = resolve(v, mode);
+    const family = resolve(fonts.variables.find(f => f.name === "fontFamily/Marketing"), mode);
+    lines.push("  --bencher-fontFamily-Marketing-" + face + ": " + JSON.stringify(family + " " + face) + ";");
+  }
   // Each nested theme must also re-resolve aliases and shadow colors locally.
   for (const style of card.styles) {
     const layers = style.effects.filter(e => e.visible).reverse().map(e => {
@@ -69,15 +77,22 @@ function theme(mode) {
   return selector + " {\n" + lines.join("\n") + "\n}";
 }
 function textClass(s) {
-  const cls = s.name.replace(/^Brand\//, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const cls = s.name.replace(/^(?:Brand\/|Bencher\/(?=Numeric\/|Marketing\/|Button\/))/, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
   const family = variables.get(s.boundVariables.fontFamily.id);
   if (resolve(family) !== s.fontName.family) throw Error("Font binding mismatch " + s.name);
-  const fallback = families.find(f => f !== s.fontName.family);
+  const binding = field => variables.get(s.boundVariables[field]?.id);
+  const face = binding("fontStyle");
+  const weight = binding("fontWeight");
+  if (face && resolve(face) !== s.fontName.style) throw Error("Invalid marketing style " + s.name);
+  const font = face ? "var(--bencher-fontFamily-Marketing-" + resolve(face) + ")" : ref(family.id);
+  const fallback = families.filter(f => f !== s.fontName.family).map(f => JSON.stringify(f)).join(", ");
+  const value = s.fontName.variationSettings?.wght ?? (s.fontName.style === "Bold" ? 700 : 400);
+  if (weight && resolve(weight) !== value) throw Error("Invalid weight " + s.name);
   const length = (field, value) => variables.has(s.boundVariables[field]?.id) ? ref(s.boundVariables[field].id) : value + "px";
   return [
     ".bencher-" + cls + " {",
-    "  font-family: " + ref(family.id) + ", " + JSON.stringify(fallback) + ", sans-serif;",
-    "  font-weight: " + (s.fontName.variationSettings?.wght ?? (s.fontName.style === "Bold" ? 700 : 400)) + ";",
+    "  font-family: " + font + ", " + fallback + ", sans-serif;",
+    "  font-weight: " + (weight ? ref(weight.id) : value) + ";",
     "  font-size: " + length("fontSize", s.fontSize) + ";",
     "  line-height: " + length("lineHeight", s.lineHeight.value) + ";",
     "  letter-spacing: " + s.letterSpacing.value / 100 + "em;",

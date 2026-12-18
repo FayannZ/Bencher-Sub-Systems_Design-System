@@ -129,7 +129,7 @@
             "Card": "False",
             "Centered": "False"
           },
-          "width": 86,
+          "width": 85,
           "height": 254,
           "description": "import { Tabs } from 'antd';\n\n<Tabs tabPosition=\"left\" items={items} />",
           "style": 1
@@ -144,7 +144,7 @@
             "Card": "True",
             "Centered": "False"
           },
-          "width": 72,
+          "width": 71,
           "height": 208,
           "description": "import { Tabs } from 'antd';\n\n<Tabs tabPosition=\"left\" type=\"card\" items={items} />",
           "style": 1
@@ -159,7 +159,7 @@
             "Card": "False",
             "Centered": "False"
           },
-          "width": 86,
+          "width": 85,
           "height": 254,
           "description": "import { Tabs } from 'antd';\n\n<Tabs tabPosition=\"right\" items={items} />",
           "style": 2
@@ -174,7 +174,7 @@
             "Card": "True",
             "Centered": "False"
           },
-          "width": 72,
+          "width": 71,
           "height": 208,
           "description": "import { Tabs } from 'antd';\n\n<Tabs tabPosition=\"right\" type=\"card\" items={items} />",
           "style": 2
@@ -189,7 +189,7 @@
             "Card": "False",
             "Centered": "False"
           },
-          "width": 86,
+          "width": 85,
           "height": 254,
           "description": "import { Tabs } from 'antd';\n\n<Tabs tabPosition=\"left\" size=\"small\" items={items} />",
           "style": 1
@@ -204,7 +204,7 @@
             "Card": "True",
             "Centered": "False"
           },
-          "width": 72,
+          "width": 71,
           "height": 188,
           "description": "import { Tabs } from 'antd';\n\n<Tabs tabPosition=\"left\" size=\"small\" type=\"card\" items={items} />",
           "style": 1
@@ -219,7 +219,7 @@
             "Card": "False",
             "Centered": "False"
           },
-          "width": 86,
+          "width": 85,
           "height": 254,
           "description": "import { Tabs } from 'antd';\n\n<Tabs tabPosition=\"right\" size=\"small\" items={items} />",
           "style": 2
@@ -234,7 +234,7 @@
             "Card": "True",
             "Centered": "False"
           },
-          "width": 72,
+          "width": 71,
           "height": 188,
           "description": "import { Tabs } from 'antd';\n\n<Tabs tabPosition=\"right\" size=\"small\" type=\"card\" items={items} />",
           "style": 2
@@ -653,7 +653,7 @@
                 "type": "INSTANCE",
                 "x": 0,
                 "y": 0,
-                "width": 35,
+                "width": 37,
                 "height": 46,
                 "style": 8,
                 "source": {
@@ -666,7 +666,7 @@
                 "id": "2:76235",
                 "name": ".Tab Item",
                 "type": "INSTANCE",
-                "x": 67,
+                "x": 69,
                 "y": 0,
                 "width": 37,
                 "height": 46,
@@ -681,9 +681,9 @@
                 "id": "2:76236",
                 "name": ".Tab Item",
                 "type": "INSTANCE",
-                "x": 136,
+                "x": 138,
                 "y": 0,
-                "width": 38,
+                "width": 37,
                 "height": 46,
                 "style": 8,
                 "source": {
@@ -696,9 +696,9 @@
                 "id": "2:76237",
                 "name": ".Tab Item",
                 "type": "INSTANCE",
-                "x": 206,
+                "x": 207,
                 "y": 0,
-                "width": 38,
+                "width": 37,
                 "height": 46,
                 "style": 8,
                 "source": {
@@ -2082,8 +2082,8 @@
                       "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "slnt": 0,
-                        "wght": 400
+                        "wght": 400,
+                        "slnt": 0
                       }
                     },
                     "textDecoration": "NONE",
@@ -2118,15 +2118,19 @@
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                        "id": "VariableID:369:767"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
                         "id": "VariableID:240:124990"
                       },
+                      "lineHeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:369:768"
+                      },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                        "id": "VariableID:369:781"
                       }
                     }
                   }
@@ -3025,8 +3029,8 @@
                       "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "slnt": 0,
-                        "wght": 400
+                        "wght": 400,
+                        "slnt": 0
                       }
                     },
                     "textDecoration": "NONE",
@@ -3061,15 +3065,19 @@
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                        "id": "VariableID:369:767"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
                         "id": "VariableID:240:124990"
                       },
+                      "lineHeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:369:768"
+                      },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                        "id": "VariableID:369:781"
                       }
                     }
                   }
@@ -4020,7 +4028,7 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+            "id": "VariableID:369:767"
           }
         ],
         "fontFamily": [
@@ -4029,10 +4037,16 @@
             "id": "VariableID:240:124990"
           }
         ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:768"
+          }
+        ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }
@@ -9584,7 +9598,7 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+            "id": "VariableID:369:767"
           }
         ],
         "fontFamily": [
@@ -9593,10 +9607,16 @@
             "id": "VariableID:240:124990"
           }
         ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:768"
+          }
+        ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }

@@ -2779,9 +2779,9 @@
                     "id": "2:55650",
                     "name": "0/500",
                     "type": "TEXT",
-                    "x": -1,
+                    "x": -2,
                     "y": 0,
-                    "width": 35,
+                    "width": 36,
                     "height": 20,
                     "style": 56,
                     "runs": [
@@ -2791,10 +2791,9 @@
                         "end": 5,
                         "fontSize": 12,
                         "fontName": {
-                          "family": "Inter",
+                          "family": "Geist Mono",
                           "style": "Regular",
                           "variationSettings": {
-                            "slnt": 0,
                             "wght": 400
                           }
                         },
@@ -2826,19 +2825,23 @@
                             }
                           }
                         ],
-                        "textStyleId": "S:421f471e3e8b84c1e4346f9e2b7c6694436bfd0d,",
+                        "textStyleId": "S:669fa498fa3ba503943d6c4d4040565ff6bf34f1,",
                         "boundVariables": {
                           "fontSize": {
                             "type": "VARIABLE_ALIAS",
-                            "id": "VariableID:8737ebc64456bab67f7b53c97783b5cf82102357/508:4829"
+                            "id": "VariableID:369:765"
                           },
                           "fontFamily": {
                             "type": "VARIABLE_ALIAS",
-                            "id": "VariableID:240:124990"
+                            "id": "VariableID:369:760"
+                          },
+                          "lineHeight": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:369:766"
                           },
                           "fontWeight": {
                             "type": "VARIABLE_ALIAS",
-                            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                            "id": "VariableID:369:781"
                           }
                         }
                       }
@@ -4313,8 +4316,8 @@
                       "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "slnt": 0,
-                        "wght": 400
+                        "wght": 400,
+                        "slnt": 0
                       }
                     },
                     "textDecoration": "NONE",
@@ -4349,15 +4352,19 @@
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+                        "id": "VariableID:369:769"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
                         "id": "VariableID:240:124990"
                       },
+                      "lineHeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:369:770"
+                      },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                        "id": "VariableID:369:781"
                       }
                     }
                   }
@@ -4408,7 +4415,7 @@
                 "type": "TEXT",
                 "x": 0,
                 "y": 1,
-                "width": 46,
+                "width": 48,
                 "height": 24,
                 "style": 74,
                 "runs": [
@@ -4418,10 +4425,9 @@
                     "end": 5,
                     "fontSize": 16,
                     "fontName": {
-                      "family": "Inter",
+                      "family": "Geist Mono",
                       "style": "Regular",
                       "variationSettings": {
-                        "slnt": 0,
                         "wght": 400
                       }
                     },
@@ -4453,19 +4459,23 @@
                         }
                       }
                     ],
-                    "textStyleId": "S:cafac02b0513a16d99fc6f5ae1ca762d125aa33f,",
+                    "textStyleId": "S:77414dd24b6b5eee7ea64f7d255866337d278ecf,",
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+                        "id": "VariableID:369:769"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:240:124990"
+                        "id": "VariableID:369:760"
+                      },
+                      "lineHeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:369:770"
                       },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                        "id": "VariableID:369:781"
                       }
                     }
                   }
@@ -4865,8 +4875,8 @@
                       "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "slnt": 0,
-                        "wght": 400
+                        "wght": 400,
+                        "slnt": 0
                       }
                     },
                     "textDecoration": "NONE",
@@ -4901,15 +4911,19 @@
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+                        "id": "VariableID:369:769"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
                         "id": "VariableID:240:124990"
                       },
+                      "lineHeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:369:770"
+                      },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                        "id": "VariableID:369:781"
                       }
                     }
                   }
@@ -5264,8 +5278,8 @@
                       "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "slnt": 0,
-                        "wght": 400
+                        "wght": 400,
+                        "slnt": 0
                       }
                     },
                     "textDecoration": "NONE",
@@ -5300,15 +5314,19 @@
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+                        "id": "VariableID:369:769"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
                         "id": "VariableID:240:124990"
                       },
+                      "lineHeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:369:770"
+                      },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                        "id": "VariableID:369:781"
                       }
                     }
                   }
@@ -5774,8 +5792,8 @@
                       "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "slnt": 0,
-                        "wght": 400
+                        "wght": 400,
+                        "slnt": 0
                       }
                     },
                     "textDecoration": "NONE",
@@ -5810,15 +5828,19 @@
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                        "id": "VariableID:369:767"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
                         "id": "VariableID:240:124990"
                       },
+                      "lineHeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:369:768"
+                      },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                        "id": "VariableID:369:781"
                       }
                     }
                   }
@@ -6242,8 +6264,8 @@
                       "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "slnt": 0,
-                        "wght": 400
+                        "wght": 400,
+                        "slnt": 0
                       }
                     },
                     "textDecoration": "NONE",
@@ -6278,15 +6300,19 @@
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                        "id": "VariableID:369:767"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
                         "id": "VariableID:240:124990"
                       },
+                      "lineHeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:369:768"
+                      },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                        "id": "VariableID:369:781"
                       }
                     }
                   }
@@ -12441,7 +12467,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:421f471e3e8b84c1e4346f9e2b7c6694436bfd0d,",
+      "textStyleId": "S:669fa498fa3ba503943d6c4d4040565ff6bf34f1,",
       "boundVariables": {
         "fills": [
           {
@@ -12452,19 +12478,25 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:8737ebc64456bab67f7b53c97783b5cf82102357/508:4829"
+            "id": "VariableID:369:765"
           }
         ],
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:240:124990"
+            "id": "VariableID:369:760"
+          }
+        ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:766"
           }
         ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }
@@ -13356,7 +13388,7 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+            "id": "VariableID:369:769"
           }
         ],
         "fontFamily": [
@@ -13365,10 +13397,16 @@
             "id": "VariableID:240:124990"
           }
         ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:770"
+          }
+        ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }
@@ -13493,7 +13531,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:cafac02b0513a16d99fc6f5ae1ca762d125aa33f,",
+      "textStyleId": "S:77414dd24b6b5eee7ea64f7d255866337d278ecf,",
       "boundVariables": {
         "fills": [
           {
@@ -13504,19 +13542,25 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+            "id": "VariableID:369:769"
           }
         ],
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:240:124990"
+            "id": "VariableID:369:760"
+          }
+        ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:770"
           }
         ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }
@@ -13962,7 +14006,7 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+            "id": "VariableID:369:767"
           }
         ],
         "fontFamily": [
@@ -13971,10 +14015,16 @@
             "id": "VariableID:240:124990"
           }
         ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:768"
+          }
+        ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }

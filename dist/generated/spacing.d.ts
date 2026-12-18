@@ -60,6 +60,7 @@ export declare const bencherSpacing: {
         readonly "heading-body": 16;
         readonly media: 16;
         readonly "empty-action": 16;
+        readonly "title-subtitle-h0": 12;
     };
     readonly controls: {
         readonly joined: 0;

@@ -1,5 +1,6 @@
 import { forwardRef, useContext, type ComponentRef, type CSSProperties, type ReactNode } from "react";
 import { Button as AntButton, ConfigProvider, type ButtonProps as AntButtonProps } from "antd";
+import { dataRuns } from "./Typography.js";
 import { buttonSizes } from "./generated/button-sizes.js";
 
 export interface ButtonProps extends AntButtonProps {
@@ -27,6 +28,8 @@ const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(fu
   const hasEnd = endIcon != null && typeof endIcon !== "boolean";
   const both = hasStart && hasEnd;
   const only = !both && !children && children !== 0;
+  const parts = typeof children === "string" || typeof children === "number" ? dataRuns(String(children), true) : null;
+  const label = Array.isArray(parts) ? <span>{parts}</span> : children;
   const placement = hasStart ? "start" : hasEnd ? "end" : props.iconPlacement;
   return (
     <AntButton {...props} ref={ref} icon={hasStart ? startIcon : hasEnd ? endIcon : icon} iconPlacement={placement}
@@ -50,6 +53,7 @@ const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(fu
         const controlHeight = `var(--${prefix}-control-height${cssSuffix}, ${baseline.height}px)`;
         const side = iconPlacement === "end" ? "end" : "start";
         const root = {
+          "--bencher-cjk-weight": scale === "large" ? "var(--bencher-Button-fontWeightLGChinese)" : "inherit",
           "--bencher-label-icon": baseline.label + "px",
           "--bencher-icon-size": only ? "var(" + tokenVar + ")" : "var(--bencher-state-" + side + ", var(--bencher-label-icon))",
           ...(only && {
@@ -70,7 +74,7 @@ const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(fu
         };
       }}
     >
-      {both ? <>{children}<span style={endSlotStyle}>{endIcon}</span></> : children}
+      {both ? <>{label}<span style={endSlotStyle}>{endIcon}</span></> : label}
     </AntButton>
   );
 });

@@ -12,7 +12,45 @@
     "defaultModeId": "240:0",
     "variableIds": [
       "VariableID:240:124989",
-      "VariableID:240:124990"
+      "VariableID:240:124990",
+      "VariableID:369:760",
+      "VariableID:369:761",
+      "VariableID:369:762",
+      "VariableID:369:763",
+      "VariableID:369:764",
+      "VariableID:369:765",
+      "VariableID:369:766",
+      "VariableID:369:767",
+      "VariableID:369:768",
+      "VariableID:369:769",
+      "VariableID:369:770",
+      "VariableID:369:771",
+      "VariableID:369:772",
+      "VariableID:369:773",
+      "VariableID:369:774",
+      "VariableID:369:775",
+      "VariableID:369:776",
+      "VariableID:369:777",
+      "VariableID:369:778",
+      "VariableID:369:779",
+      "VariableID:369:780",
+      "VariableID:369:781",
+      "VariableID:369:782",
+      "VariableID:369:783",
+      "VariableID:369:784",
+      "VariableID:370:766",
+      "VariableID:370:767",
+      "VariableID:370:768",
+      "VariableID:370:769",
+      "VariableID:370:770",
+      "VariableID:370:771",
+      "VariableID:383:7852",
+      "VariableID:383:7853",
+      "VariableID:383:7858",
+      "VariableID:383:7863",
+      "VariableID:383:7868",
+      "VariableID:383:7873",
+      "VariableID:387:835"
     ]
   },
   "variables": [
@@ -22,11 +60,13 @@
       "name": "fontFamily/Chinese",
       "type": "STRING",
       "collection": "VariableCollectionId:240:124988",
-      "description": "中文汉字、全角标点和中文排版使用的字族。",
+      "description": "中文汉字、中文标点和中文单位。",
       "scopes": [
         "FONT_FAMILY"
       ],
-      "codeSyntax": {},
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontFamily-Chinese)"
+      },
       "valuesByMode": {
         "240:0": "Noto Sans SC"
       }
@@ -37,13 +77,676 @@
       "name": "fontFamily/English",
       "type": "STRING",
       "collection": "VariableCollectionId:240:124988",
-      "description": "Latin letters, numbers and English typography.",
+      "description": "英文单词、缩写和英文单位。独立数值与参数使用 Numeric。",
       "scopes": [
         "FONT_FAMILY"
       ],
-      "codeSyntax": {},
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontFamily-English)"
+      },
       "valuesByMode": {
         "240:0": "Inter"
+      }
+    },
+    {
+      "id": "VariableID:369:760",
+      "key": "c5fc15b33b41351e033a40a79b91558ffd928c9c",
+      "name": "fontFamily/Numeric",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "独立数值、参数、编号、日期、时间、比例与百分比。混排只绑定数据片段，文字与单位沿用各自语种。",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontFamily-Numeric)"
+      },
+      "valuesByMode": {
+        "240:0": "Geist Mono"
+      }
+    },
+    {
+      "id": "VariableID:369:761",
+      "key": "7337d72715e13a3811a51a09524184291d2a801a",
+      "name": "fontSize/XXSmall",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "XXSmall · 字号 10 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-XXSmall)"
+      },
+      "valuesByMode": {
+        "240:0": 10
+      }
+    },
+    {
+      "id": "VariableID:369:762",
+      "key": "8d739858f778756894cd549d993df15410e41261",
+      "name": "lineHeight/XXSmall",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "XXSmall · 行高 15 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-XXSmall)"
+      },
+      "valuesByMode": {
+        "240:0": 15
+      }
+    },
+    {
+      "id": "VariableID:369:763",
+      "key": "d87cc8b128b989c84eae9ba79134356822dee66a",
+      "name": "fontSize/XSmall",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "XSmall · 字号 11 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-XSmall)"
+      },
+      "valuesByMode": {
+        "240:0": 11
+      }
+    },
+    {
+      "id": "VariableID:369:764",
+      "key": "5e79a6126651eae82b70d0b44f5154ef2f50cc8a",
+      "name": "lineHeight/XSmall",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "XSmall · 行高 18 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-XSmall)"
+      },
+      "valuesByMode": {
+        "240:0": 18
+      }
+    },
+    {
+      "id": "VariableID:369:765",
+      "key": "dc211b207a8ce0ba273dfc3843bbfc29e445d42d",
+      "name": "fontSize/Small",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Small · 字号 12 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-Small)"
+      },
+      "valuesByMode": {
+        "240:0": 12
+      }
+    },
+    {
+      "id": "VariableID:369:766",
+      "key": "3792f7a5021b4e8a8cef17f3683d06e676a0e51c",
+      "name": "lineHeight/Small",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Small · 行高 20 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Small)"
+      },
+      "valuesByMode": {
+        "240:0": 20
+      }
+    },
+    {
+      "id": "VariableID:369:767",
+      "key": "679279793de76ef59765d2d15d4ab13db8bbd9df",
+      "name": "fontSize/Base",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Base · 字号 14 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-Base)"
+      },
+      "valuesByMode": {
+        "240:0": 14
+      }
+    },
+    {
+      "id": "VariableID:369:768",
+      "key": "be4d9e27354c1b7659ce0c1aacb9f44944353d54",
+      "name": "lineHeight/Base",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Base · 行高 22 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Base)"
+      },
+      "valuesByMode": {
+        "240:0": 22
+      }
+    },
+    {
+      "id": "VariableID:369:769",
+      "key": "3b677c2aee21c0b63bfa6325171444caca1b8a92",
+      "name": "fontSize/Large",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Large · 字号 16 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-Large)"
+      },
+      "valuesByMode": {
+        "240:0": 16
+      }
+    },
+    {
+      "id": "VariableID:369:770",
+      "key": "9cc831a406c36f9a7296625e64e4075f945a4235",
+      "name": "lineHeight/Large",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Large · 行高 24 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Large)"
+      },
+      "valuesByMode": {
+        "240:0": 24
+      }
+    },
+    {
+      "id": "VariableID:369:771",
+      "key": "d01c2eea1efd420e65d59db7836f5e2166e8ed9b",
+      "name": "fontSize/Huge",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Huge · 字号 20 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-Huge)"
+      },
+      "valuesByMode": {
+        "240:0": 20
+      }
+    },
+    {
+      "id": "VariableID:369:772",
+      "key": "0af14768729320bba30a43c0621d28251263d7ab",
+      "name": "lineHeight/Huge",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Huge · 行高 28 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Huge)"
+      },
+      "valuesByMode": {
+        "240:0": 28
+      }
+    },
+    {
+      "id": "VariableID:369:773",
+      "key": "c26e91330ddb7b056edea8bf5eef63d7f6f74199",
+      "name": "fontSize/H3",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H3 · 字号 24 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-H3)"
+      },
+      "valuesByMode": {
+        "240:0": 24
+      }
+    },
+    {
+      "id": "VariableID:369:774",
+      "key": "a1fa4c87f29d7074de30f7c74895072a8975857c",
+      "name": "lineHeight/H3",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H3 · 行高 32 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-H3)"
+      },
+      "valuesByMode": {
+        "240:0": 32
+      }
+    },
+    {
+      "id": "VariableID:369:775",
+      "key": "c5b431c32e9cbc5c774115911f50b0ca4a07d5fd",
+      "name": "fontSize/H2",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H2 · 字号 28 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-H2)"
+      },
+      "valuesByMode": {
+        "240:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:36:676"
+        }
+      }
+    },
+    {
+      "id": "VariableID:369:776",
+      "key": "85a247f09a7e3d2371aea8726587057c2ac34789",
+      "name": "lineHeight/H2",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H2 · 行高 36 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-H2)"
+      },
+      "valuesByMode": {
+        "240:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:36:677"
+        }
+      }
+    },
+    {
+      "id": "VariableID:369:777",
+      "key": "f2c884d4c6182fd5b6c75e3d8b290f5b5683faea",
+      "name": "fontSize/H1",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H1 · 字号 32 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-H1)"
+      },
+      "valuesByMode": {
+        "240:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:36:672"
+        }
+      }
+    },
+    {
+      "id": "VariableID:369:778",
+      "key": "4b28977de757b5f51d23c30ebdd285addc365efe",
+      "name": "lineHeight/H1",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H1 · 行高 40 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-H1)"
+      },
+      "valuesByMode": {
+        "240:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:36:673"
+        }
+      }
+    },
+    {
+      "id": "VariableID:369:779",
+      "key": "eb2a7c627f1a9c08dde311c1b84cce28afb08a98",
+      "name": "fontSize/H0",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H0 · 字号 48 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-H0)"
+      },
+      "valuesByMode": {
+        "240:0": 48
+      }
+    },
+    {
+      "id": "VariableID:369:780",
+      "key": "a1d3765b6f84b5bb9ec1a8d457c440ffc12fa39f",
+      "name": "lineHeight/H0",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H0 · 行高 56 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-H0)"
+      },
+      "valuesByMode": {
+        "240:0": 56
+      }
+    },
+    {
+      "id": "VariableID:369:781",
+      "key": "1cca89aa3cd5217aac6ec6cfac5ef81d085eb2d2",
+      "name": "fontWeight/Regular",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Regular · 400",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontWeight-Regular)"
+      },
+      "valuesByMode": {
+        "240:0": 400
+      }
+    },
+    {
+      "id": "VariableID:369:782",
+      "key": "07922944a44067b74b36cb0198d3cede89d06b2f",
+      "name": "fontWeight/Medium",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Medium · 500",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontWeight-Medium)"
+      },
+      "valuesByMode": {
+        "240:0": 500
+      }
+    },
+    {
+      "id": "VariableID:369:783",
+      "key": "2adc5e3dc7bdba4ea6b59c37289a1e717ab199ae",
+      "name": "fontWeight/SemiBold",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "SemiBold · 600",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontWeight-SemiBold)"
+      },
+      "valuesByMode": {
+        "240:0": 600
+      }
+    },
+    {
+      "id": "VariableID:369:784",
+      "key": "1c239b31ca6e168d27be7f69685cdde4ba564bef",
+      "name": "fontWeight/Bold",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Bold · 700",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontWeight-Bold)"
+      },
+      "valuesByMode": {
+        "240:0": 700
+      }
+    },
+    {
+      "id": "VariableID:370:766",
+      "key": "f393fc24a51f359243a23d430d25ede11762b408",
+      "name": "fontSize/Wordmark",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "专用字阶 · Wordmark · 22 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-Wordmark)"
+      },
+      "valuesByMode": {
+        "240:0": 22
+      }
+    },
+    {
+      "id": "VariableID:370:767",
+      "key": "6977f1ffbe9ae2dea92ef0c73777a05564aa71f2",
+      "name": "lineHeight/Wordmark",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "专用字阶 · Wordmark · 22 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Wordmark)"
+      },
+      "valuesByMode": {
+        "240:0": 22
+      }
+    },
+    {
+      "id": "VariableID:370:768",
+      "key": "1d7ed9fd490c2683752ba32935f5bcb6b5656ca1",
+      "name": "lineHeight/Meta",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "专用字阶 · Meta · 18 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Meta)"
+      },
+      "valuesByMode": {
+        "240:0": 18
+      }
+    },
+    {
+      "id": "VariableID:370:769",
+      "key": "f65fbba53539fbf0236a1ecabe71c6bab1abb53d",
+      "name": "lineHeight/Note",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "专用字阶 · Note · 23 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Note)"
+      },
+      "valuesByMode": {
+        "240:0": 23
+      }
+    },
+    {
+      "id": "VariableID:370:770",
+      "key": "74f506eb9f8c699e52cdacb6970eb2e19b7b1e81",
+      "name": "lineHeight/Glyph",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "专用字阶 · Glyph · 28 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Glyph)"
+      },
+      "valuesByMode": {
+        "240:0": 28
+      }
+    },
+    {
+      "id": "VariableID:370:771",
+      "key": "7c2a56dc014e961af9075b951e5538be8c6f4f97",
+      "name": "lineHeight/Progress",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "专用字阶 · Progress · 24 px",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-lineHeight-Progress)"
+      },
+      "valuesByMode": {
+        "240:0": 24
+      }
+    },
+    {
+      "id": "VariableID:383:7852",
+      "key": "0b1692473dd2d49730424caea682fd70773f21ac",
+      "name": "fontFamily/Marketing",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "英文营销短标题。正文、日历和数据保持原有文字样式。",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontFamily-Marketing)"
+      },
+      "valuesByMode": {
+        "240:0": "Geist Pixel"
+      }
+    },
+    {
+      "id": "VariableID:383:7853",
+      "key": "116d9c4756dbd5464e78f82b021b0bd696232901",
+      "name": "fontStyle/Marketing/Square",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Geist Pixel Square · 营销展示字形",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontStyle-Marketing-Square)"
+      },
+      "valuesByMode": {
+        "240:0": "Square"
+      }
+    },
+    {
+      "id": "VariableID:383:7858",
+      "key": "d93a45ade09c8d40712cc224418c7214d4be6dec",
+      "name": "fontStyle/Marketing/Grid",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Geist Pixel Grid · 营销展示字形",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontStyle-Marketing-Grid)"
+      },
+      "valuesByMode": {
+        "240:0": "Grid"
+      }
+    },
+    {
+      "id": "VariableID:383:7863",
+      "key": "5ca192b1f0ffcc87f4a18ab683de01c33d30e203",
+      "name": "fontStyle/Marketing/Circle",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Geist Pixel Circle · 营销展示字形",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontStyle-Marketing-Circle)"
+      },
+      "valuesByMode": {
+        "240:0": "Circle"
+      }
+    },
+    {
+      "id": "VariableID:383:7868",
+      "key": "b268f14738050a5723460d0028cebe8125d3cb38",
+      "name": "fontStyle/Marketing/Triangle",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Geist Pixel Triangle · 营销展示字形",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontStyle-Marketing-Triangle)"
+      },
+      "valuesByMode": {
+        "240:0": "Triangle"
+      }
+    },
+    {
+      "id": "VariableID:383:7873",
+      "key": "40c7abeff1982988c829f826e6ce48613c914864",
+      "name": "fontStyle/Marketing/Line",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Geist Pixel Line · 营销展示字形",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontStyle-Marketing-Line)"
+      },
+      "valuesByMode": {
+        "240:0": "Line"
+      }
+    },
+    {
+      "id": "VariableID:387:835",
+      "key": "2a5217160ea10ea1813a154466f42b1133e6a0ae",
+      "name": "Button/fontWeightLGChinese",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "大号按钮中的汉字和中文标点使用 SemiBold 600。英文、数字和符号沿用各自字阶。",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Button-fontWeightLGChinese)"
+      },
+      "valuesByMode": {
+        "240:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:369:783"
+        }
       }
     }
   ]

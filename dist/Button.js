@@ -1,6 +1,7 @@
 import { jsx as _jsx, Fragment as _Fragment, jsxs as _jsxs } from "react/jsx-runtime";
 import { forwardRef, useContext } from "react";
 import { Button as AntButton, ConfigProvider } from "antd";
+import { dataRuns } from "./Typography.js";
 import { buttonSizes } from "./generated/button-sizes.js";
 const endSlotStyle = {
     display: "inline-flex",
@@ -18,6 +19,8 @@ const SlottedButton = forwardRef(function Button({ startIcon, endIcon, icon, chi
     const hasEnd = endIcon != null && typeof endIcon !== "boolean";
     const both = hasStart && hasEnd;
     const only = !both && !children && children !== 0;
+    const parts = typeof children === "string" || typeof children === "number" ? dataRuns(String(children), true) : null;
+    const label = Array.isArray(parts) ? _jsx("span", { children: parts }) : children;
     const placement = hasStart ? "start" : hasEnd ? "end" : props.iconPlacement;
     return (_jsx(AntButton, { ...props, ref: ref, icon: hasStart ? startIcon : hasEnd ? endIcon : icon, iconPlacement: placement, classNames: info => {
             const custom = typeof classNames === "function" ? classNames(info) : classNames;
@@ -38,6 +41,7 @@ const SlottedButton = forwardRef(function Button({ startIcon, endIcon, icon, chi
             const controlHeight = `var(--${prefix}-control-height${cssSuffix}, ${baseline.height}px)`;
             const side = iconPlacement === "end" ? "end" : "start";
             const root = {
+                "--bencher-cjk-weight": scale === "large" ? "var(--bencher-Button-fontWeightLGChinese)" : "inherit",
                 "--bencher-label-icon": baseline.label + "px",
                 "--bencher-icon-size": only ? "var(" + tokenVar + ")" : "var(--bencher-state-" + side + ", var(--bencher-label-icon))",
                 ...(only && {
@@ -56,6 +60,6 @@ const SlottedButton = forwardRef(function Button({ startIcon, endIcon, icon, chi
                     content: { display: "inline-flex", alignItems: "center", columnGap: "inherit", ...custom?.content },
                 }),
             };
-        }, children: both ? _jsxs(_Fragment, { children: [children, _jsx("span", { style: endSlotStyle, children: endIcon })] }) : children }));
+        }, children: both ? _jsxs(_Fragment, { children: [label, _jsx("span", { style: endSlotStyle, children: endIcon })] }) : label }));
 });
 export const Button = Object.assign(SlottedButton, { Group: AntButton.Group });

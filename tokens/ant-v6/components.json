@@ -22,6 +22,16 @@
           }
         },
         {
+          "id": "379:166651",
+          "name": "Button/borderRadiusLG",
+          "label": "borderRadiusLG",
+          "description": "Large button radius, default shape only.",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
           "id": "2:33466",
           "name": "Button/contentFontSize",
           "label": "contentFontSize",
@@ -225,10 +235,20 @@
           "id": "2:33870",
           "name": "Button/fontWeight",
           "label": "fontWeight",
-          "description": "Font weight of text",
+          "description": "Default text weight except for large Chinese labels.",
           "values": {
             "Light": "fontWeightNormal",
             "Dark": "fontWeightNormal"
+          }
+        },
+        {
+          "id": "387:1195",
+          "name": "Button/fontWeightLGChinese",
+          "label": "fontWeightLGChinese",
+          "description": "Chinese text in large buttons only. Uses SemiBold.",
+          "values": {
+            "Light": "600",
+            "Dark": "600"
           }
         },
         {

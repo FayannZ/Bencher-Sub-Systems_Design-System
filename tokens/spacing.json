@@ -158,7 +158,8 @@
         "VariableID:162:890",
         "VariableID:162:891",
         "VariableID:162:892",
-        "VariableID:162:893"
+        "VariableID:162:893",
+        "VariableID:394:129553"
       ]
     }
   ],
@@ -939,7 +940,7 @@
       "name": "content/title-subtitle",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "标题与副标题 · 4 px。同一标题组的一行解释、副标题或更新时间。正文另按标题到内容取值。",
+      "description": "标题与副标题 · 默认 4 px。适用于同一标题组的一行解释、副标题或更新时间。H0 主标题与副标题使用 content/title-subtitle-h0（12 px）。正文另按标题到内容取值。",
       "scopes": [
         "GAP"
       ],
@@ -2499,7 +2500,7 @@
       "name": "grid/margin-sm",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "平板与手机页面左右边距 · 16 px。视口宽度 < 992 px，页面左右各 16 px。",
+      "description": "平板与手机页面左右边距 · 16 px。视口宽度 &lt; 992 px，页面左右各 16 px。",
       "scopes": [
         "GAP"
       ],
@@ -2559,7 +2560,7 @@
       "name": "grid/gutter-sm",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "手机栏间距 · 8 px。视口宽度 < 768 px，相邻栅格列之间。",
+      "description": "手机栏间距 · 8 px。视口宽度 &lt; 768 px，相邻栅格列之间。",
       "scopes": [
         "GAP"
       ],
@@ -2570,6 +2571,26 @@
         "162:1": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:162:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:394:129553",
+      "key": "d03853209bf61f20c5a5fa337523f6c4607f9548",
+      "name": "content/title-subtitle-h0",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "H0 标题与副标题 · 12 px。主标题使用 fontSize/H0（48 px）且下方有副标题时，从标题文本框底边量到副标题文本框顶边。无副标题时不预留间距。正文与模块间距按原规则。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-content-title-subtitle-h0)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
         }
       }
     }

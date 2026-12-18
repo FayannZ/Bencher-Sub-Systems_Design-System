@@ -136,6 +136,7 @@ export const light = {
     "components": {
         "Button": {
             "borderColorDisabled": "#d9d9d9",
+            "borderRadiusLG": 12,
             "contentFontSize": 14,
             "contentFontSizeLG": 16,
             "contentFontSizeSM": 14,
@@ -954,6 +955,7 @@ export const dark = {
     "components": {
         "Button": {
             "borderColorDisabled": "#2e3137",
+            "borderRadiusLG": 12,
             "contentFontSize": 14,
             "contentFontSizeLG": 16,
             "contentFontSizeSM": 14,

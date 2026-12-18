@@ -174,8 +174,8 @@
                           "family": "Inter",
                           "style": "Regular",
                           "variationSettings": {
-                            "slnt": 0,
-                            "wght": 400
+                            "wght": 400,
+                            "slnt": 0
                           }
                         },
                         "textDecoration": "NONE",
@@ -210,15 +210,19 @@
                         "boundVariables": {
                           "fontSize": {
                             "type": "VARIABLE_ALIAS",
-                            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                            "id": "VariableID:369:767"
                           },
                           "fontFamily": {
                             "type": "VARIABLE_ALIAS",
                             "id": "VariableID:240:124990"
                           },
+                          "lineHeight": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:369:768"
+                          },
                           "fontWeight": {
                             "type": "VARIABLE_ALIAS",
-                            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                            "id": "VariableID:369:781"
                           }
                         }
                       }
@@ -864,7 +868,7 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+            "id": "VariableID:369:767"
           }
         ],
         "fontFamily": [
@@ -873,10 +877,16 @@
             "id": "VariableID:240:124990"
           }
         ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:768"
+          }
+        ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }

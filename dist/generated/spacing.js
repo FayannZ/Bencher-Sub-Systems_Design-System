@@ -60,7 +60,8 @@ export const bencherSpacing = {
         "paragraph": 12,
         "heading-body": 16,
         "media": 16,
-        "empty-action": 16
+        "empty-action": 16,
+        "title-subtitle-h0": 12
     },
     "controls": {
         "joined": 0,

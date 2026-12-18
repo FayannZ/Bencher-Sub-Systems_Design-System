@@ -8,8 +8,8 @@
       "family": "Inter",
       "style": "Regular",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 400
+        "wght": 400,
+        "slnt": 0
       }
     },
     "fontSize": 22,
@@ -26,9 +26,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:370:766"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:370:767"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -41,8 +53,8 @@
       "family": "Inter",
       "style": "Regular",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 400
+        "wght": 400,
+        "slnt": 0
       }
     },
     "fontSize": 12,
@@ -59,9 +71,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:765"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:370:768"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -91,9 +115,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:767"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124989"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:370:769"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -106,8 +142,8 @@
       "family": "Inter",
       "style": "Regular",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 400
+        "wght": 400,
+        "slnt": 0
       }
     },
     "fontSize": 24,
@@ -124,9 +160,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:370:770"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -139,8 +187,8 @@
       "family": "Inter",
       "style": "Regular",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 400
+        "wght": 400,
+        "slnt": 0
       }
     },
     "fontSize": 14,
@@ -157,9 +205,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:767"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:370:769"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -172,8 +232,8 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 700
+        "wght": 700,
+        "slnt": 0
       }
     },
     "fontSize": 48,
@@ -190,9 +250,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -222,9 +294,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124989"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -237,8 +321,8 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 700
+        "wght": 700,
+        "slnt": 0
       }
     },
     "fontSize": 32,
@@ -257,7 +341,7 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:36:672"
+        "id": "VariableID:369:777"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
@@ -265,11 +349,11 @@
       },
       "lineHeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:36:673"
+        "id": "VariableID:369:778"
       },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -301,7 +385,7 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:36:672"
+        "id": "VariableID:369:777"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
@@ -309,11 +393,11 @@
       },
       "lineHeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:36:673"
+        "id": "VariableID:369:778"
       },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -326,8 +410,8 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 700
+        "wght": 700,
+        "slnt": 0
       }
     },
     "fontSize": 28,
@@ -346,7 +430,7 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:36:676"
+        "id": "VariableID:369:775"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
@@ -354,11 +438,11 @@
       },
       "lineHeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:36:677"
+        "id": "VariableID:369:776"
       },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -390,7 +474,7 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:36:676"
+        "id": "VariableID:369:775"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
@@ -398,11 +482,11 @@
       },
       "lineHeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:36:677"
+        "id": "VariableID:369:776"
       },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -415,8 +499,8 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 700
+        "wght": 700,
+        "slnt": 0
       }
     },
     "fontSize": 14,
@@ -433,13 +517,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:767"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
       },
-      "fontSize": {
+      "lineHeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+        "id": "VariableID:369:768"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -452,8 +544,8 @@
       "family": "Inter",
       "style": "Regular",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 400
+        "wght": 400,
+        "slnt": 0
       }
     },
     "fontSize": 24,
@@ -470,13 +562,21 @@
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
     "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
       },
-      "fontSize": {
+      "lineHeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:fb2acedcd42bfbb11500d87a6da4d042e0cf5405/4284:17"
+        "id": "VariableID:370:771"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -489,8 +589,8 @@
       "family": "Inter",
       "style": "Regular",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 400
+        "wght": 400,
+        "slnt": 0
       }
     },
     "fontSize": 14,
@@ -509,15 +609,19 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+        "id": "VariableID:369:767"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
       },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:768"
+      },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -530,8 +634,8 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 700
+        "wght": 700,
+        "slnt": 0
       }
     },
     "fontSize": 14,
@@ -550,15 +654,19 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+        "id": "VariableID:369:767"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
       },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:768"
+      },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -590,15 +698,19 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+        "id": "VariableID:369:767"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124989"
       },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:768"
+      },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -611,8 +723,8 @@
       "family": "Inter",
       "style": "Regular",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 400
+        "wght": 400,
+        "slnt": 0
       }
     },
     "fontSize": 16,
@@ -631,15 +743,19 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+        "id": "VariableID:369:769"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
       },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -652,8 +768,8 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 700
+        "wght": 700,
+        "slnt": 0
       }
     },
     "fontSize": 16,
@@ -672,15 +788,19 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+        "id": "VariableID:369:769"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
       },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -712,15 +832,19 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+        "id": "VariableID:369:769"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124989"
       },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+        "id": "VariableID:369:781"
       }
     }
   },
@@ -733,8 +857,8 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 700
+        "wght": 700,
+        "slnt": 0
       }
     },
     "fontSize": 24,
@@ -753,15 +877,19 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:fb2acedcd42bfbb11500d87a6da4d042e0cf5405/4284:17"
+        "id": "VariableID:369:773"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
       },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:774"
+      },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -774,8 +902,8 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 700
+        "wght": 700,
+        "slnt": 0
       }
     },
     "fontSize": 20,
@@ -794,15 +922,19 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:036530b8e7d8a069cb60adf24c61cb2477f660f6/4284:30"
+        "id": "VariableID:369:771"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:240:124990"
       },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:772"
+      },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
@@ -815,7 +947,984 @@
       "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
+        "wght": 700,
+        "slnt": 0
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:769"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:421f471e3e8b84c1e4346f9e2b7c6694436bfd0d,",
+    "key": "421f471e3e8b84c1e4346f9e2b7c6694436bfd0d",
+    "name": "Bencher/Small/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400,
+        "slnt": 0
+      }
+    },
+    "fontSize": 12,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:765"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:766"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:ce0303e3a6251624ebab4dbebaf2772fe7b1bc0e,",
+    "key": "ce0303e3a6251624ebab4dbebaf2772fe7b1bc0e",
+    "name": "Bencher/Small/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700,
+        "slnt": 0
+      }
+    },
+    "fontSize": 12,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:765"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:766"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:7a3787a3c927a7939e6442a42016ef6adf0b59d0,",
+    "key": "7a3787a3c927a7939e6442a42016ef6adf0b59d0",
+    "name": "Bencher/Typography/Code/Inline · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400,
+        "slnt": 0
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:767"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:768"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:c847f36596d7cf15af9094fdb1bc9669ce0bb5e5,",
+    "key": "c847f36596d7cf15af9094fdb1bc9669ce0bb5e5",
+    "name": "Bencher/XXSmall/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400,
+        "slnt": 0
+      }
+    },
+    "fontSize": 10,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 15
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "UPPER",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:761"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:762"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:ba5481173f4c63a8d18a6d28043636a601893a44,",
+    "key": "ba5481173f4c63a8d18a6d28043636a601893a44",
+    "name": "Bencher/XXSmall/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700,
+        "slnt": 0
+      }
+    },
+    "fontSize": 10,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 15
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "UPPER",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:761"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:762"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:2aa9f1da6596686e2fd780ec16f069b4fa7a2d55,",
+    "key": "2aa9f1da6596686e2fd780ec16f069b4fa7a2d55",
+    "name": "Bencher/XSmall/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400,
+        "slnt": 0
+      }
+    },
+    "fontSize": 11,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:763"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:764"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:02dba4e80ad1ed6a5a9afb5be065ace654435a84,",
+    "key": "02dba4e80ad1ed6a5a9afb5be065ace654435a84",
+    "name": "Bencher/XSmall/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700,
+        "slnt": 0
+      }
+    },
+    "fontSize": 11,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:763"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:764"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:2571c630f3a103f657ee413516d4461bcba99a20,",
+    "key": "2571c630f3a103f657ee413516d4461bcba99a20",
+    "name": "Bencher/Huge/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400,
+        "slnt": 0
+      }
+    },
+    "fontSize": 20,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:771"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:772"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:d2b80b55ca28ec6f3d7e8996f17e37c3b79b3a5e,",
+    "key": "d2b80b55ca28ec6f3d7e8996f17e37c3b79b3a5e",
+    "name": "Bencher/Huge/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700,
+        "slnt": 0
+      }
+    },
+    "fontSize": 20,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:771"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:772"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:90b17c5e3beef2ccd49c2ba2a261d606b82b2378,",
+    "key": "90b17c5e3beef2ccd49c2ba2a261d606b82b2378",
+    "name": "Bencher/Numeric/XXSmall/Regular",
+    "description": "数字 · XXSmall  10 / 15 px · 400。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 10,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 15
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:761"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:762"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:3828ab300e778f8e1710132720d791cd2f5f2862,",
+    "key": "3828ab300e778f8e1710132720d791cd2f5f2862",
+    "name": "Bencher/Numeric/XXSmall/Strong",
+    "description": "数字 · XXSmall  10 / 15 px · 700。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 10,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 15
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:761"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:762"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:e97d1cb46ae703c65169823103d3d4aba7eee076,",
+    "key": "e97d1cb46ae703c65169823103d3d4aba7eee076",
+    "name": "Bencher/Numeric/XSmall/Regular",
+    "description": "数字 · XSmall  11 / 18 px · 400。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 11,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:763"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:764"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:e1f82eee3c2d7fdf2c8ebfa799aecbecdceaa4eb,",
+    "key": "e1f82eee3c2d7fdf2c8ebfa799aecbecdceaa4eb",
+    "name": "Bencher/Numeric/XSmall/Strong",
+    "description": "数字 · XSmall  11 / 18 px · 700。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 11,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:763"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:764"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:669fa498fa3ba503943d6c4d4040565ff6bf34f1,",
+    "key": "669fa498fa3ba503943d6c4d4040565ff6bf34f1",
+    "name": "Bencher/Numeric/Small/Regular",
+    "description": "数字 · Small  12 / 20 px · 400。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 12,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:765"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:766"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:cd71d0e803c926e9a4e1efd78b05ca9919ea20ad,",
+    "key": "cd71d0e803c926e9a4e1efd78b05ca9919ea20ad",
+    "name": "Bencher/Numeric/Small/Medium",
+    "description": "数字 · Small  12 / 20 px · 500。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "fontSize": 12,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:765"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:766"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:782"
+      }
+    }
+  },
+  {
+    "id": "S:53f0719114f3b0cedbdc8d0956b8c7f4ad2f8885,",
+    "key": "53f0719114f3b0cedbdc8d0956b8c7f4ad2f8885",
+    "name": "Bencher/Numeric/Small/Strong",
+    "description": "数字 · Small  12 / 20 px · 700。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 12,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:765"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:766"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:031d63ef44267ed271063d57adf649322b04f50e,",
+    "key": "031d63ef44267ed271063d57adf649322b04f50e",
+    "name": "Bencher/Numeric/Base/Regular",
+    "description": "数字 · Base  14 / 22 px · 400。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:767"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:768"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:6b9bf6fcc6617b1356a43ef2736e862551faf7b9,",
+    "key": "6b9bf6fcc6617b1356a43ef2736e862551faf7b9",
+    "name": "Bencher/Numeric/Base/Medium",
+    "description": "数字 · Base  14 / 22 px · 500。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:767"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:768"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:782"
+      }
+    }
+  },
+  {
+    "id": "S:fd7951394ae39332978b8c488e44f1955c19e2b1,",
+    "key": "fd7951394ae39332978b8c488e44f1955c19e2b1",
+    "name": "Bencher/Numeric/Base/Strong",
+    "description": "数字 · Base  14 / 22 px · 700。计数、参数与表格数据。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:767"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:768"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:77414dd24b6b5eee7ea64f7d255866337d278ecf,",
+    "key": "77414dd24b6b5eee7ea64f7d255866337d278ecf",
+    "name": "Bencher/Numeric/Large/Regular",
+    "description": "数字 · Large  16 / 24 px · 400。重点数值与小型指标。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:769"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:781"
+      }
+    }
+  },
+  {
+    "id": "S:0c0730efb3c606bf849903961dfe083e5d3050b5,",
+    "key": "0c0730efb3c606bf849903961dfe083e5d3050b5",
+    "name": "Bencher/Numeric/Large/Medium",
+    "description": "数字 · Large  16 / 24 px · 500。重点数值与小型指标。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:769"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:782"
+      }
+    }
+  },
+  {
+    "id": "S:ad3a2312c697e698dfdd464276a4cf1e3dea353f,",
+    "key": "ad3a2312c697e698dfdd464276a4cf1e3dea353f",
+    "name": "Bencher/Numeric/Large/Strong",
+    "description": "数字 · Large  16 / 24 px · 700。重点数值与小型指标。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
         "wght": 700
       }
     },
@@ -835,307 +1944,31 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:88e64507bdf101ad0400f4f527e2c7744f6ab710/4284:36"
+        "id": "VariableID:369:769"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
       },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
       }
     }
   },
   {
-    "id": "S:421f471e3e8b84c1e4346f9e2b7c6694436bfd0d,",
-    "key": "421f471e3e8b84c1e4346f9e2b7c6694436bfd0d",
-    "name": "Bencher/Small/Regular · Latin",
-    "description": "",
+    "id": "S:44e0eac7cfda957feee6fb0f5d669297b7e7e537,",
+    "key": "44e0eac7cfda957feee6fb0f5d669297b7e7e537",
+    "name": "Bencher/Numeric/Huge/Regular",
+    "description": "数字 · Huge  20 / 28 px · 400。重点数值与小型指标。",
     "fontName": {
-      "family": "Inter",
+      "family": "Geist Mono",
       "style": "Regular",
       "variationSettings": {
-        "slnt": 0,
-        "wght": 400
-      }
-    },
-    "fontSize": 12,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 20
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "ORIGINAL",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {
-      "fontSize": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:8737ebc64456bab67f7b53c97783b5cf82102357/508:4829"
-      },
-      "fontFamily": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
-      },
-      "fontWeight": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
-      }
-    }
-  },
-  {
-    "id": "S:ce0303e3a6251624ebab4dbebaf2772fe7b1bc0e,",
-    "key": "ce0303e3a6251624ebab4dbebaf2772fe7b1bc0e",
-    "name": "Bencher/Small/Strong · Latin",
-    "description": "",
-    "fontName": {
-      "family": "Inter",
-      "style": "Bold",
-      "variationSettings": {
-        "slnt": 0,
-        "wght": 700
-      }
-    },
-    "fontSize": 12,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 20
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "ORIGINAL",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {
-      "fontSize": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:8737ebc64456bab67f7b53c97783b5cf82102357/508:4829"
-      },
-      "fontFamily": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
-      },
-      "fontWeight": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
-      }
-    }
-  },
-  {
-    "id": "S:7a3787a3c927a7939e6442a42016ef6adf0b59d0,",
-    "key": "7a3787a3c927a7939e6442a42016ef6adf0b59d0",
-    "name": "Bencher/Typography/Code/Inline · Latin",
-    "description": "",
-    "fontName": {
-      "family": "Inter",
-      "style": "Regular",
-      "variationSettings": {
-        "slnt": 0,
-        "wght": 400
-      }
-    },
-    "fontSize": 14,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 22
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "ORIGINAL",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {
-      "fontFamily": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
-      }
-    }
-  },
-  {
-    "id": "S:c847f36596d7cf15af9094fdb1bc9669ce0bb5e5,",
-    "key": "c847f36596d7cf15af9094fdb1bc9669ce0bb5e5",
-    "name": "Bencher/XXSmall/Regular · Latin",
-    "description": "",
-    "fontName": {
-      "family": "Inter",
-      "style": "Regular",
-      "variationSettings": {
-        "slnt": 0,
-        "wght": 400
-      }
-    },
-    "fontSize": 10,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 15
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "UPPER",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {
-      "fontSize": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:3216d89dc7a723e1387e43b9d590afd6834d8487/936:14"
-      },
-      "fontFamily": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
-      },
-      "fontWeight": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
-      }
-    }
-  },
-  {
-    "id": "S:ba5481173f4c63a8d18a6d28043636a601893a44,",
-    "key": "ba5481173f4c63a8d18a6d28043636a601893a44",
-    "name": "Bencher/XXSmall/Strong · Latin",
-    "description": "",
-    "fontName": {
-      "family": "Inter",
-      "style": "Bold",
-      "variationSettings": {
-        "slnt": 0,
-        "wght": 700
-      }
-    },
-    "fontSize": 10,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 15
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "UPPER",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {
-      "fontSize": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:3216d89dc7a723e1387e43b9d590afd6834d8487/936:14"
-      },
-      "fontFamily": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
-      },
-      "fontWeight": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
-      }
-    }
-  },
-  {
-    "id": "S:2aa9f1da6596686e2fd780ec16f069b4fa7a2d55,",
-    "key": "2aa9f1da6596686e2fd780ec16f069b4fa7a2d55",
-    "name": "Bencher/XSmall/Regular · Latin",
-    "description": "",
-    "fontName": {
-      "family": "Inter",
-      "style": "Regular",
-      "variationSettings": {
-        "slnt": 0,
-        "wght": 400
-      }
-    },
-    "fontSize": 11,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 18
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "ORIGINAL",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {
-      "fontSize": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:0814ff5af7c07203510b5f35b108553a3ba959f3/936:11"
-      },
-      "fontFamily": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
-      },
-      "fontWeight": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
-      }
-    }
-  },
-  {
-    "id": "S:02dba4e80ad1ed6a5a9afb5be065ace654435a84,",
-    "key": "02dba4e80ad1ed6a5a9afb5be065ace654435a84",
-    "name": "Bencher/XSmall/Strong · Latin",
-    "description": "",
-    "fontName": {
-      "family": "Inter",
-      "style": "Bold",
-      "variationSettings": {
-        "slnt": 0,
-        "wght": 700
-      }
-    },
-    "fontSize": 11,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 18
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "ORIGINAL",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {
-      "fontSize": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:0814ff5af7c07203510b5f35b108553a3ba959f3/936:11"
-      },
-      "fontFamily": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
-      },
-      "fontWeight": {
-        "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
-      }
-    }
-  },
-  {
-    "id": "S:2571c630f3a103f657ee413516d4461bcba99a20,",
-    "key": "2571c630f3a103f657ee413516d4461bcba99a20",
-    "name": "Bencher/Huge/Regular · Latin",
-    "description": "",
-    "fontName": {
-      "family": "Inter",
-      "style": "Regular",
-      "variationSettings": {
-        "slnt": 0,
         "wght": 400
       }
     },
@@ -1155,28 +1988,75 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:2cfbff35803deb84b898504c47cfee6009917e9e/508:4850"
+        "id": "VariableID:369:771"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:772"
       },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+        "id": "VariableID:369:781"
       }
     }
   },
   {
-    "id": "S:d2b80b55ca28ec6f3d7e8996f17e37c3b79b3a5e,",
-    "key": "d2b80b55ca28ec6f3d7e8996f17e37c3b79b3a5e",
-    "name": "Bencher/Huge/Strong · Latin",
-    "description": "",
+    "id": "S:9706a44235aa2ecc341c77e09bfdc72267ff0917,",
+    "key": "9706a44235aa2ecc341c77e09bfdc72267ff0917",
+    "name": "Bencher/Numeric/Huge/Medium",
+    "description": "数字 · Huge  20 / 28 px · 500。重点数值与小型指标。",
     "fontName": {
-      "family": "Inter",
+      "family": "Geist Mono",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "fontSize": 20,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:771"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:772"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:782"
+      }
+    }
+  },
+  {
+    "id": "S:88f71a9d3b987a035ce0fbee301a931bddc2b4eb,",
+    "key": "88f71a9d3b987a035ce0fbee301a931bddc2b4eb",
+    "name": "Bencher/Numeric/Huge/Strong",
+    "description": "数字 · Huge  20 / 28 px · 700。重点数值与小型指标。",
+    "fontName": {
+      "family": "Geist Mono",
       "style": "Bold",
       "variationSettings": {
-        "slnt": 0,
         "wght": 700
       }
     },
@@ -1196,15 +2076,1030 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:2cfbff35803deb84b898504c47cfee6009917e9e/508:4850"
+        "id": "VariableID:369:771"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:240:124990"
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:772"
       },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:a8b151d51dc8c26380b588cc86ad8f8ce79d1a77,",
+    "key": "a8b151d51dc8c26380b588cc86ad8f8ce79d1a77",
+    "name": "Bencher/Numeric/H3/SemiBold",
+    "description": "数字 · H3  24 / 32 px · 600。看板指标与大数字。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "SemiBold",
+      "variationSettings": {
+        "wght": 600
+      }
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:774"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:783"
+      }
+    }
+  },
+  {
+    "id": "S:0226aff832e5852dd694198740b2a6ff13e1a9f6,",
+    "key": "0226aff832e5852dd694198740b2a6ff13e1a9f6",
+    "name": "Bencher/Numeric/H3/Strong",
+    "description": "数字 · H3  24 / 32 px · 700。看板指标与大数字。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:774"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:155b578d8efe010d36a37f6657d36d8d395f8789,",
+    "key": "155b578d8efe010d36a37f6657d36d8d395f8789",
+    "name": "Bencher/Numeric/H2/SemiBold",
+    "description": "数字 · H2  28 / 36 px · 600。看板指标与大数字。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "SemiBold",
+      "variationSettings": {
+        "wght": 600
+      }
+    },
+    "fontSize": 28,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 36
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:775"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:776"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:783"
+      }
+    }
+  },
+  {
+    "id": "S:5bb6d951b02158649b809f904eca01b20dfdca72,",
+    "key": "5bb6d951b02158649b809f904eca01b20dfdca72",
+    "name": "Bencher/Numeric/H2/Strong",
+    "description": "数字 · H2  28 / 36 px · 700。看板指标与大数字。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 28,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 36
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:775"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:776"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:f56c759844fd816f9df10c59b6b832ff4d708613,",
+    "key": "f56c759844fd816f9df10c59b6b832ff4d708613",
+    "name": "Bencher/Numeric/H1/SemiBold",
+    "description": "数字 · H1  32 / 40 px · 600。看板指标与大数字。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "SemiBold",
+      "variationSettings": {
+        "wght": 600
+      }
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:777"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:778"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:783"
+      }
+    }
+  },
+  {
+    "id": "S:1c4c2241ded548804f1c2922df6168ce90fea87c,",
+    "key": "1c4c2241ded548804f1c2922df6168ce90fea87c",
+    "name": "Bencher/Numeric/H1/Strong",
+    "description": "数字 · H1  32 / 40 px · 700。看板指标与大数字。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:777"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:778"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:f3332518128707f9ce682ecd7046d27e1b357c3a,",
+    "key": "f3332518128707f9ce682ecd7046d27e1b357c3a",
+    "name": "Bencher/Numeric/H0/SemiBold",
+    "description": "数字 · H0  48 / 56 px · 600。看板指标与大数字。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "SemiBold",
+      "variationSettings": {
+        "wght": 600
+      }
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:783"
+      }
+    }
+  },
+  {
+    "id": "S:e291588b373d853a63db78053367d2e5297a074f,",
+    "key": "e291588b373d853a63db78053367d2e5297a074f",
+    "name": "Bencher/Numeric/H0/Strong",
+    "description": "数字 · H0  48 / 56 px · 700。看板指标与大数字。",
+    "fontName": {
+      "family": "Geist Mono",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:760"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:d5cb99e2f46c51bcad32912da77f22304cb51166,",
+    "key": "d5cb99e2f46c51bcad32912da77f22304cb51166",
+    "name": "Bencher/Marketing/Pixel/Square/H0",
+    "description": "Geist Pixel Square · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Square"
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7853"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      }
+    }
+  },
+  {
+    "id": "S:10fec5c9dbfadf49e5aa9c7497aaa252405c1382,",
+    "key": "10fec5c9dbfadf49e5aa9c7497aaa252405c1382",
+    "name": "Bencher/Marketing/Pixel/Square/H1",
+    "description": "Geist Pixel Square · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Square"
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:777"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7853"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:778"
+      }
+    }
+  },
+  {
+    "id": "S:85fe0ab7d560a2e9aa091cba9dad1681e0dfb228,",
+    "key": "85fe0ab7d560a2e9aa091cba9dad1681e0dfb228",
+    "name": "Bencher/Marketing/Pixel/Square/H3",
+    "description": "Geist Pixel Square · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Square"
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7853"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:774"
+      }
+    }
+  },
+  {
+    "id": "S:029d4cc8b88594279353a23eb56f30703ad17242,",
+    "key": "029d4cc8b88594279353a23eb56f30703ad17242",
+    "name": "Bencher/Marketing/Pixel/Grid/H0",
+    "description": "Geist Pixel Grid · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Grid"
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7858"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      }
+    }
+  },
+  {
+    "id": "S:1fd5d83ea59f6bad93572531189f508d7b28378a,",
+    "key": "1fd5d83ea59f6bad93572531189f508d7b28378a",
+    "name": "Bencher/Marketing/Pixel/Grid/H1",
+    "description": "Geist Pixel Grid · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Grid"
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:777"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7858"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:778"
+      }
+    }
+  },
+  {
+    "id": "S:2cea88c4d46a3848b2a3a0c6482cdd8757ab202c,",
+    "key": "2cea88c4d46a3848b2a3a0c6482cdd8757ab202c",
+    "name": "Bencher/Marketing/Pixel/Grid/H3",
+    "description": "Geist Pixel Grid · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Grid"
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7858"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:774"
+      }
+    }
+  },
+  {
+    "id": "S:898188ee1b1747d0d26d6fc32630afa6e25b2f16,",
+    "key": "898188ee1b1747d0d26d6fc32630afa6e25b2f16",
+    "name": "Bencher/Marketing/Pixel/Circle/H0",
+    "description": "Geist Pixel Circle · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Circle"
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7863"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      }
+    }
+  },
+  {
+    "id": "S:b096625ea090280d855bc2cb8113041a71d50e61,",
+    "key": "b096625ea090280d855bc2cb8113041a71d50e61",
+    "name": "Bencher/Marketing/Pixel/Circle/H1",
+    "description": "Geist Pixel Circle · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Circle"
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:777"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7863"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:778"
+      }
+    }
+  },
+  {
+    "id": "S:01ea010246908a576ff6159d8d3c458c111e9449,",
+    "key": "01ea010246908a576ff6159d8d3c458c111e9449",
+    "name": "Bencher/Marketing/Pixel/Circle/H3",
+    "description": "Geist Pixel Circle · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Circle"
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7863"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:774"
+      }
+    }
+  },
+  {
+    "id": "S:f8cc20cf8834b0b0545150b8cfaf716643426070,",
+    "key": "f8cc20cf8834b0b0545150b8cfaf716643426070",
+    "name": "Bencher/Marketing/Pixel/Triangle/H0",
+    "description": "Geist Pixel Triangle · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Triangle"
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7868"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      }
+    }
+  },
+  {
+    "id": "S:d9360c1f521202620ea282e6b742bd6128b0e875,",
+    "key": "d9360c1f521202620ea282e6b742bd6128b0e875",
+    "name": "Bencher/Marketing/Pixel/Triangle/H1",
+    "description": "Geist Pixel Triangle · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Triangle"
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:777"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7868"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:778"
+      }
+    }
+  },
+  {
+    "id": "S:8d7ef2df5e743b9ed56125cdaf79ddea929ff13e,",
+    "key": "8d7ef2df5e743b9ed56125cdaf79ddea929ff13e",
+    "name": "Bencher/Marketing/Pixel/Triangle/H3",
+    "description": "Geist Pixel Triangle · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Triangle"
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7868"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:774"
+      }
+    }
+  },
+  {
+    "id": "S:a3e59e575cfc9859731be63fe5eae82c5a7cd4d0,",
+    "key": "a3e59e575cfc9859731be63fe5eae82c5a7cd4d0",
+    "name": "Bencher/Marketing/Pixel/Line/H0",
+    "description": "Geist Pixel Line · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Line"
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:779"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7873"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:780"
+      }
+    }
+  },
+  {
+    "id": "S:9a00a4949f2efe542793c3b1a4b0872afbf6c703,",
+    "key": "9a00a4949f2efe542793c3b1a4b0872afbf6c703",
+    "name": "Bencher/Marketing/Pixel/Line/H1",
+    "description": "Geist Pixel Line · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Line"
+    },
+    "fontSize": 32,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 40
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:777"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7873"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:778"
+      }
+    }
+  },
+  {
+    "id": "S:dc76e861798f41eadede5ed65426fed76411cad6,",
+    "key": "dc76e861798f41eadede5ed65426fed76411cad6",
+    "name": "Bencher/Marketing/Pixel/Line/H3",
+    "description": "Geist Pixel Line · 英文营销标题。独立指标沿用 Geist Mono。",
+    "fontName": {
+      "family": "Geist Pixel",
+      "style": "Line"
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:773"
+      },
+      "fontStyle": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7873"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:383:7852"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:774"
+      }
+    }
+  },
+  {
+    "id": "S:9debab915d07e5ba9081d636bcd07c819de7377f,",
+    "key": "9debab915d07e5ba9081d636bcd07c819de7377f",
+    "name": "Bencher/Button/Large/SemiBold · CJK",
+    "description": "Large 按钮的中文使用 Noto Sans SC，字重 600，字号 16 px，行高 24 px。混排时仅对中文及中文标点应用此样式。",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 600
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:769"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:387:835"
       }
     }
   }

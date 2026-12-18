@@ -803,8 +803,8 @@
                   "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "slnt": 0,
-                    "wght": 400
+                    "wght": 400,
+                    "slnt": 0
                   }
                 },
                 "textDecoration": "NONE",
@@ -839,15 +839,19 @@
                 "boundVariables": {
                   "fontSize": {
                     "type": "VARIABLE_ALIAS",
-                    "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                    "id": "VariableID:369:767"
                   },
                   "fontFamily": {
                     "type": "VARIABLE_ALIAS",
                     "id": "VariableID:240:124990"
                   },
+                  "lineHeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:768"
+                  },
                   "fontWeight": {
                     "type": "VARIABLE_ALIAS",
-                    "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                    "id": "VariableID:369:781"
                   }
                 }
               }
@@ -2362,8 +2366,8 @@
                       "family": "Inter",
                       "style": "Bold",
                       "variationSettings": {
-                        "slnt": 0,
-                        "wght": 700
+                        "wght": 700,
+                        "slnt": 0
                       }
                     },
                     "textDecoration": "NONE",
@@ -2398,7 +2402,7 @@
                     "boundVariables": {
                       "fontSize": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:36:672"
+                        "id": "VariableID:369:777"
                       },
                       "fontFamily": {
                         "type": "VARIABLE_ALIAS",
@@ -2406,11 +2410,11 @@
                       },
                       "lineHeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:36:673"
+                        "id": "VariableID:369:778"
                       },
                       "fontWeight": {
                         "type": "VARIABLE_ALIAS",
-                        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+                        "id": "VariableID:369:784"
                       }
                     }
                   }
@@ -2860,8 +2864,8 @@
                   "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "slnt": 0,
-                    "wght": 400
+                    "wght": 400,
+                    "slnt": 0
                   }
                 },
                 "textDecoration": "NONE",
@@ -2896,15 +2900,19 @@
                 "boundVariables": {
                   "fontSize": {
                     "type": "VARIABLE_ALIAS",
-                    "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                    "id": "VariableID:369:767"
                   },
                   "fontFamily": {
                     "type": "VARIABLE_ALIAS",
                     "id": "VariableID:240:124990"
                   },
+                  "lineHeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:768"
+                  },
                   "fontWeight": {
                     "type": "VARIABLE_ALIAS",
-                    "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                    "id": "VariableID:369:781"
                   }
                 }
               }
@@ -3078,8 +3086,8 @@
                   "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "slnt": 0,
-                    "wght": 400
+                    "wght": 400,
+                    "slnt": 0
                   }
                 },
                 "textDecoration": "NONE",
@@ -3114,15 +3122,19 @@
                 "boundVariables": {
                   "fontSize": {
                     "type": "VARIABLE_ALIAS",
-                    "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                    "id": "VariableID:369:767"
                   },
                   "fontFamily": {
                     "type": "VARIABLE_ALIAS",
                     "id": "VariableID:240:124990"
                   },
+                  "lineHeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:768"
+                  },
                   "fontWeight": {
                     "type": "VARIABLE_ALIAS",
-                    "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                    "id": "VariableID:369:781"
                   }
                 }
               }
@@ -3311,6 +3323,541 @@
           }
         ]
       }
+    },
+    {
+      "id": "384:1640",
+      "name": "Geist Pixel / Glyph Inspector",
+      "key": "b63bc5d80d2263571ee8ec646a8b900bf5c6c0d4",
+      "properties": {
+        "Face": {
+          "type": "VARIANT",
+          "defaultValue": "Square",
+          "variantOptions": [
+            "Square",
+            "Grid",
+            "Circle",
+            "Triangle",
+            "Line"
+          ]
+        },
+        "View": {
+          "type": "VARIANT",
+          "defaultValue": "Solid",
+          "variantOptions": [
+            "Solid",
+            "Anchors"
+          ]
+        }
+      },
+      "description": "字形检查器。切换 Face 和 View，对照同一字母的实心字形与轮廓锚点。参考线依次为大写高度、小写高度、基线和下伸部参考。",
+      "defaultVariantId": "384:1515",
+      "variants": [
+        {
+          "id": "384:1515",
+          "name": "Face=Square, View=Solid",
+          "key": "7de8ebce54adb329054804ba97533531e702f8c4",
+          "values": {
+            "Face": "Square",
+            "View": "Solid"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1527",
+          "name": "Face=Square, View=Anchors",
+          "key": "1ab19c202e0250af72a2cdcb500412131e4c4e6e",
+          "values": {
+            "Face": "Square",
+            "View": "Anchors"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1540",
+          "name": "Face=Grid, View=Solid",
+          "key": "9abe82006ae8f95e056b13363a9960468864d809",
+          "values": {
+            "Face": "Grid",
+            "View": "Solid"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1552",
+          "name": "Face=Grid, View=Anchors",
+          "key": "9c7ebecb8c35ad6e769c35405c8a5d2e3c988d68",
+          "values": {
+            "Face": "Grid",
+            "View": "Anchors"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1565",
+          "name": "Face=Circle, View=Solid",
+          "key": "9c02e06544ea082299f4054798f6f20b799aa57e",
+          "values": {
+            "Face": "Circle",
+            "View": "Solid"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1577",
+          "name": "Face=Circle, View=Anchors",
+          "key": "8c32582ed543ab51178dcf33ac634133027a3236",
+          "values": {
+            "Face": "Circle",
+            "View": "Anchors"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1590",
+          "name": "Face=Triangle, View=Solid",
+          "key": "2a33cf0d51c0420962f941491a968aff9ac3fb1d",
+          "values": {
+            "Face": "Triangle",
+            "View": "Solid"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1602",
+          "name": "Face=Triangle, View=Anchors",
+          "key": "e7987aace79ae3ea79c73166fc1efc866688d897",
+          "values": {
+            "Face": "Triangle",
+            "View": "Anchors"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1615",
+          "name": "Face=Line, View=Solid",
+          "key": "68e93cb3fa5349df5ceb8906c463a0ca393dd96f",
+          "values": {
+            "Face": "Line",
+            "View": "Solid"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        },
+        {
+          "id": "384:1627",
+          "name": "Face=Line, View=Anchors",
+          "key": "d38cf09158945d5b6dfd01183a7ff7936c68b332",
+          "values": {
+            "Face": "Line",
+            "View": "Anchors"
+          },
+          "width": 480,
+          "height": 232,
+          "description": "",
+          "style": 18
+        }
+      ],
+      "type": "COMPONENT_SET",
+      "defaultLayer": {
+        "id": "384:1515",
+        "name": "Face=Square, View=Solid",
+        "type": "COMPONENT",
+        "x": 32,
+        "y": 32,
+        "width": 480,
+        "height": 232,
+        "style": 18,
+        "children": [
+          {
+            "id": "384:1516",
+            "name": "Guide / 722",
+            "type": "LINE",
+            "x": 8,
+            "y": 22.3799991607666,
+            "width": 410,
+            "height": 0,
+            "style": 19
+          },
+          {
+            "id": "384:1517",
+            "name": "Metric / 722",
+            "type": "TEXT",
+            "x": 442,
+            "y": 12.380000114440918,
+            "width": 22,
+            "height": 20,
+            "style": 20,
+            "runs": [
+              {
+                "characters": "722",
+                "start": 0,
+                "end": 3,
+                "fontSize": 12,
+                "fontName": {
+                  "family": "Geist Mono",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.32156863808631897,
+                      "g": 0.3921568691730499,
+                      "b": 0.4745098054409027
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:250:2157"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:669fa498fa3ba503943d6c4d4040565ff6bf34f1,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:765"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:760"
+                  },
+                  "lineHeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:766"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:781"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "384:1518",
+            "name": "Guide / 532",
+            "type": "LINE",
+            "x": 8,
+            "y": 62.279998779296875,
+            "width": 410,
+            "height": 0,
+            "style": 19
+          },
+          {
+            "id": "384:1519",
+            "name": "Metric / 532",
+            "type": "TEXT",
+            "x": 442,
+            "y": 52.279998779296875,
+            "width": 22,
+            "height": 20,
+            "style": 20,
+            "runs": [
+              {
+                "characters": "532",
+                "start": 0,
+                "end": 3,
+                "fontSize": 12,
+                "fontName": {
+                  "family": "Geist Mono",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.32156863808631897,
+                      "g": 0.3921568691730499,
+                      "b": 0.4745098054409027
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:250:2157"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:669fa498fa3ba503943d6c4d4040565ff6bf34f1,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:765"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:760"
+                  },
+                  "lineHeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:766"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:781"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "384:1520",
+            "name": "Guide / 0",
+            "type": "LINE",
+            "x": 8,
+            "y": 174,
+            "width": 410,
+            "height": 0,
+            "style": 21
+          },
+          {
+            "id": "384:1521",
+            "name": "Metric / 0",
+            "type": "TEXT",
+            "x": 456,
+            "y": 164,
+            "width": 8,
+            "height": 20,
+            "style": 20,
+            "runs": [
+              {
+                "characters": "0",
+                "start": 0,
+                "end": 1,
+                "fontSize": 12,
+                "fontName": {
+                  "family": "Geist Mono",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.32156863808631897,
+                      "g": 0.3921568691730499,
+                      "b": 0.4745098054409027
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:250:2157"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:669fa498fa3ba503943d6c4d4040565ff6bf34f1,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:765"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:760"
+                  },
+                  "lineHeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:766"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:781"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "384:1522",
+            "name": "Guide / -152",
+            "type": "LINE",
+            "x": 8,
+            "y": 205.9199981689453,
+            "width": 410,
+            "height": 0,
+            "style": 19
+          },
+          {
+            "id": "384:1523",
+            "name": "Metric / -152",
+            "type": "TEXT",
+            "x": 435,
+            "y": 195.9199981689453,
+            "width": 29,
+            "height": 20,
+            "style": 20,
+            "runs": [
+              {
+                "characters": "−152",
+                "start": 0,
+                "end": 4,
+                "fontSize": 12,
+                "fontName": {
+                  "family": "Geist Mono",
+                  "style": "Regular",
+                  "variationSettings": {
+                    "wght": 400
+                  }
+                },
+                "textDecoration": "NONE",
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": 0
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.32156863808631897,
+                      "g": 0.3921568691730499,
+                      "b": 0.4745098054409027
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:250:2157"
+                      }
+                    }
+                  }
+                ],
+                "textStyleId": "S:669fa498fa3ba503943d6c4d4040565ff6bf34f1,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:765"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:760"
+                  },
+                  "lineHeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:766"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:781"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "384:1524",
+            "name": "Square / Solid / A",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 480,
+            "height": 232,
+            "style": 22,
+            "children": [
+              {
+                "id": "384:1525",
+                "name": "Group",
+                "type": "GROUP",
+                "x": 184.13999938964844,
+                "y": 174,
+                "width": 111.72000122070312,
+                "height": 151.6199951171875,
+                "style": 23,
+                "children": [
+                  {
+                    "id": "384:1526",
+                    "name": "Vector",
+                    "type": "VECTOR",
+                    "x": 184.1399998664856,
+                    "y": 174,
+                    "width": 111.72000122070312,
+                    "height": 151.6199951171875,
+                    "style": 24
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "styles": [
@@ -3445,7 +3992,7 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+            "id": "VariableID:369:767"
           }
         ],
         "fontFamily": [
@@ -3454,10 +4001,16 @@
             "id": "VariableID:240:124990"
           }
         ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:768"
+          }
+        ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }
@@ -3681,7 +4234,7 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:36:672"
+            "id": "VariableID:369:777"
           }
         ],
         "fontFamily": [
@@ -3693,13 +4246,13 @@
         "lineHeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:36:673"
+            "id": "VariableID:369:778"
           }
         ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+            "id": "VariableID:369:784"
           }
         ]
       }
@@ -3863,7 +4416,7 @@
         "fontSize": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+            "id": "VariableID:369:767"
           }
         ],
         "fontFamily": [
@@ -3872,10 +4425,16 @@
             "id": "VariableID:240:124990"
           }
         ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:768"
+          }
+        ],
         "fontWeight": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+            "id": "VariableID:369:781"
           }
         ]
       }
@@ -3946,6 +4505,272 @@
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:def2b2b2ef5004d55a48ae87906b9604388a3006/4214:72"
         }
+      }
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 0.23000000417232513,
+      "visible": true,
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.32156863808631897,
+            "g": 0.3921568691730499,
+            "b": 0.4745098054409027
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2157"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "CENTER",
+      "dashPattern": [
+        4,
+        6
+      ],
+      "boundVariables": {
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2157"
+          }
+        ]
+      }
+    },
+    {
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.32156863808631897,
+            "g": 0.3921568691730499,
+            "b": 0.4745098054409027
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2157"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "textStyleId": "S:669fa498fa3ba503943d6c4d4040565ff6bf34f1,",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2157"
+          }
+        ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:765"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:760"
+          }
+        ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:766"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:781"
+          }
+        ]
+      }
+    },
+    {
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 0.41999998688697815,
+      "visible": true,
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.32156863808631897,
+            "g": 0.3921568691730499,
+            "b": 0.4745098054409027
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2157"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "CENTER",
+      "dashPattern": [
+        4,
+        6
+      ],
+      "boundVariables": {
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2157"
+          }
+        ]
+      }
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 1,
+      "visible": true
+    },
+    {
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.14901961386203766
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:324:810"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 0.21000000834465027,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:324:810"
+          }
+        ]
       }
     }
   ]

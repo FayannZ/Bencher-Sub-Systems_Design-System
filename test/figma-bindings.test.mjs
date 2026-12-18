@@ -39,7 +39,17 @@ test("all text ranges use the correct language binding and local paints resolve 
           assert.equal(style.fontName.family, v.valuesByMode[typography.collection.defaultModeId], layer.id);
         }
         if (/[\p{Script=Han}\u3000-\u303f\uff01-\uff60]/u.test(text)) check("Chinese");
-        if (/[A-Za-z]/.test(text)) check("English");
+        if (style.fontName.family === "Geist Pixel") {
+          assert.equal(page.id, "2:10");
+          check("Marketing");
+          const face = typography.variables.find(v => v.name === "fontStyle/Marketing/" + style.fontName.style);
+          assert.equal(style.boundVariables.fontStyle?.id, face.id, layer.id);
+        } else if (style.fontName.family === "Geist Mono") {
+          assert.doesNotMatch(text, /[A-Za-z]/, layer.id);
+          check("Numeric");
+        } else if (/[A-Za-z]/.test(text)) check("English");
+        if (page.id === "2:75728" && /^(Mo|Tu|We|Th|Fr|Sa|Su)$/.test(text)) check("English");
+        if (page.id === "2:75728" && /^\d{1,2}$/.test(text)) check("Numeric");
       }
       assert.equal(offset, layer.text.length, layer.id);
     }

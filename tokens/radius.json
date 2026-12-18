@@ -27,7 +27,8 @@
       "VariableID:228:775",
       "VariableID:228:776",
       "VariableID:228:777",
-      "VariableID:228:778"
+      "VariableID:228:778",
+      "VariableID:377:24792"
     ]
   },
   "variables": [
@@ -321,6 +322,21 @@
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:228:763"
         }
+      }
+    },
+    {
+      "id": "VariableID:377:24792",
+      "key": "017885e21a34611c07f016f498c6c843917ccb00",
+      "name": "Button/borderRadiusLG",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:228:760",
+      "description": "Large 默认形状按钮的外圆角，浅色与深色均为 12 px。圆形和胶囊形使用 borderRadiusFull，拼接处保留直角。",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "228:0": 12
       }
     }
   ]

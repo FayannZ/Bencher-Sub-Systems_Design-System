@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { metrics, designPage, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
 import { bencherEffects } from "./surface-effects.mjs";
 import { bencherSpacing, gridLength, spacingCss } from "./spacing.mjs";
-import { libraryCss, fontStack, brandValue, cardValue } from "./library.mjs";
+import { buttonRadius, libraryCss, fontStack, brandValue, cardValue } from "./library.mjs";
 
 const root = new URL("../", import.meta.url);
 function readRows(table) {
@@ -15,7 +15,8 @@ function readRows(table) {
 const globals = ["colors", "seed", "map", "alias"].flatMap(readRows);
 // Button/groupBorderColor belongs to AntD's internal deprecated Button.Group implementation.
 const componentRows = readRows("components").filter(row =>
-  row.name !== "Button/groupBorderColor"
+  // Per-script weight belongs on the Chinese label run, never on the whole button.
+  row.name !== "Button/groupBorderColor" && row.name !== "Button/fontWeightLGChinese"
 );
 // Custom Card sizes, effects and surface tokens use the DS stylesheet.
 const nativeCard = new Set(["actionsBg", "actionsLiMargin", "bodyPadding", "bodyPaddingSM",
@@ -123,6 +124,7 @@ function makeTheme(mode) {
     components[component][tokenKey] = resolved;
   }
   for (const [name, measured] of Object.entries(metrics)) Object.assign(components[name], measured);
+  if (components.Button.borderRadiusLG !== buttonRadius) throw Error("Button radius differs from the local Figma variable");
   Object.assign(components.Card, {
     borderRadiusLG: cardValue("radius/md", mode),
     colorBgContainer: cardValue("surface/base", mode),

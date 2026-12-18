@@ -17,3 +17,5 @@ export { EmptyImage, ClosedJobImage, emptyImages, closedJobImageSizes } from "./
 export type { EmptyImageProps, EmptyImageType, ClosedJobImageProps, ClosedJobImageSize } from "./EmptyImage.js";
 export { Card, cardSize, cardGroupSize } from "./Card.js";
 export type { CardProps, CardScale, CardSpace } from "./Card.js";
+export { GlyphInspector, MarketingText, NumericText } from "./Typography.js";
+export type { GlyphInspectorProps, MarketingTextProps, NumericTextProps, PixelFace, GlyphView } from "./Typography.js";

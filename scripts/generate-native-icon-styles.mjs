@@ -104,5 +104,18 @@ export function generateNativeIconStyles({ root, paths, aliases }) {
     }
   }
   rules.push("}", "");
+  // AntD paints picker arrows with rotated CSS borders, outside the SVG rules above.
+  // Keep the native buttons and any custom prevIcon / nextIcon elements intact.
+  rules.push("@supports (mask-image: linear-gradient(black,black)) {");
+  for (const [slot, role] of [["super-prev", "fastBack"], ["prev", "previous"], ["next", "next"], ["super-next", "fastForward"]]) {
+    const asset = paths.get(aliases["role/nav." + role]);
+    // At 12px the Figma calendar retains 2px strokes in a 24-unit source viewBox.
+    const icon = readFileSync(new URL(asset, root), "utf8").replaceAll('stroke-width="2"', 'stroke-width="4"');
+    const selector = '[class*="-picker-header"] > button > span[class*="-picker-' + slot + '-icon"]:empty';
+    rules.push(selector + "{width:12px;height:12px;transform:none;background:currentColor;mask:" + svgData(icon) + " center/contain no-repeat}");
+    rules.push(selector + "::before," + selector + "::after{content:none}");
+    rules.push('[class*="-picker-panel-rtl"] ' + selector + "{transform:scaleX(-1)}");
+  }
+  rules.push("}", "");
   writeFileSync(new URL("styles/native-icons.css", root), rules.join("\n"));
 }

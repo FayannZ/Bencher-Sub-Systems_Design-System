@@ -202,8 +202,8 @@
                   "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "slnt": 0,
-                    "wght": 400
+                    "wght": 400,
+                    "slnt": 0
                   }
                 },
                 "textDecoration": "NONE",
@@ -236,9 +236,21 @@
                 ],
                 "textStyleId": "S:669f73a66769318513339d9c55c9a922a3da82f8,",
                 "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:773"
+                  },
                   "fontFamily": {
                     "type": "VARIABLE_ALIAS",
                     "id": "VariableID:240:124990"
+                  },
+                  "lineHeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:370:770"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:369:781"
                   }
                 }
               }
@@ -739,10 +751,28 @@
             "id": "VariableID:2:74490"
           }
         ],
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:773"
+          }
+        ],
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
             "id": "VariableID:240:124990"
+          }
+        ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:370:770"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:781"
           }
         ]
       }

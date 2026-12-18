@@ -46,6 +46,13 @@ for (const [mode, config] of [["Light", bencherTheme], ["Dark", bencherDarkTheme
       if (name in native) compare(native[name], resolve(name, mode), name);
     }
     for (const { name } of components) {
+      if (name === "Button/fontWeightLGChinese") {
+        const css = readFileSync(new URL("../styles/bencher.css", import.meta.url), "utf8");
+        assert.ok(css.includes("--bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-SemiBold);"));
+        assert.ok(css.includes("--bencher-fontWeight-SemiBold: " + resolve(name, mode) + ";"));
+        assert.equal(config.components.Button.fontWeightLGChinese, undefined);
+        continue;
+      }
       if (name === "Button/groupBorderColor") continue; // Internal to deprecated Button.Group
       const [family, field] = name.split("/");
       if (name === "Typography/codeBorderRadius") {
@@ -142,16 +149,28 @@ test("published brand variables and type classes match all Figma brand modes and
         assert.equal(actual, value + unit, variable.name);
       }
     }
-    for (const v of json("tokens/typography.json").variables) {
-      assert.equal(properties.get(key(v.name)), JSON.stringify(Object.values(v.valuesByMode)[0]));
+    const typography = json("tokens/typography.json").variables;
+    for (const v of typography) {
+      const value = Object.values(v.valuesByMode)[0];
+      const target = value.type === "VARIABLE_ALIAS" && [...variables, ...typography].find(t => t.id === value.id);
+      const unit = /^(fontSize|lineHeight)\//.test(v.name) ? "px" : "";
+      const expected = target ? "var(" + key(target.name) + ")" : JSON.stringify(value) + unit;
+      assert.equal(properties.get(key(v.name)), expected, v.name);
+    }
+    function resolve(name, seen = []) {
+      assert.ok(!seen.includes(name), "Circular variable " + name);
+      const value = properties.get(name);
+      assert.ok(value, name);
+      return value.replace(/var\((--[\w-]+)\)/g, (_, ref) => resolve(ref, [...seen, name]));
     }
     for (const style of json("typography/styles.json")) {
-      const name = style.name.replace(/^Brand\//, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+      const name = style.name.replace(/^(?:Brand\/|Bencher\/(?=Numeric\/|Marketing\/|Button\/))/, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
       const start = css.indexOf(".bencher-" + name + " {");
       assert.ok(start >= 0, style.name);
-      const block = css.slice(start, css.indexOf("}", start)).replace(/var\((--[\w-]+)\)/g, (_, key) => properties.get(key));
+      const block = css.slice(start, css.indexOf("}", start)).replace(/var\((--[\w-]+)\)/g, (_, key) => resolve(key));
+      const family = style.fontName.family === "Geist Pixel" ? "Geist Pixel " + style.fontName.style : style.fontName.family;
       for (const attr of [
-        'font-family: "' + style.fontName.family + '"', "font-size: " + style.fontSize + "px;",
+        'font-family: "' + family + '"', "font-size: " + style.fontSize + "px;",
         "font-weight: " + (style.fontName.variationSettings?.wght ?? (style.fontName.style === "Bold" ? 700 : 400)) + ";",
         "line-height: " + style.lineHeight.value + "px;", "letter-spacing: " + style.letterSpacing.value / 100 + "em;",
       ]) assert.ok(block.includes(attr), style.name + " " + attr);

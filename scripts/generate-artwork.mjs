@@ -43,4 +43,7 @@ writeMap("brand.ts", "brand", ["pixel-arrow", "hero-tile-idle", "hero-tile-activ
 const emptyVariants = read("components/ant-empty.json").components.find(c => c.name === "Empty Image").variants;
 writeMap("empty-images.ts", "emptyImages", emptyVariants.map(({ values: { Type } }) =>
   [Type, svgUrl("assets/empty/" + Type + ".svg")]));
+const glyphs = ["Square", "Grid", "Circle", "Triangle", "Line"].flatMap(face =>
+  ["Solid", "Anchors"].map(view => face + "-" + view));
+writeMap("glyphs.ts", "glyphs", glyphs.map(key => [key, svgUrl("assets/typography/" + key + ".svg")]));
 generateNativeIconStyles({ root, paths, aliases });

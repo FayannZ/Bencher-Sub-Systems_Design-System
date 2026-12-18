@@ -245,6 +245,7 @@
   --ws-spacing-grid-gutter: var(--ws-spacing-scale-16);
   --ws-spacing-grid-gutter-md: var(--ws-spacing-scale-12);
   --ws-spacing-grid-gutter-sm: var(--ws-spacing-scale-8);
+  --ws-spacing-content-title-subtitle-h0: var(--ws-spacing-scale-12);
 }
 
 /* Empty Image / Closed Job */

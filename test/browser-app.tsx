@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
+import { GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
   type ClosedJobImageSize, type ShadowLevel, type BlurLevel } from "@bencher/design-system";
@@ -148,6 +148,15 @@ function App() {
     <GridExample />
     <PrimaryExamples />
     <CardExamples />
+    <section id="type-samples">
+      <Button size="large" id="lang-large">复核 AI 24</Button>
+      <NumericText>已用 98.6% · 12px · H1</NumericText>
+      {(["Square", "Grid", "Circle", "Triangle", "Line"] as const).map(face => <div key={face}>
+        <MarketingText face={face} level="H0" data-face={face}>BENCHER AI</MarketingText>
+        <GlyphInspector face={face} view="Solid" />
+        <GlyphInspector face={face} view="Anchors" />
+      </div>)}
+    </section>
     {window.variants.map(({ id, color, variant, shape, size, disabled, only, state }) =>
       <Button key={id} data-id={id} data-state={state} color={color} variant={variant} size={size}
         shape={shape} disabled={disabled} startIcon={icon(only ? {size: "var(--ant-button-only-icon-size" +

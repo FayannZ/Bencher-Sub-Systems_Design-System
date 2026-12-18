@@ -5,7 +5,7 @@ Bencher 子系统设计规范。图层、组件和图标资源同步于 2026-12-
 ## 在项目中使用
 
 - WorkSpace 使用 React 组件、Ant Design 6 主题和公共 CSS 的方式见下节。
-- 引入 [公共样式](styles/styles.css) 即可使用 97 个品牌变量、31 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
+- 引入 [公共样式](styles/styles.css) 即可使用 97 个品牌变量、71 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
 - 从 [图标索引](assets/icons/index.json) 查找 5,241 个 Lucide 原稿变体（2,133 outlined、1,658 solid、1,450 duotone）及旧名称使用的兼容图形。品牌标志和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
 - 查阅 [Ant v6 规范表](tokens/ant-v6/) 中的 Seed、Map、Alias、Components、Colors、Responsive 和 Text Styles。JSON 保留原表中的明暗值、响应式列和别名，颜色透明度独立记录。
 
@@ -19,6 +19,28 @@ Bencher 子系统设计规范。图层、组件和图标资源同步于 2026-12-
 ```
 
 中英文分别绑定 [Noto Sans SC 和 Inter](tokens/typography.json)。公共样式随包加载本地 WOFF2 字体，按 Unicode 范围加载实际使用的字形分片。混排字体栈将 Inter 放在前面，让英文优先使用 Inter，中文使用 Noto Sans SC。构建时请保留 CSS 引用的字体资源。字体来自 Fontsource Variable 5.3.2，保留 [Inter 许可](styles/fonts/inter/LICENSE) 和 [Noto Sans SC 许可](styles/fonts/noto-sans-sc/LICENSE)。[文字样式定义](typography/styles.json) · [双语字阶样张](typography/specimens.json)
+
+### 数据、营销标题与字形样张
+
+[40 个本地字阶变量](tokens/typography.json) 定义字体、字号、行高和字重。数字和营销字体随包提供 Vercel Geist v1.10.0 的 WOFF2 文件及[许可](styles/fonts/geist/OFL.txt)。应用无需连接字体服务。
+
+```tsx
+import { NumericText, MarketingText, GlyphInspector } from "@bencher/design-system";
+import "@bencher/design-system/styles.css";
+
+export function TypeSamples() {
+  return <>
+    <NumericText>已处理 128,960 条 · 98.6% · 09:30 · 12px</NumericText>
+    <MarketingText face="Square" level="H0">BENCHER AI</MarketingText>
+    <GlyphInspector face="Square" view="Anchors" />
+  </>;
+}
+```
+
+- `NumericText` 接受字符串或数字。独立数字使用 Geist Mono，中文和英文沿用各自的字体。表格可在数值列的 `render` 中使用它。标识符和色值可保留原来字体。公共变量为 `--bencher-fontFamily-Numeric`，数据样式示例为 `.bencher-numeric-base-regular`。
+- `MarketingText` 渲染可选择的英文正文，默认使用品牌色。五种字形为 `Square`、`Grid`、`Circle`、`Triangle`、`Line`。H0、H1、H3 的字号和行高分别为 48/56、32/40、24/32 px。可使用 `.bencher-marketing-pixel-square-h0` 等样式单独设置字阶。
+- `GlyphInspector` 展示 Figma 原稿中大写 A 的 [10 个样张](assets/typography/)。每种字形都支持 `Solid` 和 `Anchors` 两种视图，默认 480 × 232 px。其他营销文案使用 `MarketingText`。
+- 日期面板将星期与日期分别设为 Inter 和 Geist Mono，翻页按钮使用图标库中的 4 个导航图标。月份、年份、周起始日和当天标记随语言和真实日期变化。
 
 ## WorkSpace 接入
 
@@ -54,11 +76,12 @@ export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }
 
 ### 间距与响应式栅格
 
-[Spacing 画板](boards/spacing.png) 为 13 类场景定义了 89 条间距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。
+[Spacing 画板](boards/spacing.png) 为 13 类场景定义了 90 条间距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。
 
 | 场景 | CSS | TypeScript | 默认值 |
 | --- | --- | --- | --- |
 | 标题与副标题 | `--ws-spacing-content-title-subtitle` | `bencherSpacing.content["title-subtitle"]` | 4 px |
+| H0 标题与副标题（无副标题时不预留） | `--ws-spacing-content-title-subtitle-h0` | `bencherSpacing.content["title-subtitle-h0"]` | 12 px |
 | 功能图标与文字 | `--ws-spacing-inline-icon-text` | `bencherSpacing.inline["icon-text"]` | 8 px |
 | 同级卡片换行 | `--ws-spacing-region-cards` | `bencherSpacing.region.cards` | 16 px |
 | 流式页头与主体 | `--ws-spacing-shell-header-body` | `bencherSpacing.shell["header-body"]` | 24 px |
@@ -188,6 +211,8 @@ DS 图标继承文字色，双色图形保留原稿的透明度层级。Alert �
 
 [圆角变量](tokens/radius.json) 的八档刻度为 0、4、6、10、16、20、24 和 9999 px，依次对应 `--ws-radius-zero`、`-xs`、`-sm`、`--ws-radius`、`-lg`、`-xl`、`-xxl`、`-pill`。菜单、表格和代码标签等各自引用语义圆角。
 
+大号默认形状按钮单独使用 `--ws-button-radius-lg`（12 px），通用 `--ws-radius-lg` 仍为 16 px。DS 的 `Button` 会将纯字符串标签中的中文和中文标点单独分段，大号时使用 `--bencher-Button-fontWeightLGChinese`（600）。英文保留常规字重。自定义嵌套 JSX 可在中文片段上使用 `.bencher-btn-cjk`。
+
 从 DS 包导入 `Card`，保留 `Card.Meta`、`Card.Grid`、`actions` 和 `extra`。设置 `noPadding` 可去除正文内边距。可点击卡片使用 `hoverable` 启用悬停投影。[卡片变量与双层投影](tokens/card.json) 随主题切换。
 
 | 尺寸 | 单张卡片的预留空间 | 圆角 | 内边距 | 页头高度 / 字号 |
@@ -245,9 +270,9 @@ export function ClosedJob() {
 
 ## 设计资源索引
 
-共 29 页，记录 229,326 个节点，其中 21,320 个节点自身隐藏，另有 116,534 个节点因祖先隐藏而不可见。123 个组件集含 2,759 个变体，另有 5,344 个独立组件，共 8,103 个变体或独立组件。已将中英文字阶演示合并到第 03 页，新增第 06 页圆角。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
+共 29 页，记录 229,987 个节点，其中 21,320 个节点自身隐藏，另有 116,534 个节点因祖先隐藏而不可见。124 个组件集含 2,769 个变体，另有 5,344 个独立组件，共 8,113 个变体或独立组件。已将中英文字阶演示合并到第 03 页，新增第 06 页圆角。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
 
-本轮以 `3648725` 为基线，逐页按节点 ID 比对 395 个分段。新增 5,796 个节点，移除 2,872 个，同 ID 的 65,041 个节点有字段变化，包含文字分段绑定、变换、尺寸、圆角、配色、效果与实例覆盖。Shadow、Radius、Card 分别修复 38、3、124 个文字层的中英文字体绑定。数字及特殊符号保留原稿的分段设置。
+本轮以 `e845b03` 为基线，比对并回验 395 个分段。新增 661 个节点，移除 0 个，43,082 个同 ID 节点的字段或图层顺序发生变化。变化覆盖文字分段与变量绑定、实例覆盖、位置与尺寸、布局间距和圆角。35,160 个文字层中，11,361 个包含 Geist Mono 片段。23 张画板有可见变更，其他 6 页仅更新绑定。
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 
@@ -259,7 +284,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 
 组件的实际变体与 Figma 变量说明表有出入时，交付值取对应变体里的图层尺寸。原始说明表保存在 `tokens/ant-v6`。例如小号纯图标按钮的默认图标是 14 px，按钮点击区域是 24 × 24 px，小号正文字号仍为 12 px。Button 的图标尺寸随尺寸、形状、状态和槽位变化，交互样式包含在包的公共样式入口中。
 
-运行 `npm test` 会比较浅色和深色主题的公开值，编译消费方类型，并核对图层、图标变量与用途主组件之间的引用。运行 `npm run test:browser` 会打包实际交付物，在独立消费项目中编译 TypeScript，检查实际加载的中英文字体、Card 三档尺寸和交互，测量所有 Button 变体和其他组件的代表性尺寸，验证左右图标的显示、隐藏和替换。可使用 `npx playwright-core install chromium` 安装 Chromium，或通过 `CHROMIUM_EXECUTABLE_PATH` 指定本地 Chrome 的可执行文件。
+运行 `npm test` 会比较浅色和深色主题的公开值，编译消费方类型，并核对图层、图标变量与用途主组件之间的引用。运行 `npm run test:browser` 会打包实际交付物，在独立消费项目中编译 TypeScript，检查实际加载的中英文、数字及五种营销字体、日历面板与十个字形样张、Card 三档尺寸和交互，测量所有 Button 变体和其他组件的代表性尺寸，验证左右图标的显示、隐藏和替换。可使用 `npx playwright-core install chromium` 安装 Chromium，或通过 `CHROMIUM_EXECUTABLE_PATH` 指定本地 Chrome 的可执行文件。
 
 同步图层时，在 Figma MCP 中运行 [逐页读取函数](scripts/figma-page-layers.js)。用[独立盘点函数](scripts/figma-layer-inventory.js)统计节点数、自身隐藏数以及先序遍历的 ID、父 ID、可见性指纹。将清单 `[{id,count,hidden,h}, ...]` 保存为 `inventory.json`，分段结果按 `2_7-0.json`（页 ID 与起始序号）命名，然后运行 `node scripts/import-page-layers.mjs <目录>` 和 `npm test`。导入时从原始分段解析节点、文字样式和实例替换引用，生成每页的 `source.sha256`。测试从仓库快照独立重算，并核对父子关系、隐藏状态、样式引用与组件键。更新原稿后需要重新导出全量数据。
 
@@ -267,7 +292,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | --- | --- | --- |
 | [01 · 设计系统 Bencher Design](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=0-1) | [SVG](boards/bencher-design.svg) | — |
 | [02 · 品牌组件 Brand components](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-2) | [SVG](boards/brand-components.svg) | [2 组](components/brand-components.json) |
-| [03 · 字阶 Typography](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-10) | [SVG](boards/ant-typography.svg) | [6 组](components/ant-typography.json) |
+| [03 · 字阶 Typography](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-10) | [SVG](boards/ant-typography.svg) | [7 组](components/ant-typography.json) |
 | [04 · 阴影 Shadow](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=148-774) | [PNG](boards/shadow.png) | — |
 | [05 · 间距 Spacing](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=162-760) | [PNG](boards/spacing.png) | — |
 | [06 · 圆角 Radius](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=228-761) | [PNG](boards/radius.png) | — |

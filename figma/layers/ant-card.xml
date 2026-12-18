@@ -39,7 +39,7 @@
       </frame>
     </frame>
     <frame id="252:7653" name="Bencher · 卡片主组件" x="10" y="10" width="2996" height="152">
-      <text id="252:7654" name="01    /    COMPONENTS" x="46" y="26" width="152" height="21" />
+      <text id="252:7654" name="01    /    COMPONENTS" x="46" y="26" width="153" height="21" />
       <text id="252:7655" name="卡片主组件" x="46" y="53" width="145" height="43" />
       <text id="252:7656" name="左侧为 Card，右侧为 Card Inner。每组从上到下为标准、小号、大号。每档上排有描边，下排无描边。左列为默认，" x="46" y="102" width="2904" height="24" />
     </frame>
@@ -124,114 +124,114 @@
     <frame id="252:5446" name="示例 · Light" x="10" y="222" width="760" height="2993.1142578125">
       <text id="252:5447" name="浅色   Light" x="66" y="60" width="135" height="39" />
       <frame id="252:5448" name="01     标准卡片 · 右侧操作" x="66" y="143" width="628" height="166">
-        <text id="252:5449" name="01     标准卡片 · 右侧操作" x="0" y="0" width="188" height="24" />
+        <text id="252:5449" name="01     标准卡片 · 右侧操作" x="0" y="0" width="189" height="24" />
         <instance id="252:5450" name="Card / medium / Default" x="0" y="40" width="628" height="126" />
       </frame>
       <frame id="252:5505" name="02     内嵌小卡片" x="66" y="353" width="628" height="234">
-        <text id="252:5506" name="02     内嵌小卡片" x="0" y="0" width="117" height="24" />
+        <text id="252:5506" name="02     内嵌小卡片" x="0" y="0" width="118" height="24" />
         <instance id="252:5507" name="Card / medium / Default" x="0" y="40" width="628" height="194" />
       </frame>
       <frame id="252:5672" name="03     标签页 · 标准" x="66" y="631" width="628" height="196">
-        <text id="252:5673" name="03     标签页 · 标准" x="0" y="0" width="140" height="24" />
+        <text id="252:5673" name="03     标签页 · 标准" x="0" y="0" width="141" height="24" />
         <instance id="252:5674" name="Card / medium / Default" x="0" y="40" width="628" height="156" />
       </frame>
       <frame id="252:5890" name="04     标签页 · 小号" x="66" y="871" width="628" height="156">
-        <text id="252:5891" name="04     标签页 · 小号" x="0" y="0" width="140" height="24" />
+        <text id="252:5891" name="04     标签页 · 小号" x="0" y="0" width="141" height="24" />
         <instance id="252:5892" name="Card / small / Default" x="0" y="40" width="628" height="116" />
       </frame>
       <frame id="252:6150" name="05     可替换的内容插槽" x="66" y="1071" width="628" height="194">
-        <text id="252:6151" name="05     可替换的内容插槽" x="0" y="0" width="165" height="24" />
+        <text id="252:6151" name="05     可替换的内容插槽" x="0" y="0" width="166" height="24" />
         <instance id="252:6152" name="Card / medium / Default" x="0" y="40" width="628" height="154" />
       </frame>
       <frame id="252:6210" name="06     无描边 · 悬停" x="66" y="1309" width="628" height="166">
-        <text id="252:6211" name="06     无描边 · 悬停" x="0" y="0" width="140" height="24" />
+        <text id="252:6211" name="06     无描边 · 悬停" x="0" y="0" width="141" height="24" />
         <instance id="252:6212" name="Card / medium / Hover" x="0" y="40" width="628" height="126" />
       </frame>
       <frame id="252:6267" name="07     隐藏标题栏" x="66" y="1519" width="628" height="86">
-        <text id="252:6268" name="07     隐藏标题栏" x="0" y="0" width="117" height="24" />
+        <text id="252:6268" name="07     隐藏标题栏" x="0" y="0" width="118" height="24" />
         <instance id="252:6269" name="Card / small / Default" x="0" y="40" width="628" height="46" />
       </frame>
       <frame id="252:6324" name="08     封面、元信息与操作区" x="66" y="1649" width="628" height="426.1142578125">
-        <text id="252:6325" name="08     封面、元信息与操作区" x="0" y="0" width="197" height="24" />
+        <text id="252:6325" name="08     封面、元信息与操作区" x="0" y="0" width="198" height="24" />
         <instance id="252:6326" name="Card / medium / Default" x="0" y="40" width="396" height="386.1142578125" />
       </frame>
       <frame id="252:6409" name="09     小号 · 列表项" x="66" y="2119.1142578125" width="628" height="130">
-        <text id="252:6410" name="09     小号 · 列表项" x="0" y="0" width="140" height="24" />
+        <text id="252:6410" name="09     小号 · 列表项" x="0" y="0" width="141" height="24" />
         <instance id="252:6411" name="Card / small / Default" x="0" y="40" width="628" height="90" />
       </frame>
       <frame id="252:6466" name="10     大号 · 重点内容" x="66" y="2293.1142578125" width="628" height="264">
-        <text id="252:6467" name="10     大号 · 重点内容" x="0" y="0" width="156" height="24" />
+        <text id="252:6467" name="10     大号 · 重点内容" x="0" y="0" width="157" height="24" />
         <instance id="252:6468" name="Card / large / Default" x="0" y="40" width="628" height="224" />
       </frame>
       <frame id="252:6523" name="11     内嵌卡片 · 独立使用" x="66" y="2601.1142578125" width="628" height="130">
-        <text id="252:6524" name="11     内嵌卡片 · 独立使用" x="0" y="0" width="188" height="24" />
+        <text id="252:6524" name="11     内嵌卡片 · 独立使用" x="0" y="0" width="189" height="24" />
         <instance id="252:6525" name="Card Inner / small / Default" x="0" y="40" width="628" height="90" />
       </frame>
       <frame id="252:6580" name="12     无留白插槽" x="66" y="2775.1142578125" width="628" height="158">
-        <text id="252:6581" name="12     无留白插槽" x="0" y="0" width="117" height="24" />
+        <text id="252:6581" name="12     无留白插槽" x="0" y="0" width="118" height="24" />
         <instance id="252:6582" name="Card / large / Default" x="0" y="40" width="628" height="118" />
       </frame>
     </frame>
     <frame id="252:6686" name="示例 · Dark" x="780" y="222" width="760" height="2993.1142578125">
       <text id="252:6687" name="深色   Dark" x="66" y="60" width="130" height="39" />
       <frame id="252:6688" name="01     标准卡片 · 右侧操作" x="66" y="143" width="628" height="166">
-        <text id="252:6689" name="01     标准卡片 · 右侧操作" x="0" y="0" width="188" height="24" />
+        <text id="252:6689" name="01     标准卡片 · 右侧操作" x="0" y="0" width="189" height="24" />
         <instance id="252:6690" name="Card / medium / Default" x="0" y="40" width="628" height="126" />
       </frame>
       <frame id="252:6745" name="02     内嵌小卡片" x="66" y="353" width="628" height="234">
-        <text id="252:6746" name="02     内嵌小卡片" x="0" y="0" width="117" height="24" />
+        <text id="252:6746" name="02     内嵌小卡片" x="0" y="0" width="118" height="24" />
         <instance id="252:6747" name="Card / medium / Default" x="0" y="40" width="628" height="194" />
       </frame>
       <frame id="252:6859" name="03     标签页 · 标准" x="66" y="631" width="628" height="196">
-        <text id="252:6860" name="03     标签页 · 标准" x="0" y="0" width="140" height="24" />
+        <text id="252:6860" name="03     标签页 · 标准" x="0" y="0" width="141" height="24" />
         <instance id="252:6861" name="Card / medium / Default" x="0" y="40" width="628" height="156" />
       </frame>
       <frame id="252:7014" name="04     标签页 · 小号" x="66" y="871" width="628" height="156">
-        <text id="252:7015" name="04     标签页 · 小号" x="0" y="0" width="140" height="24" />
+        <text id="252:7015" name="04     标签页 · 小号" x="0" y="0" width="141" height="24" />
         <instance id="252:7016" name="Card / small / Default" x="0" y="40" width="628" height="116" />
       </frame>
       <frame id="252:7168" name="05     可替换的内容插槽" x="66" y="1071" width="628" height="194">
-        <text id="252:7169" name="05     可替换的内容插槽" x="0" y="0" width="165" height="24" />
+        <text id="252:7169" name="05     可替换的内容插槽" x="0" y="0" width="166" height="24" />
         <instance id="252:7170" name="Card / medium / Default" x="0" y="40" width="628" height="154" />
       </frame>
       <frame id="252:7228" name="06     无描边 · 悬停" x="66" y="1309" width="628" height="166">
-        <text id="252:7229" name="06     无描边 · 悬停" x="0" y="0" width="140" height="24" />
+        <text id="252:7229" name="06     无描边 · 悬停" x="0" y="0" width="141" height="24" />
         <instance id="252:7230" name="Card / medium / Hover" x="0" y="40" width="628" height="126" />
       </frame>
       <frame id="252:7285" name="07     隐藏标题栏" x="66" y="1519" width="628" height="86">
-        <text id="252:7286" name="07     隐藏标题栏" x="0" y="0" width="117" height="24" />
+        <text id="252:7286" name="07     隐藏标题栏" x="0" y="0" width="118" height="24" />
         <instance id="252:7287" name="Card / small / Default" x="0" y="40" width="628" height="46" />
       </frame>
       <frame id="252:7342" name="08     封面、元信息与操作区" x="66" y="1649" width="628" height="426.1142578125">
-        <text id="252:7343" name="08     封面、元信息与操作区" x="0" y="0" width="197" height="24" />
+        <text id="252:7343" name="08     封面、元信息与操作区" x="0" y="0" width="198" height="24" />
         <instance id="252:7344" name="Card / medium / Default" x="0" y="40" width="396" height="386.1142578125" />
       </frame>
       <frame id="252:7419" name="09     小号 · 列表项" x="66" y="2119.1142578125" width="628" height="130">
-        <text id="252:7420" name="09     小号 · 列表项" x="0" y="0" width="140" height="24" />
+        <text id="252:7420" name="09     小号 · 列表项" x="0" y="0" width="141" height="24" />
         <instance id="252:7421" name="Card / small / Default" x="0" y="40" width="628" height="90" />
       </frame>
       <frame id="252:7476" name="10     大号 · 重点内容" x="66" y="2293.1142578125" width="628" height="264">
-        <text id="252:7477" name="10     大号 · 重点内容" x="0" y="0" width="156" height="24" />
+        <text id="252:7477" name="10     大号 · 重点内容" x="0" y="0" width="157" height="24" />
         <instance id="252:7478" name="Card / large / Default" x="0" y="40" width="628" height="224" />
       </frame>
       <frame id="252:7533" name="11     内嵌卡片 · 独立使用" x="66" y="2601.1142578125" width="628" height="130">
-        <text id="252:7534" name="11     内嵌卡片 · 独立使用" x="0" y="0" width="188" height="24" />
+        <text id="252:7534" name="11     内嵌卡片 · 独立使用" x="0" y="0" width="189" height="24" />
         <instance id="252:7535" name="Card Inner / small / Default" x="0" y="40" width="628" height="90" />
       </frame>
       <frame id="252:7590" name="12     无留白插槽" x="66" y="2775.1142578125" width="628" height="158">
-        <text id="252:7591" name="12     无留白插槽" x="0" y="0" width="117" height="24" />
+        <text id="252:7591" name="12     无留白插槽" x="0" y="0" width="118" height="24" />
         <instance id="252:7592" name="Card / large / Default" x="0" y="40" width="628" height="118" />
       </frame>
     </frame>
     <frame id="252:7721" name="Bencher · 使用示例" x="10" y="10" width="1530" height="152">
-      <text id="252:7722" name="03    /    EXAMPLES" x="46" y="26" width="128" height="21" />
+      <text id="252:7722" name="03    /    EXAMPLES" x="46" y="26" width="126" height="21" />
       <text id="252:7723" name="使用示例" x="46" y="53" width="116" height="43" />
       <text id="252:7724" name="左右两列共用同一套主组件。切换 Bencher · Card 的 Light / Dark 模式，检查卡面、文字、描边和" x="46" y="102" width="1438" height="24" />
     </frame>
   </section>
   <frame id="252:2345" name="Card · 尺寸、投影与圆角对照表" x="-1840" y="0" width="1550" height="1725">
     <frame id="252:2346" name="卡片尺寸、投影与圆角" x="56" y="52" width="1438" height="123">
-      <text id="252:2347" name="BENCHER   /   19     CARD" x="0" y="0" width="179" height="23" />
+      <text id="252:2347" name="BENCHER   /   19     CARD" x="0" y="0" width="181" height="23" />
       <text id="252:2348" name="卡片尺寸、投影与圆角" x="0" y="31" width="380" height="57" />
       <text id="252:2349" name="按内容密度选择尺寸。普通卡片与内嵌卡片共用一套规则，内嵌卡片的标题栏使用浅底色区分层级。" x="0" y="96" width="1438" height="27" />
     </frame>
@@ -315,8 +315,8 @@
     </frame>
     <frame id="252:3384" name="使用规则" x="56" y="1517" width="1438" height="98">
       <text id="252:3385" name="使用规则" x="0" y="0" width="80" height="30" />
-      <text id="252:3386" name="仅可点击的卡片使用 Hover。悬停时只改变投影，圆角和间距保持不变。Bordered 单独控制 1 px 内描边。" x="0" y="38" width="800" height="26" />
-      <text id="252:3387" name="圆角依次引用 LG、XL、XXL。投影由近处阴影和弥散阴影叠加，参数见「04 · 阴影 Shadow」。" x="0" y="72" width="726" height="26" />
+      <text id="252:3386" name="仅可点击的卡片使用 Hover。悬停时只改变投影，圆角和间距保持不变。Bordered 单独控制 1 px 内描边。" x="0" y="38" width="803" height="26" />
+      <text id="252:3387" name="圆角依次引用 LG、XL、XXL。投影由近处阴影和弥散阴影叠加，参数见「04 · 阴影 Shadow」。" x="0" y="72" width="725" height="26" />
     </frame>
     <frame id="254:2544" name="相关规范与组件" x="56" y="1649" width="1438" height="24">
       <text id="254:2545" name="主组件 ↗" x="0" y="0" width="68" height="24" />
@@ -328,7 +328,7 @@
   </frame>
   <frame id="294:2070" name="Card · 尺寸选择规则与临界值" x="0" y="2280" width="1480" height="2287">
     <frame id="294:2071" name="卡片该选哪一档？" x="52" y="52" width="1376" height="123">
-      <text id="294:2072" name="BENCHER   /   19     CARD     /     01    " x="0" y="0" width="343" height="23" />
+      <text id="294:2072" name="BENCHER   /   19     CARD     /     01    " x="0" y="0" width="346" height="23" />
       <text id="294:2073" name="卡片该选哪一档？" x="0" y="31" width="1376" height="54" />
       <text id="294:2074" name="先看用途，再分别判断卡片外框的宽和高。普通卡片取两者中较小的一档。" x="0" y="93" width="1376" height="30" />
     </frame>
@@ -363,18 +363,18 @@
             <text id="294:2097" name="高度 H  /  宽度 W" x="102.5" y="18" width="130" height="26" />
           </frame>
           <frame id="294:2098" name="W &lt; 320" x="337" y="0" width="345" height="62">
-            <text id="294:2099" name="W &lt; 320" x="137.5" y="18" width="70" height="26" />
+            <text id="294:2099" name="W &lt; 320" x="138.5" y="18" width="68" height="26" />
           </frame>
           <frame id="294:2100" name="320 ≤ W &lt; 640" x="684" y="0" width="345" height="62">
-            <text id="294:2101" name="320 ≤ W &lt; 640" x="111" y="18" width="123" height="26" />
+            <text id="294:2101" name="320 ≤ W &lt; 640" x="113" y="18" width="119" height="26" />
           </frame>
           <frame id="294:2102" name="W ≥ 640" x="1031" y="0" width="345" height="62">
-            <text id="294:2103" name="W ≥ 640" x="137.5" y="18" width="70" height="26" />
+            <text id="294:2103" name="W ≥ 640" x="138.5" y="18" width="68" height="26" />
           </frame>
         </frame>
         <frame id="294:2104" name="高度分档 1" x="0" y="64" width="1376" height="76">
           <frame id="294:2105" name="H &lt; 160" x="0" y="0" width="335" height="76">
-            <text id="294:2106" name="H &lt; 160" x="136" y="25" width="63" height="26" />
+            <text id="294:2106" name="H &lt; 160" x="135.5" y="25" width="64" height="26" />
           </frame>
           <frame id="294:2107" name="Small" x="337" y="0" width="345" height="76">
             <text id="294:2108" name="Small" x="144.5" y="23" width="56" height="30" />
@@ -388,7 +388,7 @@
         </frame>
         <frame id="294:2113" name="高度分档 2" x="0" y="142" width="1376" height="76">
           <frame id="294:2114" name="160 ≤ H &lt; 360" x="0" y="0" width="335" height="76">
-            <text id="294:2115" name="160 ≤ H &lt; 360" x="109.5" y="25" width="116" height="26" />
+            <text id="294:2115" name="160 ≤ H &lt; 360" x="110" y="25" width="115" height="26" />
           </frame>
           <frame id="294:2116" name="Small" x="337" y="0" width="345" height="76">
             <text id="294:2117" name="Small" x="144.5" y="23" width="56" height="30" />
@@ -404,7 +404,7 @@
         </frame>
         <frame id="294:2122" name="高度分档 3" x="0" y="220" width="1376" height="76">
           <frame id="294:2123" name="H ≥ 360" x="0" y="0" width="335" height="76">
-            <text id="294:2124" name="H ≥ 360" x="134.5" y="25" width="66" height="26" />
+            <text id="294:2124" name="H ≥ 360" x="135.5" y="25" width="64" height="26" />
           </frame>
           <frame id="294:2125" name="Small" x="337" y="0" width="345" height="76">
             <text id="294:2126" name="Small" x="144.5" y="23" width="56" height="30" />
@@ -457,7 +457,7 @@
       <frame id="294:2158" name="只差 1 px，结果怎么变？" x="0" y="0" width="1376" height="72">
         <frame id="294:2159" name="章节" x="0" y="0" width="1376" height="39">
           <text id="294:2160" name="02" x="0" y="6.5" width="21" height="26" />
-          <text id="294:2161" name="只差 1 px，结果怎么变？" x="39" y="0" width="290" height="39" />
+          <text id="294:2161" name="只差 1 px，结果怎么变？" x="39" y="0" width="293" height="39" />
         </frame>
         <text id="294:2162" name="以下卡片按 1∶1 绘制，内容和高度保持一致。临界点两侧的留白、圆角和投影会随尺寸档" x="0" y="46" width="1376" height="26" />
       </frame>
@@ -469,7 +469,7 @@
                 <frame id="294:2168" name="Small" x="0" y="0" width="92" height="31">
                   <text id="294:2169" name="Small" x="26" y="4.5" width="40" height="22" />
                 </frame>
-                <text id="294:2170" name="319 × 160 px" x="102" y="4" width="92" height="23" />
+                <text id="294:2170" name="319 × 160 px" x="102" y="4" width="94" height="23" />
               </frame>
               <text id="294:2171" name="宽度仍低于 320 px" x="0" y="37" width="319" height="24" />
             </frame>
@@ -478,8 +478,8 @@
                 <text id="294:2174" name="复核进度" x="0" y="0" width="56" height="22" />
               </frame>
               <frame id="294:2175" name="数值" x="12" y="72" width="295" height="31">
-                <text id="294:2176" name="18 / 24" x="0" y="0" width="83" height="31" />
-                <text id="294:2177" name="道题目" x="93" y="7" width="42" height="22" />
+                <text id="294:2176" name="18 / 24" x="0" y="0" width="105" height="31" />
+                <text id="294:2177" name="道题目" x="115" y="7" width="42" height="22" />
               </frame>
               <frame id="294:2178" name="进度轨道" x="12" y="141" width="295" height="7">
                 <rounded-rectangle id="321:2074" name="品牌主色底 · 10%" x="0" y="0" width="295" height="7" />
@@ -503,8 +503,8 @@
                 <text id="294:2189" name="复核进度" x="0" y="0" width="64" height="24" />
               </frame>
               <frame id="294:2190" name="数值" x="24" y="73" width="272" height="31">
-                <text id="294:2191" name="18 / 24" x="0" y="0" width="83" height="31" />
-                <text id="294:2192" name="道题目" x="93" y="7" width="42" height="22" />
+                <text id="294:2191" name="18 / 24" x="0" y="0" width="105" height="31" />
+                <text id="294:2192" name="道题目" x="115" y="7" width="42" height="22" />
               </frame>
               <frame id="294:2193" name="进度轨道" x="24" y="129" width="272" height="7">
                 <rounded-rectangle id="321:2076" name="品牌主色底 · 10%" x="0" y="0" width="272" height="7" />
@@ -550,7 +550,7 @@
                   <rounded-rectangle id="321:2079" name="品牌主色底 · 8%" x="0" y="0" width="92" height="31" />
                   <text id="294:2218" name="Medium" x="16.5" y="4.5" width="59" height="22" />
                 </frame>
-                <text id="294:2219" name="639 × 360 px" x="102" y="4" width="97" height="23" />
+                <text id="294:2219" name="639 × 360 px" x="102" y="4" width="94" height="23" />
               </frame>
               <text id="294:2220" name="高度达到大号门槛，宽度仍在标准档" x="0" y="37" width="639" height="24" />
             </frame>
@@ -560,8 +560,8 @@
                 <text id="294:2224" name="近 7 天" x="551" y="2" width="40" height="20" />
               </frame>
               <frame id="294:2225" name="数值" x="24" y="82.33332824707031" width="591" height="42">
-                <text id="294:2226" name="126" x="0" y="0" width="62" height="42" />
-                <text id="294:2227" name="道题目" x="72" y="17" width="42" height="22" />
+                <text id="294:2226" name="126" x="0" y="0" width="65" height="42" />
+                <text id="294:2227" name="道题目" x="75" y="17" width="42" height="22" />
               </frame>
               <frame id="294:2228" name="每日完成量" x="24" y="158.66665649414062" width="591" height="122">
                 <frame id="294:2229" name="第 1 天 · 12 道" x="0" y="66" width="74.14286041259766" height="56" />
@@ -584,7 +584,7 @@
                 <frame id="294:2242" name="Large" x="0" y="0" width="92" height="31">
                   <text id="294:2243" name="Large" x="25.5" y="4.5" width="41" height="22" />
                 </frame>
-                <text id="294:2244" name="640 × 360 px" x="102" y="4" width="98" height="23" />
+                <text id="294:2244" name="640 × 360 px" x="102" y="4" width="94" height="23" />
               </frame>
               <text id="294:2245" name="宽度和高度刚好都达到大号门槛" x="0" y="37" width="640" height="24" />
             </frame>
@@ -594,8 +594,8 @@
                 <text id="294:2249" name="近 7 天" x="536" y="3" width="40" height="20" />
               </frame>
               <frame id="294:2250" name="数值" x="32" y="86.33333587646484" width="576" height="42">
-                <text id="294:2251" name="126" x="0" y="0" width="62" height="42" />
-                <text id="294:2252" name="道题目" x="72" y="17" width="42" height="22" />
+                <text id="294:2251" name="126" x="0" y="0" width="65" height="42" />
+                <text id="294:2252" name="道题目" x="75" y="17" width="42" height="22" />
               </frame>
               <frame id="294:2253" name="每日完成量" x="32" y="156.6666717529297" width="576" height="122">
                 <frame id="294:2254" name="第 1 天 · 12 道" x="0" y="66" width="72" height="56" />
@@ -654,8 +654,8 @@
               <text id="296:2092" name="查看" x="238" y="1" width="26" height="20" />
             </frame>
             <frame id="296:2093" name="数值" x="12" y="51" width="264" height="33">
-              <text id="296:2094" name="18" x="0" y="0" width="29" height="33" />
-              <text id="296:2095" name="道" x="39" y="9" width="14" height="22" />
+              <text id="296:2094" name="18" x="0" y="0" width="33" height="33" />
+              <text id="296:2095" name="道" x="43" y="9" width="14" height="22" />
             </frame>
             <frame id="296:2096" name="进度轨道" x="12" y="101" width="264" height="7">
               <rounded-rectangle id="321:2080" name="品牌主色底 · 10%" x="0" y="0" width="264" height="7" />
@@ -663,7 +663,7 @@
             </frame>
           </frame>
           <frame id="296:2098" name="取值" x="0" y="225" width="288" height="81">
-            <text id="296:2099" name="圆角 16 px   /   内边距 12 px" x="0" y="0" width="199" height="24" />
+            <text id="296:2099" name="圆角 16 px   /   内边距 12 px" x="0" y="0" width="202" height="24" />
             <text id="296:2100" name="Card/sm/default" x="0" y="30" width="110" height="21" />
             <text id="296:2101" name="留给一个主要数字和一条进度。" x="0" y="57" width="288" height="24" />
           </frame>
@@ -675,7 +675,7 @@
                 <rounded-rectangle id="321:2081" name="品牌主色底 · 8%" x="0" y="0" width="92" height="31" />
                 <text id="296:2106" name="Medium" x="16.5" y="4.5" width="59" height="22" />
               </frame>
-              <text id="296:2107" name="448 × 240 px" x="102" y="4" width="97" height="23" />
+              <text id="296:2107" name="448 × 240 px" x="102" y="4" width="94" height="23" />
             </frame>
             <text id="296:2108" name="项目概览 · 两个维度都是标准档" x="0" y="37" width="448" height="24" />
           </frame>
@@ -685,8 +685,8 @@
               <text id="296:2112" name="查看详情" x="348" y="2" width="52" height="20" />
             </frame>
             <frame id="296:2113" name="数值" x="24" y="73.75" width="400" height="36">
-              <text id="296:2114" name="84 / 120" x="0" y="0" width="121" height="36" />
-              <text id="296:2115" name="道已完成" x="131" y="12" width="56" height="22" />
+              <text id="296:2114" name="84 / 120" x="0" y="0" width="144" height="36" />
+              <text id="296:2115" name="道已完成" x="154" y="12" width="56" height="22" />
             </frame>
             <frame id="296:2116" name="进度轨道" x="24" y="135.5" width="400" height="7">
               <rounded-rectangle id="321:2082" name="品牌主色底 · 10%" x="0" y="0" width="400" height="7" />
@@ -694,12 +694,12 @@
             </frame>
             <frame id="296:2118" name="分隔线" x="24" y="168.25" width="400" height="1" />
             <frame id="296:2119" name="待质检  24 道" x="24" y="195" width="400" height="21">
-              <text id="296:2120" name="待质检  24 道" x="0" y="0" width="81" height="21" />
-              <text id="296:2121" name="待复核  12 道" x="318" y="0" width="82" height="21" />
+              <text id="296:2120" name="待质检  24 道" x="0" y="0" width="83" height="21" />
+              <text id="296:2121" name="待复核  12 道" x="317" y="0" width="83" height="21" />
             </frame>
           </frame>
           <frame id="296:2122" name="取值" x="0" y="345" width="448" height="81">
-            <text id="296:2123" name="圆角 20 px   /   内边距 24 px" x="0" y="0" width="204" height="24" />
+            <text id="296:2123" name="圆角 20 px   /   内边距 24 px" x="0" y="0" width="202" height="24" />
             <text id="296:2124" name="Card/md/default" x="0" y="30" width="111" height="21" />
             <text id="296:2125" name="进度和明细分行，保留阅读间距。" x="0" y="57" width="448" height="24" />
           </frame>
@@ -710,7 +710,7 @@
               <frame id="296:2129" name="Large" x="0" y="0" width="92" height="31">
                 <text id="296:2130" name="Large" x="25.5" y="4.5" width="41" height="22" />
               </frame>
-              <text id="296:2131" name="688 × 384 px" x="102" y="4" width="97" height="23" />
+              <text id="296:2131" name="688 × 384 px" x="102" y="4" width="94" height="23" />
             </frame>
             <text id="296:2132" name="项目详情 · 两个维度都是大号" x="0" y="37" width="688" height="24" />
           </frame>
@@ -720,8 +720,8 @@
               <text id="296:2136" name="近 7 天" x="584" y="3" width="40" height="20" />
             </frame>
             <frame id="296:2137" name="数值" x="32" y="87" width="624" height="46">
-              <text id="296:2138" name="168" x="0" y="0" width="69" height="46" />
-              <text id="296:2139" name="道题目" x="79" y="20" width="42" height="22" />
+              <text id="296:2138" name="168" x="0" y="0" width="72" height="46" />
+              <text id="296:2139" name="道题目" x="82" y="20" width="42" height="22" />
             </frame>
             <frame id="296:2140" name="每日完成量" x="32" y="162" width="624" height="140">
               <frame id="296:2141" name="第 1 天 · 18 道" x="0" y="64" width="78.85713958740234" height="76" />
@@ -765,7 +765,7 @@
                 <text id="296:2168" name="复核提醒" x="0" y="0" width="56" height="22" />
                 <text id="296:2169" name="查看任务" x="724" y="1" width="52" height="20" />
               </frame>
-              <text id="296:2170" name="你有 3 道题目待复核，请在今天 18:00 前完成。" x="12" y="57" width="294" height="21" />
+              <text id="296:2170" name="你有 3 道题目待复核，请在今天 18:00 前完成。" x="12" y="57" width="301" height="21" />
               <frame id="296:2171" name="进度轨道" x="12" y="101" width="776" height="7">
                 <rounded-rectangle id="321:2083" name="品牌主色底 · 10%" x="0" y="0" width="776" height="7" />
                 <frame id="296:2172" name="已完成 75%" x="0" y="0" width="582" height="7" />
@@ -779,7 +779,7 @@
                   <rounded-rectangle id="321:2084" name="品牌主色底 · 8%" x="0" y="0" width="92" height="31" />
                   <text id="296:2177" name="Medium" x="16.5" y="4.5" width="59" height="22" />
                 </frame>
-                <text id="296:2178" name="800 × 240 px" x="102" y="4" width="97" height="23" />
+                <text id="296:2178" name="800 × 240 px" x="102" y="4" width="94" height="23" />
               </frame>
               <text id="296:2179" name="宽度不变，高度达到标准档。卡片可以展示更多内容。" x="0" y="37" width="800" height="24" />
             </frame>
@@ -789,8 +789,8 @@
                 <text id="296:2183" name="查看详情" x="700" y="2" width="52" height="20" />
               </frame>
               <frame id="296:2184" name="数值" x="24" y="73.75" width="752" height="36">
-                <text id="296:2185" name="84 / 120" x="0" y="0" width="121" height="36" />
-                <text id="296:2186" name="道已完成" x="131" y="12" width="56" height="22" />
+                <text id="296:2185" name="84 / 120" x="0" y="0" width="144" height="36" />
+                <text id="296:2186" name="道已完成" x="154" y="12" width="56" height="22" />
               </frame>
               <frame id="296:2187" name="进度轨道" x="24" y="135.5" width="752" height="7">
                 <rounded-rectangle id="321:2085" name="品牌主色底 · 10%" x="0" y="0" width="752" height="7" />
@@ -798,8 +798,8 @@
               </frame>
               <frame id="296:2189" name="分隔线" x="24" y="168.25" width="752" height="1" />
               <frame id="296:2190" name="待质检  24 道" x="24" y="195" width="752" height="21">
-                <text id="296:2191" name="待质检  24 道" x="0" y="0" width="81" height="21" />
-                <text id="296:2192" name="待复核  12 道" x="670" y="0" width="82" height="21" />
+                <text id="296:2191" name="待质检  24 道" x="0" y="0" width="83" height="21" />
+                <text id="296:2192" name="待复核  12 道" x="669" y="0" width="83" height="21" />
               </frame>
             </frame>
           </frame>
@@ -810,7 +810,7 @@
               <frame id="296:2196" name="Small" x="0" y="0" width="92" height="31">
                 <text id="296:2197" name="Small" x="26" y="4.5" width="40" height="22" />
               </frame>
-              <text id="296:2198" name="280 × 480 px" x="102" y="4" width="97" height="23" />
+              <text id="296:2198" name="280 × 480 px" x="102" y="4" width="94" height="23" />
             </frame>
             <text id="296:2199" name="宽度为小号，高度为大号。" x="0" y="37" width="280" height="24" />
           </frame>
@@ -820,8 +820,8 @@
               <text id="296:2203" name="全部" x="230" y="1" width="26" height="20" />
             </frame>
             <frame id="296:2204" name="数值" x="12" y="51.64285659790039" width="256" height="34">
-              <text id="296:2205" name="24" x="0" y="0" width="36" height="34" />
-              <text id="296:2206" name="道进行中" x="46" y="10" width="56" height="22" />
+              <text id="296:2205" name="24" x="0" y="0" width="34" height="34" />
+              <text id="296:2206" name="道进行中" x="44" y="10" width="56" height="22" />
             </frame>
             <frame id="296:2207" name="营销增长" x="12" y="103.28571319580078" width="256" height="21">
               <text id="296:2208" name="营销增长" x="0" y="0" width="56" height="21" />
@@ -866,7 +866,7 @@
                 <rounded-rectangle id="321:2086" name="品牌主色底 · 8%" x="0" y="0" width="92" height="31" />
                 <text id="296:2238" name="Medium" x="16.5" y="4.5" width="59" height="22" />
               </frame>
-              <text id="296:2239" name="344 × 480 px" x="102" y="4" width="98" height="23" />
+              <text id="296:2239" name="344 × 480 px" x="102" y="4" width="94" height="23" />
             </frame>
             <text id="296:2240" name="宽度为标准档，高度为大号。" x="0" y="37" width="344" height="24" />
           </frame>
@@ -876,8 +876,8 @@
               <text id="296:2244" name="本周" x="270" y="2" width="26" height="20" />
             </frame>
             <frame id="296:2245" name="数值" x="24" y="77.66666412353516" width="296" height="40">
-              <text id="296:2246" name="32" x="0" y="0" width="44" height="40" />
-              <text id="296:2247" name="道已通过" x="54" y="15" width="56" height="22" />
+              <text id="296:2246" name="32" x="0" y="0" width="41" height="40" />
+              <text id="296:2247" name="道已通过" x="51" y="15" width="56" height="22" />
             </frame>
             <frame id="296:2248" name="每日完成量" x="24" y="147.3333282470703" width="296" height="126">
               <frame id="296:2249" name="第 1 天 · 3 道" x="0" y="72" width="32" height="54" />
@@ -921,7 +921,7 @@
                 <rounded-rectangle id="321:2087" name="品牌主色底 · 8%" x="0" y="0" width="92" height="31" />
                 <text id="296:2277" name="Medium" x="16.5" y="4.5" width="59" height="22" />
               </frame>
-              <text id="296:2278" name="480 × 240 px" x="102" y="4" width="97" height="23" />
+              <text id="296:2278" name="480 × 240 px" x="102" y="4" width="94" height="23" />
             </frame>
             <text id="296:2279" name="独立内容区 · 使用宽高交叉表" x="0" y="37" width="480" height="24" />
           </frame>
@@ -945,7 +945,7 @@
               <text id="296:2294" name="待质检" x="390" y="0" width="42" height="21" />
             </frame>
           </frame>
-          <text id="296:2295" name="圆角 20 px   /   内边距 24 px" x="0" y="341" width="204" height="24" />
+          <text id="296:2295" name="圆角 20 px   /   内边距 24 px" x="0" y="341" width="202" height="24" />
         </frame>
         <frame id="296:2296" name="内嵌卡片 · 优先保留外层空间" x="554" y="36" width="480" height="365">
           <frame id="296:2297" name="D1 · 尺寸与判定" x="0" y="0" width="480" height="61">
@@ -953,7 +953,7 @@
               <frame id="296:2299" name="Small" x="0" y="0" width="92" height="31">
                 <text id="296:2300" name="Small" x="26" y="4.5" width="40" height="22" />
               </frame>
-              <text id="296:2301" name="480 × 240 px" x="102" y="4" width="97" height="23" />
+              <text id="296:2301" name="480 × 240 px" x="102" y="4" width="94" height="23" />
             </frame>
             <text id="296:2302" name="内嵌卡片 · 优先保留外层空间" x="0" y="37" width="480" height="24" />
           </frame>
@@ -977,7 +977,7 @@
               <text id="296:2317" name="待质检" x="414" y="0" width="42" height="21" />
             </frame>
           </frame>
-          <text id="296:2318" name="圆角 16 px   /   内边距 12 px" x="0" y="341" width="199" height="24" />
+          <text id="296:2318" name="圆角 16 px   /   内边距 12 px" x="0" y="341" width="202" height="24" />
         </frame>
         <frame id="296:2319" name="密集列表 · 优先保持紧凑间距" x="1068" y="36" width="480" height="365">
           <frame id="296:2320" name="D2 · 尺寸与判定" x="0" y="0" width="480" height="61">
@@ -985,7 +985,7 @@
               <frame id="296:2322" name="Small" x="0" y="0" width="92" height="31">
                 <text id="296:2323" name="Small" x="26" y="4.5" width="40" height="22" />
               </frame>
-              <text id="296:2324" name="480 × 240 px" x="102" y="4" width="97" height="23" />
+              <text id="296:2324" name="480 × 240 px" x="102" y="4" width="94" height="23" />
             </frame>
             <text id="296:2325" name="密集列表 · 优先保持紧凑间距" x="0" y="37" width="480" height="24" />
           </frame>
@@ -1009,7 +1009,7 @@
               <text id="296:2340" name="待质检" x="414" y="0" width="42" height="21" />
             </frame>
           </frame>
-          <text id="296:2341" name="圆角 16 px   /   内边距 12 px" x="0" y="341" width="199" height="24" />
+          <text id="296:2341" name="圆角 16 px   /   内边距 12 px" x="0" y="341" width="202" height="24" />
         </frame>
       </frame>
     </frame>

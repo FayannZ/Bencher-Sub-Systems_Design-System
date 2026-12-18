@@ -164,3 +164,64 @@
 .bencher-card.bencher-card > [class*="-card-actions"] > li > span:hover {
   color: var(--ws-card-action-active);
 }
+
+.bencher-marketing {
+  color: var(--bencher-colorPrimary);
+  display: inline-block;
+}
+
+/* Keep weekday headings, month names, units and surrounding copy in the UI face. */
+.bencher-cjk, .bencher-btn-cjk {
+  font-family: var(--bencher-fontFamily-Chinese), sans-serif;
+}
+.bencher-btn-cjk {
+  font-weight: var(--bencher-cjk-weight, inherit);
+}
+.bencher-numeric,
+[class*="-picker-date-panel"] td [class*="-picker-cell-inner"],
+[class*="-picker-year-panel"] td [class*="-picker-cell-inner"],
+[class*="-picker-decade-panel"] td [class*="-picker-cell-inner"],
+[class*="-picker-time-panel-cell"] [class*="-picker-time-panel-cell-inner"],
+[class*="-picker-header-view"] [class*="-picker-year-btn"],
+[class*="-pagination"] li[class*="-pagination-item"] > a,
+[class*="-statistic-content"] [class*="-statistic-content-value"],
+[class*="-input-number"] input,
+[class*="-input"] [class*="-input-data-count"],
+[class*="-input"] [class*="-input-show-count-suffix"] {
+  font-family: var(--bencher-fontFamily-Numeric), var(--bencher-fontFamily-Chinese), monospace;
+}
+[class*="-pagination"] li[class*="-pagination-item-active"] > a {
+  font-weight: var(--bencher-fontWeight-Bold);
+}
+
+/* Match the date panel's 40.5px header, 20px arrow pitch and 38px Today footer. */
+[class*="-picker-date-panel"] > [class*="-picker-header"] {
+  padding-inline: 4px;
+}
+[class*="-picker-date-panel"] > [class*="-picker-header"] > button {
+  min-width: 20px;
+}
+[class*="-picker-date-panel"] [class*="-picker-header-view"],
+[class*="-picker-date-panel"] [class*="-picker-header-view"] > button {
+  line-height: 39.5px;
+}
+[class*="-picker-panel-container"]:has([class*="-picker-date-panel"]) [class*="-picker-ranges"] > li:only-child:has([class*="-picker-now-btn"]) {
+  line-height: 37px;
+}
+
+/* Browser user-agent table defaults can reset the inherited panel text size to 16px. */
+[class*="-picker-date-panel"] table[class*="-picker-content"] {
+  font-family: var(--bencher-fontFamily-English), var(--bencher-fontFamily-Chinese), sans-serif;
+  font-size: var(--bencher-fontSize-Base);
+  line-height: var(--bencher-lineHeight-Base);
+}
+[class*="-picker-input"] > input:not(:placeholder-shown),
+[class*="-picker-presets"] li,
+[class*="-pagination-total-text"],
+[class*="-tabs-tab"] [class*="-tabs-tab-btn"],
+[class*="-menu-title-content"],
+[class*="-select-item-option-content"],
+[class*="-pagination-options-quick-jumper"] input,
+[class*="-badge-count"] {
+  font-family: "Bencher Digits", var(--bencher-fontFamily-English), var(--bencher-fontFamily-Chinese), sans-serif;
+}
