@@ -1,4 +1,4 @@
-<canvas id="2:75720" name="Ant v6 · Select" x="0" y="0" width="0" height="0">
+<canvas id="2:75720" name="18 · 选择器 Select" x="0" y="0" width="0" height="0">
   <section id="2:78317" name="Select" x="2.2737367544323206e-13" y="0" width="1440" height="1970">
     <instance id="2:78318" name=".Component Cover" x="20" y="20" width="1400" height="274" />
     <frame id="2:78319" name=" " x="10" y="320" width="1420" height="1640">
@@ -6,23 +6,152 @@
         <symbol id="2:78321" name="Multiple=False, Searchable=False, State=default, Open=False, Wrap=False" x="24" y="25" width="200" height="32" />
         <symbol id="2:78323" name="Multiple=False, Searchable=False, State=default, Open=False, Wrap=True" x="24" y="773" width="129" height="32" />
         <symbol id="2:78325" name="Multiple=False, Searchable=False, State=hover, Open=False, Wrap=False" x="244" y="25" width="200" height="32" />
-        <symbol id="2:78327" name="Multiple=False, Searchable=False, State=hover, Open=False, Wrap=True" x="244" y="773" width="129" height="32" />
+        <symbol id="2:78327" name="Multiple=False, Searchable=False, State=hover, Open=False, Wrap=True" x="244" y="773" width="130" height="32" />
         <symbol id="2:78329" name="Multiple=True, Searchable=False, State=default, Open=False, Wrap=False" x="24" y="271" width="200" height="32" />
-        <symbol id="2:78331" name="Multiple=True, Searchable=False, State=default, Open=False, Wrap=True" x="24" y="1019" width="154" height="32" />
+        <symbol id="2:78331" name="Multiple=True, Searchable=False, State=default, Open=False, Wrap=True" x="24" y="1019" width="156" height="32" />
         <symbol id="2:78333" name="Multiple=True, Searchable=False, State=hover, Open=False, Wrap=False" x="241" y="272" width="200" height="32" />
-        <symbol id="2:78335" name="Multiple=True, Searchable=False, State=hover, Open=False, Wrap=True" x="241" y="1020" width="154" height="32" />
+        <symbol id="2:78335" name="Multiple=True, Searchable=False, State=hover, Open=False, Wrap=True" x="241" y="1020" width="156" height="32" />
         <symbol id="2:78337" name="Multiple=False, Searchable=True, State=default, Open=False, Wrap=False" x="24" y="493" width="200" height="32" />
-        <symbol id="2:78339" name="Multiple=False, Searchable=True, State=default, Open=False, Wrap=True" x="24" y="1241" width="129" height="32" />
+        <symbol id="2:78339" name="Multiple=False, Searchable=True, State=default, Open=False, Wrap=True" x="24" y="1241" width="130" height="32" />
         <symbol id="2:78341" name="Multiple=False, Searchable=True, State=hover, Open=False, Wrap=False" x="239" y="493" width="200" height="32" />
-        <symbol id="2:78343" name="Multiple=False, Searchable=True, State=hover, Open=False, Wrap=True" x="239" y="1241" width="129" height="32" />
+        <symbol id="2:78343" name="Multiple=False, Searchable=True, State=hover, Open=False, Wrap=True" x="239" y="1241" width="130" height="32" />
         <symbol id="2:78345" name="Multiple=True, Searchable=False, State=active, Open=True, Wrap=False" x="458" y="272" width="200" height="32" />
-        <symbol id="2:78349" name="Multiple=True, Searchable=False, State=active, Open=True, Wrap=True" x="458" y="1020" width="154" height="32" />
+        <symbol id="2:78349" name="Multiple=True, Searchable=False, State=active, Open=True, Wrap=True" x="458" y="1020" width="156" height="32" />
         <symbol id="2:78353" name="Multiple=False, Searchable=False, State=active, Open=True, Wrap=False" x="460" y="25" width="200" height="32" />
-        <symbol id="2:78357" name="Multiple=False, Searchable=False, State=active, Open=True, Wrap=True" x="460" y="773" width="129" height="32" />
+        <symbol id="2:78357" name="Multiple=False, Searchable=False, State=active, Open=True, Wrap=True" x="460" y="773" width="130" height="32" />
         <symbol id="2:78361" name="Multiple=False, Searchable=True, State=active, Open=True, Wrap=False" x="454" y="493" width="200" height="32" />
-        <symbol id="2:78365" name="Multiple=False, Searchable=True, State=active, Open=True, Wrap=True" x="454" y="1241" width="129" height="32" />
+        <symbol id="2:78365" name="Multiple=False, Searchable=True, State=active, Open=True, Wrap=True" x="454" y="1241" width="130" height="32" />
       </frame>
     </frame>
   </section>
-  <section id="2:78369" name="Sub components" x="1640" y="0" width="4066" height="1216" />
+  <section id="2:78369" name="Sub components" x="1640" y="0" width="4066" height="1216">
+    <instance id="2:78370" name=".Component Cover" x="20" y="20" width="1400" height="128" />
+    <frame id="2:78371" name=" " x="10" y="174" width="4046" height="1032">
+      <frame id="2:78372" name=".Selector" x="80" y="80" width="680" height="872">
+        <symbol id="2:78373" name="Variant=outlined, Size=large, State=default, Status=default, Disabled=False" x="20" y="20" width="200" height="40" />
+        <symbol id="2:78378" name="Variant=outlined, Size=default, State=default, Status=default, Disabled=False" x="240" y="24" width="200" height="32" />
+        <symbol id="2:78383" name="Variant=borderless, Size=default, State=default, Status=default, Disabled=False" x="240" y="504" width="200" height="32" />
+        <symbol id="2:78388" name="Variant=filled, Size=default, State=default, Status=default, Disabled=False" x="240" y="564" width="200" height="32" />
+        <symbol id="2:78393" name="Variant=filled, Size=default, State=hover, Status=default, Disabled=False" x="240" y="630" width="200" height="32" />
+        <symbol id="2:78398" name="Variant=filled, Size=default, State=active, Status=default, Disabled=False" x="240" y="696" width="200" height="32" />
+        <symbol id="2:78403" name="Variant=underlined, Size=default, State=default, Status=default, Disabled=False" x="240" y="756" width="200" height="32" />
+        <symbol id="2:78408" name="Variant=underlined, Size=default, State=active, Status=default, Disabled=False" x="240" y="816" width="200" height="32" />
+        <symbol id="2:78413" name="Variant=outlined, Size=small, State=default, Status=default, Disabled=False" x="460" y="28" width="200" height="24" />
+        <symbol id="2:78418" name="Variant=outlined, Size=large, State=hover, Status=default, Disabled=False" x="20" y="80" width="200" height="40" />
+        <symbol id="2:78423" name="Variant=outlined, Size=default, State=hover, Status=default, Disabled=False" x="240" y="84" width="200" height="32" />
+        <symbol id="2:78428" name="Variant=outlined, Size=small, State=hover, Status=default, Disabled=False" x="460" y="88" width="200" height="24" />
+        <symbol id="2:78433" name="Variant=outlined, Size=large, State=active, Status=default, Disabled=False" x="20" y="140" width="200" height="40" />
+        <symbol id="2:78438" name="Variant=outlined, Size=default, State=active, Status=default, Disabled=False" x="240" y="144" width="200" height="32" />
+        <symbol id="2:78443" name="Variant=outlined, Size=small, State=active, Status=default, Disabled=False" x="460" y="148" width="200" height="24" />
+        <symbol id="2:78448" name="Variant=outlined, Size=large, State=hover, Status=error, Disabled=False" x="20" y="200" width="200" height="40" />
+        <symbol id="2:78453" name="Variant=outlined, Size=default, State=hover, Status=error, Disabled=False" x="240" y="204" width="200" height="32" />
+        <symbol id="2:78458" name="Variant=outlined, Size=small, State=hover, Status=error, Disabled=False" x="460" y="208" width="200" height="24" />
+        <symbol id="2:78463" name="Variant=outlined, Size=large, State=active, Status=error, Disabled=False" x="20" y="260" width="200" height="40" />
+        <symbol id="2:78468" name="Variant=outlined, Size=default, State=active, Status=error, Disabled=False" x="240" y="264" width="200" height="32" />
+        <symbol id="2:78473" name="Variant=outlined, Size=small, State=active, Status=error, Disabled=False" x="460" y="268" width="200" height="24" />
+        <symbol id="2:78478" name="Variant=outlined, Size=large, State=hover, Status=warning, Disabled=False" x="20" y="320" width="200" height="40" />
+        <symbol id="2:78483" name="Variant=outlined, Size=default, State=hover, Status=warning, Disabled=False" x="240" y="324" width="200" height="32" />
+        <symbol id="2:78488" name="Variant=outlined, Size=small, State=hover, Status=warning, Disabled=False" x="460" y="328" width="200" height="24" />
+        <symbol id="2:78493" name="Variant=outlined, Size=large, State=active, Status=warning, Disabled=False" x="20" y="380" width="200" height="40" />
+        <symbol id="2:78498" name="Variant=outlined, Size=default, State=active, Status=warning, Disabled=False" x="240" y="384" width="200" height="32" />
+        <symbol id="2:78503" name="Variant=outlined, Size=small, State=active, Status=warning, Disabled=False" x="460" y="388" width="200" height="24" />
+        <symbol id="2:78508" name="Variant=outlined, Size=large, State=default, Status=default, Disabled=True" x="20" y="440" width="200" height="40" />
+        <symbol id="2:78513" name="Variant=outlined, Size=default, State=default, Status=default, Disabled=True" x="240" y="444" width="200" height="32" />
+        <symbol id="2:78518" name="Variant=outlined, Size=small, State=default, Status=default, Disabled=True" x="460" y="448" width="200" height="24" />
+        <symbol id="2:78523" name="Variant=borderless, Size=large, State=default, Status=default, Disabled=False" x="20" y="500" width="200" height="40" />
+        <symbol id="2:78528" name="Variant=filled, Size=large, State=default, Status=default, Disabled=False" x="20" y="560" width="200" height="40" />
+        <symbol id="2:78533" name="Variant=filled, Size=large, State=hover, Status=default, Disabled=False" x="20" y="626" width="200" height="40" />
+        <symbol id="2:78538" name="Variant=filled, Size=large, State=active, Status=default, Disabled=False" x="20" y="692" width="200" height="40" />
+        <symbol id="2:78543" name="Variant=underlined, Size=large, State=default, Status=default, Disabled=False" x="20" y="752" width="200" height="40" />
+        <symbol id="2:78548" name="Variant=underlined, Size=large, State=active, Status=default, Disabled=False" x="20" y="812" width="200" height="40" />
+        <symbol id="2:78553" name="Variant=borderless, Size=small, State=default, Status=default, Disabled=False" x="460" y="508" width="200" height="24" />
+        <symbol id="2:78558" name="Variant=filled, Size=small, State=default, Status=default, Disabled=False" x="460" y="568" width="200" height="24" />
+        <symbol id="2:78563" name="Variant=filled, Size=small, State=hover, Status=default, Disabled=False" x="460" y="634" width="200" height="24" />
+        <symbol id="2:78568" name="Variant=filled, Size=small, State=active, Status=default, Disabled=False" x="460" y="700" width="200" height="24" />
+        <symbol id="2:78573" name="Variant=underlined, Size=small, State=default, Status=default, Disabled=False" x="460" y="760" width="200" height="24" />
+        <symbol id="2:78578" name="Variant=underlined, Size=small, State=active, Status=default, Disabled=False" x="460" y="820" width="200" height="24" />
+      </frame>
+      <frame id="2:78583" name=".Select Item" x="840" y="80" width="671" height="436">
+        <symbol id="2:78584" name="Type=default, Size=default, Placeholder=False, Typing=False, Custom Tag=False, Disabled=False" x="20" y="20" width="197" height="30" />
+        <symbol id="2:78587" name="Type=default, Size=large, Placeholder=False, Typing=False, Custom Tag=False, Disabled=False" x="237" y="20" width="197" height="30" />
+        <symbol id="2:78590" name="Type=default, Size=small, Placeholder=False, Typing=False, Custom Tag=False, Disabled=False" x="454" y="20" width="197" height="30" />
+        <symbol id="2:78593" name="Type=default, Size=default, Placeholder=False, Typing=False, Custom Tag=False, Disabled=True" x="20" y="70" width="197" height="30" />
+        <symbol id="2:78596" name="Type=default, Size=large, Placeholder=False, Typing=False, Custom Tag=False, Disabled=True" x="237" y="70" width="197" height="30" />
+        <symbol id="2:78599" name="Type=default, Size=small, Placeholder=False, Typing=False, Custom Tag=False, Disabled=True" x="454" y="70" width="197" height="30" />
+        <symbol id="2:78602" name="Type=default, Size=default, Placeholder=True, Typing=False, Custom Tag=False, Disabled=False" x="20" y="120" width="197" height="30" />
+        <symbol id="2:78605" name="Type=default, Size=large, Placeholder=True, Typing=False, Custom Tag=False, Disabled=False" x="237" y="120" width="197" height="30" />
+        <symbol id="2:78608" name="Type=default, Size=small, Placeholder=True, Typing=False, Custom Tag=False, Disabled=False" x="454" y="120" width="197" height="30" />
+        <symbol id="2:78611" name="Type=default, Size=default, Placeholder=True, Typing=True, Custom Tag=False, Disabled=False" x="20" y="170" width="197" height="30" />
+        <symbol id="2:78615" name="Type=default, Size=large, Placeholder=True, Typing=True, Custom Tag=False, Disabled=False" x="237" y="170" width="197" height="30" />
+        <symbol id="2:78619" name="Type=default, Size=small, Placeholder=True, Typing=True, Custom Tag=False, Disabled=False" x="454" y="170" width="197" height="30" />
+        <symbol id="2:78623" name="Type=default, Size=default, Placeholder=False, Typing=True, Custom Tag=False, Disabled=False" x="20" y="220" width="197" height="30" />
+        <symbol id="2:78627" name="Type=default, Size=large, Placeholder=False, Typing=True, Custom Tag=False, Disabled=False" x="237" y="220" width="197" height="30" />
+        <symbol id="2:78631" name="Type=default, Size=small, Placeholder=False, Typing=True, Custom Tag=False, Disabled=False" x="454" y="220" width="197" height="30" />
+        <symbol id="2:78635" name="Type=tag, Size=default, Placeholder=False, Typing=False, Custom Tag=False, Disabled=False" x="20" y="270" width="197" height="30" />
+        <symbol id="2:78642" name="Type=tag, Size=large, Placeholder=False, Typing=False, Custom Tag=False, Disabled=False" x="237" y="270" width="197" height="38" />
+        <symbol id="2:78649" name="Type=tag, Size=small, Placeholder=False, Typing=False, Custom Tag=False, Disabled=False" x="454" y="270" width="197" height="22" />
+        <symbol id="2:78656" name="Type=tag, Size=default, Placeholder=False, Typing=True, Custom Tag=False, Disabled=False" x="20" y="328" width="197" height="30" />
+        <symbol id="2:78665" name="Type=tag, Size=large, Placeholder=False, Typing=True, Custom Tag=False, Disabled=False" x="237" y="328" width="197" height="38" />
+        <symbol id="2:78674" name="Type=tag, Size=small, Placeholder=False, Typing=True, Custom Tag=False, Disabled=False" x="454" y="328" width="197" height="24" />
+        <symbol id="2:78683" name="Type=tag, Size=default, Placeholder=False, Typing=False, Custom Tag=True, Disabled=False" x="20" y="386" width="197" height="30" />
+        <symbol id="2:78690" name="Type=tag, Size=default, Placeholder=False, Typing=True, Custom Tag=True, Disabled=False" x="237" y="386" width="197" height="30" />
+      </frame>
+      <frame id="2:78699" name=".Dropdown Placement" x="1591" y="80" width="733" height="513">
+        <symbol id="2:78700" name="Placement=bottom, Match Select Width=True" x="20" y="20" width="200" height="32" />
+        <symbol id="2:78703" name="Placement=bottomLeft, Match Select Width=False" x="294" y="20" width="200" height="32" />
+        <symbol id="2:78706" name="Placement=bottomRight, Match Select Width=False" x="513" y="20" width="200" height="32" />
+        <symbol id="2:78709" name="Placement=topLeft, Match Select Width=False" x="298" y="457" width="200" height="32" />
+        <symbol id="2:78712" name="Placement=topRight, Match Select Width=False" x="507" y="453" width="200" height="32" />
+        <symbol id="2:78715" name="Placement=top, Match Select Width=True" x="20" y="461" width="200" height="32" />
+      </frame>
+      <frame id="2:78718" name=".Dropdown" x="2404" y="80" width="474" height="744">
+        <symbol id="2:78719" name="Grouped=False, Multiple=False, Empty State=False" x="20" y="20" width="200" height="168" />
+        <symbol id="2:78726" name="Grouped=False, Multiple=False, Empty State=True" x="20" y="600" width="200" height="89" />
+        <symbol id="2:78728" name="Grouped=False, Multiple=True, Empty State=False" x="20" y="372" width="200" height="168" />
+        <symbol id="2:78735" name="Grouped=True, Multiple=False, Empty State=False" x="254" y="20" width="200" height="264" />
+        <symbol id="2:78749" name="Grouped=True, Multiple=True, Empty State=False" x="254" y="372" width="200" height="264" />
+      </frame>
+      <frame id="2:78763" name=".Dropdown Item" x="2958" y="80" width="474" height="592">
+        <symbol id="2:78764" name="State=default, Disabled=False, Group=False, Multiple=False" x="20" y="20" width="200" height="32" />
+        <symbol id="2:78766" name="State=default, Disabled=False, Group=False, Multiple=True" x="254" y="20" width="200" height="32" />
+        <symbol id="2:78768" name="State=default, Disabled=True, Group=False, Multiple=False" x="20" y="72" width="200" height="32" />
+        <symbol id="2:78770" name="State=default, Disabled=True, Group=False, Multiple=True" x="254" y="72" width="200" height="32" />
+        <symbol id="2:78772" name="State=hover, Disabled=False, Group=False, Multiple=False" x="20" y="124" width="200" height="32" />
+        <symbol id="2:78774" name="State=hover, Disabled=False, Group=False, Multiple=True" x="254" y="124" width="200" height="32" />
+        <symbol id="2:78776" name="State=selected, Disabled=True, Group=False, Multiple=False" x="20" y="228" width="200" height="32" />
+        <symbol id="2:78778" name="State=selected, Disabled=True, Group=False, Multiple=True" x="254" y="228" width="200" height="32" />
+        <symbol id="2:78781" name="State=selected, Disabled=False, Group=False, Multiple=False" x="20" y="176" width="200" height="32" />
+        <symbol id="2:78783" name="State=selected, Disabled=False, Group=False, Multiple=True" x="254" y="176" width="200" height="32" />
+        <symbol id="2:78786" name="State=default, Disabled=False, Group=True, Multiple=False" x="20" y="332" width="200" height="32" />
+        <symbol id="2:78788" name="State=default, Disabled=False, Group=True, Multiple=True" x="254" y="332" width="200" height="32" />
+        <symbol id="2:78790" name="State=default, Disabled=True, Group=True, Multiple=False" x="20" y="384" width="200" height="32" />
+        <symbol id="2:78792" name="State=default, Disabled=True, Group=True, Multiple=True" x="254" y="384" width="200" height="32" />
+        <symbol id="2:78794" name="State=hover, Disabled=False, Group=True, Multiple=False" x="20" y="436" width="200" height="32" />
+        <symbol id="2:78796" name="State=hover, Disabled=False, Group=True, Multiple=True" x="254" y="436" width="200" height="32" />
+        <symbol id="2:78798" name="State=hover, Disabled=True, Group=True, Multiple=False" x="20" y="540" width="200" height="32" />
+        <symbol id="2:78800" name="State=hover, Disabled=True, Group=True, Multiple=True" x="254" y="540" width="200" height="32" />
+        <symbol id="2:78803" name="State=selected, Disabled=False, Group=True, Multiple=False" x="20" y="488" width="200" height="32" />
+        <symbol id="2:78805" name="State=selected, Disabled=False, Group=True, Multiple=True" x="254" y="488" width="200" height="32" />
+      </frame>
+      <frame id="2:78808" name=".Select Footer" x="3512" y="80" width="445" height="156">
+        <symbol id="2:78809" name="Type=Custom" x="20" y="20" width="405" height="48" />
+        <symbol id="2:78814" name="Type=Slot" x="20" y="88" width="405" height="50" />
+      </frame>
+      <frame id="2:78816" name=".Tag Item" x="3512" y="316" width="158" height="164">
+        <symbol id="2:78817" name="Disabled=False, Size=default" x="20" y="20" width="55" height="28" />
+        <symbol id="2:78823" name="Disabled=True, Size=default" x="20" y="68" width="45" height="28" />
+        <symbol id="2:78827" name="Disabled=False, Size=small" x="20" y="116" width="55" height="20" />
+        <symbol id="2:78833" name="Disabled=True, Size=small" x="20" y="156" width="45" height="20" />
+        <symbol id="2:78837" name="Disabled=False, Size=large" x="20" y="196" width="55" height="36" />
+        <symbol id="2:78843" name="Disabled=True, Size=large" x="20" y="252" width="45" height="36" />
+      </frame>
+      <frame id="2:78847" name=".Suffix Icon" x="3750" y="316" width="52" height="148">
+        <symbol id="2:78848" name="Icon Type=default" x="20" y="20" width="12" height="12" />
+        <symbol id="2:78850" name="Icon Type=remove" x="20" y="52" width="12" height="12" />
+        <symbol id="2:78852" name="Icon Type=search" x="20" y="84" width="12" height="12" />
+        <symbol id="2:78854" name="Icon Type=loading" x="20" y="116" width="12" height="12" />
+      </frame>
+      <symbol id="2:78856" name=".Select Group" x="3882" y="316" width="84" height="32" />
+    </frame>
+  </section>
 </canvas>

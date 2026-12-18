@@ -1,4 +1,4 @@
-<canvas id="2:8" name="Ant v6 · Input" x="0" y="0" width="0" height="0">
+<canvas id="2:8" name="12 · 输入框 Input" x="0" y="0" width="0" height="0">
   <section id="2:55432" name="Input" x="0" y="0" width="4471" height="2046">
     <instance id="2:55433" name=".Component Cover" x="20" y="20" width="4419" height="296" />
     <frame id="2:55434" name=" " x="10" y="342" width="4451" height="1694">
@@ -230,5 +230,165 @@
       </frame>
     </frame>
   </section>
-  <section id="2:56313" name="Sub components" x="4671" y="0" width="2408" height="1258" />
+  <section id="2:56313" name="Sub components" x="4671" y="0" width="2408" height="1258">
+    <instance id="2:56314" name=".Component Cover" x="20" y="20" width="2370" height="128" />
+    <frame id="2:56315" name=" " x="10" y="174" width="2388" height="1074">
+      <frame id="2:56316" name=".Input item" x="80" y="80" width="694" height="320">
+        <symbol id="2:56317" name="Size=large, Disabled=False, Placeholder=False, Typing=False" x="20" y="20" width="200" height="40" />
+        <symbol id="2:56328" name="Size=default, Disabled=False, Placeholder=False, Typing=False" x="240" y="20" width="200" height="32" />
+        <symbol id="2:56339" name="Size=small, Disabled=False, Placeholder=False, Typing=False" x="460" y="20" width="200" height="24" />
+        <symbol id="2:56350" name="Size=large, Disabled=True, Placeholder=False, Typing=False" x="20" y="80" width="200" height="40" />
+        <symbol id="2:56361" name="Size=default, Disabled=True, Placeholder=False, Typing=False" x="240" y="80" width="200" height="32" />
+        <symbol id="2:56372" name="Size=small, Disabled=True, Placeholder=False, Typing=False" x="460" y="80" width="200" height="24" />
+        <symbol id="2:56383" name="Size=large, Disabled=False, Placeholder=True, Typing=False" x="20" y="140" width="200" height="40" />
+        <symbol id="2:56394" name="Size=default, Disabled=False, Placeholder=True, Typing=False" x="240" y="140" width="200" height="32" />
+        <symbol id="2:56405" name="Size=small, Disabled=False, Placeholder=True, Typing=False" x="460" y="140" width="200" height="24" />
+        <symbol id="2:56416" name="Size=large, Disabled=False, Placeholder=False, Typing=True" x="20" y="200" width="200" height="40" />
+        <symbol id="2:56429" name="Size=default, Disabled=False, Placeholder=False, Typing=True" x="240" y="200" width="200" height="32" />
+        <symbol id="2:56442" name="Size=small, Disabled=False, Placeholder=False, Typing=True" x="460" y="200" width="200" height="24" />
+        <symbol id="2:56455" name="Size=large, Disabled=False, Placeholder=True, Typing=True" x="20" y="260" width="200" height="40" />
+        <symbol id="2:56467" name="Size=default, Disabled=False, Placeholder=True, Typing=True" x="240" y="260" width="200" height="32" />
+        <symbol id="2:56479" name="Size=small, Disabled=False, Placeholder=True, Typing=True" x="460" y="260" width="200" height="24" />
+      </frame>
+      <frame id="2:56491" name=".Input Password item" x="854" y="80" width="694" height="320">
+        <symbol id="2:56492" name="Size=large, Disabled=False, Placeholder=False, Typing=False" x="20" y="20" width="200" height="40" />
+        <symbol id="2:56502" name="Size=default, Disabled=False, Placeholder=False, Typing=False" x="240" y="20" width="200" height="32" />
+        <symbol id="2:56512" name="Size=small, Disabled=False, Placeholder=False, Typing=False" x="460" y="20" width="200" height="24" />
+        <symbol id="2:56522" name="Size=large, Disabled=True, Placeholder=False, Typing=False" x="20" y="80" width="200" height="40" />
+        <symbol id="2:56532" name="Size=default, Disabled=True, Placeholder=False, Typing=False" x="240" y="80" width="200" height="32" />
+        <symbol id="2:56542" name="Size=small, Disabled=True, Placeholder=False, Typing=False" x="460" y="80" width="200" height="24" />
+        <symbol id="2:56552" name="Size=large, Disabled=False, Placeholder=True, Typing=False" x="20" y="140" width="200" height="40" />
+        <symbol id="2:56562" name="Size=default, Disabled=False, Placeholder=True, Typing=False" x="240" y="140" width="200" height="32" />
+        <symbol id="2:56572" name="Size=small, Disabled=False, Placeholder=True, Typing=False" x="460" y="140" width="200" height="24" />
+        <symbol id="2:56582" name="Size=large, Disabled=False, Placeholder=False, Typing=True" x="20" y="200" width="200" height="40" />
+        <symbol id="2:56594" name="Size=default, Disabled=False, Placeholder=False, Typing=True" x="240" y="200" width="200" height="32" />
+        <symbol id="2:56606" name="Size=small, Disabled=False, Placeholder=False, Typing=True" x="460" y="200" width="200" height="24" />
+        <symbol id="2:56618" name="Size=large, Disabled=False, Placeholder=True, Typing=True" x="20" y="260" width="200" height="40" />
+        <symbol id="2:56629" name="Size=default, Disabled=False, Placeholder=True, Typing=True" x="240" y="260" width="200" height="32" />
+        <symbol id="2:56640" name="Size=small, Disabled=False, Placeholder=True, Typing=True" x="460" y="260" width="200" height="24" />
+      </frame>
+      <frame id="2:56651" name=".Input Textarea item" x="1628" y="80" width="680" height="345">
+        <symbol id="2:56652" name="Size=large, Disabled=False, Placeholder=False, Typing=False" x="20" y="20" width="200" height="64" />
+        <symbol id="2:56658" name="Size=default, Disabled=False, Placeholder=False, Typing=False" x="240" y="20" width="200" height="52" />
+        <symbol id="2:56664" name="Size=small, Disabled=False, Placeholder=False, Typing=False" x="460" y="20" width="200" height="44" />
+        <symbol id="2:56670" name="Size=large, Disabled=True, Placeholder=False, Typing=False" x="20" y="104" width="200" height="64" />
+        <symbol id="2:56676" name="Size=default, Disabled=True, Placeholder=False, Typing=False" x="240" y="104" width="200" height="52" />
+        <symbol id="2:56682" name="Size=small, Disabled=True, Placeholder=False, Typing=False" x="460" y="104" width="200" height="44" />
+        <symbol id="2:56688" name="Size=large, Disabled=False, Placeholder=True, Typing=False" x="20" y="188" width="200" height="64" />
+        <symbol id="2:56694" name="Size=default, Disabled=False, Placeholder=True, Typing=False" x="240" y="188" width="200" height="52" />
+        <symbol id="2:56700" name="Size=small, Disabled=False, Placeholder=True, Typing=False" x="460" y="188" width="200" height="44" />
+        <symbol id="2:56706" name="Size=large, Disabled=False, Placeholder=True, Typing=True" x="20" y="261" width="200" height="64" />
+        <symbol id="2:56714" name="Size=default, Disabled=False, Placeholder=True, Typing=True" x="240" y="261" width="200" height="52" />
+        <symbol id="2:56722" name="Size=small, Disabled=False, Placeholder=True, Typing=True" x="460" y="261" width="200" height="44" />
+      </frame>
+      <frame id="2:56730" name="Addon Before" x="650" y="477" width="455" height="517">
+        <symbol id="2:56731" name="Type=text, Size=large, Variant=outlined" x="20" y="20" width="71" height="40" />
+        <symbol id="2:56734" name="Type=text, Size=large, Variant=filled" x="20" y="269" width="71" height="40" />
+        <symbol id="2:56737" name="Type=text, Size=default, Variant=outlined" x="128" y="20" width="71" height="32" />
+        <symbol id="2:56740" name="Type=text, Size=default, Variant=filled" x="128" y="269" width="71" height="32" />
+        <symbol id="2:56743" name="Type=text, Size=small, Variant=outlined" x="242" y="20" width="71" height="24" />
+        <symbol id="2:56746" name="Type=text, Size=small, Variant=filled" x="242" y="269" width="71" height="24" />
+        <symbol id="2:56749" name="Type=select, Size=large, Variant=outlined" x="20" y="80" width="120" height="40" />
+        <symbol id="2:56752" name="Type=select, Size=large, Variant=filled" x="20" y="329" width="120" height="40" />
+        <symbol id="2:56755" name="Type=select, Size=default, Variant=outlined" x="174" y="81" width="129" height="32" />
+        <symbol id="2:56758" name="Type=select, Size=default, Variant=filled" x="174" y="330" width="129" height="32" />
+        <symbol id="2:56761" name="Type=select, Size=small, Variant=outlined" x="311" y="81" width="120" height="24" />
+        <symbol id="2:56764" name="Type=select, Size=small, Variant=filled" x="311" y="330" width="120" height="24" />
+        <symbol id="2:56767" name="Type=icon, Size=large, Variant=outlined" x="20" y="140" width="36" height="40" />
+        <symbol id="2:56770" name="Type=icon, Size=large, Variant=filled" x="20" y="389" width="36" height="40" />
+        <symbol id="2:56773" name="Type=icon, Size=default, Variant=outlined" x="128" y="140" width="36" height="32" />
+        <symbol id="2:56776" name="Type=icon, Size=default, Variant=filled" x="128" y="389" width="36" height="32" />
+        <symbol id="2:56779" name="Type=icon, Size=small, Variant=outlined" x="242" y="140" width="36" height="24" />
+        <symbol id="2:56782" name="Type=icon, Size=small, Variant=filled" x="242" y="389" width="36" height="24" />
+        <symbol id="2:56785" name="Type=slot, Size=large, Variant=outlined" x="20" y="200" width="72" height="40" />
+        <symbol id="2:56788" name="Type=slot, Size=large, Variant=filled" x="20" y="449" width="72" height="40" />
+        <symbol id="2:56791" name="Type=slot, Size=default, Variant=outlined" x="128" y="200" width="72" height="32" />
+        <symbol id="2:56794" name="Type=slot, Size=default, Variant=filled" x="128" y="449" width="72" height="32" />
+        <symbol id="2:56797" name="Type=slot, Size=small, Variant=outlined" x="242" y="200" width="72" height="24" />
+        <symbol id="2:56800" name="Type=slot, Size=small, Variant=filled" x="242" y="449" width="72" height="24" />
+      </frame>
+      <frame id="2:56803" name="Addon After" x="80" y="480" width="490" height="514">
+        <symbol id="2:56804" name="Type=text, Size=large, Variant=outlined" x="20" y="20" width="71" height="40" />
+        <symbol id="2:56807" name="Type=text, Size=large, Variant=filled" x="20" y="274" width="71" height="40" />
+        <symbol id="2:56810" name="Type=text, Size=default, Variant=outlined" x="133" y="20" width="71" height="32" />
+        <symbol id="2:56813" name="Type=text, Size=default, Variant=filled" x="133" y="274" width="71" height="32" />
+        <symbol id="2:56816" name="Type=text, Size=small, Variant=outlined" x="256" y="20" width="71" height="24" />
+        <symbol id="2:56819" name="Type=text, Size=small, Variant=filled" x="256" y="274" width="71" height="24" />
+        <symbol id="2:56822" name="Type=select, Size=large, Variant=outlined" x="20" y="80" width="120" height="40" />
+        <symbol id="2:56825" name="Type=select, Size=large, Variant=filled" x="20" y="334" width="120" height="40" />
+        <symbol id="2:56828" name="Type=select, Size=default, Variant=outlined" x="180.5" y="84" width="128" height="32" />
+        <symbol id="2:56831" name="Type=select, Size=default, Variant=filled" x="180.5" y="338" width="128" height="32" />
+        <symbol id="2:56834" name="Type=select, Size=small, Variant=outlined" x="335" y="82" width="120" height="24" />
+        <symbol id="2:56837" name="Type=select, Size=small, Variant=filled" x="335" y="336" width="120" height="24" />
+        <symbol id="2:56840" name="Type=icon, Size=large, Variant=outlined" x="20" y="140" width="36" height="40" />
+        <symbol id="2:56843" name="Type=icon, Size=large, Variant=filled" x="20" y="394" width="36" height="40" />
+        <symbol id="2:56846" name="Type=icon, Size=default, Variant=outlined" x="133" y="140" width="36" height="32" />
+        <symbol id="2:56849" name="Type=icon, Size=default, Variant=filled" x="133" y="394" width="36" height="32" />
+        <symbol id="2:56852" name="Type=icon, Size=small, Variant=outlined" x="256" y="140" width="36" height="24" />
+        <symbol id="2:56855" name="Type=icon, Size=small, Variant=filled" x="256" y="394" width="36" height="24" />
+        <symbol id="2:56858" name="Type=slot, Size=large, Variant=outlined" x="20" y="200" width="72" height="40" />
+        <symbol id="2:56861" name="Type=slot, Size=large, Variant=filled" x="20" y="454" width="72" height="40" />
+        <symbol id="2:56864" name="Type=slot, Size=default, Variant=outlined" x="133" y="200" width="72" height="32" />
+        <symbol id="2:56867" name="Type=slot, Size=default, Variant=filled" x="133" y="454" width="72" height="32" />
+        <symbol id="2:56870" name="Type=slot, Size=small, Variant=outlined" x="256" y="200" width="72" height="24" />
+        <symbol id="2:56873" name="Type=slot, Size=small, Variant=filled" x="256" y="454" width="72" height="24" />
+      </frame>
+      <frame id="2:56876" name=".Prefix" x="1185" y="480" width="146" height="418">
+        <symbol id="2:56877" name="Type=icon, Size=default, Disabled=False, Status=default" x="20" y="20" width="14" height="14" />
+        <symbol id="2:56879" name="Type=icon, Size=default, Disabled=False, Status=error" x="20" y="264" width="14" height="14" />
+        <symbol id="2:56881" name="Type=icon, Size=default, Disabled=False, Status=warning" x="20" y="340" width="14" height="14" />
+        <symbol id="2:56883" name="Type=icon, Size=default, Disabled=True, Status=default" x="18" y="144" width="14" height="14" />
+        <symbol id="2:56885" name="Type=icon, Size=large, Disabled=False, Status=default" x="84" y="20" width="16" height="16" />
+        <symbol id="2:56887" name="Type=icon, Size=large, Disabled=False, Status=error" x="84" y="264" width="16" height="16" />
+        <symbol id="2:56889" name="Type=icon, Size=large, Disabled=False, Status=warning" x="84" y="340" width="16" height="16" />
+        <symbol id="2:56891" name="Type=icon, Size=large, Disabled=True, Status=default" x="82" y="144" width="16" height="16" />
+        <symbol id="2:56893" name="Type=text, Size=default, Disabled=False, Status=default" x="20" y="54" width="38" height="22" />
+        <symbol id="2:56895" name="Type=text, Size=default, Disabled=False, Status=error" x="20" y="298" width="38" height="22" />
+        <symbol id="2:56897" name="Type=text, Size=default, Disabled=False, Status=warning" x="20" y="374" width="38" height="22" />
+        <symbol id="2:56899" name="Type=text, Size=default, Disabled=True, Status=default" x="18" y="178" width="38" height="22" />
+        <symbol id="2:56901" name="Type=text, Size=large, Disabled=False, Status=default" x="84" y="54" width="44" height="24" />
+        <symbol id="2:56903" name="Type=text, Size=large, Disabled=False, Status=error" x="84" y="298" width="44" height="24" />
+        <symbol id="2:56905" name="Type=text, Size=large, Disabled=False, Status=warning" x="84" y="374" width="44" height="24" />
+        <symbol id="2:56907" name="Type=text, Size=large, Disabled=True, Status=default" x="82" y="178" width="44" height="24" />
+        <symbol id="2:56909" name="Type=slot, Size=default, Disabled=False, Status=default" x="20" y="96" width="22" height="22" />
+        <symbol id="2:56911" name="Type=slot, Size=default, Disabled=True, Status=default" x="18" y="220" width="22" height="22" />
+        <symbol id="2:56913" name="Type=slot, Size=large, Disabled=False, Status=default" x="84" y="96" width="24" height="24" />
+        <symbol id="2:56915" name="Type=slot, Size=large, Disabled=True, Status=default" x="82" y="220" width="24" height="24" />
+      </frame>
+      <frame id="2:56917" name=".Suffix" x="1411" y="480" width="148" height="416">
+        <symbol id="2:56918" name="Type=icon, Size=default, Disabled=False, Status=default" x="20" y="20" width="14" height="14" />
+        <symbol id="2:56920" name="Type=icon, Size=default, Disabled=False, Status=error" x="20" y="262" width="14" height="14" />
+        <symbol id="2:56922" name="Type=icon, Size=default, Disabled=False, Status=warning" x="20" y="338" width="14" height="14" />
+        <symbol id="2:56924" name="Type=icon, Size=default, Disabled=True, Status=default" x="20" y="144" width="14" height="14" />
+        <symbol id="2:56926" name="Type=icon, Size=large, Disabled=False, Status=default" x="84" y="20" width="16" height="16" />
+        <symbol id="2:56928" name="Type=icon, Size=large, Disabled=False, Status=error" x="84" y="262" width="16" height="16" />
+        <symbol id="2:56930" name="Type=icon, Size=large, Disabled=False, Status=warning" x="84" y="338" width="16" height="16" />
+        <symbol id="2:56932" name="Type=icon, Size=large, Disabled=True, Status=default" x="84" y="144" width="16" height="16" />
+        <symbol id="2:56934" name="Type=text, Size=default, Disabled=False, Status=default" x="20" y="54" width="39" height="22" />
+        <symbol id="2:56936" name="Type=text, Size=default, Disabled=False, Status=error" x="20" y="296" width="39" height="22" />
+        <symbol id="2:56938" name="Type=text, Size=default, Disabled=False, Status=warning" x="20" y="372" width="39" height="22" />
+        <symbol id="2:56940" name="Type=text, Size=default, Disabled=True, Status=default" x="20" y="178" width="39" height="22" />
+        <symbol id="2:56942" name="Type=text, Size=large, Disabled=False, Status=default" x="84" y="54" width="44" height="24" />
+        <symbol id="2:56944" name="Type=text, Size=large, Disabled=False, Status=error" x="84" y="296" width="44" height="24" />
+        <symbol id="2:56946" name="Type=text, Size=large, Disabled=False, Status=warning" x="84" y="372" width="44" height="24" />
+        <symbol id="2:56948" name="Type=text, Size=large, Disabled=True, Status=default" x="84" y="178" width="44" height="24" />
+        <symbol id="2:56950" name="Type=slot, Size=default, Disabled=False, Status=default" x="20" y="96" width="22" height="22" />
+        <symbol id="2:56952" name="Type=slot, Size=default, Disabled=True, Status=default" x="20" y="220" width="22" height="22" />
+        <symbol id="2:56954" name="Type=slot, Size=large, Disabled=False, Status=default" x="84" y="96" width="24" height="24" />
+        <symbol id="2:56956" name="Type=slot, Size=large, Disabled=True, Status=default" x="84" y="220" width="24" height="24" />
+      </frame>
+      <frame id="2:56958" name=".Suffix Password" x="1641" y="703" width="120" height="94">
+        <symbol id="2:56959" name="Size=default, Show Password=False" x="20" y="20" width="14" height="14" />
+        <symbol id="2:56961" name="Size=large, Show Password=False" x="84" y="20" width="16" height="16" />
+        <symbol id="2:56963" name="Size=default, Show Password=True" x="20" y="58" width="14" height="14" />
+        <symbol id="2:56965" name="Size=large, Show Password=True" x="84" y="58" width="16" height="16" />
+      </frame>
+      <frame id="2:56967" name="Input Item Feedback" x="1639" y="482" width="62" height="156">
+        <symbol id="2:56968" name="Type=success" x="20" y="20" width="22" height="14" />
+        <symbol id="2:56970" name="Type=error" x="20" y="54" width="22" height="14" />
+        <symbol id="2:56972" name="Type=warning" x="20" y="88" width="22" height="14" />
+        <symbol id="2:56974" name="Type=validating" x="20" y="122" width="22" height="14" />
+      </frame>
+    </frame>
+  </section>
 </canvas>

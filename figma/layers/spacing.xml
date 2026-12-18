@@ -2,15 +2,15 @@
   <frame id="163:760" name="01 · 间距 Spacing" x="128" y="128" width="1344" height="1640">
     <frame id="163:761" name="规范说明" x="72" y="56" width="1200" height="146">
       <frame id="163:762" name="Bencher Design" x="0" y="0" width="1200" height="18">
-        <frame id="163:763" name="Foundations" x="0" y="0" width="259" height="18">
+        <frame id="163:763" name="Foundations" x="0" y="0" width="252" height="18">
           <rounded-rectangle id="163:764" name="Bencher blue" x="0" y="3" width="12" height="12" />
-          <text id="163:765" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="237" height="18" />
+          <text id="163:765" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="230" height="18" />
         </frame>
-        <text id="163:766" name="05   /   SPACING      01   OF   04" x="931" y="0" width="269" height="18" />
+        <text id="163:766" name="05   /   SPACING      01   OF   04" x="1000" y="0" width="200" height="18" />
       </frame>
       <frame id="163:767" name="间距 Spacing" x="0" y="34" width="1200" height="56">
         <text id="163:768" name="间距" x="0" y="0" width="96" height="56" />
-        <text id="163:769" name="Spacing" x="112" y="0" width="193" height="56" />
+        <text id="163:769" name="Spacing" x="112" y="0" width="192" height="56" />
       </frame>
       <text id="163:770" name="先找两个元素的关系，再选对应的间距变量。以下四组是桌面工作台的常用起点，蓝色标尺表示两个边界之间的净距。" x="0" y="106" width="1200" height="23" />
       <rounded-rectangle id="163:771" name="分隔线" x="0" y="145" width="1200" height="1" />
@@ -18,8 +18,8 @@
     <frame id="163:772" name="常用间距" x="72" y="242" width="1200" height="178">
       <frame id="163:773" name="content/title-subtitle" x="24" y="28" width="288" height="122">
         <frame id="163:774" name="距离" x="20" y="0" width="248" height="56">
-          <text id="163:775" name="4" x="0" y="0" width="32" height="56" />
-          <text id="163:776" name="px" x="40" y="17" width="17" height="22" />
+          <text id="163:775" name="4" x="0" y="0" width="33" height="56" />
+          <text id="163:776" name="px" x="41" y="17" width="16" height="22" />
         </frame>
         <frame id="163:777" name="场景" x="20" y="68" width="248" height="24">
           <frame id="163:778" name="content/title-subtitle" x="0" y="4" width="6" height="16">
@@ -28,12 +28,12 @@
           </frame>
           <text id="163:781" name="标题与副标题" x="18" y="0" width="96" height="24" />
         </frame>
-        <text id="163:782" name="content/title-subtitle" x="20" y="104" width="174" height="18" />
+        <text id="163:782" name="content/title-subtitle" x="20" y="104" width="133" height="18" />
       </frame>
       <frame id="163:783" name="inline/icon-text" x="312" y="28" width="288" height="122">
         <frame id="163:784" name="距离" x="20" y="0" width="248" height="56">
-          <text id="163:785" name="8" x="0" y="0" width="33" height="56" />
-          <text id="163:786" name="px" x="41" y="17" width="17" height="22" />
+          <text id="163:785" name="8" x="0" y="0" width="32" height="56" />
+          <text id="163:786" name="px" x="40" y="17" width="16" height="22" />
         </frame>
         <frame id="163:787" name="场景" x="20" y="68" width="248" height="24">
           <frame id="163:788" name="inline/icon-text" x="0" y="4" width="10" height="16">
@@ -42,12 +42,12 @@
           </frame>
           <text id="163:791" name="功能图标与文字" x="22" y="0" width="112" height="24" />
         </frame>
-        <text id="163:792" name="inline/icon-text" x="20" y="104" width="126" height="18" />
+        <text id="163:792" name="inline/icon-text" x="20" y="104" width="96" height="18" />
       </frame>
       <frame id="163:793" name="region/cards" x="600" y="28" width="288" height="122">
         <frame id="163:794" name="距离" x="20" y="0" width="248" height="56">
-          <text id="163:795" name="16" x="0" y="0" width="53" height="56" />
-          <text id="163:796" name="px" x="61" y="17" width="17" height="22" />
+          <text id="163:795" name="16" x="0" y="0" width="56" height="56" />
+          <text id="163:796" name="px" x="64" y="17" width="16" height="22" />
         </frame>
         <frame id="163:797" name="场景" x="20" y="68" width="248" height="24">
           <frame id="163:798" name="region/cards" x="0" y="4" width="18" height="16">
@@ -56,12 +56,12 @@
           </frame>
           <text id="163:801" name="同级卡片之间" x="30" y="0" width="96" height="24" />
         </frame>
-        <text id="163:802" name="region/cards" x="20" y="104" width="95" height="18" />
+        <text id="163:802" name="region/cards" x="20" y="104" width="80" height="18" />
       </frame>
       <frame id="163:803" name="shell/header-body" x="888" y="28" width="288" height="122">
         <frame id="163:804" name="距离" x="20" y="0" width="248" height="56">
-          <text id="163:805" name="24" x="0" y="0" width="62" height="56" />
-          <text id="163:806" name="px" x="70" y="17" width="17" height="22" />
+          <text id="163:805" name="24" x="0" y="0" width="63" height="56" />
+          <text id="163:806" name="px" x="71" y="17" width="16" height="22" />
         </frame>
         <frame id="163:807" name="场景" x="20" y="68" width="248" height="24">
           <frame id="163:808" name="shell/header-body" x="0" y="4" width="26" height="16">
@@ -70,7 +70,7 @@
           </frame>
           <text id="163:811" name="流式页头与主体" x="38" y="0" width="112" height="24" />
         </frame>
-        <text id="163:812" name="shell/header-body" x="20" y="104" width="134" height="18" />
+        <text id="163:812" name="shell/header-body" x="20" y="104" width="116" height="18" />
       </frame>
     </frame>
     <frame id="163:813" name="判定顺序" x="72" y="460" width="1200" height="178">
@@ -81,22 +81,22 @@
       <frame id="163:817" name="使用原则" x="0" y="52" width="1200" height="126">
         <frame id="163:818" name="先看组件本身" x="24" y="24" width="362.6666564941406" height="78">
           <frame id="163:819" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="163:820" name="01" x="0" y="1" width="17" height="22" />
-            <text id="163:821" name="先看组件本身" x="27" y="0" width="96" height="24" />
+            <text id="163:820" name="01" x="0" y="1" width="16" height="22" />
+            <text id="163:821" name="先看组件本身" x="26" y="0" width="96" height="24" />
           </frame>
           <text id="163:822" name="组件内部沿用已有变体。隐藏图标后同时收起空隙，文本换行使用行高。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
         <frame id="163:823" name="再看空间归谁" x="418.6666564941406" y="24" width="362.6666564941406" height="78">
           <frame id="163:824" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="163:825" name="02" x="0" y="1" width="17" height="22" />
-            <text id="163:826" name="再看空间归谁" x="27" y="0" width="96" height="24" />
+            <text id="163:825" name="02" x="0" y="1" width="18" height="22" />
+            <text id="163:826" name="再看空间归谁" x="28" y="0" width="96" height="24" />
           </frame>
           <text id="163:827" name="容器边缘用内边距，栅格列之间用栏距，悬浮层用偏移。剩下的同级元素用父级间距。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
         <frame id="163:828" name="最后看具体关系" x="813.3333129882812" y="24" width="362.6666564941406" height="78">
           <frame id="163:829" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="163:830" name="03" x="0" y="1" width="17" height="22" />
-            <text id="163:831" name="最后看具体关系" x="27" y="0" width="112" height="24" />
+            <text id="163:830" name="03" x="0" y="1" width="18" height="22" />
+            <text id="163:831" name="最后看具体关系" x="28" y="0" width="112" height="24" />
           </frame>
           <text id="163:832" name="菜单、表单等专用规则优先。通用场景按同行、同组、同区、跨区逐级放宽。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
@@ -105,18 +105,18 @@
     <frame id="163:833" name="原始梯度 · 42 档" x="72" y="678" width="1200" height="834">
       <frame id="163:834" name="完整梯度" x="0" y="0" width="1200" height="36">
         <text id="163:835" name="完整梯度" x="0" y="0" width="112" height="36" />
-        <text id="163:836" name="单位 px    /    色条按 1 : 1 绘制，两端细线为测量边界" x="881" y="6.5" width="319" height="23" />
+        <text id="163:836" name="单位 px    /    色条按 1 : 1 绘制，两端细线为测量边界" x="874" y="6.5" width="326" height="23" />
       </frame>
       <frame id="163:837" name="图例" x="0" y="56" width="1200" height="23">
-        <frame id="163:838" name="已被场景引用 · 11 档" x="0" y="0" width="165" height="23">
+        <frame id="163:838" name="已被场景引用 · 11 档" x="0" y="0" width="164" height="23">
           <rounded-rectangle id="163:839" name="色标" x="0" y="7.5" width="20" height="8" />
-          <text id="163:840" name="已被场景引用 · 11 档" x="28" y="0" width="137" height="23" />
+          <text id="163:840" name="已被场景引用 · 11 档" x="28" y="0" width="136" height="23" />
         </frame>
-        <frame id="163:841" name="原稿保留 · 31 档" x="197" y="0" width="137" height="23">
+        <frame id="163:841" name="原稿保留 · 31 档" x="196" y="0" width="138" height="23">
           <rounded-rectangle id="163:842" name="色标" x="0" y="7.5" width="20" height="8" />
-          <text id="163:843" name="原稿保留 · 31 档" x="28" y="0" width="109" height="23" />
+          <text id="163:843" name="原稿保留 · 31 档" x="28" y="0" width="110" height="23" />
         </frame>
-        <text id="163:844" name="大于 48 px 的值仅保留为尺度参考，不用于常规控件间距。" x="366" y="0" width="363" height="23" />
+        <text id="163:844" name="大于 48 px 的值仅保留为尺度参考，不用于常规控件间距。" x="366" y="0" width="367" height="23" />
       </frame>
       <frame id="163:845" name="基础值" x="0" y="99" width="1200" height="735">
         <frame id="163:846" name="00 — 64 px" x="0" y="0" width="572" height="735">
@@ -465,19 +465,19 @@
     <frame id="163:1101" name="参考与索引" x="72" y="1552" width="1200" height="40">
       <rounded-rectangle id="163:1102" name="分隔线" x="0" y="0" width="1200" height="1" />
       <frame id="163:1103" name="参考" x="0" y="17" width="1200" height="23">
-        <text id="163:1104" name="42 档数值来自原稿，13 类场景与 89 条用法由 Bencher 定义。" x="0" y="0" width="386" height="23" />
-        <text id="163:1105" name="Tailwind Spacing UI Kit  ↗" x="981" y="0.5" width="219" height="22" />
+        <text id="163:1104" name="42 档数值来自原稿，13 类场景与 89 条用法由 Bencher 定义。" x="0" y="0" width="394" height="23" />
+        <text id="163:1105" name="Tailwind Spacing UI Kit  ↗" x="1027" y="0.5" width="173" height="22" />
       </frame>
     </frame>
   </frame>
   <frame id="164:760" name="02 · 元素组合 Gaps" x="1600" y="128" width="1344" height="1928">
     <frame id="164:761" name="规范说明" x="72" y="56" width="1200" height="146">
       <frame id="164:762" name="Bencher Design" x="0" y="0" width="1200" height="18">
-        <frame id="164:763" name="Foundations" x="0" y="0" width="259" height="18">
+        <frame id="164:763" name="Foundations" x="0" y="0" width="252" height="18">
           <rounded-rectangle id="164:764" name="Bencher blue" x="0" y="3" width="12" height="12" />
-          <text id="164:765" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="237" height="18" />
+          <text id="164:765" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="230" height="18" />
         </frame>
-        <text id="164:766" name="05   /   SPACING      02   OF   04" x="931" y="0" width="269" height="18" />
+        <text id="164:766" name="05   /   SPACING      02   OF   04" x="998" y="0" width="202" height="18" />
       </frame>
       <frame id="164:767" name="元素组合 Gaps" x="0" y="34" width="1200" height="56">
         <text id="164:768" name="元素组合" x="0" y="0" width="192" height="56" />
@@ -488,18 +488,18 @@
     </frame>
     <frame id="164:772" name="读表方式" x="72" y="242" width="1200" height="56">
       <rounded-rectangle id="164:773" name="标尺" x="24" y="22" width="16" height="12" />
-      <text id="164:774" name="蓝条按 1 : 1 标示距离" x="64" y="16" width="150" height="24" />
-      <text id="164:775" name="紧邻内容不留缝时用 0 px。每一行从左到右依次为使用场景、变量名、实际间距和像素值。" x="238" y="16.5" width="562" height="23" />
+      <text id="164:774" name="蓝条按 1 : 1 标示距离" x="64" y="16" width="148" height="24" />
+      <text id="164:775" name="紧邻内容不留缝时用 0 px。每一行从左到右依次为使用场景、变量名、实际间距和像素值。" x="236" y="16.5" width="564" height="23" />
     </frame>
     <frame id="164:776" name="行内元素   /   内容层次" x="72" y="338" width="1200" height="388">
       <frame id="164:777" name="行内元素 · inline" x="0" y="0" width="572" height="388">
         <frame id="164:778" name="行内元素" x="0" y="0" width="572" height="65">
           <frame id="164:779" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:780" name="标题" x="0" y="0" width="141" height="36">
-              <text id="164:781" name="01" x="0" y="7" width="17" height="22" />
-              <text id="164:782" name="行内元素" x="29" y="0" width="112" height="36" />
+            <frame id="164:780" name="标题" x="0" y="0" width="140" height="36">
+              <text id="164:781" name="01" x="0" y="7" width="16" height="22" />
+              <text id="164:782" name="行内元素" x="28" y="0" width="112" height="36" />
             </frame>
-            <text id="164:783" name="inline  /  07" x="469" y="9" width="103" height="18" />
+            <text id="164:783" name="inline  /  07" x="501" y="9" width="71" height="18" />
           </frame>
           <text id="164:784" name="同一个短语或动作内部" x="0" y="42" width="140" height="23" />
         </frame>
@@ -510,7 +510,7 @@
               <text id="164:789" name="数值与紧随的单位" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:790" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:791" name="inline/unit" x="0" y="0" width="87" height="18" />
+              <text id="164:791" name="inline/unit" x="0" y="0" width="63" height="18" />
             </frame>
             <frame id="164:792" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:793" name="inline/unit" x="0" y="0" width="4" height="12">
@@ -526,7 +526,7 @@
               <text id="164:800" name="必填星号与标签文字" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:801" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:802" name="inline/mark" x="0" y="0" width="87" height="18" />
+              <text id="164:802" name="inline/mark" x="0" y="0" width="70" height="18" />
             </frame>
             <frame id="164:803" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:804" name="inline/mark" x="0" y="0" width="6" height="12">
@@ -542,7 +542,7 @@
               <text id="164:811" name="文字与辅助图标" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:812" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:813" name="inline/suffix" x="0" y="0" width="103" height="18" />
+              <text id="164:813" name="inline/suffix" x="0" y="0" width="74" height="18" />
             </frame>
             <frame id="164:814" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:815" name="inline/suffix" x="0" y="0" width="6" height="12">
@@ -558,7 +558,7 @@
               <text id="164:822" name="功能图标与文字" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:823" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:824" name="inline/icon-text" x="0" y="0" width="126" height="18" />
+              <text id="164:824" name="inline/icon-text" x="0" y="0" width="96" height="18" />
             </frame>
             <frame id="164:825" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:826" name="inline/icon-text" x="0" y="0" width="10" height="12">
@@ -574,7 +574,7 @@
               <text id="164:833" name="标题与计数或状态标签" x="0" y="0" width="140" height="23" />
             </frame>
             <frame id="164:834" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:835" name="inline/badge" x="0" y="0" width="95" height="18" />
+              <text id="164:835" name="inline/badge" x="0" y="0" width="78" height="18" />
             </frame>
             <frame id="164:836" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:837" name="inline/badge" x="0" y="0" width="10" height="12">
@@ -590,7 +590,7 @@
               <text id="164:844" name="行内头像与姓名" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:845" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:846" name="inline/identity" x="0" y="0" width="119" height="18" />
+              <text id="164:846" name="inline/identity" x="0" y="0" width="87" height="18" />
             </frame>
             <frame id="164:847" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:848" name="inline/identity" x="0" y="0" width="10" height="12">
@@ -606,7 +606,7 @@
               <text id="164:855" name="作者、日期等同级元信息" x="0" y="0" width="154" height="23" />
             </frame>
             <frame id="164:856" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:857" name="inline/meta" x="0" y="0" width="87" height="18" />
+              <text id="164:857" name="inline/meta" x="0" y="0" width="70" height="18" />
             </frame>
             <frame id="164:858" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:859" name="inline/meta" x="0" y="0" width="10" height="12">
@@ -622,11 +622,11 @@
       <frame id="164:864" name="内容层次 · content" x="628" y="0" width="572" height="388">
         <frame id="164:865" name="内容层次" x="0" y="0" width="572" height="65">
           <frame id="164:866" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:867" name="标题" x="0" y="0" width="141" height="36">
-              <text id="164:868" name="02" x="0" y="7" width="17" height="22" />
-              <text id="164:869" name="内容层次" x="29" y="0" width="112" height="36" />
+            <frame id="164:867" name="标题" x="0" y="0" width="142" height="36">
+              <text id="164:868" name="02" x="0" y="7" width="18" height="22" />
+              <text id="164:869" name="内容层次" x="30" y="0" width="112" height="36" />
             </frame>
-            <text id="164:870" name="content  /  07" x="461" y="9" width="111" height="18" />
+            <text id="164:870" name="content  /  07" x="487" y="9" width="85" height="18" />
           </frame>
           <text id="164:871" name="同一内容块内，按上下关系选取" x="0" y="42" width="196" height="23" />
         </frame>
@@ -637,7 +637,7 @@
               <text id="164:876" name="标题与副标题" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:877" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:878" name="content/title-subtitle" x="0" y="0" width="174" height="18" />
+              <text id="164:878" name="content/title-subtitle" x="0" y="0" width="133" height="18" />
             </frame>
             <frame id="164:879" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:880" name="content/title-subtitle" x="0" y="0" width="6" height="12">
@@ -653,7 +653,7 @@
               <text id="164:887" name="指标名称与主数值" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:888" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:889" name="content/label-value" x="0" y="0" width="150" height="18" />
+              <text id="164:889" name="content/label-value" x="0" y="0" width="124" height="18" />
             </frame>
             <frame id="164:890" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:891" name="content/label-value" x="0" y="0" width="6" height="12">
@@ -669,7 +669,7 @@
               <text id="164:898" name="图表或图片与图注" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:899" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:900" name="content/caption" x="0" y="0" width="119" height="18" />
+              <text id="164:900" name="content/caption" x="0" y="0" width="101" height="18" />
             </frame>
             <frame id="164:901" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:902" name="content/caption" x="0" y="0" width="10" height="12">
@@ -685,7 +685,7 @@
               <text id="164:909" name="相邻正文段落" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:910" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:911" name="content/paragraph" x="0" y="0" width="134" height="18" />
+              <text id="164:911" name="content/paragraph" x="0" y="0" width="118" height="18" />
             </frame>
             <frame id="164:912" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:913" name="content/paragraph" x="0" y="0" width="14" height="12">
@@ -701,7 +701,7 @@
               <text id="164:920" name="小标题组与正文或图表" x="0" y="0" width="140" height="23" />
             </frame>
             <frame id="164:921" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:922" name="content/heading-body" x="0" y="0" width="158" height="18" />
+              <text id="164:922" name="content/heading-body" x="0" y="0" width="142" height="18" />
             </frame>
             <frame id="164:923" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:924" name="content/heading-body" x="0" y="0" width="18" height="12">
@@ -717,7 +717,7 @@
               <text id="164:931" name="缩略图与多行摘要" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:932" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:933" name="content/media" x="0" y="0" width="103" height="18" />
+              <text id="164:933" name="content/media" x="0" y="0" width="91" height="18" />
             </frame>
             <frame id="164:934" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:935" name="content/media" x="0" y="0" width="18" height="12">
@@ -733,7 +733,7 @@
               <text id="164:942" name="空态说明与引导操作" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:943" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:944" name="content/empty-action" x="0" y="0" width="158" height="18" />
+              <text id="164:944" name="content/empty-action" x="0" y="0" width="138" height="18" />
             </frame>
             <frame id="164:945" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:946" name="content/empty-action" x="0" y="0" width="18" height="12">
@@ -751,11 +751,11 @@
       <frame id="164:952" name="并列控件 · controls" x="0" y="0" width="572" height="388">
         <frame id="164:953" name="并列控件" x="0" y="0" width="572" height="65">
           <frame id="164:954" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:955" name="标题" x="0" y="0" width="141" height="36">
-              <text id="164:956" name="03" x="0" y="7" width="17" height="22" />
-              <text id="164:957" name="并列控件" x="29" y="0" width="112" height="36" />
+            <frame id="164:955" name="标题" x="0" y="0" width="142" height="36">
+              <text id="164:956" name="03" x="0" y="7" width="18" height="22" />
+              <text id="164:957" name="并列控件" x="30" y="0" width="112" height="36" />
             </frame>
-            <text id="164:958" name="controls  /  07" x="453" y="9" width="119" height="18" />
+            <text id="164:958" name="controls  /  07" x="484" y="9" width="88" height="18" />
           </frame>
           <text id="164:959" name="同一任务里的操作、选择和筛选" x="0" y="42" width="196" height="23" />
         </frame>
@@ -766,7 +766,7 @@
               <text id="164:964" name="连体按钮或分段项" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:965" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:966" name="controls/joined" x="0" y="0" width="119" height="18" />
+              <text id="164:966" name="controls/joined" x="0" y="0" width="95" height="18" />
             </frame>
             <frame id="164:967" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:968" name="controls/joined" x="0" y="0" width="2" height="12">
@@ -782,7 +782,7 @@
               <text id="164:975" name="紧凑标签或多选项" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:976" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:977" name="controls/chips" x="0" y="0" width="111" height="18" />
+              <text id="164:977" name="controls/chips" x="0" y="0" width="90" height="18" />
             </frame>
             <frame id="164:978" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:979" name="controls/chips" x="0" y="0" width="6" height="12">
@@ -798,7 +798,7 @@
               <text id="164:986" name="同组按钮或工具图标" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:987" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:988" name="controls/actions" x="0" y="0" width="126" height="18" />
+              <text id="164:988" name="controls/actions" x="0" y="0" width="102" height="18" />
             </frame>
             <frame id="164:989" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:990" name="controls/actions" x="0" y="0" width="10" height="12">
@@ -814,7 +814,7 @@
               <text id="164:997" name="纵向单选或复选项" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:998" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:999" name="controls/options" x="0" y="0" width="126" height="18" />
+              <text id="164:999" name="controls/options" x="0" y="0" width="103" height="18" />
             </frame>
             <frame id="164:1000" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1001" name="controls/options" x="0" y="0" width="10" height="12">
@@ -830,7 +830,7 @@
               <text id="164:1008" name="横向单选或复选项" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1009" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1010" name="controls/choices" x="0" y="0" width="126" height="18" />
+              <text id="164:1010" name="controls/choices" x="0" y="0" width="105" height="18" />
             </frame>
             <frame id="164:1011" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1012" name="controls/choices" x="0" y="0" width="18" height="12">
@@ -846,7 +846,7 @@
               <text id="164:1019" name="独立筛选项或搜索框" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1020" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1021" name="controls/filters" x="0" y="0" width="126" height="18" />
+              <text id="164:1021" name="controls/filters" x="0" y="0" width="93" height="18" />
             </frame>
             <frame id="164:1022" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1023" name="controls/filters" x="0" y="0" width="14" height="12">
@@ -862,7 +862,7 @@
               <text id="164:1030" name="不同用途的操作组" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1031" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1032" name="controls/groups" x="0" y="0" width="119" height="18" />
+              <text id="164:1032" name="controls/groups" x="0" y="0" width="100" height="18" />
             </frame>
             <frame id="164:1033" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1034" name="controls/groups" x="0" y="0" width="18" height="12">
@@ -878,11 +878,11 @@
       <frame id="164:1039" name="表单与校验 · form" x="628" y="0" width="572" height="388">
         <frame id="164:1040" name="表单与校验" x="0" y="0" width="572" height="65">
           <frame id="164:1041" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:1042" name="标题" x="0" y="0" width="169" height="36">
-              <text id="164:1043" name="04" x="0" y="7" width="17" height="22" />
-              <text id="164:1044" name="表单与校验" x="29" y="0" width="140" height="36" />
+            <frame id="164:1042" name="标题" x="0" y="0" width="170" height="36">
+              <text id="164:1043" name="04" x="0" y="7" width="18" height="22" />
+              <text id="164:1044" name="表单与校验" x="30" y="0" width="140" height="36" />
             </frame>
-            <text id="164:1045" name="form  /  07" x="485" y="9" width="87" height="18" />
+            <text id="164:1045" name="form  /  07" x="506" y="9" width="66" height="18" />
           </frame>
           <text id="164:1046" name="先识别字段边界，再排字段组" x="0" y="42" width="182" height="23" />
         </frame>
@@ -893,7 +893,7 @@
               <text id="164:1051" name="上方标签与控件" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1052" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1053" name="form/label" x="0" y="0" width="79" height="18" />
+              <text id="164:1053" name="form/label" x="0" y="0" width="64" height="18" />
             </frame>
             <frame id="164:1054" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1055" name="form/label" x="0" y="0" width="10" height="12">
@@ -909,7 +909,7 @@
               <text id="164:1062" name="左侧标签与控件" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1063" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1064" name="form/label-side" x="0" y="0" width="119" height="18" />
+              <text id="164:1064" name="form/label-side" x="0" y="0" width="97" height="18" />
             </frame>
             <frame id="164:1065" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1066" name="form/label-side" x="0" y="0" width="10" height="12">
@@ -925,7 +925,7 @@
               <text id="164:1073" name="控件与提示或错误" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1074" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1075" name="form/hint" x="0" y="0" width="71" height="18" />
+              <text id="164:1075" name="form/hint" x="0" y="0" width="58" height="18" />
             </frame>
             <frame id="164:1076" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1077" name="form/hint" x="0" y="0" width="6" height="12">
@@ -941,7 +941,7 @@
               <text id="164:1084" name="起止值等复合字段" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1085" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1086" name="form/pair" x="0" y="0" width="71" height="18" />
+              <text id="164:1086" name="form/pair" x="0" y="0" width="58" height="18" />
             </frame>
             <frame id="164:1087" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1088" name="form/pair" x="0" y="0" width="10" height="12">
@@ -957,7 +957,7 @@
               <text id="164:1095" name="同排独立字段" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:1096" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1097" name="form/row" x="0" y="0" width="63" height="18" />
+              <text id="164:1097" name="form/row" x="0" y="0" width="57" height="18" />
             </frame>
             <frame id="164:1098" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1099" name="form/row" x="0" y="0" width="18" height="12">
@@ -973,7 +973,7 @@
               <text id="164:1106" name="上下两个独立字段" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1107" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1108" name="form/field" x="0" y="0" width="79" height="18" />
+              <text id="164:1108" name="form/field" x="0" y="0" width="62" height="18" />
             </frame>
             <frame id="164:1109" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1110" name="form/field" x="0" y="0" width="26" height="12">
@@ -989,7 +989,7 @@
               <text id="164:1117" name="表单分组或步骤区块" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1118" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1119" name="form/section" x="0" y="0" width="95" height="18" />
+              <text id="164:1119" name="form/section" x="0" y="0" width="80" height="18" />
             </frame>
             <frame id="164:1120" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1121" name="form/section" x="0" y="0" width="34" height="12">
@@ -1007,11 +1007,11 @@
       <frame id="164:1127" name="导航与层级 · nav" x="0" y="0" width="572" height="388">
         <frame id="164:1128" name="导航与层级" x="0" y="0" width="572" height="65">
           <frame id="164:1129" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:1130" name="标题" x="0" y="0" width="169" height="36">
-              <text id="164:1131" name="05" x="0" y="7" width="17" height="22" />
-              <text id="164:1132" name="导航与层级" x="29" y="0" width="140" height="36" />
+            <frame id="164:1130" name="标题" x="0" y="0" width="170" height="36">
+              <text id="164:1131" name="05" x="0" y="7" width="18" height="22" />
+              <text id="164:1132" name="导航与层级" x="30" y="0" width="140" height="36" />
             </frame>
-            <text id="164:1133" name="nav  /  07" x="493" y="9" width="79" height="18" />
+            <text id="164:1133" name="nav  /  07" x="513" y="9" width="59" height="18" />
           </frame>
           <text id="164:1134" name="路径、切换与结构关系优先" x="0" y="42" width="168" height="23" />
         </frame>
@@ -1022,7 +1022,7 @@
               <text id="164:1139" name="面包屑分隔符两侧" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1140" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1141" name="nav/crumb" x="0" y="0" width="71" height="18" />
+              <text id="164:1141" name="nav/crumb" x="0" y="0" width="66" height="18" />
             </frame>
             <frame id="164:1142" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1143" name="nav/crumb" x="0" y="0" width="10" height="12">
@@ -1038,7 +1038,7 @@
               <text id="164:1150" name="菜单图标与项目名" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1151" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1152" name="nav/menu-icon" x="0" y="0" width="103" height="18" />
+              <text id="164:1152" name="nav/menu-icon" x="0" y="0" width="94" height="18" />
             </frame>
             <frame id="164:1153" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1154" name="nav/menu-icon" x="0" y="0" width="12" height="12">
@@ -1054,7 +1054,7 @@
               <text id="164:1161" name="相邻侧栏菜单项" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1162" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1163" name="nav/item" x="0" y="0" width="63" height="18" />
+              <text id="164:1163" name="nav/item" x="0" y="0" width="54" height="18" />
             </frame>
             <frame id="164:1164" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1165" name="nav/item" x="0" y="0" width="6" height="12">
@@ -1070,7 +1070,7 @@
               <text id="164:1172" name="不同菜单组" x="0" y="0" width="70" height="23" />
             </frame>
             <frame id="164:1173" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1174" name="nav/group" x="0" y="0" width="71" height="18" />
+              <text id="164:1174" name="nav/group" x="0" y="0" width="63" height="18" />
             </frame>
             <frame id="164:1175" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1176" name="nav/group" x="0" y="0" width="18" height="12">
@@ -1086,7 +1086,7 @@
               <text id="164:1183" name="树节点每深入一级" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1184" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1185" name="nav/indent" x="0" y="0" width="79" height="18" />
+              <text id="164:1185" name="nav/indent" x="0" y="0" width="66" height="18" />
             </frame>
             <frame id="164:1186" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1187" name="nav/indent" x="0" y="0" width="25" height="12">
@@ -1101,7 +1101,7 @@
               <text id="164:1193" name="线型标签页之间" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1194" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1195" name="nav/tabs" x="0" y="0" width="63" height="18" />
+              <text id="164:1195" name="nav/tabs" x="0" y="0" width="54" height="18" />
             </frame>
             <frame id="164:1196" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1197" name="nav/tabs" x="0" y="0" width="34" height="12">
@@ -1117,7 +1117,7 @@
               <text id="164:1204" name="卡片型标签页之间" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1205" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1206" name="nav/tab-card" x="0" y="0" width="95" height="18" />
+              <text id="164:1206" name="nav/tab-card" x="0" y="0" width="82" height="18" />
             </frame>
             <frame id="164:1207" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1208" name="nav/tab-card" x="0" y="0" width="4" height="12">
@@ -1133,11 +1133,11 @@
       <frame id="164:1213" name="数据与列表 · data" x="628" y="0" width="572" height="388">
         <frame id="164:1214" name="数据与列表" x="0" y="0" width="572" height="65">
           <frame id="164:1215" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:1216" name="标题" x="0" y="0" width="169" height="36">
-              <text id="164:1217" name="06" x="0" y="7" width="17" height="22" />
-              <text id="164:1218" name="数据与列表" x="29" y="0" width="140" height="36" />
+            <frame id="164:1216" name="标题" x="0" y="0" width="170" height="36">
+              <text id="164:1217" name="06" x="0" y="7" width="18" height="22" />
+              <text id="164:1218" name="数据与列表" x="30" y="0" width="140" height="36" />
             </frame>
-            <text id="164:1219" name="data  /  07" x="485" y="9" width="87" height="18" />
+            <text id="164:1219" name="data  /  07" x="507" y="9" width="65" height="18" />
           </frame>
           <text id="164:1220" name="围绕同一份数据的内容和操作" x="0" y="42" width="182" height="23" />
         </frame>
@@ -1148,7 +1148,7 @@
               <text id="164:1225" name="筛选工具栏与结果区" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1226" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1227" name="data/toolbar" x="0" y="0" width="95" height="18" />
+              <text id="164:1227" name="data/toolbar" x="0" y="0" width="78" height="18" />
             </frame>
             <frame id="164:1228" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1229" name="data/toolbar" x="0" y="0" width="18" height="12">
@@ -1164,7 +1164,7 @@
               <text id="164:1236" name="连续表格行或列表行" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1237" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1238" name="data/rows" x="0" y="0" width="71" height="18" />
+              <text id="164:1238" name="data/rows" x="0" y="0" width="63" height="18" />
             </frame>
             <frame id="164:1239" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1240" name="data/rows" x="0" y="0" width="2" height="12">
@@ -1180,7 +1180,7 @@
               <text id="164:1247" name="单元格内并列内容" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1248" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1249" name="data/cell" x="0" y="0" width="71" height="18" />
+              <text id="164:1249" name="data/cell" x="0" y="0" width="55" height="18" />
             </frame>
             <frame id="164:1250" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1251" name="data/cell" x="0" y="0" width="10" height="12">
@@ -1196,7 +1196,7 @@
               <text id="164:1258" name="不同图例项之间" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1259" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1260" name="data/legend" x="0" y="0" width="87" height="18" />
+              <text id="164:1260" name="data/legend" x="0" y="0" width="76" height="18" />
             </frame>
             <frame id="164:1261" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1262" name="data/legend" x="0" y="0" width="18" height="12">
@@ -1212,7 +1212,7 @@
               <text id="164:1269" name="数据区与分页器" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1270" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1271" name="data/pager" x="0" y="0" width="79" height="18" />
+              <text id="164:1271" name="data/pager" x="0" y="0" width="69" height="18" />
             </frame>
             <frame id="164:1272" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1273" name="data/pager" x="0" y="0" width="18" height="12">
@@ -1228,7 +1228,7 @@
               <text id="164:1280" name="相邻时间线事件" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1281" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1282" name="data/timeline" x="0" y="0" width="103" height="18" />
+              <text id="164:1282" name="data/timeline" x="0" y="0" width="83" height="18" />
             </frame>
             <frame id="164:1283" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1284" name="data/timeline" x="0" y="0" width="22" height="12">
@@ -1244,7 +1244,7 @@
               <text id="164:1291" name="无边框的同级条目" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1292" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1293" name="data/siblings" x="0" y="0" width="103" height="18" />
+              <text id="164:1293" name="data/siblings" x="0" y="0" width="82" height="18" />
             </frame>
             <frame id="164:1294" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1295" name="data/siblings" x="0" y="0" width="14" height="12">
@@ -1265,22 +1265,22 @@
       <frame id="164:1303" name="使用原则" x="0" y="52" width="1200" height="126">
         <frame id="164:1304" name="标题下方放什么" x="24" y="24" width="362.6666564941406" height="78">
           <frame id="164:1305" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="164:1306" name="01" x="0" y="1" width="17" height="22" />
-            <text id="164:1307" name="标题下方放什么" x="27" y="0" width="112" height="24" />
+            <text id="164:1306" name="01" x="0" y="1" width="16" height="22" />
+            <text id="164:1307" name="标题下方放什么" x="26" y="0" width="112" height="24" />
           </frame>
           <text id="164:1308" name="一句副标题取 4 px。完整标题组下接正文、图表取 16 px。页面标题组下接首个模块取 24 px。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
         <frame id="164:1309" name="有提示时从哪量" x="418.6666564941406" y="24" width="362.6666564941406" height="78">
           <frame id="164:1310" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="164:1311" name="02" x="0" y="1" width="17" height="22" />
-            <text id="164:1312" name="有提示时从哪量" x="27" y="0" width="112" height="24" />
+            <text id="164:1311" name="02" x="0" y="1" width="18" height="22" />
+            <text id="164:1312" name="有提示时从哪量" x="28" y="0" width="112" height="24" />
           </frame>
           <text id="164:1313" name="输入框下方的校验文案取 4 px。下一字段从校验文案底部起量 24 px，提示隐藏后从控件底部起量。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
         <frame id="164:1314" name="没有专用规则时" x="813.3333129882812" y="24" width="362.6666564941406" height="78">
           <frame id="164:1315" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="164:1316" name="03" x="0" y="1" width="17" height="22" />
-            <text id="164:1317" name="没有专用规则时" x="27" y="0" width="112" height="24" />
+            <text id="164:1316" name="03" x="0" y="1" width="18" height="22" />
+            <text id="164:1317" name="没有专用规则时" x="28" y="0" width="112" height="24" />
           </frame>
           <text id="164:1318" name="同一行可并读的内容取 8 px，重复条目取 12 px，同级模块取 24 px，独立任务区取 32 px。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
@@ -1290,30 +1290,30 @@
       <rounded-rectangle id="164:1320" name="分隔线" x="0" y="0" width="1200" height="1" />
       <frame id="164:1321" name="参考" x="0" y="17" width="1200" height="23">
         <text id="164:1322" name="变量选择器中搜索完整名称，悬停查看场景描述。" x="0" y="0" width="308" height="23" />
-        <text id="164:1323" name="Bencher · Spacing     /     01 – 06" x="906" y="0.5" width="294" height="22" />
+        <text id="164:1323" name="Bencher · Spacing     /     01 – 06" x="988" y="0.5" width="212" height="22" />
       </frame>
     </frame>
   </frame>
   <frame id="164:1324" name="03 · 容器与边界 Surfaces" x="3072" y="128" width="1344" height="1928">
     <frame id="164:1325" name="规范说明" x="72" y="56" width="1200" height="146">
       <frame id="164:1326" name="Bencher Design" x="0" y="0" width="1200" height="18">
-        <frame id="164:1327" name="Foundations" x="0" y="0" width="259" height="18">
+        <frame id="164:1327" name="Foundations" x="0" y="0" width="252" height="18">
           <rounded-rectangle id="164:1328" name="Bencher blue" x="0" y="3" width="12" height="12" />
-          <text id="164:1329" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="237" height="18" />
+          <text id="164:1329" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="230" height="18" />
         </frame>
-        <text id="164:1330" name="05   /   SPACING      03   OF   04" x="931" y="0" width="269" height="18" />
+        <text id="164:1330" name="05   /   SPACING      03   OF   04" x="997" y="0" width="203" height="18" />
       </frame>
       <frame id="164:1331" name="容器与边界 Surfaces" x="0" y="34" width="1200" height="56">
         <text id="164:1332" name="容器与边界" x="0" y="0" width="240" height="56" />
-        <text id="164:1333" name="Surfaces" x="256" y="0" width="213" height="56" />
+        <text id="164:1333" name="Surfaces" x="256" y="0" width="212" height="56" />
       </frame>
       <text id="164:1334" name="先判断两个区块是否贴合，再确定间距属于区块之间、容器内部还是浮层外部。内边距按每一侧计，偏移量从外框量起。" x="0" y="106" width="1200" height="23" />
       <rounded-rectangle id="164:1335" name="分隔线" x="0" y="145" width="1200" height="1" />
     </frame>
     <frame id="164:1336" name="读表方式" x="72" y="242" width="1200" height="56">
       <rounded-rectangle id="164:1337" name="标尺" x="24" y="22" width="16" height="12" />
-      <text id="164:1338" name="蓝条按 1 : 1 标示距离" x="64" y="16" width="150" height="24" />
-      <text id="164:1339" name="双边标线表示两物之间的净距，单边标线表示边缘留白。具体适用条件见变量说明。" x="238" y="16.5" width="518" height="23" />
+      <text id="164:1338" name="蓝条按 1 : 1 标示距离" x="64" y="16" width="148" height="24" />
+      <text id="164:1339" name="双边标线表示两物之间的净距，单边标线表示边缘留白。具体适用条件见变量说明。" x="236" y="16.5" width="518" height="23" />
     </frame>
     <frame id="164:1340" name="区块之间   /   页面骨架" x="72" y="338" width="1200" height="388">
       <frame id="164:1341" name="区块之间 · region" x="0" y="0" width="572" height="388">
@@ -1323,7 +1323,7 @@
               <text id="164:1345" name="07" x="0" y="7" width="17" height="22" />
               <text id="164:1346" name="区块之间" x="29" y="0" width="112" height="36" />
             </frame>
-            <text id="164:1347" name="region  /  07" x="469" y="9" width="103" height="18" />
+            <text id="164:1347" name="region  /  07" x="495" y="9" width="77" height="18" />
           </frame>
           <text id="164:1348" name="无公共边线的独立内容区" x="0" y="42" width="154" height="23" />
         </frame>
@@ -1334,7 +1334,7 @@
               <text id="164:1353" name="同级卡片与卡片" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1354" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1355" name="region/cards" x="0" y="0" width="95" height="18" />
+              <text id="164:1355" name="region/cards" x="0" y="0" width="80" height="18" />
             </frame>
             <frame id="164:1356" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1357" name="region/cards" x="0" y="0" width="18" height="12">
@@ -1350,7 +1350,7 @@
               <text id="164:1364" name="一列中的紧凑任务卡" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1365" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1366" name="region/stack" x="0" y="0" width="95" height="18" />
+              <text id="164:1366" name="region/stack" x="0" y="0" width="79" height="18" />
             </frame>
             <frame id="164:1367" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1368" name="region/stack" x="0" y="0" width="10" height="12">
@@ -1366,7 +1366,7 @@
               <text id="164:1375" name="同一任务的独立模块" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1376" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1377" name="region/blocks" x="0" y="0" width="103" height="18" />
+              <text id="164:1377" name="region/blocks" x="0" y="0" width="86" height="18" />
             </frame>
             <frame id="164:1378" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1379" name="region/blocks" x="0" y="0" width="26" height="12">
@@ -1382,7 +1382,7 @@
               <text id="164:1386" name="不同任务的大分区" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1387" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1388" name="region/sections" x="0" y="0" width="119" height="18" />
+              <text id="164:1388" name="region/sections" x="0" y="0" width="98" height="18" />
             </frame>
             <frame id="164:1389" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1390" name="region/sections" x="0" y="0" width="34" height="12">
@@ -1398,7 +1398,7 @@
               <text id="164:1397" name="独立分隔线每一侧" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1398" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1399" name="region/divider" x="0" y="0" width="111" height="18" />
+              <text id="164:1399" name="region/divider" x="0" y="0" width="88" height="18" />
             </frame>
             <frame id="164:1400" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1401" name="region/divider" x="0" y="0" width="18" height="12">
@@ -1414,7 +1414,7 @@
               <text id="164:1408" name="页签栏与当前内容" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1409" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1410" name="region/tabs-body" x="0" y="0" width="126" height="18" />
+              <text id="164:1410" name="region/tabs-body" x="0" y="0" width="110" height="18" />
             </frame>
             <frame id="164:1411" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1412" name="region/tabs-body" x="0" y="0" width="18" height="12">
@@ -1430,7 +1430,7 @@
               <text id="164:1419" name="空态插画与信息组" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1420" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1421" name="region/empty-art" x="0" y="0" width="126" height="18" />
+              <text id="164:1421" name="region/empty-art" x="0" y="0" width="108" height="18" />
             </frame>
             <frame id="164:1422" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1423" name="region/empty-art" x="0" y="0" width="26" height="12">
@@ -1446,11 +1446,11 @@
       <frame id="164:1428" name="页面骨架 · shell" x="628" y="0" width="572" height="388">
         <frame id="164:1429" name="页面骨架" x="0" y="0" width="572" height="65">
           <frame id="164:1430" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:1431" name="标题" x="0" y="0" width="141" height="36">
-              <text id="164:1432" name="08" x="0" y="7" width="17" height="22" />
-              <text id="164:1433" name="页面骨架" x="29" y="0" width="112" height="36" />
+            <frame id="164:1431" name="标题" x="0" y="0" width="142" height="36">
+              <text id="164:1432" name="08" x="0" y="7" width="18" height="22" />
+              <text id="164:1433" name="页面骨架" x="30" y="0" width="112" height="36" />
             </frame>
-            <text id="164:1434" name="shell  /  07" x="477" y="9" width="95" height="18" />
+            <text id="164:1434" name="shell  /  07" x="506" y="9" width="66" height="18" />
           </frame>
           <text id="164:1435" name="先区分连续外壳与自由内容流" x="0" y="42" width="182" height="23" />
         </frame>
@@ -1461,7 +1461,7 @@
               <text id="164:1440" name="贴边的页头、主体、页脚" x="0" y="0" width="154" height="23" />
             </frame>
             <frame id="164:1441" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1442" name="shell/seam" x="0" y="0" width="79" height="18" />
+              <text id="164:1442" name="shell/seam" x="0" y="0" width="68" height="18" />
             </frame>
             <frame id="164:1443" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1444" name="shell/seam" x="0" y="0" width="2" height="12">
@@ -1477,7 +1477,7 @@
               <text id="164:1451" name="流式页头与主体" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1452" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1453" name="shell/header-body" x="0" y="0" width="134" height="18" />
+              <text id="164:1453" name="shell/header-body" x="0" y="0" width="116" height="18" />
             </frame>
             <frame id="164:1454" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1455" name="shell/header-body" x="0" y="0" width="26" height="12">
@@ -1493,7 +1493,7 @@
               <text id="164:1462" name="流式主体与页尾操作" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1463" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1464" name="shell/body-footer" x="0" y="0" width="134" height="18" />
+              <text id="164:1464" name="shell/body-footer" x="0" y="0" width="111" height="18" />
             </frame>
             <frame id="164:1465" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1466" name="shell/body-footer" x="0" y="0" width="26" height="12">
@@ -1509,7 +1509,7 @@
               <text id="164:1473" name="页面内容起始留白" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1474" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1475" name="shell/top" x="0" y="0" width="71" height="18" />
+              <text id="164:1475" name="shell/top" x="0" y="0" width="55" height="18" />
             </frame>
             <frame id="164:1476" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1477" name="shell/top" x="0" y="0" width="25" height="12">
@@ -1524,7 +1524,7 @@
               <text id="164:1483" name="页面内容收尾留白" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1484" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1485" name="shell/bottom" x="0" y="0" width="95" height="18" />
+              <text id="164:1485" name="shell/bottom" x="0" y="0" width="80" height="18" />
             </frame>
             <frame id="164:1486" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1487" name="shell/bottom" x="0" y="0" width="33" height="12">
@@ -1539,7 +1539,7 @@
               <text id="164:1493" name="独立引导区与工作区" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1494" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1495" name="shell/feature" x="0" y="0" width="103" height="18" />
+              <text id="164:1495" name="shell/feature" x="0" y="0" width="80" height="18" />
             </frame>
             <frame id="164:1496" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1497" name="shell/feature" x="0" y="0" width="50" height="12">
@@ -1555,7 +1555,7 @@
               <text id="164:1504" name="分屏主从面板之间" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1505" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1506" name="shell/split" x="0" y="0" width="87" height="18" />
+              <text id="164:1506" name="shell/split" x="0" y="0" width="62" height="18" />
             </frame>
             <frame id="164:1507" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1508" name="shell/split" x="0" y="0" width="18" height="12">
@@ -1573,11 +1573,11 @@
       <frame id="164:1514" name="容器内边距 · inset" x="0" y="0" width="572" height="388">
         <frame id="164:1515" name="容器内边距" x="0" y="0" width="572" height="65">
           <frame id="164:1516" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:1517" name="标题" x="0" y="0" width="169" height="36">
-              <text id="164:1518" name="09" x="0" y="7" width="17" height="22" />
-              <text id="164:1519" name="容器内边距" x="29" y="0" width="140" height="36" />
+            <frame id="164:1517" name="标题" x="0" y="0" width="170" height="36">
+              <text id="164:1518" name="09" x="0" y="7" width="18" height="22" />
+              <text id="164:1519" name="容器内边距" x="30" y="0" width="140" height="36" />
             </frame>
-            <text id="164:1520" name="inset  /  07" x="477" y="9" width="95" height="18" />
+            <text id="164:1520" name="inset  /  07" x="504" y="9" width="68" height="18" />
           </frame>
           <text id="164:1521" name="边缘至首尾内容，按每一侧计" x="0" y="42" width="182" height="23" />
         </frame>
@@ -1588,7 +1588,7 @@
               <text id="164:1526" name="标准卡片四边" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:1527" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1528" name="inset/card" x="0" y="0" width="79" height="18" />
+              <text id="164:1528" name="inset/card" x="0" y="0" width="64" height="18" />
             </frame>
             <frame id="164:1529" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1530" name="inset/card" x="0" y="0" width="25" height="12">
@@ -1603,7 +1603,7 @@
               <text id="164:1536" name="小卡片四边" x="0" y="0" width="70" height="23" />
             </frame>
             <frame id="164:1537" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1538" name="inset/card-sm" x="0" y="0" width="103" height="18" />
+              <text id="164:1538" name="inset/card-sm" x="0" y="0" width="88" height="18" />
             </frame>
             <frame id="164:1539" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1540" name="inset/card-sm" x="0" y="0" width="13" height="12">
@@ -1618,7 +1618,7 @@
               <text id="164:1546" name="普通面板四边" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:1547" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1548" name="inset/panel" x="0" y="0" width="87" height="18" />
+              <text id="164:1548" name="inset/panel" x="0" y="0" width="70" height="18" />
             </frame>
             <frame id="164:1549" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1550" name="inset/panel" x="0" y="0" width="17" height="12">
@@ -1633,7 +1633,7 @@
               <text id="164:1556" name="工具栏上下" x="0" y="0" width="70" height="23" />
             </frame>
             <frame id="164:1557" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1558" name="inset/bar-y" x="0" y="0" width="87" height="18" />
+              <text id="164:1558" name="inset/bar-y" x="0" y="0" width="70" height="18" />
             </frame>
             <frame id="164:1559" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1560" name="inset/bar-y" x="0" y="0" width="13" height="12">
@@ -1648,7 +1648,7 @@
               <text id="164:1566" name="菜单项左右" x="0" y="0" width="70" height="23" />
             </frame>
             <frame id="164:1567" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1568" name="inset/nav-x" x="0" y="0" width="87" height="18" />
+              <text id="164:1568" name="inset/nav-x" x="0" y="0" width="71" height="18" />
             </frame>
             <frame id="164:1569" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1570" name="inset/nav-x" x="0" y="0" width="17" height="12">
@@ -1663,7 +1663,7 @@
               <text id="164:1576" name="单行提示条左右" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1577" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1578" name="inset/alert-x" x="0" y="0" width="103" height="18" />
+              <text id="164:1578" name="inset/alert-x" x="0" y="0" width="78" height="18" />
             </frame>
             <frame id="164:1579" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1580" name="inset/alert-x" x="0" y="0" width="13" height="12">
@@ -1678,7 +1678,7 @@
               <text id="164:1586" name="单行提示条上下" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1587" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1588" name="inset/alert-y" x="0" y="0" width="103" height="18" />
+              <text id="164:1588" name="inset/alert-y" x="0" y="0" width="79" height="18" />
             </frame>
             <frame id="164:1589" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1590" name="inset/alert-y" x="0" y="0" width="9" height="12">
@@ -1693,11 +1693,11 @@
       <frame id="164:1594" name="密度与数据容器 · cell" x="628" y="0" width="572" height="388">
         <frame id="164:1595" name="密度与数据容器" x="0" y="0" width="572" height="65">
           <frame id="164:1596" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:1597" name="标题" x="0" y="0" width="225" height="36">
-              <text id="164:1598" name="10" x="0" y="7" width="17" height="22" />
-              <text id="164:1599" name="密度与数据容器" x="29" y="0" width="196" height="36" />
+            <frame id="164:1597" name="标题" x="0" y="0" width="224" height="36">
+              <text id="164:1598" name="10" x="0" y="7" width="16" height="22" />
+              <text id="164:1599" name="密度与数据容器" x="28" y="0" width="196" height="36" />
             </frame>
-            <text id="164:1600" name="cell  /  07" x="485" y="9" width="87" height="18" />
+            <text id="164:1600" name="cell  /  07" x="513" y="9" width="59" height="18" />
           </frame>
           <text id="164:1601" name="表头与表体保持同档，行间距为零" x="0" y="42" width="210" height="23" />
         </frame>
@@ -1708,7 +1708,7 @@
               <text id="164:1606" name="默认表格单元格四边" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1607" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1608" name="cell/default" x="0" y="0" width="95" height="18" />
+              <text id="164:1608" name="cell/default" x="0" y="0" width="72" height="18" />
             </frame>
             <frame id="164:1609" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1610" name="cell/default" x="0" y="0" width="17" height="12">
@@ -1723,7 +1723,7 @@
               <text id="164:1616" name="中号单元格左右" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1617" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1618" name="cell/medium-x" x="0" y="0" width="103" height="18" />
+              <text id="164:1618" name="cell/medium-x" x="0" y="0" width="90" height="18" />
             </frame>
             <frame id="164:1619" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1620" name="cell/medium-x" x="0" y="0" width="9" height="12">
@@ -1738,7 +1738,7 @@
               <text id="164:1626" name="中号单元格上下" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1627" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1628" name="cell/medium-y" x="0" y="0" width="103" height="18" />
+              <text id="164:1628" name="cell/medium-y" x="0" y="0" width="90" height="18" />
             </frame>
             <frame id="164:1629" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1630" name="cell/medium-y" x="0" y="0" width="13" height="12">
@@ -1753,7 +1753,7 @@
               <text id="164:1636" name="小号单元格四边" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1637" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1638" name="cell/small" x="0" y="0" width="79" height="18" />
+              <text id="164:1638" name="cell/small" x="0" y="0" width="60" height="18" />
             </frame>
             <frame id="164:1639" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1640" name="cell/small" x="0" y="0" width="9" height="12">
@@ -1768,7 +1768,7 @@
               <text id="164:1646" name="标准列表行上下" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1647" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1648" name="cell/list-y" x="0" y="0" width="87" height="18" />
+              <text id="164:1648" name="cell/list-y" x="0" y="0" width="60" height="18" />
             </frame>
             <frame id="164:1649" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1650" name="cell/list-y" x="0" y="0" width="13" height="12">
@@ -1783,7 +1783,7 @@
               <text id="164:1656" name="紧凑列表行上下" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1657" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1658" name="cell/list-sm-y" x="0" y="0" width="111" height="18" />
+              <text id="164:1658" name="cell/list-sm-y" x="0" y="0" width="84" height="18" />
             </frame>
             <frame id="164:1659" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1660" name="cell/list-sm-y" x="0" y="0" width="9" height="12">
@@ -1798,7 +1798,7 @@
               <text id="164:1666" name="紧凑列表行左右" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1667" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1668" name="cell/list-sm-x" x="0" y="0" width="111" height="18" />
+              <text id="164:1668" name="cell/list-sm-x" x="0" y="0" width="84" height="18" />
             </frame>
             <frame id="164:1669" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1670" name="cell/list-sm-x" x="0" y="0" width="17" height="12">
@@ -1815,11 +1815,11 @@
       <frame id="164:1675" name="浮层内部 · overlay" x="0" y="0" width="572" height="388">
         <frame id="164:1676" name="浮层内部" x="0" y="0" width="572" height="65">
           <frame id="164:1677" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:1678" name="标题" x="0" y="0" width="141" height="36">
-              <text id="164:1679" name="11" x="0" y="7" width="17" height="22" />
-              <text id="164:1680" name="浮层内部" x="29" y="0" width="112" height="36" />
+            <frame id="164:1678" name="标题" x="0" y="0" width="138" height="36">
+              <text id="164:1679" name="11" x="0" y="7" width="14" height="22" />
+              <text id="164:1680" name="浮层内部" x="26" y="0" width="112" height="36" />
             </frame>
-            <text id="164:1681" name="overlay  /  07" x="461" y="9" width="111" height="18" />
+            <text id="164:1681" name="overlay  /  07" x="489" y="9" width="83" height="18" />
           </frame>
           <text id="164:1682" name="自定义对话框、抽屉和浮层内容" x="0" y="42" width="196" height="23" />
         </frame>
@@ -1830,7 +1830,7 @@
               <text id="164:1687" name="对话框左右" x="0" y="0" width="70" height="23" />
             </frame>
             <frame id="164:1688" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1689" name="overlay/dialog-x" x="0" y="0" width="126" height="18" />
+              <text id="164:1689" name="overlay/dialog-x" x="0" y="0" width="102" height="18" />
             </frame>
             <frame id="164:1690" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1691" name="overlay/dialog-x" x="0" y="0" width="25" height="12">
@@ -1845,7 +1845,7 @@
               <text id="164:1697" name="对话框上下" x="0" y="0" width="70" height="23" />
             </frame>
             <frame id="164:1698" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1699" name="overlay/dialog-y" x="0" y="0" width="126" height="18" />
+              <text id="164:1699" name="overlay/dialog-y" x="0" y="0" width="102" height="18" />
             </frame>
             <frame id="164:1700" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1701" name="overlay/dialog-y" x="0" y="0" width="21" height="12">
@@ -1860,7 +1860,7 @@
               <text id="164:1707" name="弹窗标题与正文" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1708" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1709" name="overlay/title-body" x="0" y="0" width="142" height="18" />
+              <text id="164:1709" name="overlay/title-body" x="0" y="0" width="113" height="18" />
             </frame>
             <frame id="164:1710" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1711" name="overlay/title-body" x="0" y="0" width="10" height="12">
@@ -1876,7 +1876,7 @@
               <text id="164:1718" name="弹窗正文与操作栏" x="0" y="0" width="112" height="23" />
             </frame>
             <frame id="164:1719" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1720" name="overlay/body-actions" x="0" y="0" width="158" height="18" />
+              <text id="164:1720" name="overlay/body-actions" x="0" y="0" width="134" height="18" />
             </frame>
             <frame id="164:1721" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1722" name="overlay/body-actions" x="0" y="0" width="14" height="12">
@@ -1892,7 +1892,7 @@
               <text id="164:1729" name="抽屉主体四边" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:1730" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1731" name="overlay/drawer" x="0" y="0" width="111" height="18" />
+              <text id="164:1731" name="overlay/drawer" x="0" y="0" width="94" height="18" />
             </frame>
             <frame id="164:1732" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1733" name="overlay/drawer" x="0" y="0" width="25" height="12">
@@ -1907,7 +1907,7 @@
               <text id="164:1739" name="气泡卡片四边" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:1740" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1741" name="overlay/popover" x="0" y="0" width="119" height="18" />
+              <text id="164:1741" name="overlay/popover" x="0" y="0" width="102" height="18" />
             </frame>
             <frame id="164:1742" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1743" name="overlay/popover" x="0" y="0" width="13" height="12">
@@ -1922,7 +1922,7 @@
               <text id="164:1749" name="下拉面板四边" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:1750" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1751" name="overlay/menu" x="0" y="0" width="95" height="18" />
+              <text id="164:1751" name="overlay/menu" x="0" y="0" width="84" height="18" />
             </frame>
             <frame id="164:1752" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1753" name="overlay/menu" x="0" y="0" width="5" height="12">
@@ -1937,11 +1937,11 @@
       <frame id="164:1757" name="锚点与避让 · offset" x="628" y="0" width="572" height="388">
         <frame id="164:1758" name="锚点与避让" x="0" y="0" width="572" height="65">
           <frame id="164:1759" name="分类" x="0" y="0" width="572" height="36">
-            <frame id="164:1760" name="标题" x="0" y="0" width="169" height="36">
-              <text id="164:1761" name="12" x="0" y="7" width="17" height="22" />
-              <text id="164:1762" name="锚点与避让" x="29" y="0" width="140" height="36" />
+            <frame id="164:1760" name="标题" x="0" y="0" width="167" height="36">
+              <text id="164:1761" name="12" x="0" y="7" width="15" height="22" />
+              <text id="164:1762" name="锚点与避让" x="27" y="0" width="140" height="36" />
             </frame>
-            <text id="164:1763" name="offset  /  07" x="469" y="9" width="103" height="18" />
+            <text id="164:1763" name="offset  /  07" x="498" y="9" width="74" height="18" />
           </frame>
           <text id="164:1764" name="两个独立图层的外框或安全边界" x="0" y="42" width="196" height="23" />
         </frame>
@@ -1952,7 +1952,7 @@
               <text id="164:1769" name="控件与下拉面板" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1770" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1771" name="offset/dropdown" x="0" y="0" width="119" height="18" />
+              <text id="164:1771" name="offset/dropdown" x="0" y="0" width="105" height="18" />
             </frame>
             <frame id="164:1772" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1773" name="offset/dropdown" x="0" y="0" width="6" height="12">
@@ -1968,7 +1968,7 @@
               <text id="164:1780" name="锚点与提示气泡" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1781" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1782" name="offset/tooltip" x="0" y="0" width="111" height="18" />
+              <text id="164:1782" name="offset/tooltip" x="0" y="0" width="83" height="18" />
             </frame>
             <frame id="164:1783" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1784" name="offset/tooltip" x="0" y="0" width="10" height="12">
@@ -1984,7 +1984,7 @@
               <text id="164:1791" name="相邻通知卡片" x="0" y="0" width="84" height="23" />
             </frame>
             <frame id="164:1792" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1793" name="offset/notice" x="0" y="0" width="103" height="18" />
+              <text id="164:1793" name="offset/notice" x="0" y="0" width="82" height="18" />
             </frame>
             <frame id="164:1794" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1795" name="offset/notice" x="0" y="0" width="18" height="12">
@@ -2000,7 +2000,7 @@
               <text id="164:1802" name="相邻轻提示" x="0" y="0" width="70" height="23" />
             </frame>
             <frame id="164:1803" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1804" name="offset/toast" x="0" y="0" width="95" height="18" />
+              <text id="164:1804" name="offset/toast" x="0" y="0" width="75" height="18" />
             </frame>
             <frame id="164:1805" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1806" name="offset/toast" x="0" y="0" width="10" height="12">
@@ -2016,7 +2016,7 @@
               <text id="164:1813" name="桌面浮层距视口边缘" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1814" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1815" name="offset/screen" x="0" y="0" width="103" height="18" />
+              <text id="164:1815" name="offset/screen" x="0" y="0" width="85" height="18" />
             </frame>
             <frame id="164:1816" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1817" name="offset/screen" x="0" y="0" width="25" height="12">
@@ -2031,7 +2031,7 @@
               <text id="164:1823" name="窄屏浮层距安全边缘" x="0" y="0" width="126" height="23" />
             </frame>
             <frame id="164:1824" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1825" name="offset/compact" x="0" y="0" width="111" height="18" />
+              <text id="164:1825" name="offset/compact" x="0" y="0" width="97" height="18" />
             </frame>
             <frame id="164:1826" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1827" name="offset/compact" x="0" y="0" width="17" height="12">
@@ -2046,7 +2046,7 @@
               <text id="164:1833" name="锚定浮层防碰撞" x="0" y="0" width="98" height="23" />
             </frame>
             <frame id="164:1834" name="变量名称" x="225" y="12.5" width="182" height="18">
-              <text id="164:1835" name="offset/collision" x="0" y="0" width="126" height="18" />
+              <text id="164:1835" name="offset/collision" x="0" y="0" width="94" height="18" />
             </frame>
             <frame id="164:1836" name="实际距离" x="423" y="15.5" width="67" height="12">
               <frame id="164:1837" name="offset/collision" x="0" y="0" width="9" height="12">
@@ -2066,22 +2066,22 @@
       <frame id="164:1844" name="使用原则" x="0" y="52" width="1200" height="126">
         <frame id="164:1845" name="卡片放进栅格" x="24" y="24" width="362.6666564941406" height="78">
           <frame id="164:1846" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="164:1847" name="01" x="0" y="1" width="17" height="22" />
-            <text id="164:1848" name="卡片放进栅格" x="27" y="0" width="96" height="24" />
+            <text id="164:1847" name="01" x="0" y="1" width="16" height="22" />
+            <text id="164:1848" name="卡片放进栅格" x="26" y="0" width="96" height="24" />
           </frame>
           <text id="164:1849" name="桌面栏距已是 16 px，两个卡片之间保留这 16 px 即可。下一排卡片的行距仍为 16 px。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
         <frame id="164:1850" name="固定栏接主体" x="418.6666564941406" y="24" width="362.6666564941406" height="78">
           <frame id="164:1851" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="164:1852" name="02" x="0" y="1" width="17" height="22" />
-            <text id="164:1853" name="固定栏接主体" x="27" y="0" width="96" height="24" />
+            <text id="164:1852" name="02" x="0" y="1" width="18" height="22" />
+            <text id="164:1853" name="固定栏接主体" x="28" y="0" width="96" height="24" />
           </frame>
           <text id="164:1854" name="底栏与主体贴合时外部用 0 px。正文留白放在滚动区内，并为固定底栏预留实际高度。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
         <frame id="164:1855" name="浮层接近屏幕边缘" x="813.3333129882812" y="24" width="362.6666564941406" height="78">
           <frame id="164:1856" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="164:1857" name="03" x="0" y="1" width="17" height="22" />
-            <text id="164:1858" name="浮层接近屏幕边缘" x="27" y="0" width="128" height="24" />
+            <text id="164:1857" name="03" x="0" y="1" width="18" height="22" />
+            <text id="164:1858" name="浮层接近屏幕边缘" x="28" y="0" width="128" height="24" />
           </frame>
           <text id="164:1859" name="气泡随锚点定位。若 8 px 安全边缘受到挤压，先换边或平移，避免压缩内容。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
@@ -2091,22 +2091,22 @@
       <rounded-rectangle id="164:1861" name="分隔线" x="0" y="0" width="1200" height="1" />
       <frame id="164:1862" name="参考" x="0" y="17" width="1200" height="23">
         <text id="164:1863" name="变量选择器中搜索完整名称，悬停查看场景描述。" x="0" y="0" width="308" height="23" />
-        <text id="164:1864" name="Bencher · Spacing     /     07 – 12" x="906" y="0.5" width="294" height="22" />
+        <text id="164:1864" name="Bencher · Spacing     /     07 – 12" x="989" y="0.5" width="211" height="22" />
       </frame>
     </frame>
   </frame>
   <frame id="165:760" name="04 · 布局示例 Layout" x="4544" y="128" width="1344" height="1786">
     <frame id="165:761" name="规范说明" x="72" y="56" width="1200" height="146">
       <frame id="165:762" name="Bencher Design" x="0" y="0" width="1200" height="18">
-        <frame id="165:763" name="Foundations" x="0" y="0" width="259" height="18">
+        <frame id="165:763" name="Foundations" x="0" y="0" width="252" height="18">
           <rounded-rectangle id="165:764" name="Bencher blue" x="0" y="3" width="12" height="12" />
-          <text id="165:765" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="237" height="18" />
+          <text id="165:765" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="230" height="18" />
         </frame>
-        <text id="165:766" name="05   /   SPACING      04   OF   04" x="931" y="0" width="269" height="18" />
+        <text id="165:766" name="05   /   SPACING      04   OF   04" x="997" y="0" width="203" height="18" />
       </frame>
       <frame id="165:767" name="布局示例 Layout" x="0" y="34" width="1200" height="56">
         <text id="165:768" name="布局示例" x="0" y="0" width="192" height="56" />
-        <text id="165:769" name="Layout" x="208" y="0" width="161" height="56" />
+        <text id="165:769" name="Layout" x="208" y="0" width="160" height="56" />
       </frame>
       <text id="165:770" name="先确定页面结构和断点，再排模块与内部内容。示例采用可编辑的自动布局，选中相应父级即可检查间距与内边距的绑定。" x="0" y="106" width="1200" height="23" />
       <rounded-rectangle id="165:771" name="分隔线" x="0" y="145" width="1200" height="1" />
@@ -2114,7 +2114,7 @@
     <frame id="165:772" name="桌面工作台 · 示例" x="72" y="242" width="1200" height="365">
       <frame id="165:773" name="任务概览" x="0" y="0" width="1200" height="36">
         <text id="165:774" name="任务概览" x="0" y="0" width="112" height="36" />
-        <text id="165:775" name="桌面工作区局部    /    保留 Bencher Button 原生图文间距" x="851" y="6.5" width="349" height="23" />
+        <text id="165:775" name="桌面工作区局部    /    保留 Bencher Button 原生图文间距" x="849" y="6.5" width="351" height="23" />
       </frame>
       <frame id="165:776" name="工作台与标注" x="0" y="56" width="1200" height="309">
         <frame id="165:777" name="流式布局 · 页头至主体" x="0" y="0" width="768" height="309">
@@ -2123,35 +2123,17 @@
               <text id="165:780" name="团队任务" x="0" y="0" width="112" height="36" />
               <text id="165:781" name="设计组本周的任务进度" x="0" y="40" width="140" height="23" />
             </frame>
-            <instance id="165:782" name="新建任务 · Bencher Button" x="610" y="15.5" width="110" height="32">
-              <instance id="I165:782;2:49711" name="Icon" x="15" y="8" width="16" height="16">
-                <instance id="I165:782;2:49711;2:82573" name="Icon Role/action.add" x="0" y="0" width="16" height="16">
-                  <instance id="I165:782;2:49711;2:82573;104:875" name="Lucide/outlined/plus" x="0" y="0" width="16" height="16">
-                    <vector id="I165:782;2:49711;2:82573;104:875;102:2271" name="Vector" x="3.3333332538604736" y="8" width="9.333333015441895" height="0" />
-                    <vector id="I165:782;2:49711;2:82573;104:875;102:2272" name="Vector" x="8" y="3.3333332538604736" width="0" height="9.333333015441895" />
-                  </instance>
-                </instance>
-              </instance>
-              <text id="I165:782;2:49712" name="Button" x="39" y="5" width="56" height="22" />
-              <instance id="I165:782;2:49713" name="Icon" x="67" y="8" width="16" height="16" hidden="true">
-                <instance id="I165:782;2:49713;2:82573" name="Icon Role/action.add" x="0" y="0" width="16" height="16">
-                  <instance id="I165:782;2:49713;2:82573;104:875" name="Lucide/outlined/plus" x="0" y="0" width="16" height="16">
-                    <vector id="I165:782;2:49713;2:82573;104:875;102:2271" name="Vector" x="3.3333332538604736" y="8" width="9.333333015441895" height="0" />
-                    <vector id="I165:782;2:49713;2:82573;104:875;102:2272" name="Vector" x="8" y="3.3333332538604736" width="0" height="9.333333015441895" />
-                  </instance>
-                </instance>
-              </instance>
-            </instance>
+            <instance id="165:782" name="新建任务 · Bencher Button" x="610" y="15.5" width="110" height="32" />
           </frame>
           <frame id="165:829" name="主体至页尾" x="24" y="111" width="720" height="166">
             <frame id="165:830" name="并列任务卡片" x="0" y="0" width="720" height="119">
               <frame id="165:831" name="待处理" x="0" y="0" width="229.3333282470703" height="119">
                 <text id="165:832" name="待处理" x="24" y="24" width="42" height="23" />
-                <text id="165:833" name="12" x="24" y="51" width="37" height="44" />
+                <text id="165:833" name="12" x="24" y="51" width="40" height="44" />
               </frame>
               <frame id="165:834" name="进行中" x="245.3333282470703" y="0" width="229.33334350585938" height="119">
                 <text id="165:835" name="进行中" x="24" y="24" width="42" height="23" />
-                <text id="165:836" name="4" x="24" y="51" width="23" height="44" />
+                <text id="165:836" name="4" x="24" y="51" width="24" height="44" />
               </frame>
               <frame id="165:837" name="已完成" x="490.66668701171875" y="0" width="229.33334350585938" height="119">
                 <text id="165:838" name="已完成" x="24" y="24" width="42" height="23" />
@@ -2159,7 +2141,7 @@
               </frame>
             </frame>
             <frame id="165:840" name="页尾操作" x="0" y="143" width="720" height="23">
-              <text id="165:841" name="共 48 项任务" x="0" y="0" width="78" height="23" />
+              <text id="165:841" name="共 48 项任务" x="0" y="0" width="81" height="23" />
               <text id="165:842" name="查看全部任务" x="636" y="0" width="84" height="23" />
             </frame>
           </frame>
@@ -2213,21 +2195,21 @@
         <frame id="165:879" name="自由内容流" x="0" y="0" width="572" height="284">
           <frame id="165:880" name="排布方式" x="0" y="0" width="572" height="24">
             <text id="165:881" name="随内容滚动的独立区块" x="0" y="0" width="160" height="24" />
-            <text id="165:882" name="24  /  24 px" x="471" y="1" width="101" height="22" />
+            <text id="165:882" name="24  /  24 px" x="497" y="1" width="75" height="22" />
           </frame>
           <frame id="165:883" name="页头与主体" x="0" y="36" width="572" height="213">
             <frame id="165:884" name="页头" x="0" y="0" width="572" height="47">
               <text id="165:885" name="页头" x="20" y="12" width="28" height="23" />
-              <text id="165:886" name="HEADER" x="505" y="14.5" width="47" height="18" />
+              <text id="165:886" name="HEADER" x="500" y="14.5" width="52" height="18" />
             </frame>
             <frame id="165:887" name="主体与页脚" x="0" y="71" width="572" height="142">
               <frame id="165:888" name="主体" x="0" y="0" width="572" height="71">
                 <text id="165:889" name="主体" x="20" y="24" width="28" height="23" />
-                <text id="165:890" name="BODY" x="521" y="26.5" width="31" height="18" />
+                <text id="165:890" name="BODY" x="516" y="26.5" width="36" height="18" />
               </frame>
               <frame id="165:891" name="页脚" x="0" y="95" width="572" height="47">
                 <text id="165:892" name="页脚" x="20" y="12" width="28" height="23" />
-                <text id="165:893" name="FOOTER" x="505" y="14.5" width="47" height="18" />
+                <text id="165:893" name="FOOTER" x="500" y="14.5" width="52" height="18" />
               </frame>
             </frame>
           </frame>
@@ -2236,21 +2218,21 @@
         <frame id="165:895" name="连续外壳" x="628" y="0" width="572" height="284">
           <frame id="165:896" name="排布方式" x="0" y="0" width="572" height="24">
             <text id="165:897" name="固定栏或共用边界" x="0" y="0" width="128" height="24" />
-            <text id="165:898" name="0  /  0 px" x="488" y="1" width="84" height="22" />
+            <text id="165:898" name="0  /  0 px" x="514" y="1" width="58" height="22" />
           </frame>
           <frame id="165:899" name="页头与主体" x="0" y="36" width="572" height="213">
             <frame id="165:900" name="页头" x="0" y="0" width="572" height="63">
               <text id="165:901" name="页头" x="20" y="20" width="28" height="23" />
-              <text id="165:902" name="HEADER" x="505" y="22.5" width="47" height="18" />
+              <text id="165:902" name="HEADER" x="500" y="22.5" width="52" height="18" />
             </frame>
             <frame id="165:903" name="主体与页脚" x="0" y="63" width="572" height="150">
               <frame id="165:904" name="主体" x="0" y="0" width="572" height="87">
                 <text id="165:905" name="主体" x="20" y="32" width="28" height="23" />
-                <text id="165:906" name="BODY" x="521" y="34.5" width="31" height="18" />
+                <text id="165:906" name="BODY" x="516" y="34.5" width="36" height="18" />
               </frame>
               <frame id="165:907" name="页脚" x="0" y="87" width="572" height="63">
                 <text id="165:908" name="页脚" x="20" y="20" width="28" height="23" />
-                <text id="165:909" name="FOOTER" x="505" y="22.5" width="47" height="18" />
+                <text id="165:909" name="FOOTER" x="500" y="22.5" width="52" height="18" />
               </frame>
             </frame>
           </frame>
@@ -2261,7 +2243,7 @@
     <frame id="165:911" name="13 · 栅格与页面 Grid" x="72" y="1027" width="1200" height="413">
       <frame id="165:912" name="响应式栅格" x="0" y="0" width="1200" height="36">
         <text id="165:913" name="响应式栅格" x="0" y="0" width="140" height="36" />
-        <text id="165:914" name="13   /   Grid     ·     延用 Bencher 的 4 组断点，仅压缩示意列宽，边距与栏距为原值" x="690" y="6.5" width="510" height="23" />
+        <text id="165:914" name="13   /   Grid     ·     延用 Bencher 的 4 组断点，仅压缩示意列宽，边距与栏距为原值" x="685" y="6.5" width="515" height="23" />
       </frame>
       <frame id="165:915" name="断点与变量" x="0" y="56" width="1200" height="357">
         <frame id="165:916" name="列标题" x="0" y="0" width="1200" height="40">
@@ -2275,16 +2257,16 @@
         <frame id="165:923" name="桌面" x="0" y="41" width="1200" height="78">
           <frame id="165:924" name="桌面" x="0" y="16" width="166" height="46">
             <text id="165:925" name="桌面" x="0" y="0" width="32" height="24" />
-            <text id="165:926" name="≥ 1200 px" x="0" y="28" width="71" height="18" />
+            <text id="165:926" name="≥ 1200 px" x="0" y="28" width="62" height="18" />
           </frame>
           <text id="165:927" name="24" x="186" y="28" width="54" height="22" />
           <frame id="165:928" name="grid/margin" x="260" y="17" width="146" height="44">
-            <text id="165:929" name="24 px" x="0" y="0" width="42" height="22" />
-            <text id="165:930" name="grid/margin" x="0" y="26" width="87" height="18" />
+            <text id="165:929" name="24 px" x="0" y="0" width="37" height="22" />
+            <text id="165:930" name="grid/margin" x="0" y="26" width="73" height="18" />
           </frame>
           <frame id="165:931" name="grid/gutter" x="426" y="17" width="146" height="44">
-            <text id="165:932" name="16 px" x="0" y="0" width="42" height="22" />
-            <text id="165:933" name="grid/gutter" x="0" y="26" width="87" height="18" />
+            <text id="165:932" name="16 px" x="0" y="0" width="35" height="22" />
+            <text id="165:933" name="grid/gutter" x="0" y="26" width="68" height="18" />
           </frame>
           <frame id="165:934" name="桌面 · 24 列" x="592" y="19" width="608" height="40">
             <rounded-rectangle id="165:935" name="列 1" x="24" y="0" width="8" height="40" />
@@ -2317,16 +2299,16 @@
         <frame id="165:960" name="小桌面" x="0" y="120" width="1200" height="78">
           <frame id="165:961" name="小桌面" x="0" y="16" width="166" height="46">
             <text id="165:962" name="小桌面" x="0" y="0" width="48" height="24" />
-            <text id="165:963" name="992 – 1199 px" x="0" y="28" width="103" height="18" />
+            <text id="165:963" name="992 – 1199 px" x="0" y="28" width="87" height="18" />
           </frame>
           <text id="165:964" name="12" x="186" y="28" width="54" height="22" />
           <frame id="165:965" name="grid/margin" x="260" y="17" width="146" height="44">
-            <text id="165:966" name="24 px" x="0" y="0" width="42" height="22" />
-            <text id="165:967" name="grid/margin" x="0" y="26" width="87" height="18" />
+            <text id="165:966" name="24 px" x="0" y="0" width="37" height="22" />
+            <text id="165:967" name="grid/margin" x="0" y="26" width="73" height="18" />
           </frame>
           <frame id="165:968" name="grid/gutter" x="426" y="17" width="146" height="44">
-            <text id="165:969" name="16 px" x="0" y="0" width="42" height="22" />
-            <text id="165:970" name="grid/gutter" x="0" y="26" width="87" height="18" />
+            <text id="165:969" name="16 px" x="0" y="0" width="35" height="22" />
+            <text id="165:970" name="grid/gutter" x="0" y="26" width="68" height="18" />
           </frame>
           <frame id="165:971" name="小桌面 · 12 列" x="592" y="19" width="608" height="40">
             <rounded-rectangle id="165:972" name="列 1" x="24" y="0" width="32" height="40" />
@@ -2347,16 +2329,16 @@
         <frame id="165:985" name="平板" x="0" y="199" width="1200" height="78">
           <frame id="165:986" name="平板" x="0" y="16" width="166" height="46">
             <text id="165:987" name="平板" x="0" y="0" width="32" height="24" />
-            <text id="165:988" name="768 – 991 px" x="0" y="28" width="95" height="18" />
+            <text id="165:988" name="768 – 991 px" x="0" y="28" width="80" height="18" />
           </frame>
           <text id="165:989" name="12" x="186" y="28" width="54" height="22" />
           <frame id="165:990" name="grid/margin-sm" x="260" y="17" width="146" height="44">
-            <text id="165:991" name="16 px" x="0" y="0" width="42" height="22" />
-            <text id="165:992" name="grid/margin-sm" x="0" y="26" width="111" height="18" />
+            <text id="165:991" name="16 px" x="0" y="0" width="35" height="22" />
+            <text id="165:992" name="grid/margin-sm" x="0" y="26" width="97" height="18" />
           </frame>
           <frame id="165:993" name="grid/gutter-md" x="426" y="17" width="146" height="44">
-            <text id="165:994" name="12 px" x="0" y="0" width="42" height="22" />
-            <text id="165:995" name="grid/gutter-md" x="0" y="26" width="111" height="18" />
+            <text id="165:994" name="12 px" x="0" y="0" width="35" height="22" />
+            <text id="165:995" name="grid/gutter-md" x="0" y="26" width="94" height="18" />
           </frame>
           <frame id="165:996" name="平板 · 12 列" x="592" y="19" width="608" height="40">
             <rounded-rectangle id="165:997" name="列 1" x="16" y="0" width="37" height="40" />
@@ -2377,16 +2359,16 @@
         <frame id="165:1010" name="手机" x="0" y="278" width="1200" height="78">
           <frame id="165:1011" name="手机" x="0" y="16" width="166" height="46">
             <text id="165:1012" name="手机" x="0" y="0" width="32" height="24" />
-            <text id="165:1013" name="&lt; 768 px" x="0" y="28" width="63" height="18" />
+            <text id="165:1013" name="&lt; 768 px" x="0" y="28" width="55" height="18" />
           </frame>
           <text id="165:1014" name="6" x="186" y="28" width="54" height="22" />
           <frame id="165:1015" name="grid/margin-sm" x="260" y="17" width="146" height="44">
-            <text id="165:1016" name="16 px" x="0" y="0" width="42" height="22" />
-            <text id="165:1017" name="grid/margin-sm" x="0" y="26" width="111" height="18" />
+            <text id="165:1016" name="16 px" x="0" y="0" width="35" height="22" />
+            <text id="165:1017" name="grid/margin-sm" x="0" y="26" width="97" height="18" />
           </frame>
           <frame id="165:1018" name="grid/gutter-sm" x="426" y="17" width="146" height="44">
-            <text id="165:1019" name="8 px" x="0" y="0" width="34" height="22" />
-            <text id="165:1020" name="grid/gutter-sm" x="0" y="26" width="111" height="18" />
+            <text id="165:1019" name="8 px" x="0" y="0" width="29" height="22" />
+            <text id="165:1020" name="grid/gutter-sm" x="0" y="26" width="92" height="18" />
           </frame>
           <frame id="165:1021" name="手机 · 6 列" x="592" y="19" width="608" height="40">
             <rounded-rectangle id="165:1022" name="列 1" x="16" y="0" width="89.33333587646484" height="40" />
@@ -2407,22 +2389,22 @@
       <frame id="165:1032" name="使用原则" x="0" y="52" width="1200" height="126">
         <frame id="165:1033" name="按断点选变量" x="24" y="24" width="362.6666564941406" height="78">
           <frame id="165:1034" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="165:1035" name="01" x="0" y="1" width="17" height="22" />
-            <text id="165:1036" name="按断点选变量" x="27" y="0" width="96" height="24" />
+            <text id="165:1035" name="01" x="0" y="1" width="16" height="22" />
+            <text id="165:1036" name="按断点选变量" x="26" y="0" width="96" height="24" />
           </frame>
           <text id="165:1037" name="在 Figma 中按设计宽度切换 grid 变量。桌面两档仅列数不同，平板和手机同时调整栏距。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
         <frame id="165:1038" name="窄屏先重排内容" x="418.6666564941406" y="24" width="362.6666564941406" height="78">
           <frame id="165:1039" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="165:1040" name="02" x="0" y="1" width="17" height="22" />
-            <text id="165:1041" name="窄屏先重排内容" x="27" y="0" width="112" height="24" />
+            <text id="165:1040" name="02" x="0" y="1" width="18" height="22" />
+            <text id="165:1041" name="窄屏先重排内容" x="28" y="0" width="112" height="24" />
           </frame>
           <text id="165:1042" name="左右空间不足时先换行或改单列。保留图文关系和可点击区域，不把所有数值等比缩小。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
         <frame id="165:1043" name="紧凑场景局部调整" x="813.3333129882812" y="24" width="362.6666564941406" height="78">
           <frame id="165:1044" name="标题" x="0" y="0" width="362.6666564941406" height="24">
-            <text id="165:1045" name="03" x="0" y="1" width="17" height="22" />
-            <text id="165:1046" name="紧凑场景局部调整" x="27" y="0" width="128" height="24" />
+            <text id="165:1045" name="03" x="0" y="1" width="18" height="22" />
+            <text id="165:1046" name="紧凑场景局部调整" x="28" y="0" width="128" height="24" />
           </frame>
           <text id="165:1047" name="密集数据区选表格、列表或卡片的小尺寸。页头、表单及其他容器继续使用各自的规则。" x="0" y="32" width="362.6666564941406" height="46" />
         </frame>
@@ -2432,7 +2414,7 @@
       <rounded-rectangle id="165:1049" name="分隔线" x="0" y="0" width="1200" height="1" />
       <frame id="165:1050" name="参考" x="0" y="17" width="1200" height="23">
         <text id="165:1051" name="本页为布局规范示例。已有组件保留内部尺寸，场景变量用于组合与新增布局。" x="0" y="0" width="490" height="23" />
-        <text id="165:1052" name="Ant v6 · Grid  ↗" x="1065" y="0.5" width="135" height="22" />
+        <text id="165:1052" name="Ant v6 · Grid  ↗" x="1096" y="0.5" width="104" height="22" />
       </frame>
     </frame>
   </frame>

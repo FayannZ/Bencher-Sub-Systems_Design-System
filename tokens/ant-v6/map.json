@@ -17,8 +17,8 @@
           "label": "colorPrimaryBg",
           "description": "Light background color of primary color, usually used for weak visual level selection state",
           "values": {
-            "Light": "#e6f4ff",
-            "Dark": "#15325b"
+            "Light": "#E6F4FF",
+            "Dark": "#16294A"
           }
         },
         {
@@ -27,8 +27,8 @@
           "label": "colorPrimaryBgHover",
           "description": "The hover state color corresponding to the light background color of the primary color.",
           "values": {
-            "Light": "#bae0ff",
-            "Dark": "#15417e"
+            "Light": "#BAE0FF",
+            "Dark": "#1E355B"
           }
         },
         {
@@ -37,8 +37,8 @@
           "label": "colorPrimaryBorder",
           "description": "The stroke color under the main color gradient, used on the stroke of components such as Slider.",
           "values": {
-            "Light": "#91caff",
-            "Dark": "#15325b"
+            "Light": "#91CAFF",
+            "Dark": "#568BE8"
           }
         },
         {
@@ -47,8 +47,8 @@
           "label": "colorPrimaryBorderHover",
           "description": "The hover state of the stroke color under the main color gradient, which will be used when the stroke Hover of components such as Slider and Button.",
           "values": {
-            "Light": "#69b1ff",
-            "Dark": "#15417e"
+            "Light": "#69B1FF",
+            "Dark": "#74A5FF"
           }
         },
         {
@@ -57,18 +57,18 @@
           "label": "colorPrimaryHover",
           "description": "Hover state under the main color gradient.",
           "values": {
-            "Light": "#4096ff",
-            "Dark": "#3c89e8"
+            "Light": "#4096FF",
+            "Dark": "#A8C7FF"
           }
         },
         {
           "id": "2:27693",
           "name": "colorPrimaryBase",
           "label": "colorPrimaryBase",
-          "description": "The brand color is one of the most intuitive visual elements that reflects product characteristics and communication concepts, and is used for the main color tone, main buttons, main icons, main text, etc. of the product.",
+          "description": "Light uses identity/blue. Dark uses colorPrimaryDark, a 50% sRGB mix of #1769FF and white. Brand marks retain the original blue.",
           "values": {
-            "Light": "#1769ff",
-            "Dark": "#1769ff"
+            "Light": "#1769FF",
+            "Dark": "#8BB4FF"
           }
         },
         {
@@ -77,8 +77,8 @@
           "label": "colorPrimaryActive",
           "description": "Dark active state under the main color gradient.",
           "values": {
-            "Light": "#0958d9",
-            "Dark": "#1554ad"
+            "Light": "#0958D9",
+            "Dark": "#74A5FF"
           }
         },
         {
@@ -87,8 +87,8 @@
           "label": "colorPrimaryTextHover",
           "description": "Hover state of text color under the main color gradient.",
           "values": {
-            "Light": "#4096ff",
-            "Dark": "#3c89e8"
+            "Light": "#4096FF",
+            "Dark": "#A8C7FF"
           }
         },
         {
@@ -97,8 +97,8 @@
           "label": "colorPrimaryText",
           "description": "Text color under the main color gradient.",
           "values": {
-            "Light": "#1769ff",
-            "Dark": "#1769ff"
+            "Light": "#1769FF",
+            "Dark": "#8BB4FF"
           }
         },
         {
@@ -107,8 +107,8 @@
           "label": "colorPrimaryTextActive",
           "description": "Active state of text color under the main color gradient.",
           "values": {
-            "Light": "#0958d9",
-            "Dark": "#1554ad"
+            "Light": "#0958D9",
+            "Dark": "#74A5FF"
           }
         },
         {
@@ -831,13 +831,23 @@
           }
         },
         {
+          "id": "232:1221",
+          "name": "borderRadiusZero",
+          "label": "borderRadiusZero",
+          "description": "Square corners for flush edges and horizontal menus.",
+          "values": {
+            "Light": "0",
+            "Dark": "0"
+          }
+        },
+        {
           "id": "2:29212",
           "name": "borderRadiusXS",
           "label": "borderRadiusXS",
           "description": "XS size border radius, used in some small border radius components, such as Segmented, Arrow and other components with small border radius.",
           "values": {
-            "Light": "2",
-            "Dark": "2"
+            "Light": "4",
+            "Dark": "4"
           }
         },
         {
@@ -846,48 +856,48 @@
           "label": "borderRadiusSM",
           "description": "SM size border radius, used in small size components, such as Button, Input, Select and other input components in small size",
           "values": {
-            "Light": "4",
-            "Dark": "4"
+            "Light": "6",
+            "Dark": "6"
           }
         },
         {
           "id": "2:29238",
           "name": "borderRadiusLG",
           "label": "borderRadiusLG",
-          "description": "LG size border radius, used in some large border radius components, such as Card, Modal and other components.",
-          "values": {
-            "Light": "8",
-            "Dark": "8"
-          }
-        },
-        {
-          "id": "2:29251",
-          "name": "borderRadiusXL",
-          "label": "borderRadiusXL",
-          "description": "LG size border radius, used in some large border radius components, such as Card, Modal and other components.",
-          "values": {
-            "Light": "12",
-            "Dark": "12"
-          }
-        },
-        {
-          "id": "2:29264",
-          "name": "borderRadiusXXL",
-          "label": "borderRadiusXXL",
-          "description": "LG size border radius, used in some large border radius components, such as Card, Modal and other components.",
+          "description": "Small cards, dialogs, table header corners and floating surfaces.",
           "values": {
             "Light": "16",
             "Dark": "16"
           }
         },
         {
+          "id": "2:29251",
+          "name": "borderRadiusXL",
+          "label": "borderRadiusXL",
+          "description": "Standard cards and other extra-large rounded surfaces.",
+          "values": {
+            "Light": "20",
+            "Dark": "20"
+          }
+        },
+        {
+          "id": "2:29264",
+          "name": "borderRadiusXXL",
+          "label": "borderRadiusXXL",
+          "description": "Large cards and large content surfaces. Use Full for pill shapes.",
+          "values": {
+            "Light": "24",
+            "Dark": "24"
+          }
+        },
+        {
           "id": "2:29277",
           "name": "borderRadiusOuter",
           "label": "borderRadiusOuter",
-          "description": "Outer border radius",
+          "description": "Outer corner radius (6 px).",
           "values": {
-            "Light": "4",
-            "Dark": "4"
+            "Light": "borderRadiusSM",
+            "Dark": "borderRadiusSM"
           }
         },
         {

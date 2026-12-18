@@ -1,6 +1,6 @@
 {
   "pageId": "2:75730",
-  "pageName": "Ant v6 · Message",
+  "pageName": "28 · 全局提示 Message",
   "components": [
     {
       "id": "2:86780",
@@ -31,7 +31,7 @@
           "values": {
             "Type": "default"
           },
-          "width": 143,
+          "width": 142,
           "height": 40,
           "description": "import { message } from 'antd';\n\nmessage.info('This is a message');",
           "style": 0
@@ -55,7 +55,7 @@
           "values": {
             "Type": "info"
           },
-          "width": 171,
+          "width": 170,
           "height": 40,
           "description": "import { message } from 'antd';\n\nmessage.info('This is a info message');",
           "style": 0
@@ -67,7 +67,7 @@
           "values": {
             "Type": "success"
           },
-          "width": 227,
+          "width": 228,
           "height": 40,
           "description": "import { message } from 'antd';\n\nmessage.success('This is a success message');",
           "style": 0
@@ -91,7 +91,7 @@
           "values": {
             "Type": "warning"
           },
-          "width": 226,
+          "width": 227,
           "height": 40,
           "description": "import { message } from 'antd';\n\nmessage.warning('This is a warning message');",
           "style": 0
@@ -103,7 +103,7 @@
         "type": "COMPONENT",
         "x": 24,
         "y": 24,
-        "width": 143,
+        "width": 142,
         "height": 40,
         "style": 0,
         "children": [
@@ -113,7 +113,7 @@
             "type": "TEXT",
             "x": 12,
             "y": 9,
-            "width": 119,
+            "width": 118,
             "height": 22,
             "style": 1,
             "runs": [
@@ -123,11 +123,11 @@
                 "end": 18,
                 "fontSize": 14,
                 "fontName": {
-                  "family": "SF Pro",
+                  "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "wght": 400,
-                    "wdth": 100
+                    "slnt": 0,
+                    "wght": 400
                   }
                 },
                 "textDecoration": "NONE",
@@ -158,7 +158,21 @@
                     }
                   }
                 ],
-                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:240:124990"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                  }
+                }
               }
             ]
           }
@@ -208,11 +222,11 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
-      "cornerRadius": 8,
-      "topLeftRadius": 8,
-      "topRightRadius": 8,
-      "bottomLeftRadius": 8,
-      "bottomRightRadius": 8,
+      "cornerRadius": 16,
+      "topLeftRadius": 16,
+      "topRightRadius": 16,
+      "bottomLeftRadius": 16,
+      "bottomRightRadius": 16,
       "effects": [
         {
           "type": "DROP_SHADOW",
@@ -292,19 +306,19 @@
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:e217cc0bfb98d5f2c24bf8959fed9f84da14ad1f/4213:11"
+          "id": "VariableID:228:766"
         },
         "topRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:e217cc0bfb98d5f2c24bf8959fed9f84da14ad1f/4213:11"
+          "id": "VariableID:228:766"
         },
         "bottomLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:e217cc0bfb98d5f2c24bf8959fed9f84da14ad1f/4213:11"
+          "id": "VariableID:228:766"
         },
         "bottomRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:e217cc0bfb98d5f2c24bf8959fed9f84da14ad1f/4213:11"
+          "id": "VariableID:228:766"
         },
         "fills": [
           {
@@ -344,7 +358,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
       "boundVariables": {
         "fills": [
           {
@@ -361,7 +375,7 @@
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+            "id": "VariableID:240:124990"
           }
         ],
         "fontWeight": [

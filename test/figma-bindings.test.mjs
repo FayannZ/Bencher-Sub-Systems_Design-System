@@ -1,0 +1,84 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import { designPage } from "../scripts/component-metrics.mjs";
+import { contentHash } from "../scripts/verify-layers.mjs";
+
+const json = path => JSON.parse(readFileSync(new URL("../" + path, import.meta.url)));
+const typography = json("tokens/typography.json");
+const card = json("tokens/card.json");
+const brand = json("tokens/brand.json");
+const aliases = new Map([...card.variables, ...brand.variables].map(v => [v.id, v]));
+function paint(v, mode) {
+  const value = v.valuesByMode[mode];
+  if (value.type !== "VARIABLE_ALIAS") return value;
+  const target = aliases.get(value.id);
+  const targetMode = mode === card.collection.modes[1].modeId ? 1 : 0;
+  return paint(target, target.valuesByMode[mode] ? mode : brand.collection.modes[targetMode].modeId);
+}
+const rgb = c => [c.r, c.g, c.b].map(n => Math.round(n * 255)).join(",");
+const allowed = new Map([...aliases.values()].filter(v => v.type === "COLOR").map(v =>
+  [v.id, Object.keys(v.valuesByMode).map(mode => rgb(paint(v, mode)))]
+));
+
+test("all text ranges use the correct language binding and local paints resolve to a swatch", () => {
+  const face = lang => typography.variables.find(v => v.name === "fontFamily/" + lang);
+  for (const page of json("figma/pages.json").pages) {
+    const { layers, styles } = json(page.nodeSnapshot);
+    for (const layer of layers) {
+      if (layer.type !== "TEXT") continue;
+      let offset = 0;
+      for (const run of layer.runs) {
+        assert.equal(run.start, offset, layer.id);
+        offset = run.end;
+        const text = layer.text.slice(run.start, run.end);
+        const style = styles[run.style];
+        function check(lang) {
+          const v = face(lang);
+          assert.equal(style.boundVariables?.fontFamily?.id, v.id, layer.id);
+          assert.equal(style.fontName.family, v.valuesByMode[typography.collection.defaultModeId], layer.id);
+        }
+        if (/[\p{Script=Han}\u3000-\u303f\uff01-\uff60]/u.test(text)) check("Chinese");
+        if (/[A-Za-z]/.test(text)) check("English");
+      }
+      assert.equal(offset, layer.text.length, layer.id);
+    }
+    for (const style of styles) {
+      for (const key of ["fills", "strokes", "effects"]) {
+        for (const p of style[key] ?? []) {
+          const id = p.boundVariables?.color?.id;
+          if (allowed.has(id)) assert.ok(allowed.get(id).includes(rgb(p.color)), page.name + " " + id);
+        }
+      }
+    }
+  }
+});
+
+test("Card and Card Inner variants retain the corresponding radius, border and effect", () => {
+  const page = designPage("ant-card");
+  for (const name of ["Card", "Card Inner"]) {
+    const variants = page.components.find(c => c.name === name).variants;
+    assert.equal(variants.length, 12);
+    for (const { id, values: { Size, Bordered, Hover } } of variants) {
+      const style = page.styles[page.nodes.get(id).style];
+      const [key, radius] = { small: ["sm", 16], medium: ["md", 20], large: ["lg", 24] }[Size];
+      const effect = "Card/" + key + "/" + (Hover === "True" ? "hover" : "default");
+      assert.equal(style.cornerRadius, radius, id);
+      assert.equal(Boolean(style.strokes?.length), Bordered === "True", id);
+      assert.equal(style.effectStyleId, card.styles.find(s => s.name === effect).id, id);
+    }
+  }
+});
+
+test("resolved snapshot checksums detect hidden text edits despite identical structural IDs", () => {
+  function hash(index, family) {
+    const digest = contentHash();
+    const styles = [{ opacity: 1 }];
+    styles[index] = { fontName: { family } };
+    digest.append({ id: "I1:2;3:4", parent: "1:2", visible: false, style: 0,
+      runs: [{ start: 0, end: 1, style: index }] }, styles);
+    return digest.hex();
+  }
+  assert.equal(hash(1, "Inter"), hash(2, "Inter"));
+  assert.notEqual(hash(1, "Inter"), hash(1, "Geist"));
+});

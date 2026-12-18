@@ -4,6 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { metrics, designPage, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
 import { bencherEffects } from "./surface-effects.mjs";
 import { bencherSpacing, gridLength, spacingCss } from "./spacing.mjs";
+import { libraryCss, fontStack, brandValue, cardValue } from "./library.mjs";
 
 const root = new URL("../", import.meta.url);
 function readRows(table) {
@@ -16,7 +17,14 @@ const globals = ["colors", "seed", "map", "alias"].flatMap(readRows);
 const componentRows = readRows("components").filter(row =>
   row.name !== "Button/groupBorderColor"
 );
+// Custom Card sizes, effects and surface tokens use the DS stylesheet.
+const nativeCard = new Set(["actionsBg", "actionsLiMargin", "bodyPadding", "bodyPaddingSM",
+  "extraColor", "headerBg", "headerFontSize", "headerFontSizeSM", "headerHeight", "headerHeightSM",
+  "headerPadding", "headerPaddingSM", "tabsMarginBottom"]);
 const definitions = new Map([...globals, ...componentRows].map(row => [row.name, row.values]));
+
+definitions.set("colorOnPrimary", Object.fromEntries(
+  ["Light", "Dark"].map(mode => [mode, brandValue("colorOnPrimary", mode)])));
 
 // The export stores surface elevation on the modal's default layer rather than in the token table.
 const modals = JSON.parse(readFileSync(new URL("components/ant-modal.json", root), "utf8"));
@@ -34,7 +42,8 @@ definitions.set("boxShadow", { Light: elevation, Dark: elevation });
 const lengths = {
   "space-1": "sizeXXS", "space-2": "sizeXS", "space-3": "sizeSM", "space-4": "size",
   "space-5": "sizeMD", "space-6": "sizeLG", "space-8": "sizeXL", "space-12": "sizeXXL",
-  "radius-xs": "borderRadiusXS", "radius-sm": "borderRadiusSM", "radius": "borderRadius",
+  "radius-zero": "borderRadiusZero", "radius-xl": "borderRadiusXL", "radius-xxl": "borderRadiusXXL",
+  "radius-outer": "borderRadiusOuter", "radius-xs": "borderRadiusXS", "radius-sm": "borderRadiusSM", "radius": "borderRadius",
   "radius-lg": "borderRadiusLG", "radius-pill": "borderRadiusFull",
   "font-size-sm": "fontSizeSM", "font-size": "fontSize", "font-size-lg": "fontSizeLG",
   "font-size-h1": "fontSizeHeading1", "font-size-h2": "fontSizeHeading2", "font-size-h3": "fontSizeHeading3",
@@ -43,7 +52,7 @@ const lengths = {
   "sidebar-width": "layout/sidebarWidthMD",
 };
 const values = {
-  "color-primary": "colorPrimary", "color-primary-hover": "colorPrimaryHover", "color-primary-active": "colorPrimaryActive",
+  "color-on-primary": "colorOnPrimary", "color-primary": "colorPrimary", "color-primary-hover": "colorPrimaryHover", "color-primary-active": "colorPrimaryActive",
   "color-success": "colorSuccess", "color-warning": "colorWarning", "color-error": "colorError", "color-info": "colorInfo",
   "color-text": "colorText", "color-text-secondary": "colorTextSecondary", "color-text-disabled": "colorTextDisabled",
   "color-bg-layout": "colorBgLayout", "color-bg-container": "colorBgContainer", "color-bg-elevated": "colorBgElevated",
@@ -57,8 +66,8 @@ const values = {
 // Only AntD global tokens belong under ThemeConfig.token. Layout/sidebarWidthMD and
 // borderRadiusFull are Figma-only. Component overrides are emitted in their own namespaces.
 const globalKeys = [
-  ...Object.values(lengths).filter(name => !["layout/sidebarWidthMD", "borderRadiusFull"].includes(name)),
-  ...Object.values(values).filter(name => !name.includes("/")),
+  ...Object.values(lengths).filter(name => !["layout/sidebarWidthMD", "borderRadiusFull", "borderRadiusZero", "borderRadiusXL", "borderRadiusXXL"].includes(name)),
+  ...Object.values(values).filter(name => !name.includes("/") && name !== "colorOnPrimary"),
   "colorLink", "colorLinkHover", "colorLinkActive", "colorBgBase", "colorTextBase",
   "colorTextTertiary", "colorTextQuaternary", "colorFill", "colorFillSecondary", "colorFillTertiary",
   "colorFillQuaternary", "colorPrimaryBg", "colorPrimaryBgHover", "colorPrimaryBorder",
@@ -70,7 +79,7 @@ const globalKeys = [
   "marginXXS", "marginXS", "marginSM", "margin", "marginMD", "marginLG", "marginXL", "marginXXL",
   "lineHeightSM", "lineHeightLG", "lineHeightHeading3", "screenXS", "screenXSMin",
   "colorBgBlur", "colorSplit", "colorHighlight", "colorErrorOutline", "colorWarningOutline",
-  "colorBgSolidActive", "controlOutline",
+  "controlItemBgActive", "controlItemBgActiveHover", "colorBgSolidActive", "controlOutline",
 ];
 
 function resolve(name, mode, path = []) {
@@ -86,9 +95,9 @@ function resolve(name, mode, path = []) {
   }
   if (definitions.has(raw)) return resolve(raw, mode, [...path, name]);
   if (name === "fontFamily" || name === "fontFamilyCode") {
-    const fallback = name === "fontFamily" ? 'system-ui, "Noto Sans SC", sans-serif' : "ui-monospace, monospace";
-    return raw.includes(",") ? raw : `${JSON.stringify(raw)}, ${fallback}`;
+    return fontStack;
   }
+  if (/^-?\d+(\.\d+)?\s*px$/.test(raw) && name.startsWith("Card/")) return parseFloat(raw);
   if (/^-?\d+(\.\d+)?$/.test(raw)) return Number(raw);
   if (!["none", "unset", "auto", "transparent"].includes(raw) && /^[a-z][\w/]*$/i.test(raw)) throw new Error(`Unresolved token ${raw} in ${name}`);
   return raw;
@@ -101,6 +110,7 @@ function makeTheme(mode) {
   const components = {};
   for (const row of componentRows) {
     const [group, key] = row.name.split("/");
+    if ((group === "Card" && !nativeCard.has(key)) || row.name === "Typography/codeBorderRadius") continue;
     // These compound controls use their underlying AntD component's token namespace.
     const component = ({ AutoComplete: "Select", TimePicker: "DatePicker" })[group] ?? group;
     components[component] ??= {};
@@ -113,6 +123,13 @@ function makeTheme(mode) {
     components[component][tokenKey] = resolved;
   }
   for (const [name, measured] of Object.entries(metrics)) Object.assign(components[name], measured);
+  Object.assign(components.Card, {
+    borderRadiusLG: cardValue("radius/md", mode),
+    colorBgContainer: cardValue("surface/base", mode),
+    colorBorderSecondary: cardValue("stroke/border", mode),
+    colorText: cardValue("text/body", mode),
+    colorTextHeading: cardValue("text/title", mode),
+  });
   return { token, components };
 }
 
@@ -140,6 +157,7 @@ function cssVariables(mode) {
   return variables;
 }
 
+writeFileSync(new URL("styles/bencher.css", root), libraryCss);
 const light = cssVariables("Light");
 const dark = cssVariables("Dark");
 function cssBlock(selector, entries) {

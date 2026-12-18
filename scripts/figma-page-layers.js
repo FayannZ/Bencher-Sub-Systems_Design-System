@@ -23,7 +23,7 @@ async function readPageLayers(pageId, start, limit, anchor) {
     "maxLines", "paragraphIndent", "paragraphSpacing"
   ];
   const textFields = ["fontName", "fontSize", "lineHeight", "letterSpacing", "fills",
-    "textStyleId", "textCase", "textDecoration", "hyperlink", "listOptions", "indentation"];
+    "textStyleId", "textCase", "textDecoration", "hyperlink", "listOptions", "indentation", "boundVariables"];
   const styles = [];
   const styleIds = new Map();
   function intern(style) {
@@ -87,7 +87,17 @@ async function readPageLayers(pageId, start, limit, anchor) {
       const main = await n.getMainComponentAsync();
       if (main) row.source = { id: main.id, key: main.key, name: main.name };
       const properties = {};
-      for (const [key, prop] of Object.entries(n.componentProperties)) {
+      let props;
+      try {
+        props = n.componentProperties;
+      } catch {
+        // Some sets do not expose properties until their defining page is loaded.
+        let owner = main;
+        while (owner && owner.type !== "PAGE") owner = owner.parent;
+        if (owner) await owner.loadAsync();
+        props = n.componentProperties;
+      }
+      for (const [key, prop] of Object.entries(props)) {
         const { preferredValues, ...rest } = prop;
         if (preferredValues?.length) rest.preferredValuesRef = intern(preferredValues);
         properties[key] = rest;

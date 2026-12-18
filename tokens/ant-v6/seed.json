@@ -15,7 +15,7 @@
           "id": "2:29779",
           "name": "colorPrimary",
           "label": "colorPrimary",
-          "description": "Brand color is one of the most direct visual elements to reflect the characteristics and communication of the product. After you have selected the brand color, we will automatically generate a complete color palette and assign it effective design semantics.",
+          "description": "Set Bencher · Brand to Light or Dark. Use colorPrimary for selected controls and colorLink for links. Use colorOnPrimary for text and icons on solid primary fills.",
           "values": {
             "Light": "colorPrimaryBase",
             "Dark": "colorPrimaryBase"
@@ -135,20 +135,20 @@
           "id": "2:30008",
           "name": "fontFamily",
           "label": "fontFamily",
-          "description": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+          "description": "Inter, 'Noto Sans SC', sans-serif",
           "values": {
-            "Light": "SF Pro",
-            "Dark": "SF Pro"
+            "Light": "Inter / Noto Sans SC",
+            "Dark": "Inter / Noto Sans SC"
           }
         },
         {
           "id": "2:30021",
           "name": "fontFamilyCode",
           "label": "fontFamilyCode",
-          "description": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace",
+          "description": "Inter, 'Noto Sans SC', sans-serif",
           "values": {
-            "Light": "SFMono-Regular",
-            "Dark": "SFMono-Regular"
+            "Light": "Inter / Noto Sans SC",
+            "Dark": "Inter / Noto Sans SC"
           }
         },
         {
@@ -187,8 +187,8 @@
           "label": "borderRadius",
           "description": "Border radius of base components",
           "values": {
-            "Light": "6",
-            "Dark": "6"
+            "Light": "10",
+            "Dark": "10"
           }
         },
         {

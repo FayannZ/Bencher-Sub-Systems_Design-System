@@ -17,8 +17,8 @@
           "label": "colorLink",
           "description": "Control the color of hyperlink.",
           "values": {
-            "Light": "#1769ff",
-            "Dark": "#1769ff"
+            "Light": "#1769FF",
+            "Dark": "#8BB4FF"
           }
         },
         {
@@ -287,8 +287,8 @@
           "label": "colorLinkHover",
           "description": "Control the color of hyperlink when hovering.",
           "values": {
-            "Light": "#69b1ff",
-            "Dark": "#15417e"
+            "Light": "#69B1FF",
+            "Dark": "#A8C7FF"
           }
         },
         {
@@ -297,8 +297,8 @@
           "label": "colorLinkActive",
           "description": "Control the color of hyperlink when clicked.",
           "values": {
-            "Light": "#0958d9",
-            "Dark": "#1554ad"
+            "Light": "#0958D9",
+            "Dark": "#74A5FF"
           }
         },
         {

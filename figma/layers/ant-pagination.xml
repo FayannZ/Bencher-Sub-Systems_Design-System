@@ -1,12 +1,12 @@
-<canvas id="2:75726" name="Ant v6 · Pagination" x="0" y="0" width="0" height="0">
+<canvas id="2:75726" name="24 · 分页 Pagination" x="0" y="0" width="0" height="0">
   <section id="2:82631" name="Pagination" x="0" y="0" width="1440" height="1600">
     <instance id="2:82632" name=".Component Cover" x="20" y="20" width="1400" height="274" />
     <frame id="2:82633" name=" " x="10" y="330" width="1420" height="1259">
       <frame id="2:82634" name="Pagination" x="80" y="80" width="874" height="1099">
         <symbol id="2:82635" name="More=False, Changer=False, Jumper=False, Simple=False, Disabled=False, Small=False" x="24" y="24" width="374" height="32" />
         <symbol id="2:82649" name="More=False, Changer=False, Jumper=False, Simple=False, Disabled=True, Small=False" x="24" y="80" width="374" height="32" />
-        <symbol id="2:82663" name="More=True, Changer=False, Jumper=False, Simple=False, Disabled=False, Small=False" x="24" y="136" width="534" height="32" />
-        <symbol id="2:82681" name="More=True, Changer=False, Jumper=False, Simple=False, Disabled=True, Small=False" x="24" y="192" width="534" height="32" />
+        <symbol id="2:82663" name="More=True, Changer=False, Jumper=False, Simple=False, Disabled=False, Small=False" x="24" y="136" width="542" height="32" />
+        <symbol id="2:82681" name="More=True, Changer=False, Jumper=False, Simple=False, Disabled=True, Small=False" x="24" y="192" width="542" height="32" />
         <symbol id="2:82699" name="More=False, Changer=False, Jumper=False, Simple=False, Disabled=False, Small=True" x="24" y="248" width="318" height="24" />
         <symbol id="2:82713" name="More=False, Changer=False, Jumper=False, Simple=False, Disabled=True, Small=True" x="24" y="296" width="318" height="24" />
         <symbol id="2:82727" name="More=True, Changer=False, Jumper=False, Simple=False, Disabled=False, Small=True" x="24" y="344" width="452" height="32" />
@@ -15,16 +15,70 @@
         <symbol id="2:82771" name="More=False, Changer=False, Jumper=False, Simple=True, Disabled=False, Small=True" x="24" y="504" width="148" height="24" />
         <symbol id="2:82779" name="More=False, Changer=False, Jumper=False, Simple=True, Disabled=True, Small=False" x="24" y="552" width="148" height="24" />
         <symbol id="2:82787" name="More=False, Changer=False, Jumper=False, Simple=True, Disabled=True, Small=True" x="24" y="600" width="148" height="24" />
-        <symbol id="2:82795" name="More=True, Changer=True, Jumper=False, Simple=False, Disabled=False, Small=False" x="24" y="648" width="643" height="32" />
-        <symbol id="2:82814" name="More=True, Changer=True, Jumper=False, Simple=False, Disabled=True, Small=False" x="24" y="704" width="643" height="32" />
-        <symbol id="2:82833" name="More=True, Changer=True, Jumper=True, Simple=False, Disabled=False, Small=False" x="24" y="760" width="813" height="32" />
-        <symbol id="2:82857" name="More=True, Changer=True, Jumper=True, Simple=False, Disabled=True, Small=False" x="24" y="816" width="785" height="32" />
-        <symbol id="2:82881" name="More=True, Changer=True, Jumper=False, Simple=False, Disabled=False, Small=True" x="24" y="872" width="553" height="32" />
-        <symbol id="2:82900" name="More=True, Changer=True, Jumper=False, Simple=False, Disabled=True, Small=True" x="24" y="928" width="553" height="32" />
-        <symbol id="2:82919" name="More=True, Changer=True, Jumper=True, Simple=False, Disabled=False, Small=True" x="24" y="984" width="695" height="32" />
-        <symbol id="2:82943" name="More=True, Changer=True, Jumper=True, Simple=False, Disabled=True, Small=True" x="24" y="1040" width="695" height="32" />
+        <symbol id="2:82795" name="More=True, Changer=True, Jumper=False, Simple=False, Disabled=False, Small=False" x="24" y="648" width="648" height="32" />
+        <symbol id="2:82814" name="More=True, Changer=True, Jumper=False, Simple=False, Disabled=True, Small=False" x="24" y="704" width="652" height="32" />
+        <symbol id="2:82833" name="More=True, Changer=True, Jumper=True, Simple=False, Disabled=False, Small=False" x="24" y="760" width="823" height="32" />
+        <symbol id="2:82857" name="More=True, Changer=True, Jumper=True, Simple=False, Disabled=True, Small=False" x="24" y="816" width="796" height="32" />
+        <symbol id="2:82881" name="More=True, Changer=True, Jumper=False, Simple=False, Disabled=False, Small=True" x="24" y="872" width="554" height="32" />
+        <symbol id="2:82900" name="More=True, Changer=True, Jumper=False, Simple=False, Disabled=True, Small=True" x="24" y="928" width="554" height="32" />
+        <symbol id="2:82919" name="More=True, Changer=True, Jumper=True, Simple=False, Disabled=False, Small=True" x="24" y="984" width="698" height="32" />
+        <symbol id="2:82943" name="More=True, Changer=True, Jumper=True, Simple=False, Disabled=True, Small=True" x="24" y="1040" width="698" height="32" />
       </frame>
     </frame>
   </section>
-  <section id="2:82967" name="Sub components" x="1640" y="0" width="1440" height="625" />
+  <section id="2:82967" name="Sub components" x="1640" y="0" width="1440" height="625">
+    <instance id="2:82968" name=".Component Cover" x="20" y="20" width="1400" height="128" />
+    <frame id="2:82969" name=" " x="10" y="184" width="1420" height="431">
+      <frame id="2:82970" name=".Pagination Item" x="80" y="80" width="227" height="271">
+        <symbol id="2:82971" name="State=default, Active=False, Small=False, Disabled=False" x="20" y="20" width="32" height="32" />
+        <symbol id="2:82973" name="State=default, Active=False, Small=False, Disabled=True" x="20" y="219" width="32" height="32" />
+        <symbol id="2:82975" name="State=default, Active=False, Small=True, Disabled=False" x="138" y="20" width="24" height="24" />
+        <symbol id="2:82977" name="State=default, Active=False, Small=True, Disabled=True" x="138" y="219" width="24" height="24" />
+        <symbol id="2:82979" name="State=default, Active=True, Small=False, Disabled=False" x="65" y="20" width="32" height="32" />
+        <symbol id="2:82981" name="State=default, Active=True, Small=False, Disabled=True" x="65" y="219" width="32" height="32" />
+        <symbol id="2:82983" name="State=default, Active=True, Small=True, Disabled=False" x="183" y="20" width="24" height="24" />
+        <symbol id="2:82985" name="State=default, Active=True, Small=True, Disabled=True" x="183" y="219" width="24" height="24" />
+        <symbol id="2:82987" name="State=hover, Active=False, Small=False, Disabled=False" x="20" y="72" width="32" height="32" />
+        <symbol id="2:82989" name="State=hover, Active=False, Small=True, Disabled=False" x="138" y="72" width="24" height="24" />
+        <symbol id="2:82991" name="State=hover, Active=True, Small=False, Disabled=False" x="65" y="72" width="32" height="32" />
+        <symbol id="2:82993" name="State=hover, Active=True, Small=True, Disabled=False" x="183" y="72" width="24" height="24" />
+        <symbol id="2:82995" name="State=active, Active=False, Small=False, Disabled=False" x="20" y="124" width="32" height="32" />
+        <symbol id="2:82997" name="State=active, Active=False, Small=True, Disabled=False" x="138" y="124" width="24" height="24" />
+      </frame>
+      <frame id="2:82999" name=".Pagination Arrow" x="387" y="80" width="380" height="216">
+        <symbol id="2:83000" name="State=default, Disabled=False, Prev=False, Small=False, Simple=False" x="20" y="20" width="32" height="32" />
+        <symbol id="2:83002" name="State=default, Disabled=False, Prev=False, Small=True, Simple=False" x="145" y="20" width="24" height="24" />
+        <symbol id="2:83004" name="State=default, Disabled=False, Prev=False, Small=True, Simple=True" x="272" y="20" width="32" height="24" />
+        <symbol id="2:83006" name="State=default, Disabled=False, Prev=True, Small=False, Simple=False" x="76" y="20" width="32" height="32" />
+        <symbol id="2:83008" name="State=default, Disabled=False, Prev=True, Small=True, Simple=False" x="201" y="20" width="24" height="24" />
+        <symbol id="2:83010" name="State=default, Disabled=False, Prev=True, Small=True, Simple=True" x="328" y="20" width="32" height="24" />
+        <symbol id="2:83012" name="State=default, Disabled=True, Prev=False, Small=False, Simple=False" x="20" y="164" width="32" height="32" />
+        <symbol id="2:83014" name="State=default, Disabled=True, Prev=False, Small=True, Simple=False" x="145" y="164" width="24" height="24" />
+        <symbol id="2:83016" name="State=default, Disabled=True, Prev=False, Small=True, Simple=True" x="272" y="164" width="32" height="24" />
+        <symbol id="2:83018" name="State=default, Disabled=True, Prev=True, Small=False, Simple=False" x="76" y="164" width="32" height="32" />
+        <symbol id="2:83020" name="State=default, Disabled=True, Prev=True, Small=True, Simple=False" x="201" y="164" width="24" height="24" />
+        <symbol id="2:83022" name="State=default, Disabled=True, Prev=True, Small=True, Simple=True" x="328" y="164" width="32" height="24" />
+        <symbol id="2:83024" name="State=hover, Disabled=False, Prev=False, Small=False, Simple=False" x="20" y="72" width="32" height="32" />
+        <symbol id="2:83026" name="State=hover, Disabled=False, Prev=False, Small=True, Simple=False" x="145" y="72" width="24" height="24" />
+        <symbol id="2:83028" name="State=hover, Disabled=False, Prev=False, Small=True, Simple=True" x="272" y="72" width="32" height="24" />
+        <symbol id="2:83030" name="State=hover, Disabled=False, Prev=True, Small=False, Simple=False" x="76" y="72" width="32" height="32" />
+        <symbol id="2:83032" name="State=hover, Disabled=False, Prev=True, Small=True, Simple=False" x="201" y="72" width="24" height="24" />
+        <symbol id="2:83034" name="State=hover, Disabled=False, Prev=True, Small=True, Simple=True" x="328" y="72" width="32" height="24" />
+        <symbol id="2:83036" name="State=active, Disabled=False, Prev=False, Small=False, Simple=False" x="20" y="124" width="32" height="32" />
+        <symbol id="2:83038" name="State=active, Disabled=False, Prev=False, Small=True, Simple=False" x="145" y="124" width="24" height="24" />
+        <symbol id="2:83040" name="State=active, Disabled=False, Prev=False, Small=True, Simple=True" x="272" y="124" width="32" height="24" />
+        <symbol id="2:83042" name="State=active, Disabled=False, Prev=True, Small=False, Simple=False" x="76" y="124" width="32" height="32" />
+        <symbol id="2:83044" name="State=active, Disabled=False, Prev=True, Small=True, Simple=False" x="201" y="124" width="24" height="24" />
+        <symbol id="2:83046" name="State=active, Disabled=False, Prev=True, Small=True, Simple=True" x="328" y="124" width="32" height="24" />
+      </frame>
+      <frame id="2:83048" name=".Pagination More" x="847" y="80" width="133" height="219">
+        <symbol id="2:83049" name="State=default, Prev=False, Small=False" x="20" y="20" width="36" height="32" />
+        <symbol id="2:83051" name="State=default, Prev=False, Small=True" x="20" y="128" width="24" height="32" />
+        <symbol id="2:83053" name="State=hover, Prev=False, Small=False" x="20" y="72" width="32" height="32" />
+        <symbol id="2:83055" name="State=hover, Prev=False, Small=True" x="20" y="167" width="24" height="32" />
+        <symbol id="2:83057" name="State=hover, Prev=True, Small=False" x="81" y="72" width="32" height="32" />
+        <symbol id="2:83059" name="State=hover, Prev=True, Small=True" x="87" y="167" width="24" height="32" />
+      </frame>
+    </frame>
+  </section>
 </canvas>

@@ -1,4 +1,4 @@
-<canvas id="2:75728" name="Ant v6 · DatePicker" x="0" y="0" width="0" height="0">
+<canvas id="2:75728" name="26 · 日期选择器 DatePicker" x="0" y="0" width="0" height="0">
   <section id="2:83695" name="DatePicker" x="0" y="-4.547473508864641e-13" width="3228" height="1486">
     <instance id="2:83696" name=".Component Cover" x="20" y="20" width="3185" height="274" />
     <frame id="2:83697" name=" " x="10" y="320" width="3208" height="1156">
@@ -108,5 +108,66 @@
       </frame>
     </frame>
   </section>
-  <section id="2:84192" name="Sub components" x="3428" y="-4.547473508864641e-13" width="2094" height="1169" />
+  <section id="2:84192" name="Sub components" x="3428" y="-4.547473508864641e-13" width="2094" height="1169">
+    <instance id="2:84193" name=".Component Cover" x="20" y="20" width="1400" height="128" />
+    <frame id="2:84194" name=" " x="10" y="174" width="2074" height="985">
+      <frame id="2:84195" name=".DatePicker item" x="80" y="80" width="680" height="320">
+        <symbol id="2:84196" name="Size=large, Disabled=False, Placeholder=False, Typing=False" x="20" y="20" width="200" height="40" />
+        <symbol id="2:84207" name="Size=default, Disabled=False, Placeholder=False, Typing=False" x="240" y="20" width="200" height="32" />
+        <symbol id="2:84218" name="Size=small, Disabled=False, Placeholder=False, Typing=False" x="460" y="20" width="200" height="24" />
+        <symbol id="2:84229" name="Size=large, Disabled=True, Placeholder=False, Typing=False" x="20" y="80" width="200" height="40" />
+        <symbol id="2:84240" name="Size=default, Disabled=True, Placeholder=False, Typing=False" x="240" y="80" width="200" height="32" />
+        <symbol id="2:84251" name="Size=small, Disabled=True, Placeholder=False, Typing=False" x="460" y="80" width="200" height="24" />
+        <symbol id="2:84262" name="Size=large, Disabled=False, Placeholder=True, Typing=False" x="20" y="140" width="200" height="40" />
+        <symbol id="2:84273" name="Size=default, Disabled=False, Placeholder=True, Typing=False" x="240" y="140" width="200" height="32" />
+        <symbol id="2:84284" name="Size=small, Disabled=False, Placeholder=True, Typing=False" x="460" y="140" width="200" height="24" />
+        <symbol id="2:84295" name="Size=large, Disabled=False, Placeholder=False, Typing=True" x="20" y="200" width="200" height="40" />
+        <symbol id="2:84308" name="Size=default, Disabled=False, Placeholder=False, Typing=True" x="240" y="200" width="200" height="32" />
+        <symbol id="2:84321" name="Size=small, Disabled=False, Placeholder=False, Typing=True" x="460" y="200" width="200" height="24" />
+        <symbol id="2:84334" name="Size=large, Disabled=False, Placeholder=True, Typing=True" x="20" y="260" width="200" height="40" />
+        <symbol id="2:84346" name="Size=default, Disabled=False, Placeholder=True, Typing=True" x="240" y="260" width="200" height="32" />
+        <symbol id="2:84358" name="Size=small, Disabled=False, Placeholder=True, Typing=True" x="460" y="260" width="200" height="24" />
+      </frame>
+      <frame id="2:84370" name=".Range Picker" x="840" y="80" width="1154" height="320">
+        <symbol id="2:84371" name="Size=large, Disabled=False, Placeholder=False, Typing=False" x="20" y="20" width="358" height="40" />
+        <symbol id="2:84389" name="Size=default, Disabled=False, Placeholder=False, Typing=False" x="398" y="20" width="358" height="32" />
+        <symbol id="2:84407" name="Size=small, Disabled=False, Placeholder=False, Typing=False" x="776" y="20" width="358" height="24" />
+        <symbol id="2:84425" name="Size=large, Disabled=True, Placeholder=False, Typing=False" x="20" y="80" width="358" height="40" />
+        <symbol id="2:84441" name="Size=default, Disabled=True, Placeholder=False, Typing=False" x="398" y="80" width="358" height="32" />
+        <symbol id="2:84457" name="Size=small, Disabled=True, Placeholder=False, Typing=False" x="776" y="80" width="358" height="24" />
+        <symbol id="2:84473" name="Size=large, Disabled=False, Placeholder=True, Typing=False" x="20" y="140" width="358" height="40" />
+        <symbol id="2:84489" name="Size=default, Disabled=False, Placeholder=True, Typing=False" x="398" y="140" width="358" height="32" />
+        <symbol id="2:84505" name="Size=small, Disabled=False, Placeholder=True, Typing=False" x="776" y="140" width="358" height="24" />
+        <symbol id="2:84521" name="Size=large, Disabled=False, Placeholder=False, Typing=True" x="20" y="200" width="358" height="40" />
+        <symbol id="2:84543" name="Size=default, Disabled=False, Placeholder=False, Typing=True" x="398" y="200" width="358" height="32" />
+        <symbol id="2:84565" name="Size=small, Disabled=False, Placeholder=False, Typing=True" x="776" y="200" width="358" height="24" />
+        <symbol id="2:84587" name="Size=large, Disabled=False, Placeholder=True, Typing=True" x="20" y="260" width="358" height="40" />
+        <symbol id="2:84607" name="Size=default, Disabled=False, Placeholder=True, Typing=True" x="398" y="260" width="358" height="32" />
+        <symbol id="2:84627" name="Size=small, Disabled=False, Placeholder=True, Typing=True" x="776" y="260" width="358" height="24" />
+      </frame>
+      <frame id="2:84647" name=".Picker Cell" x="80" y="701" width="204" height="204">
+        <symbol id="2:84648" name="State=default, Today=False, Range=False, Start=False, End=False, Disabled=False" x="24" y="24" width="36" height="36" />
+        <symbol id="2:84651" name="State=default, Today=False, Range=False, Start=False, End=False, Disabled=True" x="144" y="24" width="36" height="36" />
+        <symbol id="2:84654" name="State=default, Today=True, Range=False, Start=False, End=False, Disabled=False" x="84" y="24" width="36" height="36" />
+        <symbol id="2:84657" name="State=hover, Today=False, Range=False, Start=False, End=False, Disabled=False" x="24" y="84" width="36" height="36" />
+        <symbol id="2:84660" name="State=hover, Today=False, Range=True, Start=False, End=False, Disabled=False" x="24" y="144" width="36" height="36" />
+        <symbol id="2:84663" name="State=current, Today=False, Range=False, Start=False, End=False, Disabled=False" x="84" y="84" width="36" height="36" />
+        <symbol id="2:84666" name="State=current, Today=False, Range=True, Start=True, End=False, Disabled=False" x="84" y="144" width="36" height="36" />
+        <symbol id="2:84670" name="State=current, Today=False, Range=True, Start=False, End=True, Disabled=False" x="144" y="144" width="36" height="36" />
+      </frame>
+      <frame id="2:84674" name=".Picker Footer Range" x="80" y="480" width="328" height="141">
+        <symbol id="2:84675" name="Type=today" x="20" y="20" width="288" height="38" />
+        <symbol id="2:84677" name="Type=apply" x="20" y="80.5" width="288" height="38" />
+      </frame>
+      <frame id="2:84681" name=".Picker Cell Extra Footer" x="488" y="480" width="328" height="138">
+        <symbol id="2:84682" name="Content Type=Text" x="20" y="20" width="288" height="39" />
+        <symbol id="2:84684" name="Content Type=Slot" x="20" y="79" width="288" height="22" />
+      </frame>
+      <symbol id="2:84686" name=".Picker Footer" x="566" y="698" width="288" height="77" />
+      <frame id="2:84689" name=".Date Picker Preset Button" x="364" y="701" width="122" height="108">
+        <symbol id="2:84690" name="Hover=False" x="20" y="20" width="82" height="24" />
+        <symbol id="2:84693" name="Hover=True" x="20" y="64" width="82" height="24" />
+      </frame>
+    </frame>
+  </section>
 </canvas>

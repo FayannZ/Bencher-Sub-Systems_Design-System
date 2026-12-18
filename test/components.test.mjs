@@ -9,10 +9,12 @@ import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 
 test("native component pages keep their interactive APIs and compound members", () => {
   for (const name of ["Layout", "Row", "Col", "Input", "Table", "Form", "Modal", "Typography", "Menu",
-    "Tabs", "Select", "Card", "Tag", "Alert", "Pagination", "Checkbox", "DatePicker", "Switch", "message", "Empty"]) {
+    "Tabs", "Select", "Tag", "Alert", "Pagination", "Checkbox", "DatePicker", "Switch", "message", "Empty"]) {
     assert.equal(ds[name], native[name], name);
   }
   assert.equal(ds.Button.Group, native.Button.Group);
+  assert.equal(ds.Card.Meta, native.Card.Meta);
+  assert.equal(ds.Card.Grid, native.Card.Grid);
   assert.equal(ds.DataTable, native.Table);
   for (const component of [ds.Form.Item, ds.Input.Password, ds.DatePicker.RangePicker, ds.Checkbox.Group]) assert.ok(component);
   for (const theme of [bencherTheme, bencherDarkTheme]) {
@@ -97,4 +99,16 @@ test("Closed Job dimensions, default and CSS lengths follow the linked Figma var
     if (variant.id === family.defaultVariantId) assert.equal(markup, html(h(ds.EmptyImage, { type: "closed-job" })));
   }
   assert.ok(!html(h(ds.EmptyImage, { type: "simple" })).includes("data-bencher-empty-size"));
+});
+
+test("Card uses the smaller axis, with compact and group overrides", () => {
+  for (const [width, height, expected] of [
+    [319.9, 500, "small"], [800, 159.9, "small"], [320, 160, "medium"],
+    [640, 359.9, "medium"], [639.9, 360, "medium"], [640, 360, "large"],
+    [800, undefined, "medium"], [undefined, 100, "small"], [0, 0, "medium"],
+  ]) assert.equal(ds.cardSize({ width, height }), expected);
+  const large = { width: 800, height: 400 };
+  assert.equal(ds.cardSize({ ...large, inner: true }), "small");
+  assert.equal(ds.cardGroupSize([large, { ...large, dense: true }]), "small");
+  assert.equal(ds.cardGroupSize([large, {}]), "medium");
 });

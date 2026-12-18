@@ -38,7 +38,8 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
     assert.equal(theme.components.Layout.headerHeight, Number(value("Layout/headerHeight", mode)));
     const actual = antd.getDesignToken(theme);
     for (const [name, expected] of Object.entries(theme.token)) {
-      assert.equal(actual[name], expected, `AntD changed the exported ${mode} token ${name}`);
+      const normalize = value => /^#[0-9a-f]{6}$/i.test(value) ? value.toLowerCase() : value;
+      assert.equal(normalize(actual[name]), normalize(expected), `AntD changed the exported ${mode} token ${name}`);
     }
   });
 }

@@ -1,0 +1,347 @@
+<canvas id="228:761" name="06 · 圆角 Radius" x="0" y="0" width="0" height="0">
+  <frame id="229:36161" name="圆角尺度 · Radius scale" x="80" y="80" width="950" height="1651">
+    <text id="229:36162" name="品牌" x="46" y="46" width="185" height="21" />
+    <text id="229:36163" name="标题" x="46" y="83" width="234" height="61" />
+    <text id="229:36164" name="说明" x="46" y="160" width="858" height="25" />
+    <rounded-rectangle id="229:36165" name="分隔线" x="46" y="201" width="858" height="1" />
+    <frame id="229:36166" name="borderRadiusZero" x="46" y="218" width="858" height="54">
+      <rounded-rectangle id="229:36167" name="borderRadiusZero · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36168" name="borderRadiusZero 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36169" name="Token 名" x="0" y="0" width="149" height="25" />
+        <text id="229:36170" name="用途名" x="0" y="25" width="26" height="19" />
+      </frame>
+      <text id="229:36171" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36172" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36173" name="分隔线" x="46" y="288" width="858" height="1" />
+    <frame id="229:36174" name="borderRadiusXS" x="46" y="305" width="858" height="54">
+      <rounded-rectangle id="229:36175" name="borderRadiusXS · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36176" name="borderRadiusXS 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36177" name="Token 名" x="0" y="0" width="134" height="25" />
+        <text id="229:36178" name="用途名" x="0" y="25" width="26" height="19" />
+      </frame>
+      <text id="229:36179" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36180" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36181" name="分隔线" x="46" y="375" width="858" height="1" />
+    <frame id="229:36182" name="borderRadiusSM" x="46" y="392" width="858" height="54">
+      <rounded-rectangle id="229:36183" name="borderRadiusSM · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36184" name="borderRadiusSM 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36185" name="Token 名" x="0" y="0" width="138" height="25" />
+        <text id="229:36186" name="用途名" x="0" y="25" width="52" height="19" />
+      </frame>
+      <text id="229:36187" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36188" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36189" name="分隔线" x="46" y="462" width="858" height="1" />
+    <frame id="229:36190" name="borderRadius" x="46" y="479" width="858" height="54">
+      <rounded-rectangle id="229:36191" name="borderRadius · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36192" name="borderRadius 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36193" name="Token 名" x="0" y="0" width="111" height="25" />
+        <text id="229:36194" name="用途名" x="0" y="25" width="52" height="19" />
+      </frame>
+      <text id="229:36195" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36196" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36197" name="分隔线" x="46" y="549" width="858" height="1" />
+    <frame id="229:36198" name="borderRadiusLG" x="46" y="566" width="858" height="54">
+      <rounded-rectangle id="229:36199" name="borderRadiusLG · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36200" name="borderRadiusLG 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36201" name="Token 名" x="0" y="0" width="133" height="25" />
+        <text id="229:36202" name="用途名" x="0" y="25" width="78" height="19" />
+      </frame>
+      <text id="229:36203" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36204" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36205" name="分隔线" x="46" y="636" width="858" height="1" />
+    <frame id="229:36206" name="borderRadiusXL" x="46" y="653" width="858" height="54">
+      <rounded-rectangle id="229:36207" name="borderRadiusXL · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36208" name="borderRadiusXL 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36209" name="Token 名" x="0" y="0" width="132" height="25" />
+        <text id="229:36210" name="用途名" x="0" y="25" width="52" height="19" />
+      </frame>
+      <text id="229:36211" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36212" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36213" name="分隔线" x="46" y="723" width="858" height="1" />
+    <frame id="229:36214" name="borderRadiusXXL" x="46" y="740" width="858" height="54">
+      <rounded-rectangle id="229:36215" name="borderRadiusXXL · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36216" name="borderRadiusXXL 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36217" name="Token 名" x="0" y="0" width="144" height="25" />
+        <text id="229:36218" name="用途名" x="0" y="25" width="52" height="19" />
+      </frame>
+      <text id="229:36219" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36220" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36221" name="分隔线" x="46" y="810" width="858" height="1" />
+    <frame id="229:36222" name="borderRadiusOuter" x="46" y="827" width="858" height="54">
+      <rounded-rectangle id="229:36223" name="borderRadiusOuter · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36224" name="borderRadiusOuter 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36225" name="Token 名" x="0" y="0" width="158" height="25" />
+        <text id="229:36226" name="用途名" x="0" y="25" width="52" height="19" />
+      </frame>
+      <text id="229:36227" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36228" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36229" name="分隔线" x="46" y="897" width="858" height="1" />
+    <frame id="229:36230" name="borderRadiusFull" x="46" y="914" width="858" height="54">
+      <rounded-rectangle id="229:36231" name="borderRadiusFull · 圆角示例" x="0" y="0" width="94" height="54" />
+      <frame id="229:36232" name="borderRadiusFull 名称" x="114" y="5" width="228" height="44">
+        <text id="229:36233" name="Token 名" x="0" y="0" width="140" height="25" />
+        <text id="229:36234" name="用途名" x="0" y="25" width="39" height="19" />
+      </frame>
+      <text id="229:36235" name="数值" x="362" y="11" width="112" height="32" />
+      <text id="229:36236" name="说明" x="494" y="16" width="358" height="22" />
+    </frame>
+    <rounded-rectangle id="229:36237" name="分隔线" x="46" y="984" width="858" height="1" />
+    <text id="229:36422" name="主组件实样" x="46" y="1001" width="125" height="37" />
+    <text id="229:36423" name="实样说明" x="46" y="1054" width="858" height="22" />
+    <text id="229:36424" name="卡片 · 16 px" x="46" y="1092" width="122" height="22" />
+    <frame id="229:36425" name="卡片 · 16 px 预览" x="46" y="1130" width="858" height="162">
+      <instance id="229:36426" name="标准卡片 · 20 px · 实例" x="18" y="18" width="600" height="126" />
+    </frame>
+    <text id="229:36438" name="弹窗 · 16 px" x="46" y="1308" width="90" height="22" />
+    <frame id="229:36439" name="弹窗 · 16 px 预览" x="46" y="1346" width="858" height="259">
+      <instance id="229:36440" name="弹窗 · 16 px · 实例" x="18" y="18" width="538" height="223" />
+    </frame>
+  </frame>
+  <frame id="229:36238" name="组件圆角 · Component rules" x="1090" y="80" width="1150" height="2164">
+    <text id="229:36239" name="品牌" x="46" y="46" width="185" height="21" />
+    <text id="229:36240" name="标题" x="46" y="80" width="168" height="61" />
+    <text id="229:36241" name="说明" x="46" y="154" width="1058" height="25" />
+    <rounded-rectangle id="229:36242" name="分隔线" x="46" y="192" width="1058" height="1" />
+    <frame id="229:36243" name="按钮 Button" x="46" y="206" width="1058" height="48">
+      <text id="229:36244" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36245" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36246" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36247" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36248" name="borderRadius · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36249" name="分隔线" x="46" y="267" width="1058" height="1" />
+    <frame id="229:36250" name="输入框 Input / Password / Textarea" x="46" y="281" width="1058" height="51">
+      <text id="229:36251" name="组件" x="0" y="0" width="264" height="51" />
+      <frame id="229:36252" name="规则" x="284" y="1.5" width="660" height="48">
+        <text id="229:36253" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36254" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36255" name="borderRadiusSM · 圆角示例" x="964" y="7.5" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36256" name="分隔线" x="46" y="345" width="1058" height="1" />
+    <frame id="229:36257" name="选择器 Select" x="46" y="359" width="1058" height="48">
+      <text id="229:36258" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36259" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36260" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36261" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36262" name="borderRadiusLG · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36263" name="分隔线" x="46" y="420" width="1058" height="1" />
+    <frame id="229:36264" name="卡片 Card / Card Inner" x="46" y="434" width="1058" height="48">
+      <text id="229:36265" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36266" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36267" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36268" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36269" name="Card · 标准 20 px" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36270" name="分隔线" x="46" y="495" width="1058" height="1" />
+    <frame id="229:36271" name="弹窗 Modal / Dialog" x="46" y="509" width="1058" height="48">
+      <text id="229:36272" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36273" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36274" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36275" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36276" name="borderRadiusLG · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36277" name="分隔线" x="46" y="570" width="1058" height="1" />
+    <frame id="229:36278" name="菜单 Menu" x="46" y="584" width="1058" height="48">
+      <text id="229:36279" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36280" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36281" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36282" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36283" name="Menu/itemBorderRadius · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36284" name="分隔线" x="46" y="645" width="1058" height="1" />
+    <frame id="229:36285" name="表格 Table" x="46" y="659" width="1058" height="48">
+      <text id="229:36286" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36287" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36288" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36289" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36290" name="Table/headerBorderRadius · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36291" name="分隔线" x="46" y="720" width="1058" height="1" />
+    <frame id="229:36292" name="标签页 Tabs" x="46" y="734" width="1058" height="48">
+      <text id="229:36293" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36294" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36295" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36296" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36297" name="borderRadiusLG · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36298" name="分隔线" x="46" y="795" width="1058" height="1" />
+    <frame id="229:36299" name="标签 Tag / Checkbox" x="46" y="809" width="1058" height="48">
+      <text id="229:36300" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36301" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36302" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36303" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36304" name="borderRadiusSM · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36305" name="分隔线" x="46" y="870" width="1058" height="1" />
+    <frame id="229:36306" name="日期 DatePicker / Range Picker" x="46" y="884" width="1058" height="48">
+      <text id="229:36307" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36308" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36309" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36310" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36311" name="borderRadiusLG · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36312" name="分隔线" x="46" y="945" width="1058" height="1" />
+    <frame id="229:36313" name="分页 Pagination" x="46" y="959" width="1058" height="48">
+      <text id="229:36314" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36315" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36316" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36317" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36318" name="borderRadius · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36319" name="分隔线" x="46" y="1020" width="1058" height="1" />
+    <frame id="229:36320" name="反馈 Alert / Message" x="46" y="1034" width="1058" height="48">
+      <text id="229:36321" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36322" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36323" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36324" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36325" name="borderRadius · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36326" name="分隔线" x="46" y="1095" width="1058" height="1" />
+    <frame id="229:36327" name="开关 Switch" x="46" y="1109" width="1058" height="48">
+      <text id="229:36328" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36329" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36330" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36331" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36332" name="borderRadiusFull · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36333" name="分隔线" x="46" y="1170" width="1058" height="1" />
+    <frame id="229:36334" name="骨架屏 Skeleton / 进度条 Progress" x="46" y="1184" width="1058" height="51">
+      <text id="229:36335" name="组件" x="0" y="0" width="264" height="51" />
+      <frame id="229:36336" name="规则" x="284" y="1.5" width="660" height="48">
+        <text id="229:36337" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36338" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36339" name="Skeleton/blockRadius · 圆角示例" x="964" y="7.5" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36340" name="分隔线" x="46" y="1248" width="1058" height="1" />
+    <frame id="229:36341" name="文字 Typography" x="46" y="1262" width="1058" height="48">
+      <text id="229:36342" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36343" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36344" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36345" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36346" name="Typography/codeBorderRadius · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36347" name="分隔线" x="46" y="1323" width="1058" height="1" />
+    <frame id="229:36348" name="布局 Layout" x="46" y="1337" width="1058" height="48">
+      <text id="229:36349" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36350" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36351" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36352" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36353" name="borderRadiusLG · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36354" name="分隔线" x="46" y="1398" width="1058" height="1" />
+    <frame id="229:36355" name="表单 Form / 空状态 Empty" x="46" y="1412" width="1058" height="48">
+      <text id="229:36356" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36357" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36358" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36359" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <frame id="232:1218" name="内嵌控件示例 · 默认圆角与全圆角" x="964" y="6" width="77" height="36">
+        <rounded-rectangle id="232:1219" name="默认输入框与按钮 · 10 px" x="0" y="3" width="39" height="30" />
+        <rounded-rectangle id="232:1220" name="开关轨道 · Full" x="45" y="9" width="32" height="18" />
+      </frame>
+    </frame>
+    <rounded-rectangle id="229:36360" name="分隔线" x="46" y="1473" width="1058" height="1" />
+    <frame id="229:36361" name="更多控件 · 数字 / 时间输入" x="46" y="1487" width="1058" height="48">
+      <text id="229:36362" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36363" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36364" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36365" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36366" name="borderRadius · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36367" name="分隔线" x="46" y="1548" width="1058" height="1" />
+    <frame id="229:36368" name="日历 / 折叠面板 / 穿梭框" x="46" y="1562" width="1058" height="48">
+      <text id="229:36369" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36370" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36371" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36372" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36373" name="borderRadiusLG · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36374" name="分隔线" x="46" y="1623" width="1058" height="1" />
+    <frame id="229:36375" name="下拉菜单 / 通知 / 气泡确认" x="46" y="1637" width="1058" height="48">
+      <text id="229:36376" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36377" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36378" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36379" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36380" name="borderRadiusLG · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36381" name="分隔线" x="46" y="1698" width="1058" height="1" />
+    <frame id="229:36382" name="悬浮按钮 / 分段控件 / 骨架头像" x="46" y="1712" width="1058" height="48">
+      <text id="229:36383" name="组件" x="0" y="11.5" width="264" height="25" />
+      <frame id="229:36384" name="规则" x="284" y="0" width="660" height="48">
+        <text id="229:36385" name="圆角" x="0" y="0" width="652" height="25" />
+        <text id="229:36386" name="用法" x="0" y="27" width="652" height="21" />
+      </frame>
+      <rounded-rectangle id="229:36387" name="borderRadiusFull · 圆角示例" x="964" y="6" width="77" height="36" />
+    </frame>
+    <rounded-rectangle id="229:36388" name="分隔线" x="46" y="1773" width="1058" height="1" />
+    <text id="229:36389" name="组件 token 索引" x="46" y="1787" width="174" height="35" />
+    <frame id="229:36390" name="Menu/horizontalItemBorderRadius" x="46" y="1835" width="1058" height="24">
+      <text id="229:36391" name="组件 token" x="0" y="0" width="390" height="22" />
+      <text id="229:36392" name="引用变量" x="410" y="0" width="280" height="22" />
+      <text id="229:36393" name="解析值" x="710" y="0" width="135" height="24" />
+    </frame>
+    <frame id="229:36394" name="Menu/itemBorderRadius" x="46" y="1872" width="1058" height="24">
+      <text id="229:36395" name="组件 token" x="0" y="0" width="390" height="22" />
+      <text id="229:36396" name="引用变量" x="410" y="0" width="280" height="22" />
+      <text id="229:36397" name="解析值" x="710" y="0" width="135" height="24" />
+    </frame>
+    <frame id="229:36398" name="Menu/subMenuItemBorderRadius" x="46" y="1909" width="1058" height="24">
+      <text id="229:36399" name="组件 token" x="0" y="0" width="390" height="22" />
+      <text id="229:36400" name="引用变量" x="410" y="0" width="280" height="22" />
+      <text id="229:36401" name="解析值" x="710" y="0" width="135" height="24" />
+    </frame>
+    <frame id="229:36402" name="Table/headerBorderRadius" x="46" y="1946" width="1058" height="24">
+      <text id="229:36403" name="组件 token" x="0" y="0" width="390" height="22" />
+      <text id="229:36404" name="引用变量" x="410" y="0" width="280" height="22" />
+      <text id="229:36405" name="解析值" x="710" y="0" width="135" height="24" />
+    </frame>
+    <frame id="229:36406" name="Table/stickyScrollBarBorderRadius" x="46" y="1983" width="1058" height="24">
+      <text id="229:36407" name="组件 token" x="0" y="0" width="390" height="22" />
+      <text id="229:36408" name="引用变量" x="410" y="0" width="280" height="22" />
+      <text id="229:36409" name="解析值" x="710" y="0" width="135" height="24" />
+    </frame>
+    <frame id="229:36410" name="Progress/lineBorderRadius" x="46" y="2020" width="1058" height="24">
+      <text id="229:36411" name="组件 token" x="0" y="0" width="390" height="22" />
+      <text id="229:36412" name="引用变量" x="410" y="0" width="280" height="22" />
+      <text id="229:36413" name="解析值" x="710" y="0" width="135" height="24" />
+    </frame>
+    <frame id="229:36414" name="Skeleton/blockRadius" x="46" y="2057" width="1058" height="24">
+      <text id="229:36415" name="组件 token" x="0" y="0" width="390" height="22" />
+      <text id="229:36416" name="引用变量" x="410" y="0" width="280" height="22" />
+      <text id="229:36417" name="解析值" x="710" y="0" width="135" height="24" />
+    </frame>
+    <frame id="229:36418" name="Typography/codeBorderRadius" x="46" y="2094" width="1058" height="24">
+      <text id="229:36419" name="组件 token" x="0" y="0" width="390" height="22" />
+      <text id="229:36420" name="引用变量" x="410" y="0" width="280" height="22" />
+      <text id="229:36421" name="解析值" x="710" y="0" width="135" height="24" />
+    </frame>
+  </frame>
+</canvas>

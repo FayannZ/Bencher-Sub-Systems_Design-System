@@ -1,9 +1,9 @@
-<canvas id="0:1" name="01 · Bencher Design" x="0" y="0" width="0" height="0">
+<canvas id="0:1" name="01 · 设计系统 Bencher Design" x="0" y="0" width="0" height="0">
   <frame id="2:74542" name="Bencher Design" x="-672" y="-400" width="1344" height="1328">
     <frame id="2:74543" name="Design system masthead" x="48" y="0" width="1248" height="68">
       <instance id="2:74544" name="Bencher mark" x="-5" y="15" width="36" height="36" />
-      <text id="2:74553" name="Bencher Design masthead" x="34" y="23" width="167" height="22" />
-      <text id="2:74554" name="System edition" x="820" y="25" width="380" height="18" />
+      <text id="2:74553" name="Bencher Design masthead" x="34" y="23" width="165" height="22" />
+      <text id="2:74554" name="System edition" x="820" y="25" width="339" height="18" />
       <rounded-rectangle id="2:74555" name="Masthead separator" x="0" y="67" width="1248" height="1" />
     </frame>
     <frame id="2:74556" name="01 · Brand Hero / Hover playground" x="48" y="84" width="1248" height="432">
@@ -261,50 +261,50 @@
           <instance id="2:75499" name="Cell 9:26" x="1200" y="0" width="48" height="48" />
         </frame>
       </frame>
-      <frame id="2:75503" name="Hero headline stack" x="48" y="150" width="438" height="230">
-        <text id="2:75504" name="Eyebrow" x="0" y="0" width="150" height="18" />
+      <frame id="2:75503" name="Hero headline stack" x="48" y="150" width="397" height="230">
+        <text id="2:75504" name="Eyebrow" x="0" y="0" width="131" height="18" />
         <text id="2:75505" name="Hero title Chinese" x="0" y="26" width="288" height="56" />
-        <frame id="2:75506" name="Bencher display line" x="0" y="90" width="438" height="76">
-          <text id="2:75507" name="Bencher display" x="0" y="0" width="415" height="76" />
-          <rounded-rectangle id="2:75508" name="Brand caret" x="427" y="12" width="11" height="52" />
+        <frame id="2:75506" name="Bencher display line" x="0" y="90" width="373" height="76">
+          <text id="2:75507" name="Bencher display" x="0" y="0" width="350" height="76" />
+          <rounded-rectangle id="2:75508" name="Brand caret" x="362" y="12" width="11" height="52" />
         </frame>
-        <text id="2:75509" name="Hero title conclusion" x="0" y="174" width="394" height="56" />
+        <text id="2:75509" name="Hero title conclusion" x="0" y="174" width="397" height="56" />
       </frame>
       <frame id="2:75510" name="Hero explanation and Ant actions" x="818" y="226" width="382" height="146">
         <text id="2:75511" name="Hero copy" x="0" y="0" width="382" height="72" />
         <rounded-rectangle id="2:75717" name="CTA hover exclusion" x="104" y="94" width="278" height="40" />
-        <frame id="2:75512" name="Ant Button instances" x="104" y="94" width="278" height="40">
+        <frame id="2:75512" name="Ant Button instances" x="104" y="94" width="280" height="40">
           <instance id="2:75513" name="Ant Button · 品牌主操作" x="0" y="0" width="150" height="40" />
-          <instance id="2:75533" name="Ant Button · 次操作" x="162" y="0" width="116" height="40" />
+          <instance id="2:75533" name="Ant Button · 次操作" x="162" y="0" width="118" height="40" />
         </frame>
       </frame>
     </frame>
-    <text id="2:75553" name="Preview instruction" x="48" y="532" width="221" height="18" />
+    <text id="2:75553" name="Preview instruction" x="48" y="532" width="208" height="18" />
     <text id="2:75554" name="How to preview" x="440" y="529" width="336" height="23" />
     <rounded-rectangle id="2:75555" name="Overview separator" x="48" y="575" width="1248" height="1" />
-    <text id="2:75556" name="Index" x="48" y="599" width="174" height="18" />
+    <text id="2:75556" name="Index" x="48" y="599" width="170" height="18" />
     <text id="2:75557" name="Foundations heading" x="48" y="623" width="420" height="45" />
-    <text id="2:75558" name="Foundation boundary" x="48" y="677" width="489" height="23" />
+    <text id="2:75558" name="Foundation boundary" x="48" y="677" width="491" height="23" />
     <frame id="2:75559" name="Foundation cards" x="48" y="725" width="1248" height="260">
       <frame id="2:75560" name="色彩 Palette" x="0" y="0" width="400" height="260">
-        <text id="2:75563" name="Card index" x="20" y="18" width="103" height="18" />
+        <text id="2:75563" name="Card index" x="20" y="18" width="86" height="18" />
         <text id="2:75564" name="Card title" x="20" y="47" width="168" height="32" />
         <rounded-rectangle id="2:75569" name="深色底" x="20" y="97" width="80" height="49" />
         <text id="2:75570" name="Role 0" x="20" y="153" width="42" height="23" />
-        <text id="2:75571" name="Hex 0" x="20" y="181" width="55" height="18" />
+        <text id="2:75571" name="Hex 0" x="20" y="181" width="50" height="18" />
         <rounded-rectangle id="2:75572" name="网格线" x="113" y="97" width="80" height="49" />
         <text id="2:75573" name="Role 1" x="113" y="153" width="42" height="23" />
-        <text id="2:75574" name="Hex 1" x="113" y="181" width="55" height="18" />
+        <text id="2:75574" name="Hex 1" x="113" y="181" width="56" height="18" />
         <rounded-rectangle id="2:75575" name="官网高亮" x="206" y="97" width="80" height="49" />
         <text id="2:75576" name="Role 2" x="206" y="153" width="56" height="23" />
-        <text id="2:75577" name="Hex 2" x="206" y="181" width="55" height="18" />
+        <text id="2:75577" name="Hex 2" x="206" y="181" width="54" height="18" />
         <rounded-rectangle id="2:75578" name="官方标记" x="299" y="97" width="80" height="49" />
         <text id="2:75579" name="Role 3" x="299" y="153" width="56" height="23" />
-        <text id="2:75580" name="Hex 3" x="299" y="181" width="55" height="18" />
-        <text id="2:75581" name="Palette scope" x="20" y="218" width="155" height="23" />
+        <text id="2:75580" name="Hex 3" x="299" y="181" width="54" height="18" />
+        <text id="2:75581" name="Palette scope" x="20" y="218" width="156" height="23" />
       </frame>
       <frame id="2:75561" name="网格行为 Motion" x="424" y="0" width="400" height="260">
-        <text id="2:75565" name="Card index" x="20" y="18" width="158" height="18" />
+        <text id="2:75565" name="Card index" x="20" y="18" width="143" height="18" />
         <text id="2:75566" name="Card title" x="20" y="47" width="168" height="32" />
         <frame id="2:75582" name="3-step motion storyboard" x="20" y="91" width="352" height="49">
           <instance id="2:75583" name="Motion state 1" x="0" y="0" width="48" height="48" />
@@ -320,16 +320,16 @@
         <text id="2:75613" name="Accessible fallback" x="20" y="226" width="360" height="23" />
       </frame>
       <frame id="2:75562" name="使用边界 Scope" x="848" y="0" width="400" height="260">
-        <text id="2:75567" name="Card index" x="20" y="18" width="134" height="18" />
+        <text id="2:75567" name="Card index" x="20" y="18" width="117" height="18" />
         <text id="2:75568" name="Card title" x="20" y="47" width="147" height="32" />
         <text id="2:75614" name="Brand uses" x="20" y="95" width="350" height="23" />
-        <text id="2:75615" name="Ant uses" x="20" y="144" width="348" height="46" />
+        <text id="2:75615" name="Ant uses" x="20" y="144" width="348" height="47" />
         <text id="2:75616" name="Type extension" x="20" y="220" width="350" height="23" />
       </frame>
     </frame>
     <frame id="2:75617" name="02 · Ant v6 composition example" x="48" y="1013" width="1248" height="218">
-      <text id="2:75618" name="Index" x="20" y="19" width="166" height="18" />
-      <text id="2:75619" name="Title" x="20" y="47" width="373" height="34" />
+      <text id="2:75618" name="Index" x="20" y="19" width="161" height="18" />
+      <text id="2:75619" name="Title" x="20" y="47" width="374" height="34" />
       <text id="2:75620" name="Example note" x="20" y="88" width="518" height="23" />
       <frame id="2:75621" name="Bencher brand cue" x="20" y="135" width="398" height="64">
         <rounded-rectangle id="2:75622" name="Grid guide" x="0" y="0" width="1" height="64" />
@@ -352,7 +352,7 @@
         <rounded-rectangle id="2:75639" name="Grid guide" x="0" y="24" width="398" height="1" />
         <rounded-rectangle id="2:75640" name="Grid guide" x="0" y="48" width="398" height="1" />
         <frame id="2:75641" name="Wordmark backplate" x="14" y="8" width="146" height="48">
-          <text id="2:75642" name="Wordmark" x="10" y="13" width="119" height="22" />
+          <text id="2:75642" name="Wordmark" x="10" y="13" width="114" height="22" />
         </frame>
       </frame>
       <instance id="2:75643" name="Ant original primary" x="650" y="147" width="94" height="40" />
@@ -360,7 +360,7 @@
       <instance id="2:75667" name="Ant original Input" x="880" y="151" width="200" height="32" />
     </frame>
     <rounded-rectangle id="2:75709" name="Footer separator" x="48" y="1260" width="1248" height="1" />
-    <text id="2:75710" name="Footer" x="48" y="1282" width="443" height="18" />
-    <text id="2:75711" name="Footer edition" x="1125" y="1282" width="126" height="18" />
+    <text id="2:75710" name="Footer" x="48" y="1282" width="409" height="18" />
+    <text id="2:75711" name="Footer edition" x="1125" y="1282" width="121" height="18" />
   </frame>
 </canvas>

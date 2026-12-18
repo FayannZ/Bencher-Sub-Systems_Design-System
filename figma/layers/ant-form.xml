@@ -1,4 +1,4 @@
-<canvas id="2:12" name="Ant v6 · Form" x="0" y="0" width="0" height="0">
+<canvas id="2:12" name="15 · 表单 Form" x="0" y="0" width="0" height="0">
   <section id="2:73111" name="Form" x="0" y="0" width="1560" height="2827">
     <instance id="2:73112" name=".Component Cover" x="20" y="20.999969482421875" width="1515" height="274" />
     <frame id="2:73113" name=" " x="10" y="321" width="1540" height="2496">
@@ -53,5 +53,29 @@
       </frame>
     </frame>
   </section>
-  <section id="2:73383" name="Sub components" x="1760" y="0" width="1440" height="656" />
+  <section id="2:73383" name="Sub components" x="1760" y="0" width="1440" height="656">
+    <instance id="2:73384" name=".Component Cover" x="20" y="20" width="1400" height="128" />
+    <frame id="2:73385" name=" " x="10" y="174" width="1420" height="472">
+      <frame id="2:73386" name=".Form Item Footer" x="80" y="80" width="360" height="282">
+        <symbol id="2:73387" name="Extra=default" x="24" y="24" width="312" height="24" />
+        <symbol id="2:73388" name="Extra=required" x="24" y="72" width="312" height="24" />
+        <symbol id="2:73392" name="Extra=help" x="24" y="120" width="312" height="46" />
+        <symbol id="2:73395" name="Extra=required &amp; help" x="24" y="190" width="312" height="68" />
+      </frame>
+      <frame id="2:73401" name=".Form Item Extra" x="960" y="80" width="360" height="116">
+        <symbol id="2:73402" name="Type=text" x="24" y="24" width="312" height="22" />
+        <symbol id="2:73404" name="Type=slot" x="24" y="70" width="312" height="22" />
+      </frame>
+      <frame id="2:73406" name=".Form Item Help" x="520" y="80" width="360" height="208">
+        <symbol id="2:73407" name="ValidateStatus=error" x="24" y="24" width="312" height="22" />
+        <symbol id="2:73409" name="ValidateStatus=success" x="24" y="70" width="312" height="22" />
+        <symbol id="2:73411" name="ValidateStatus=warning" x="24" y="116" width="312" height="22" />
+        <symbol id="2:73413" name="ValidateStatus=validating" x="24" y="162" width="312" height="22" />
+      </frame>
+      <frame id="2:73415" name=".Required Mark" x="960" y="276" width="94" height="116">
+        <symbol id="2:73416" name="Content Type=Asterisk" x="24" y="24" width="11" height="22" />
+        <symbol id="2:73418" name="Content Type=Slot" x="24" y="70" width="46" height="22" />
+      </frame>
+    </frame>
+  </section>
 </canvas>

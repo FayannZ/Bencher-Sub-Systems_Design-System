@@ -1,4 +1,4 @@
-<canvas id="2:75723" name="Ant v6 · Modal" x="0" y="0" width="0" height="0">
+<canvas id="2:75723" name="21 · 弹窗 Modal" x="0" y="0" width="0" height="0">
   <section id="2:81625" name="Modal &amp; Dialog" x="0" y="0" width="7524" height="3682">
     <instance id="2:81626" name=".Component Cover" x="20" y="20" width="7475" height="296" />
     <frame id="2:81627" name=" " x="10" y="342" width="7504" height="3330">
@@ -18,5 +18,37 @@
       </frame>
     </frame>
   </section>
-  <section id="2:81671" name="Sub components" x="7724" y="-9.094947017729282e-13" width="2326" height="3506" />
+  <section id="2:81671" name="Sub components" x="7724" y="-9.094947017729282e-13" width="2326" height="3506">
+    <instance id="2:81672" name=".Component Cover" x="20" y="20" width="1400" height="128" />
+    <frame id="2:81673" name=" " x="10" y="174" width="2306" height="3312">
+      <frame id="2:81674" name=".Backdrop" x="80" y="80" width="1480" height="3152">
+        <symbol id="2:81675" name="Mask=True, Blur=True" x="20" y="20" width="1440" height="1024" />
+        <symbol id="2:81676" name="Mask=True, Blur=False" x="20" y="1064" width="1440" height="1024" />
+        <symbol id="2:81677" name="Mask=False, Blur=False" x="20" y="2108" width="1440" height="1024" />
+      </frame>
+      <frame id="2:81678" name=".Modal Base" x="1640" y="80" width="586" height="680">
+        <symbol id="2:81679" name="Dialog=False, Full Content=False" x="24" y="24" width="538" height="223" />
+        <symbol id="2:81687" name="Dialog=True, Full Content=False" x="24" y="271" width="416" height="138" />
+        <symbol id="2:81689" name="Dialog=False, Full Content=True" x="24" y="433" width="538" height="223" />
+      </frame>
+      <frame id="2:81697" name=".Dialog" x="1640" y="840" width="456" height="652">
+        <symbol id="2:81698" name="Type=confirm" x="20" y="20" width="416" height="138" />
+        <symbol id="2:81708" name="Type=info" x="20" y="178" width="416" height="138" />
+        <symbol id="2:81718" name="Type=error" x="20" y="336" width="416" height="138" />
+        <symbol id="2:81728" name="Type=warning" x="20" y="494" width="416" height="138" />
+      </frame>
+      <frame id="2:81738" name=".Footer" x="1640" y="1572" width="512" height="166">
+        <symbol id="2:81739" name="Content Type=Button" x="20" y="20" width="472" height="44" />
+        <symbol id="2:81745" name="Content Type=Slot" x="20" y="84" width="472" height="62" />
+      </frame>
+      <frame id="2:81747" name=".Dialog Content" x="1640" y="1818" width="408" height="132">
+        <symbol id="2:81748" name="Content Type=Text" x="20" y="20" width="368" height="22" />
+        <symbol id="2:81750" name="Content Type=Slot" x="20" y="62" width="368" height="50" />
+      </frame>
+      <frame id="2:81752" name=".Modal Close Icon" x="2128" y="1818" width="72" height="114">
+        <symbol id="2:81753" name="Hover=False" x="20" y="20" width="32" height="32" />
+        <symbol id="2:81755" name="Hover=True" x="20" y="62" width="32" height="32" />
+      </frame>
+    </frame>
+  </section>
 </canvas>

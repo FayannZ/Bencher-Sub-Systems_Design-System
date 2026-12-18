@@ -5,8 +5,12 @@
     "name": "Bencher · Brand",
     "modes": [
       {
-        "name": "Brand",
+        "name": "Light",
         "modeId": "2:0"
+      },
+      {
+        "name": "Dark",
+        "modeId": "324:1"
       }
     ],
     "defaultModeId": "2:0",
@@ -53,7 +57,61 @@
       "VariableID:187:167942",
       "VariableID:187:167943",
       "VariableID:187:167944",
-      "VariableID:187:167945"
+      "VariableID:187:167945",
+      "VariableID:324:805",
+      "VariableID:324:806",
+      "VariableID:324:807",
+      "VariableID:324:808",
+      "VariableID:324:809",
+      "VariableID:324:810",
+      "VariableID:324:811",
+      "VariableID:324:812",
+      "VariableID:324:813",
+      "VariableID:324:814",
+      "VariableID:324:815",
+      "VariableID:324:816",
+      "VariableID:324:817",
+      "VariableID:324:818",
+      "VariableID:324:819",
+      "VariableID:324:820",
+      "VariableID:324:821",
+      "VariableID:324:822",
+      "VariableID:324:823",
+      "VariableID:324:824",
+      "VariableID:324:825",
+      "VariableID:324:826",
+      "VariableID:324:827",
+      "VariableID:324:828",
+      "VariableID:324:829",
+      "VariableID:324:830",
+      "VariableID:324:831",
+      "VariableID:324:832",
+      "VariableID:324:833",
+      "VariableID:324:834",
+      "VariableID:324:835",
+      "VariableID:324:836",
+      "VariableID:324:837",
+      "VariableID:324:838",
+      "VariableID:324:839",
+      "VariableID:324:840",
+      "VariableID:324:841",
+      "VariableID:324:842",
+      "VariableID:324:843",
+      "VariableID:324:844",
+      "VariableID:324:845",
+      "VariableID:324:846",
+      "VariableID:324:847",
+      "VariableID:324:848",
+      "VariableID:324:849",
+      "VariableID:324:850",
+      "VariableID:324:851",
+      "VariableID:324:852",
+      "VariableID:324:853",
+      "VariableID:324:854",
+      "VariableID:324:855",
+      "VariableID:324:856",
+      "VariableID:324:857",
+      "VariableID:324:858"
     ]
   },
   "variables": [
@@ -69,6 +127,12 @@
       "codeSyntax": {},
       "valuesByMode": {
         "2:0": {
+          "r": 0.09019608050584793,
+          "g": 0.4117647111415863,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
           "r": 0.09019608050584793,
           "g": 0.4117647111415863,
           "b": 1,
@@ -92,6 +156,12 @@
           "g": 0.22745098173618317,
           "b": 0.47058823704719543,
           "a": 1
+        },
+        "324:1": {
+          "r": 0.08235294371843338,
+          "g": 0.22745098173618317,
+          "b": 0.47058823704719543,
+          "a": 1
         }
       }
     },
@@ -107,6 +177,12 @@
       "codeSyntax": {},
       "valuesByMode": {
         "2:0": {
+          "r": 0.95686274766922,
+          "g": 0.9176470637321472,
+          "b": 0.8352941274642944,
+          "a": 1
+        },
+        "324:1": {
           "r": 0.95686274766922,
           "g": 0.9176470637321472,
           "b": 0.8352941274642944,
@@ -130,6 +206,12 @@
           "g": 0.09019608050584793,
           "b": 0.09019608050584793,
           "a": 1
+        },
+        "324:1": {
+          "r": 0.09019608050584793,
+          "g": 0.09019608050584793,
+          "b": 0.09019608050584793,
+          "a": 1
         }
       }
     },
@@ -145,6 +227,12 @@
       "codeSyntax": {},
       "valuesByMode": {
         "2:0": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2549019753932953,
+          "a": 1
+        },
+        "324:1": {
           "r": 0.2666666805744171,
           "g": 0.2666666805744171,
           "b": 0.2549019753932953,
@@ -166,6 +254,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:2:74477"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:2:74477"
         }
       }
     },
@@ -181,6 +273,12 @@
       "codeSyntax": {},
       "valuesByMode": {
         "2:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
           "r": 1,
           "g": 1,
           "b": 1,
@@ -204,6 +302,12 @@
           "g": 0.7607843279838562,
           "b": 0.7411764860153198,
           "a": 1
+        },
+        "324:1": {
+          "r": 0.7607843279838562,
+          "g": 0.7607843279838562,
+          "b": 0.7411764860153198,
+          "a": 1
         }
       }
     },
@@ -218,7 +322,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 48
+        "2:0": 48,
+        "324:1": 48
       }
     },
     {
@@ -232,7 +337,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 1
+        "2:0": 1,
+        "324:1": 1
       }
     },
     {
@@ -246,7 +352,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 60
+        "2:0": 60,
+        "324:1": 60
       }
     },
     {
@@ -260,7 +367,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 920
+        "2:0": 920,
+        "324:1": 920
       }
     },
     {
@@ -274,7 +382,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 12
+        "2:0": 12,
+        "324:1": 12
       }
     },
     {
@@ -291,6 +400,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:2:74480"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:2:74480"
         }
       }
     },
@@ -299,15 +412,25 @@
       "key": "1178486952b53fccdf0fc20e97a460c31b3a7512",
       "name": "action/primary",
       "type": "COLOR",
-      "description": "",
+      "description": "action/primary · Light → colorPrimary (#1769FF) · Dark → colorPrimary (#8BB4FF)。品牌标识保留 identity/blue。",
       "scopes": [
-        "ALL_SCOPES"
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
       ],
-      "codeSyntax": {},
+      "codeSyntax": {
+        "WEB": "var(--bencher-action-primary)"
+      },
       "valuesByMode": {
         "2:0": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:2:74482"
+          "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -322,7 +445,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 32
+        "2:0": 32,
+        "324:1": 32
       }
     },
     {
@@ -336,7 +460,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 40
+        "2:0": 40,
+        "324:1": 40
       }
     },
     {
@@ -350,7 +475,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 28
+        "2:0": 28,
+        "324:1": 28
       }
     },
     {
@@ -364,7 +490,8 @@
       ],
       "codeSyntax": {},
       "valuesByMode": {
-        "2:0": 36
+        "2:0": 36,
+        "324:1": 36
       }
     },
     {
@@ -372,7 +499,7 @@
       "key": "ce6bfc8dd8c4a30e89e0fcb9aadc8204079d5dcf",
       "name": "colorPrimaryBase",
       "type": "COLOR",
-      "description": "Bencher 品牌主色，浅色与深色共用。",
+      "description": "colorPrimaryBase · Light → identity/blue (#1769FF) · Dark → colorPrimaryDark (#8BB4FF)。品牌标识保留 identity/blue。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -387,6 +514,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:2:74477"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:819"
         }
       }
     },
@@ -395,7 +526,7 @@
       "key": "7ea02f6dc716abfadd0e123084485c78b53a4532",
       "name": "colorPrimary",
       "type": "COLOR",
-      "description": "主操作与选中状态，继承 colorPrimaryBase。",
+      "description": "colorPrimary · Light → colorPrimaryBase (#1769FF) · Dark → colorPrimaryBase (#8BB4FF)。品牌标识保留 identity/blue。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -410,6 +541,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167922"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167922"
         }
       }
     },
@@ -418,7 +553,7 @@
       "key": "bc05e07ee1f2ea5703bd88e7362eb9257bb451c2",
       "name": "colorPrimaryText",
       "type": "COLOR",
-      "description": "colorPrimaryText · 跟随 Bencher 主色。",
+      "description": "colorPrimaryText · Light → colorPrimary (#1769FF) · Dark → colorPrimary (#8BB4FF)。品牌标识保留 identity/blue。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -433,6 +568,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -441,7 +580,7 @@
       "key": "fb7af03c629774e8dce693f3248f1b10826c4072",
       "name": "colorLink",
       "type": "COLOR",
-      "description": "colorLink · 跟随 Bencher 主色。",
+      "description": "colorLink · Light → colorPrimary (#1769FF) · Dark → colorPrimary (#8BB4FF)。品牌标识保留 identity/blue。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -456,6 +595,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -464,7 +607,7 @@
       "key": "f416a85ee0360be49383bb5e486da886d5e32891",
       "name": "Menu/darkItemSelectedBg",
       "type": "COLOR",
-      "description": "Menu/darkItemSelectedBg · 跟随 Bencher 主色。",
+      "description": "Menu/darkItemSelectedBg → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -479,6 +622,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -487,7 +634,7 @@
       "key": "289ad520585854fab8a0dea9de82704ad7d4c488",
       "name": "Menu/horizontalItemHoverColor",
       "type": "COLOR",
-      "description": "Menu/horizontalItemHoverColor · 跟随 Bencher 主色。",
+      "description": "Menu/horizontalItemHoverColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -502,6 +649,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -510,7 +661,7 @@
       "key": "a55932df5a5a2481e947ddcd0723cffb738cdce0",
       "name": "Menu/horizontalItemSelectedColor",
       "type": "COLOR",
-      "description": "Menu/horizontalItemSelectedColor · 跟随 Bencher 主色。",
+      "description": "Menu/horizontalItemSelectedColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -525,6 +676,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -533,7 +688,7 @@
       "key": "063399ed3061a2e1581fe9905456eadbc20b314d",
       "name": "Menu/itemSelectedColor",
       "type": "COLOR",
-      "description": "Menu/itemSelectedColor · 跟随 Bencher 主色。",
+      "description": "Menu/itemSelectedColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -548,6 +703,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -556,7 +715,7 @@
       "key": "98a3ea91cc0a635cb603bb2e27b71267002690c3",
       "name": "Menu/subMenuItemSelectedColor",
       "type": "COLOR",
-      "description": "Menu/subMenuItemSelectedColor · 跟随 Bencher 主色。",
+      "description": "Menu/subMenuItemSelectedColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -571,6 +730,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -579,7 +742,7 @@
       "key": "7518d68764432507c82521fb428cd59ced84c6e5",
       "name": "Tabs/inkBarColor",
       "type": "COLOR",
-      "description": "Tabs/inkBarColor · 跟随 Bencher 主色。",
+      "description": "Tabs/inkBarColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -594,6 +757,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -602,7 +769,7 @@
       "key": "5fc2f80bfa2aa25ff373a779e7af6bb8c43fc2dc",
       "name": "Tabs/itemSelectedColor",
       "type": "COLOR",
-      "description": "Tabs/itemSelectedColor · 跟随 Bencher 主色。",
+      "description": "Tabs/itemSelectedColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -617,6 +784,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -625,7 +796,7 @@
       "key": "42809662b9d23f9dd979e9bf5a3d7903e80b35f0",
       "name": "AutoComplete/activeBorderColor",
       "type": "COLOR",
-      "description": "AutoComplete/activeBorderColor · 跟随 Bencher 主色。",
+      "description": "AutoComplete/activeBorderColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -640,6 +811,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -648,7 +823,7 @@
       "key": "b7f205a31c9668e1f482f90d94b93575ecbda2e4",
       "name": "Input/activeBorderColor",
       "type": "COLOR",
-      "description": "Input/activeBorderColor · 跟随 Bencher 主色。",
+      "description": "Input/activeBorderColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -663,6 +838,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -671,7 +850,7 @@
       "key": "5f84ae0d2098f9a508106b3c38040530b5172155",
       "name": "DatePicker/activeBorderColor",
       "type": "COLOR",
-      "description": "DatePicker/activeBorderColor · 跟随 Bencher 主色。",
+      "description": "DatePicker/activeBorderColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -686,6 +865,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -694,7 +877,7 @@
       "key": "4bf0706613db8be6978db2ade9adb499e7f818b7",
       "name": "InputNumber/activeBorderColor",
       "type": "COLOR",
-      "description": "InputNumber/activeBorderColor · 跟随 Bencher 主色。",
+      "description": "InputNumber/activeBorderColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -709,6 +892,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -717,7 +904,7 @@
       "key": "11723d686e5922aaa8f4e08519c4564cc790cd4e",
       "name": "InputNumber/handleHoverColor",
       "type": "COLOR",
-      "description": "InputNumber/handleHoverColor · 跟随 Bencher 主色。",
+      "description": "InputNumber/handleHoverColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -732,6 +919,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -740,7 +931,7 @@
       "key": "ec030e3d4afd7d4cdf8bf43f9cf2d8eafb8481a5",
       "name": "Mentions/activeBorderColor",
       "type": "COLOR",
-      "description": "Mentions/activeBorderColor · 跟随 Bencher 主色。",
+      "description": "Mentions/activeBorderColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -755,6 +946,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -763,7 +958,7 @@
       "key": "390f1e28a888ba9e7521e223c1324611618e4c8e",
       "name": "Radio/buttonSolidCheckedBg",
       "type": "COLOR",
-      "description": "Radio/buttonSolidCheckedBg · 跟随 Bencher 主色。",
+      "description": "Radio/buttonSolidCheckedBg → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -778,6 +973,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -786,7 +985,7 @@
       "key": "fe54bd19122fd2abf82254c1e70e0a6abb643334",
       "name": "Select/activeBorderColor",
       "type": "COLOR",
-      "description": "Select/activeBorderColor · 跟随 Bencher 主色。",
+      "description": "Select/activeBorderColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -801,6 +1000,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -809,7 +1012,7 @@
       "key": "eaef09cc33915a0b219d7acff9c10dfe61d70325",
       "name": "Slider/handleActiveColor",
       "type": "COLOR",
-      "description": "Slider/handleActiveColor · 跟随 Bencher 主色。",
+      "description": "Slider/handleActiveColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -824,6 +1027,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -832,7 +1039,7 @@
       "key": "564f8e518321f1e444cef03692543db88dab6bbc",
       "name": "TimePicker/activeBorderColor",
       "type": "COLOR",
-      "description": "TimePicker/activeBorderColor · 跟随 Bencher 主色。",
+      "description": "TimePicker/activeBorderColor → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -847,6 +1054,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -855,7 +1066,7 @@
       "key": "09364aaa6607c5f3de99ae87b4a3e3f7a3d798f9",
       "name": "Tree/directoryNodeSelectedBg",
       "type": "COLOR",
-      "description": "Tree/directoryNodeSelectedBg · 跟随 Bencher 主色。",
+      "description": "Tree/directoryNodeSelectedBg → colorPrimary · 按 Bencher · Brand 模式切换。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -870,6 +1081,10 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
         }
       }
     },
@@ -878,7 +1093,7 @@
       "key": "de785aba1d568a30fcaa52db19497569b4e2d8b0",
       "name": "blue/6",
       "type": "COLOR",
-      "description": "blue/6 · 跟随 Bencher 主色。",
+      "description": "blue/6 · Light → colorPrimaryBase (#1769FF) · Dark → colorPrimaryBase (#8BB4FF)。品牌标识保留 identity/blue。",
       "scopes": [
         "FRAME_FILL",
         "SHAPE_FILL",
@@ -891,6 +1106,10 @@
       },
       "valuesByMode": {
         "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167922"
+        },
+        "324:1": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167922"
         }
@@ -916,6 +1135,1434 @@
         "2:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:187:167923"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:805",
+      "key": "c39a93f2a1f80e4ed51d39484b3cbcd6c16cd7ed",
+      "name": "palette/blue-tint-50",
+      "type": "COLOR",
+      "description": "品牌蓝 #1769FF 与白色按 sRGB 通道等量混合，取整为 #8BB4FF。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-tint-50)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.545098066329956,
+          "g": 0.7058823704719543,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.545098066329956,
+          "g": 0.7058823704719543,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:806",
+      "key": "82f2437404701be6674daf41447c9973ce9ceae1",
+      "name": "palette/blue-tint-40",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-tint-40 · #74A5FF",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-tint-40)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.45490196347236633,
+          "g": 0.6470588445663452,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.45490196347236633,
+          "g": 0.6470588445663452,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:807",
+      "key": "b0fa70d0d6766ab483306f1eaa0c806444d12f9c",
+      "name": "palette/blue-border-dark",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-border-dark · #568BE8",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-border-dark)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.33725491166114807,
+          "g": 0.545098066329956,
+          "b": 0.9098039269447327,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.33725491166114807,
+          "g": 0.545098066329956,
+          "b": 0.9098039269447327,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:808",
+      "key": "851cb496b43d36bc44304efe240856f1356a8974",
+      "name": "palette/blue-bg-dark",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-bg-dark · #16294A",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-bg-dark)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.08627451211214066,
+          "g": 0.16078431904315948,
+          "b": 0.29019609093666077,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.08627451211214066,
+          "g": 0.16078431904315948,
+          "b": 0.29019609093666077,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:809",
+      "key": "08d3645c9ef04cc30cc422dede7f794796058ab0",
+      "name": "palette/blue-bg-hover-dark",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-bg-hover-dark · #1E355B",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-bg-hover-dark)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.11764705926179886,
+          "g": 0.2078431397676468,
+          "b": 0.35686275362968445,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.11764705926179886,
+          "g": 0.2078431397676468,
+          "b": 0.35686275362968445,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:810",
+      "key": "f084a5a49053ed9879ea382bdc15a4129b1a8e9c",
+      "name": "palette/ink-strong",
+      "type": "COLOR",
+      "description": "Bencher · palette/ink-strong · #101826",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-ink-strong)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.062745101749897,
+          "g": 0.0941176488995552,
+          "b": 0.14901961386203766,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.062745101749897,
+          "g": 0.0941176488995552,
+          "b": 0.14901961386203766,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:811",
+      "key": "23d33e45d0be3acfa0bcc8d4fe3f160011fa670c",
+      "name": "palette/white",
+      "type": "COLOR",
+      "description": "Bencher · palette/white · #FFFFFF",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-white)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:812",
+      "key": "80929709ac20ad55cfa8726f93d3f11aef28b314",
+      "name": "palette/blue-hover-light",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-hover-light · #4096FF",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-hover-light)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.250980406999588,
+          "g": 0.5882353186607361,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.250980406999588,
+          "g": 0.5882353186607361,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:813",
+      "key": "d0fa8449e2371f9ed77c5eabea048c6d040934a7",
+      "name": "palette/blue-active-light",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-active-light · #0958D9",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-active-light)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.03529411926865578,
+          "g": 0.3450980484485626,
+          "b": 0.8509804010391235,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.03529411926865578,
+          "g": 0.3450980484485626,
+          "b": 0.8509804010391235,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:814",
+      "key": "973674ad3d102241ecc7dccb36b05be6b9f39919",
+      "name": "palette/blue-bg-light",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-bg-light · #E6F4FF",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-bg-light)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.9019607901573181,
+          "g": 0.95686274766922,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.9019607901573181,
+          "g": 0.95686274766922,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:815",
+      "key": "580bb34a19af2c4552e738aa54ce3ff887eddb55",
+      "name": "palette/blue-bg-hover-light",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-bg-hover-light · #BAE0FF",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-bg-hover-light)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.729411780834198,
+          "g": 0.8784313797950745,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.729411780834198,
+          "g": 0.8784313797950745,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:816",
+      "key": "b5a5b9fee1991e6697d1a69cabb4bf696c0a159d",
+      "name": "palette/blue-border-light",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-border-light · #91CAFF",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-border-light)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.5686274766921997,
+          "g": 0.7921568751335144,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.5686274766921997,
+          "g": 0.7921568751335144,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:817",
+      "key": "b6d531142cebcb16400d0bb346f2291ea6a9928d",
+      "name": "palette/blue-link-hover-light",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-link-hover-light · #69B1FF",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-link-hover-light)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.4117647111415863,
+          "g": 0.6941176652908325,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.4117647111415863,
+          "g": 0.6941176652908325,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:818",
+      "key": "7b20dd4440ae4bb39c1853eadfe75d833f07f5b9",
+      "name": "palette/blue-tint-62p5",
+      "type": "COLOR",
+      "description": "Bencher · palette/blue-tint-62p5 · #A8C7FF",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-palette-blue-tint-62p5)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.658823549747467,
+          "g": 0.7803921699523926,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.658823549747467,
+          "g": 0.7803921699523926,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:819",
+      "key": "aba851115811d072781b390084b2696111da8704",
+      "name": "colorPrimaryDark",
+      "type": "COLOR",
+      "description": "深色主题主色。固定深色容器与主题主色共用此入口。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryDark)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:805"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:805"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:820",
+      "key": "50dc4ab163f3847dcaf261dc6ba03b4d440fd366",
+      "name": "colorOnPrimary",
+      "type": "COLOR",
+      "description": "实心主色控件上的文字、图标与选中标记。浅色用白，深色用墨色。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorOnPrimary)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:811"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:810"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:821",
+      "key": "d3653d7dba459d8016df6034153a6b4aacc228f4",
+      "name": "colorPrimaryHover",
+      "type": "COLOR",
+      "description": "colorPrimaryHover · Light → palette/blue-hover-light · Dark → palette/blue-tint-62p5",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryHover)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:812"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:818"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:822",
+      "key": "d1926fc4f4aa3919ca97859c1a6cf50364f58e00",
+      "name": "colorPrimaryActive",
+      "type": "COLOR",
+      "description": "colorPrimaryActive · Light → palette/blue-active-light · Dark → palette/blue-tint-40",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryActive)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:813"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:806"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:823",
+      "key": "13a6705bdbb11b01020e1dac18ed785d727a79fd",
+      "name": "colorPrimaryBg",
+      "type": "COLOR",
+      "description": "colorPrimaryBg · Light → palette/blue-bg-light · Dark → palette/blue-bg-dark",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryBg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:814"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:808"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:824",
+      "key": "19f75ef099ee5aada7e07c45c1c1732673e688bf",
+      "name": "colorPrimaryBgHover",
+      "type": "COLOR",
+      "description": "colorPrimaryBgHover · Light → palette/blue-bg-hover-light · Dark → palette/blue-bg-hover-dark",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryBgHover)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:815"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:809"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:825",
+      "key": "03611b0079ece368f93eba50109792a556446915",
+      "name": "colorPrimaryBorder",
+      "type": "COLOR",
+      "description": "colorPrimaryBorder · Light → palette/blue-border-light · Dark → palette/blue-border-dark",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryBorder)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:816"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:807"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:826",
+      "key": "df257d5096a0b9f9ac1800566e360ea4d3c78cf2",
+      "name": "colorPrimaryBorderHover",
+      "type": "COLOR",
+      "description": "colorPrimaryBorderHover · Light → palette/blue-link-hover-light · Dark → colorPrimaryActive",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryBorderHover)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:817"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:827",
+      "key": "5ce96a50b070bccb36394f7bec0c0a90b4ef7527",
+      "name": "colorLinkHover",
+      "type": "COLOR",
+      "description": "colorLinkHover · Light → palette/blue-link-hover-light · Dark → colorPrimaryHover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorLinkHover)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:817"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:828",
+      "key": "802283478fbbd9dd4bc80e47924b66d663592803",
+      "name": "Button/defaultActiveBorderColor",
+      "type": "COLOR",
+      "description": "Button/defaultActiveBorderColor → colorPrimaryActive · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Button-defaultActiveBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:829",
+      "key": "b5788fc8e5a00bc52406b57a40eb6ba4c0a689e4",
+      "name": "Button/defaultActiveColor",
+      "type": "COLOR",
+      "description": "Button/defaultActiveColor → colorPrimaryActive · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Button-defaultActiveColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:830",
+      "key": "7ae3fa8c350f806eb30125f2e41988183516cf44",
+      "name": "Button/defaultHoverBorderColor",
+      "type": "COLOR",
+      "description": "Button/defaultHoverBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Button-defaultHoverBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:831",
+      "key": "0a01ff406bc7322b1f7f45e2ac912cbe08000677",
+      "name": "Button/defaultHoverColor",
+      "type": "COLOR",
+      "description": "Button/defaultHoverColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Button-defaultHoverColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:832",
+      "key": "6ca2bcc0573f889b14f1ebfaea14746c268deb92",
+      "name": "Button/groupBorderColor",
+      "type": "COLOR",
+      "description": "Button/groupBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Button-groupBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:833",
+      "key": "d994d2828ae7004d9f7aca2629d010316612171a",
+      "name": "Tabs/itemActiveColor",
+      "type": "COLOR",
+      "description": "Tabs/itemActiveColor → colorPrimaryActive · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Tabs-itemActiveColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:834",
+      "key": "96a8ecb2b3ca1c4fd5d9860d9551ae6dc2d1f21c",
+      "name": "Tabs/itemHoverColor",
+      "type": "COLOR",
+      "description": "Tabs/itemHoverColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Tabs-itemHoverColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:835",
+      "key": "2fc234a829c0008b878a0e4b5a193d474ecf06e8",
+      "name": "AutoComplete/hoverBorderColor",
+      "type": "COLOR",
+      "description": "AutoComplete/hoverBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-AutoComplete-hoverBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:836",
+      "key": "2e4dcc854d3a48c952aa543c3fcfde7517e0240f",
+      "name": "Input/hoverBorderColor",
+      "type": "COLOR",
+      "description": "Input/hoverBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Input-hoverBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:837",
+      "key": "5d29614adc3a5389887eb3a88948d74d7a96b486",
+      "name": "DatePicker/hoverBorderColor",
+      "type": "COLOR",
+      "description": "DatePicker/hoverBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-DatePicker-hoverBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:838",
+      "key": "e2e8f6e388d7deb45db54bca4d877077b7e7151c",
+      "name": "InputNumber/hoverBorderColor",
+      "type": "COLOR",
+      "description": "InputNumber/hoverBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-InputNumber-hoverBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:839",
+      "key": "d8c7c135884b968272f5ebd89dd997fd9afeaa23",
+      "name": "Mentions/hoverBorderColor",
+      "type": "COLOR",
+      "description": "Mentions/hoverBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Mentions-hoverBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:840",
+      "key": "1b80d1b7145e39ad5cd625248193a4d0ee8ea10e",
+      "name": "Radio/buttonSolidCheckedActiveBg",
+      "type": "COLOR",
+      "description": "Radio/buttonSolidCheckedActiveBg → colorPrimaryActive · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Radio-buttonSolidCheckedActiveBg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:841",
+      "key": "2539005612c4da85981bf608a7737f96bc3ec0a5",
+      "name": "Radio/buttonSolidCheckedHoverBg",
+      "type": "COLOR",
+      "description": "Radio/buttonSolidCheckedHoverBg → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Radio-buttonSolidCheckedHoverBg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:842",
+      "key": "416d9782126815179c2f977727d0fd97b992848e",
+      "name": "Select/hoverBorderColor",
+      "type": "COLOR",
+      "description": "Select/hoverBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Select-hoverBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:843",
+      "key": "9add4b04cd128661a5c03e536449c9c0be6215f9",
+      "name": "Slider/dotActiveBorderColor",
+      "type": "COLOR",
+      "description": "Slider/dotActiveBorderColor → colorPrimaryBorder · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Slider-dotActiveBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:825"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:825"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:844",
+      "key": "049fc13baa9919be74979f9406c52baf2b64e631",
+      "name": "Slider/handleActiveOutlineColor",
+      "type": "COLOR",
+      "description": "Slider/handleActiveOutlineColor → colorPrimaryBgHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Slider-handleActiveOutlineColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:824"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:824"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:845",
+      "key": "23653a20344d4cfff3c3677baa3f7fb026ca6f11",
+      "name": "Slider/handleColor",
+      "type": "COLOR",
+      "description": "Slider/handleColor → colorPrimaryBorder · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Slider-handleColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:825"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:825"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:846",
+      "key": "ec78b317322704b173bdbb1c4aba9149aa329fe9",
+      "name": "Slider/trackBg",
+      "type": "COLOR",
+      "description": "Slider/trackBg → colorPrimaryBorder · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Slider-trackBg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:825"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:825"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:847",
+      "key": "cbacec54d325d19029c409675efca54962440bae",
+      "name": "Slider/trackHoverBg",
+      "type": "COLOR",
+      "description": "Slider/trackHoverBg → colorPrimaryBorderHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Slider-trackHoverBg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:826"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:826"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:848",
+      "key": "fb606e2e0af3e86350d7927bb7069632529be5fe",
+      "name": "TimePicker/hoverBorderColor",
+      "type": "COLOR",
+      "description": "TimePicker/hoverBorderColor → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-TimePicker-hoverBorderColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:849",
+      "key": "1674893af0babaf3e687206508fb43f1cab9c97c",
+      "name": "controlItemBgActive",
+      "type": "COLOR",
+      "description": "controlItemBgActive → colorPrimaryBg · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-controlItemBgActive)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:823"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:823"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:850",
+      "key": "7f69bbe894c776761e828e91bd85c144cbc0a2ea",
+      "name": "controlItemBgActiveHover",
+      "type": "COLOR",
+      "description": "controlItemBgActiveHover → colorPrimaryBgHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-controlItemBgActiveHover)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:824"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:824"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:851",
+      "key": "17be1c5ffd1ae57f6265be6491c1dc761f104a05",
+      "name": "Menu/darkItemSelectedColor",
+      "type": "COLOR",
+      "description": "Menu/darkItemSelectedColor → colorOnPrimary · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Menu-darkItemSelectedColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:852",
+      "key": "6ced5da05413efb54bbfea39da07f104af69c960",
+      "name": "Button/primaryColor",
+      "type": "COLOR",
+      "description": "Button/primaryColor → colorOnPrimary · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Button-primaryColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:853",
+      "key": "179b82bdd006c2988c7a275a67a735deea0df198",
+      "name": "Radio/buttonSolidCheckedColor",
+      "type": "COLOR",
+      "description": "Radio/buttonSolidCheckedColor → colorOnPrimary · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Radio-buttonSolidCheckedColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:854",
+      "key": "02998423220e99fbe4ba4b792bdb955b859a4400",
+      "name": "Tree/directoryNodeSelectedColor",
+      "type": "COLOR",
+      "description": "Tree/directoryNodeSelectedColor → colorOnPrimary · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Tree-directoryNodeSelectedColor)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:855",
+      "key": "913bf51660c386a29937eeb67e8f22b1afe16211",
+      "name": "colorPrimaryTextHover",
+      "type": "COLOR",
+      "description": "colorPrimaryTextHover → colorPrimaryHover · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryTextHover)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:821"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:856",
+      "key": "b64f214e923768180cb463229f6bade4378e1928",
+      "name": "colorLinkActive",
+      "type": "COLOR",
+      "description": "colorLinkActive → colorPrimaryActive · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorLinkActive)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:857",
+      "key": "2ffcf2ef024dc1a3d48803002b8fed90d20ce2d8",
+      "name": "colorPrimaryTextActive",
+      "type": "COLOR",
+      "description": "colorPrimaryTextActive → colorPrimaryActive · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorPrimaryTextActive)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:822"
+        }
+      }
+    },
+    {
+      "id": "VariableID:324:858",
+      "key": "8420cb7592deff2b9c7515a5e412cf787fda2a2c",
+      "name": "colorTextLightSolidPrimary",
+      "type": "COLOR",
+      "description": "colorTextLightSolidPrimary → colorOnPrimary · 按 Bencher · Brand 模式切换。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR",
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-colorTextLightSolidPrimary)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:820"
         }
       }
     }

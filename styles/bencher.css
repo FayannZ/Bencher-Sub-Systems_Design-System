@@ -1,5 +1,6 @@
-/* Bencher · Brand — Figma variables and text styles. */
-:root {
+/* Generated from Bencher variables, Card effects and local text styles. */
+
+:root, [data-bencher-theme="light"] {
   --bencher-identity-blue: #1769ff;
   --bencher-identity-navy: #153a78;
   --bencher-identity-cream: #f4ead5;
@@ -14,7 +15,7 @@
   --bencher-hero-trail-ms: 920ms;
   --bencher-hero-trail-limit: 12;
   --bencher-hero-symbol: var(--bencher-hero-surface);
-  --bencher-action-primary: var(--bencher-hero-highlight);
+  --bencher-action-primary: var(--bencher-colorPrimary);
   --bencher-typography-h1-font-size: 32px;
   --bencher-typography-h1-line-height: 40px;
   --bencher-typography-h2-font-size: 28px;
@@ -43,26 +44,232 @@
   --bencher-Tree-directoryNodeSelectedBg: var(--bencher-colorPrimary);
   --bencher-blue-6: var(--bencher-colorPrimaryBase);
   --bencher-Pagination-itemActiveColor: var(--bencher-colorPrimary);
+  --bencher-palette-blue-tint-50: #8bb4ff;
+  --bencher-palette-blue-tint-40: #74a5ff;
+  --bencher-palette-blue-border-dark: #568be8;
+  --bencher-palette-blue-bg-dark: #16294a;
+  --bencher-palette-blue-bg-hover-dark: #1e355b;
+  --bencher-palette-ink-strong: #101826;
+  --bencher-palette-white: #ffffff;
+  --bencher-palette-blue-hover-light: #4096ff;
+  --bencher-palette-blue-active-light: #0958d9;
+  --bencher-palette-blue-bg-light: #e6f4ff;
+  --bencher-palette-blue-bg-hover-light: #bae0ff;
+  --bencher-palette-blue-border-light: #91caff;
+  --bencher-palette-blue-link-hover-light: #69b1ff;
+  --bencher-palette-blue-tint-62p5: #a8c7ff;
+  --bencher-colorPrimaryDark: var(--bencher-palette-blue-tint-50);
+  --bencher-colorOnPrimary: var(--bencher-palette-white);
+  --bencher-colorPrimaryHover: var(--bencher-palette-blue-hover-light);
+  --bencher-colorPrimaryActive: var(--bencher-palette-blue-active-light);
+  --bencher-colorPrimaryBg: var(--bencher-palette-blue-bg-light);
+  --bencher-colorPrimaryBgHover: var(--bencher-palette-blue-bg-hover-light);
+  --bencher-colorPrimaryBorder: var(--bencher-palette-blue-border-light);
+  --bencher-colorPrimaryBorderHover: var(--bencher-palette-blue-link-hover-light);
+  --bencher-colorLinkHover: var(--bencher-palette-blue-link-hover-light);
+  --bencher-Button-defaultActiveBorderColor: var(--bencher-colorPrimaryActive);
+  --bencher-Button-defaultActiveColor: var(--bencher-colorPrimaryActive);
+  --bencher-Button-defaultHoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Button-defaultHoverColor: var(--bencher-colorPrimaryHover);
+  --bencher-Button-groupBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Tabs-itemActiveColor: var(--bencher-colorPrimaryActive);
+  --bencher-Tabs-itemHoverColor: var(--bencher-colorPrimaryHover);
+  --bencher-AutoComplete-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Input-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-DatePicker-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-InputNumber-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Mentions-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Radio-buttonSolidCheckedActiveBg: var(--bencher-colorPrimaryActive);
+  --bencher-Radio-buttonSolidCheckedHoverBg: var(--bencher-colorPrimaryHover);
+  --bencher-Select-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Slider-dotActiveBorderColor: var(--bencher-colorPrimaryBorder);
+  --bencher-Slider-handleActiveOutlineColor: var(--bencher-colorPrimaryBgHover);
+  --bencher-Slider-handleColor: var(--bencher-colorPrimaryBorder);
+  --bencher-Slider-trackBg: var(--bencher-colorPrimaryBorder);
+  --bencher-Slider-trackHoverBg: var(--bencher-colorPrimaryBorderHover);
+  --bencher-TimePicker-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-controlItemBgActive: var(--bencher-colorPrimaryBg);
+  --bencher-controlItemBgActiveHover: var(--bencher-colorPrimaryBgHover);
+  --bencher-Menu-darkItemSelectedColor: var(--bencher-colorOnPrimary);
+  --bencher-Button-primaryColor: var(--bencher-colorOnPrimary);
+  --bencher-Radio-buttonSolidCheckedColor: var(--bencher-colorOnPrimary);
+  --bencher-Tree-directoryNodeSelectedColor: var(--bencher-colorOnPrimary);
+  --bencher-colorPrimaryTextHover: var(--bencher-colorPrimaryHover);
+  --bencher-colorLinkActive: var(--bencher-colorPrimaryActive);
+  --bencher-colorPrimaryTextActive: var(--bencher-colorPrimaryActive);
+  --bencher-colorTextLightSolidPrimary: var(--bencher-colorOnPrimary);
+  --bencher-fontFamily-Chinese: "Noto Sans SC";
+  --bencher-fontFamily-English: "Inter";
+  --ws-card-radius-sm: var(--ws-radius-lg);
+  --ws-card-padding-sm: var(--ws-spacing-inset-card-sm);
+  --ws-card-header-height-sm: 44px;
+  --ws-card-header-font-size-sm: 14px;
+  --ws-card-radius-md: var(--ws-radius-xl);
+  --ws-card-padding-md: var(--ws-spacing-inset-card);
+  --ws-card-header-height-md: 56px;
+  --ws-card-header-font-size-md: 16px;
+  --ws-card-radius-lg: var(--ws-radius-xxl);
+  --ws-card-padding-lg: var(--ws-spacing-scale-32);
+  --ws-card-header-height-lg: 68px;
+  --ws-card-header-font-size-lg: 18px;
+  --ws-card-actions-padding: var(--ws-spacing-scale-12);
+  --ws-card-border-width: 1px;
+  --ws-card-surface-base: #ffffff;
+  --ws-card-surface-inner-header: #f6f8fc;
+  --ws-card-stroke-border: rgba(54, 88, 127, 0.12);
+  --ws-card-stroke-divider: rgba(54, 88, 127, 0.09);
+  --ws-card-text-title: #172538;
+  --ws-card-text-body: #526479;
+  --ws-card-action-default: #60738c;
+  --ws-card-action-active: var(--bencher-colorPrimary);
+  --ws-card-shadow-default-contact: rgba(40, 69, 102, 0.07);
+  --ws-card-shadow-default-ambient: rgba(40, 69, 102, 0.09);
+  --ws-card-shadow-hover-contact: rgba(40, 69, 102, 0.09);
+  --ws-card-shadow-hover-ambient: rgba(40, 69, 102, 0.13);
+  --ws-card-sm-default: 0px 6px 16px -5px var(--ws-card-shadow-default-ambient), 0px 2px 5px -2px var(--ws-card-shadow-default-contact);
+  --ws-card-sm-hover: 0px 10px 24px -6px var(--ws-card-shadow-hover-ambient), 0px 3px 8px -2px var(--ws-card-shadow-hover-contact);
+  --ws-card-md-default: 0px 10px 28px -8px var(--ws-card-shadow-default-ambient), 0px 2px 7px -2px var(--ws-card-shadow-default-contact);
+  --ws-card-md-hover: 0px 16px 36px -9px var(--ws-card-shadow-hover-ambient), 0px 4px 12px -3px var(--ws-card-shadow-hover-contact);
+  --ws-card-lg-default: 0px 16px 40px -12px var(--ws-card-shadow-default-ambient), 0px 3px 10px -3px var(--ws-card-shadow-default-contact);
+  --ws-card-lg-hover: 0px 22px 52px -13px var(--ws-card-shadow-hover-ambient), 0px 5px 16px -4px var(--ws-card-shadow-hover-contact);
 }
 
-.bencher-display-h0-latin {
-  font-family: "Geist", sans-serif;
-  font-weight: 700;
-  font-size: 48px;
-  line-height: 56px;
-  letter-spacing: 0em;
-}
-
-.bencher-display-h0-cjk {
-  font-family: "Noto Sans SC", sans-serif;
-  font-weight: 700;
-  font-size: 48px;
-  line-height: 56px;
-  letter-spacing: 0em;
+[data-bencher-theme="dark"] {
+  --bencher-identity-blue: #1769ff;
+  --bencher-identity-navy: #153a78;
+  --bencher-identity-cream: #f4ead5;
+  --bencher-hero-surface: #171717;
+  --bencher-hero-grid-line: #444441;
+  --bencher-hero-highlight: var(--bencher-identity-blue);
+  --bencher-hero-content: #ffffff;
+  --bencher-hero-content-secondary: #c2c2bd;
+  --bencher-hero-cell-px: 48px;
+  --bencher-hero-line-px: 1px;
+  --bencher-hero-follow-ms: 60ms;
+  --bencher-hero-trail-ms: 920ms;
+  --bencher-hero-trail-limit: 12;
+  --bencher-hero-symbol: var(--bencher-hero-surface);
+  --bencher-action-primary: var(--bencher-colorPrimary);
+  --bencher-typography-h1-font-size: 32px;
+  --bencher-typography-h1-line-height: 40px;
+  --bencher-typography-h2-font-size: 28px;
+  --bencher-typography-h2-line-height: 36px;
+  --bencher-colorPrimaryBase: var(--bencher-colorPrimaryDark);
+  --bencher-colorPrimary: var(--bencher-colorPrimaryBase);
+  --bencher-colorPrimaryText: var(--bencher-colorPrimary);
+  --bencher-colorLink: var(--bencher-colorPrimary);
+  --bencher-Menu-darkItemSelectedBg: var(--bencher-colorPrimary);
+  --bencher-Menu-horizontalItemHoverColor: var(--bencher-colorPrimary);
+  --bencher-Menu-horizontalItemSelectedColor: var(--bencher-colorPrimary);
+  --bencher-Menu-itemSelectedColor: var(--bencher-colorPrimary);
+  --bencher-Menu-subMenuItemSelectedColor: var(--bencher-colorPrimary);
+  --bencher-Tabs-inkBarColor: var(--bencher-colorPrimary);
+  --bencher-Tabs-itemSelectedColor: var(--bencher-colorPrimary);
+  --bencher-AutoComplete-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-Input-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-DatePicker-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-InputNumber-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-InputNumber-handleHoverColor: var(--bencher-colorPrimary);
+  --bencher-Mentions-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-Radio-buttonSolidCheckedBg: var(--bencher-colorPrimary);
+  --bencher-Select-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-Slider-handleActiveColor: var(--bencher-colorPrimary);
+  --bencher-TimePicker-activeBorderColor: var(--bencher-colorPrimary);
+  --bencher-Tree-directoryNodeSelectedBg: var(--bencher-colorPrimary);
+  --bencher-blue-6: var(--bencher-colorPrimaryBase);
+  --bencher-Pagination-itemActiveColor: var(--bencher-colorPrimary);
+  --bencher-palette-blue-tint-50: #8bb4ff;
+  --bencher-palette-blue-tint-40: #74a5ff;
+  --bencher-palette-blue-border-dark: #568be8;
+  --bencher-palette-blue-bg-dark: #16294a;
+  --bencher-palette-blue-bg-hover-dark: #1e355b;
+  --bencher-palette-ink-strong: #101826;
+  --bencher-palette-white: #ffffff;
+  --bencher-palette-blue-hover-light: #4096ff;
+  --bencher-palette-blue-active-light: #0958d9;
+  --bencher-palette-blue-bg-light: #e6f4ff;
+  --bencher-palette-blue-bg-hover-light: #bae0ff;
+  --bencher-palette-blue-border-light: #91caff;
+  --bencher-palette-blue-link-hover-light: #69b1ff;
+  --bencher-palette-blue-tint-62p5: #a8c7ff;
+  --bencher-colorPrimaryDark: var(--bencher-palette-blue-tint-50);
+  --bencher-colorOnPrimary: var(--bencher-palette-ink-strong);
+  --bencher-colorPrimaryHover: var(--bencher-palette-blue-tint-62p5);
+  --bencher-colorPrimaryActive: var(--bencher-palette-blue-tint-40);
+  --bencher-colorPrimaryBg: var(--bencher-palette-blue-bg-dark);
+  --bencher-colorPrimaryBgHover: var(--bencher-palette-blue-bg-hover-dark);
+  --bencher-colorPrimaryBorder: var(--bencher-palette-blue-border-dark);
+  --bencher-colorPrimaryBorderHover: var(--bencher-colorPrimaryActive);
+  --bencher-colorLinkHover: var(--bencher-colorPrimaryHover);
+  --bencher-Button-defaultActiveBorderColor: var(--bencher-colorPrimaryActive);
+  --bencher-Button-defaultActiveColor: var(--bencher-colorPrimaryActive);
+  --bencher-Button-defaultHoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Button-defaultHoverColor: var(--bencher-colorPrimaryHover);
+  --bencher-Button-groupBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Tabs-itemActiveColor: var(--bencher-colorPrimaryActive);
+  --bencher-Tabs-itemHoverColor: var(--bencher-colorPrimaryHover);
+  --bencher-AutoComplete-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Input-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-DatePicker-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-InputNumber-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Mentions-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Radio-buttonSolidCheckedActiveBg: var(--bencher-colorPrimaryActive);
+  --bencher-Radio-buttonSolidCheckedHoverBg: var(--bencher-colorPrimaryHover);
+  --bencher-Select-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-Slider-dotActiveBorderColor: var(--bencher-colorPrimaryBorder);
+  --bencher-Slider-handleActiveOutlineColor: var(--bencher-colorPrimaryBgHover);
+  --bencher-Slider-handleColor: var(--bencher-colorPrimaryBorder);
+  --bencher-Slider-trackBg: var(--bencher-colorPrimaryBorder);
+  --bencher-Slider-trackHoverBg: var(--bencher-colorPrimaryBorderHover);
+  --bencher-TimePicker-hoverBorderColor: var(--bencher-colorPrimaryHover);
+  --bencher-controlItemBgActive: var(--bencher-colorPrimaryBg);
+  --bencher-controlItemBgActiveHover: var(--bencher-colorPrimaryBgHover);
+  --bencher-Menu-darkItemSelectedColor: var(--bencher-colorOnPrimary);
+  --bencher-Button-primaryColor: var(--bencher-colorOnPrimary);
+  --bencher-Radio-buttonSolidCheckedColor: var(--bencher-colorOnPrimary);
+  --bencher-Tree-directoryNodeSelectedColor: var(--bencher-colorOnPrimary);
+  --bencher-colorPrimaryTextHover: var(--bencher-colorPrimaryHover);
+  --bencher-colorLinkActive: var(--bencher-colorPrimaryActive);
+  --bencher-colorPrimaryTextActive: var(--bencher-colorPrimaryActive);
+  --bencher-colorTextLightSolidPrimary: var(--bencher-colorOnPrimary);
+  --bencher-fontFamily-Chinese: "Noto Sans SC";
+  --bencher-fontFamily-English: "Inter";
+  --ws-card-radius-sm: var(--ws-radius-lg);
+  --ws-card-padding-sm: var(--ws-spacing-inset-card-sm);
+  --ws-card-header-height-sm: 44px;
+  --ws-card-header-font-size-sm: 14px;
+  --ws-card-radius-md: var(--ws-radius-xl);
+  --ws-card-padding-md: var(--ws-spacing-inset-card);
+  --ws-card-header-height-md: 56px;
+  --ws-card-header-font-size-md: 16px;
+  --ws-card-radius-lg: var(--ws-radius-xxl);
+  --ws-card-padding-lg: var(--ws-spacing-scale-32);
+  --ws-card-header-height-lg: 68px;
+  --ws-card-header-font-size-lg: 18px;
+  --ws-card-actions-padding: var(--ws-spacing-scale-12);
+  --ws-card-border-width: 1px;
+  --ws-card-surface-base: #1c2532;
+  --ws-card-surface-inner-header: #222e3f;
+  --ws-card-stroke-border: rgba(194, 219, 255, 0.14);
+  --ws-card-stroke-divider: rgba(194, 219, 255, 0.1);
+  --ws-card-text-title: #f2f6fc;
+  --ws-card-text-body: #c0cee0;
+  --ws-card-action-default: #a4b7cf;
+  --ws-card-action-active: var(--bencher-colorPrimaryDark);
+  --ws-card-shadow-default-contact: rgba(2, 8, 23, 0.2);
+  --ws-card-shadow-default-ambient: rgba(2, 8, 23, 0.26);
+  --ws-card-shadow-hover-contact: rgba(2, 8, 23, 0.24);
+  --ws-card-shadow-hover-ambient: rgba(2, 8, 23, 0.34);
+  --ws-card-sm-default: 0px 6px 16px -5px var(--ws-card-shadow-default-ambient), 0px 2px 5px -2px var(--ws-card-shadow-default-contact);
+  --ws-card-sm-hover: 0px 10px 24px -6px var(--ws-card-shadow-hover-ambient), 0px 3px 8px -2px var(--ws-card-shadow-hover-contact);
+  --ws-card-md-default: 0px 10px 28px -8px var(--ws-card-shadow-default-ambient), 0px 2px 7px -2px var(--ws-card-shadow-default-contact);
+  --ws-card-md-hover: 0px 16px 36px -9px var(--ws-card-shadow-hover-ambient), 0px 4px 12px -3px var(--ws-card-shadow-hover-contact);
+  --ws-card-lg-default: 0px 16px 40px -12px var(--ws-card-shadow-default-ambient), 0px 3px 10px -3px var(--ws-card-shadow-default-contact);
+  --ws-card-lg-hover: 0px 22px 52px -13px var(--ws-card-shadow-hover-ambient), 0px 5px 16px -4px var(--ws-card-shadow-hover-contact);
 }
 
 .bencher-wordmark {
-  font-family: "Share Tech Mono", monospace;
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
   font-weight: 400;
   font-size: 22px;
   line-height: 22px;
@@ -70,7 +277,7 @@
 }
 
 .bencher-meta {
-  font-family: "Geist Mono", monospace;
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
   font-weight: 400;
   font-size: 12px;
   line-height: 18px;
@@ -78,7 +285,7 @@
 }
 
 .bencher-note {
-  font-family: "Noto Sans SC", sans-serif;
+  font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
   font-weight: 400;
   font-size: 14px;
   line-height: 23px;
@@ -86,15 +293,39 @@
 }
 
 .bencher-grid-glyph {
-  font-family: "Geist Mono", monospace;
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
   font-weight: 400;
   font-size: 24px;
   line-height: 28px;
   letter-spacing: -0.08em;
 }
 
+.bencher-note-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 23px;
+  letter-spacing: 0em;
+}
+
+.bencher-display-h0-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 0em;
+}
+
+.bencher-display-h0-cjk {
+  font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 0em;
+}
+
 .bencher-heading-h1-latin {
-  font-family: "SF Pro", sans-serif;
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
   font-weight: 700;
   font-size: var(--bencher-typography-h1-font-size);
   line-height: var(--bencher-typography-h1-line-height);
@@ -102,7 +333,7 @@
 }
 
 .bencher-heading-h1-cjk {
-  font-family: "Noto Sans SC", sans-serif;
+  font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
   font-weight: 700;
   font-size: var(--bencher-typography-h1-font-size);
   line-height: var(--bencher-typography-h1-line-height);
@@ -110,7 +341,7 @@
 }
 
 .bencher-heading-h2-latin {
-  font-family: "SF Pro", sans-serif;
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
   font-weight: 700;
   font-size: var(--bencher-typography-h2-font-size);
   line-height: var(--bencher-typography-h2-line-height);
@@ -118,9 +349,169 @@
 }
 
 .bencher-heading-h2-cjk {
-  font-family: "Noto Sans SC", sans-serif;
+  font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
   font-weight: 700;
   font-size: var(--bencher-typography-h2-font-size);
   line-height: var(--bencher-typography-h2-line-height);
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-listitemmetaheader-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-progressxlargefontsize-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-base-regular-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-base-strong-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-base-regular-cjk {
+  font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-large-regular-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-large-strong-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-large-regular-cjk {
+  font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-heading-3-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-heading-4-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-heading-5-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-small-regular-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-small-strong-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-typography-code-inline-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-xxsmall-regular-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 15px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-xxsmall-strong-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 15px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-xsmall-regular-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 18px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-xsmall-strong-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 18px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-huge-regular-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-huge-strong-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 28px;
   letter-spacing: 0em;
 }

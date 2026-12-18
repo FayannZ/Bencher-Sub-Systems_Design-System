@@ -1,4 +1,4 @@
-<canvas id="2:9" name="Ant v6 · Table" x="0" y="0" width="0" height="0">
+<canvas id="2:9" name="13 · 表格 Table" x="0" y="0" width="0" height="0">
   <section id="2:59080" name="Table" x="-1.8189894035458565e-12" y="0" width="6358" height="3999">
     <instance id="2:59081" name=".Component Cover" x="20" y="20" width="6305" height="296" />
     <frame id="2:59082" name=" " x="10" y="342" width="6338" height="3637">
@@ -74,5 +74,198 @@
       </frame>
     </frame>
   </section>
-  <section id="2:59916" name="Sub components" x="6558" y="0" width="10128" height="1350" />
+  <section id="2:59916" name="Sub components" x="6558" y="0" width="10128" height="1350">
+    <instance id="2:59917" name=".Component Cover" x="20" y="20" width="10084" height="128" />
+    <frame id="2:59918" name=" " x="10" y="174" width="10108" height="1166">
+      <frame id="2:59919" name=".Body Cell" x="80" y="80" width="1048" height="1006">
+        <symbol id="2:59920" name="Size=large, Content Type=Text, Hover=False, Selected=False, Bordered=True" x="35" y="37" width="200" height="54" />
+        <symbol id="2:59924" name="Size=large, Content Type=Slot, Hover=False, Selected=False, Bordered=True" x="35" y="546" width="200" height="54" />
+        <symbol id="2:59928" name="Size=large, Content Type=Text, Hover=False, Selected=False, Bordered=False" x="35" y="282" width="200" height="54" />
+        <symbol id="2:59932" name="Size=large, Content Type=Slot, Hover=False, Selected=False, Bordered=False" x="35" y="791" width="200" height="54" />
+        <symbol id="2:59936" name="Size=large, Content Type=Text, Hover=False, Selected=True, Bordered=True" x="566" y="37" width="200" height="54" />
+        <symbol id="2:59940" name="Size=large, Content Type=Slot, Hover=False, Selected=True, Bordered=True" x="566" y="546" width="200" height="54" />
+        <symbol id="2:59944" name="Size=large, Content Type=Text, Hover=False, Selected=True, Bordered=False" x="566" y="282" width="200" height="54" />
+        <symbol id="2:59948" name="Size=large, Content Type=Slot, Hover=False, Selected=True, Bordered=False" x="566" y="791" width="200" height="54" />
+        <symbol id="2:59952" name="Size=large, Content Type=Text, Hover=True, Selected=True, Bordered=True" x="813" y="37" width="200" height="54" />
+        <symbol id="2:59956" name="Size=large, Content Type=Slot, Hover=True, Selected=True, Bordered=True" x="813" y="546" width="200" height="54" />
+        <symbol id="2:59960" name="Size=large, Content Type=Text, Hover=True, Selected=True, Bordered=False" x="813" y="282" width="200" height="54" />
+        <symbol id="2:59964" name="Size=large, Content Type=Slot, Hover=True, Selected=True, Bordered=False" x="813" y="791" width="200" height="54" />
+        <symbol id="2:59968" name="Size=large, Content Type=Text, Hover=True, Selected=False, Bordered=True" x="300.5" y="37" width="200" height="54" />
+        <symbol id="2:59972" name="Size=large, Content Type=Slot, Hover=True, Selected=False, Bordered=True" x="300.5" y="546" width="200" height="54" />
+        <symbol id="2:59976" name="Size=large, Content Type=Text, Hover=True, Selected=False, Bordered=False" x="300.5" y="282" width="200" height="54" />
+        <symbol id="2:59980" name="Size=large, Content Type=Slot, Hover=True, Selected=False, Bordered=False" x="300.5" y="791" width="200" height="54" />
+        <symbol id="2:59984" name="Size=middle, Content Type=Text, Hover=False, Selected=False, Bordered=True" x="35" y="111" width="200" height="46" />
+        <symbol id="2:59988" name="Size=middle, Content Type=Slot, Hover=False, Selected=False, Bordered=True" x="35" y="620" width="200" height="46" />
+        <symbol id="2:59992" name="Size=middle, Content Type=Text, Hover=False, Selected=False, Bordered=False" x="35" y="356" width="200" height="46" />
+        <symbol id="2:59996" name="Size=middle, Content Type=Slot, Hover=False, Selected=False, Bordered=False" x="35" y="865" width="200" height="46" />
+        <symbol id="2:60000" name="Size=middle, Content Type=Text, Hover=False, Selected=True, Bordered=True" x="566" y="111" width="200" height="46" />
+        <symbol id="2:60004" name="Size=middle, Content Type=Slot, Hover=False, Selected=True, Bordered=True" x="566" y="620" width="200" height="46" />
+        <symbol id="2:60008" name="Size=middle, Content Type=Text, Hover=False, Selected=True, Bordered=False" x="566" y="356" width="200" height="46" />
+        <symbol id="2:60012" name="Size=middle, Content Type=Slot, Hover=False, Selected=True, Bordered=False" x="566" y="865" width="200" height="46" />
+        <symbol id="2:60016" name="Size=middle, Content Type=Text, Hover=True, Selected=True, Bordered=True" x="813" y="111" width="200" height="46" />
+        <symbol id="2:60020" name="Size=middle, Content Type=Slot, Hover=True, Selected=True, Bordered=True" x="813" y="620" width="200" height="46" />
+        <symbol id="2:60024" name="Size=middle, Content Type=Text, Hover=True, Selected=True, Bordered=False" x="813" y="356" width="200" height="46" />
+        <symbol id="2:60028" name="Size=middle, Content Type=Slot, Hover=True, Selected=True, Bordered=False" x="813" y="865" width="200" height="46" />
+        <symbol id="2:60032" name="Size=middle, Content Type=Text, Hover=True, Selected=False, Bordered=True" x="300.5" y="111" width="200" height="46" />
+        <symbol id="2:60036" name="Size=middle, Content Type=Slot, Hover=True, Selected=False, Bordered=True" x="300.5" y="620" width="200" height="46" />
+        <symbol id="2:60040" name="Size=middle, Content Type=Text, Hover=True, Selected=False, Bordered=False" x="300.5" y="356" width="200" height="46" />
+        <symbol id="2:60044" name="Size=middle, Content Type=Slot, Hover=True, Selected=False, Bordered=False" x="300.5" y="865" width="200" height="46" />
+        <symbol id="2:60048" name="Size=small, Content Type=Text, Hover=False, Selected=False, Bordered=True" x="35" y="177" width="200" height="38" />
+        <symbol id="2:60052" name="Size=small, Content Type=Slot, Hover=False, Selected=False, Bordered=True" x="35" y="686" width="200" height="38" />
+        <symbol id="2:60056" name="Size=small, Content Type=Text, Hover=False, Selected=False, Bordered=False" x="35" y="422" width="200" height="38" />
+        <symbol id="2:60060" name="Size=small, Content Type=Slot, Hover=False, Selected=False, Bordered=False" x="35" y="931" width="200" height="38" />
+        <symbol id="2:60064" name="Size=small, Content Type=Text, Hover=False, Selected=True, Bordered=True" x="566" y="177" width="200" height="38" />
+        <symbol id="2:60068" name="Size=small, Content Type=Slot, Hover=False, Selected=True, Bordered=True" x="566" y="686" width="200" height="38" />
+        <symbol id="2:60072" name="Size=small, Content Type=Text, Hover=False, Selected=True, Bordered=False" x="566" y="422" width="200" height="38" />
+        <symbol id="2:60076" name="Size=small, Content Type=Slot, Hover=False, Selected=True, Bordered=False" x="566" y="931" width="200" height="38" />
+        <symbol id="2:60080" name="Size=small, Content Type=Text, Hover=True, Selected=True, Bordered=True" x="813" y="177" width="200" height="38" />
+        <symbol id="2:60084" name="Size=small, Content Type=Slot, Hover=True, Selected=True, Bordered=True" x="813" y="686" width="200" height="38" />
+        <symbol id="2:60088" name="Size=small, Content Type=Text, Hover=True, Selected=True, Bordered=False" x="813" y="422" width="200" height="38" />
+        <symbol id="2:60092" name="Size=small, Content Type=Slot, Hover=True, Selected=True, Bordered=False" x="813" y="931" width="200" height="38" />
+        <symbol id="2:60096" name="Size=small, Content Type=Text, Hover=True, Selected=False, Bordered=True" x="300.5" y="177" width="200" height="38" />
+        <symbol id="2:60100" name="Size=small, Content Type=Slot, Hover=True, Selected=False, Bordered=True" x="300.5" y="686" width="200" height="38" />
+        <symbol id="2:60104" name="Size=small, Content Type=Text, Hover=True, Selected=False, Bordered=False" x="300.5" y="422" width="200" height="38" />
+        <symbol id="2:60108" name="Size=small, Content Type=Slot, Hover=True, Selected=False, Bordered=False" x="300.5" y="931" width="200" height="38" />
+      </frame>
+      <frame id="2:60112" name=".Header Cell" x="1208" y="80" width="814" height="953">
+        <symbol id="2:60113" name="Size=large, Content Type=Text, Bordered=True, Hover=False, Active=False" x="35" y="35" width="200" height="54" />
+        <symbol id="2:60120" name="Size=large, Content Type=Text, Bordered=True, Hover=True, Active=False" x="322" y="35" width="200" height="54" />
+        <symbol id="2:60127" name="Size=large, Content Type=Text, Bordered=True, Hover=True, Active=True" x="587" y="35" width="200" height="54" />
+        <symbol id="2:60134" name="Size=large, Content Type=Slot, Bordered=True, Hover=False, Active=False" x="27" y="495" width="200" height="54" />
+        <symbol id="2:60141" name="Size=large, Content Type=Slot, Bordered=True, Hover=True, Active=False" x="322" y="495" width="200" height="54" />
+        <symbol id="2:60148" name="Size=large, Content Type=Slot, Bordered=True, Hover=True, Active=True" x="587" y="495" width="200" height="54" />
+        <symbol id="2:60155" name="Size=large, Content Type=Text, Bordered=False, Hover=False, Active=False" x="35" y="280" width="200" height="54" />
+        <symbol id="2:60163" name="Size=large, Content Type=Text, Bordered=False, Hover=True, Active=False" x="322" y="280" width="200" height="54" />
+        <symbol id="2:60171" name="Size=large, Content Type=Text, Bordered=False, Hover=True, Active=True" x="587" y="280" width="200" height="54" />
+        <symbol id="2:60179" name="Size=large, Content Type=Slot, Bordered=False, Hover=False, Active=False" x="27" y="740" width="200" height="54" />
+        <symbol id="2:60187" name="Size=large, Content Type=Slot, Bordered=False, Hover=True, Active=False" x="322" y="740" width="200" height="54" />
+        <symbol id="2:60195" name="Size=large, Content Type=Slot, Bordered=False, Hover=True, Active=True" x="587" y="740" width="200" height="54" />
+        <symbol id="2:60203" name="Size=middle, Content Type=Text, Bordered=True, Hover=False, Active=False" x="35" y="109" width="200" height="46" />
+        <symbol id="2:60210" name="Size=middle, Content Type=Text, Bordered=True, Hover=True, Active=False" x="322" y="109" width="200" height="46" />
+        <symbol id="2:60217" name="Size=middle, Content Type=Text, Bordered=True, Hover=True, Active=True" x="587" y="109" width="200" height="46" />
+        <symbol id="2:60224" name="Size=middle, Content Type=Slot, Bordered=True, Hover=False, Active=False" x="27" y="569" width="200" height="46" />
+        <symbol id="2:60231" name="Size=middle, Content Type=Slot, Bordered=True, Hover=True, Active=False" x="322" y="569" width="200" height="46" />
+        <symbol id="2:60238" name="Size=middle, Content Type=Slot, Bordered=True, Hover=True, Active=True" x="587" y="569" width="200" height="46" />
+        <symbol id="2:60245" name="Size=middle, Content Type=Text, Bordered=False, Hover=False, Active=False" x="35" y="354" width="200" height="46" />
+        <symbol id="2:60253" name="Size=middle, Content Type=Text, Bordered=False, Hover=True, Active=False" x="322" y="354" width="200" height="46" />
+        <symbol id="2:60261" name="Size=middle, Content Type=Text, Bordered=False, Hover=True, Active=True" x="587" y="354" width="200" height="46" />
+        <symbol id="2:60269" name="Size=middle, Content Type=Slot, Bordered=False, Hover=False, Active=False" x="27" y="814" width="200" height="46" />
+        <symbol id="2:60277" name="Size=middle, Content Type=Slot, Bordered=False, Hover=True, Active=False" x="322" y="814" width="200" height="46" />
+        <symbol id="2:60285" name="Size=middle, Content Type=Slot, Bordered=False, Hover=True, Active=True" x="587" y="814" width="200" height="46" />
+        <symbol id="2:60293" name="Size=small, Content Type=Text, Bordered=True, Hover=False, Active=False" x="35" y="175" width="200" height="38" />
+        <symbol id="2:60300" name="Size=small, Content Type=Text, Bordered=True, Hover=True, Active=False" x="322" y="175" width="200" height="38" />
+        <symbol id="2:60307" name="Size=small, Content Type=Text, Bordered=True, Hover=True, Active=True" x="587" y="175" width="200" height="38" />
+        <symbol id="2:60314" name="Size=small, Content Type=Slot, Bordered=True, Hover=False, Active=False" x="27" y="635" width="200" height="38" />
+        <symbol id="2:60321" name="Size=small, Content Type=Slot, Bordered=True, Hover=True, Active=False" x="322" y="635" width="200" height="38" />
+        <symbol id="2:60328" name="Size=small, Content Type=Slot, Bordered=True, Hover=True, Active=True" x="587" y="635" width="200" height="38" />
+        <symbol id="2:60335" name="Size=small, Content Type=Text, Bordered=False, Hover=False, Active=False" x="35" y="420" width="200" height="38" />
+        <symbol id="2:60343" name="Size=small, Content Type=Text, Bordered=False, Hover=True, Active=False" x="322" y="420" width="200" height="38" />
+        <symbol id="2:60351" name="Size=small, Content Type=Text, Bordered=False, Hover=True, Active=True" x="587" y="420" width="200" height="38" />
+        <symbol id="2:60359" name="Size=small, Content Type=Slot, Bordered=False, Hover=False, Active=False" x="27" y="880" width="200" height="38" />
+        <symbol id="2:60367" name="Size=small, Content Type=Slot, Bordered=False, Hover=True, Active=False" x="322" y="880" width="200" height="38" />
+        <symbol id="2:60375" name="Size=small, Content Type=Slot, Bordered=False, Hover=True, Active=True" x="587" y="880" width="200" height="38" />
+      </frame>
+      <frame id="2:60383" name=".Title" x="2102" y="80" width="1064" height="926">
+        <symbol id="2:60384" name="Size=large, Bordered=True, Content Type=Text" x="20" y="20" width="1024" height="54" />
+        <symbol id="2:60386" name="Size=large, Bordered=True, Content Type=Slot" x="20" y="489" width="1024" height="54" />
+        <symbol id="2:60388" name="Size=large, Bordered=False, Content Type=Text" x="20" y="248" width="1024" height="54" />
+        <symbol id="2:60390" name="Size=large, Bordered=False, Content Type=Slot" x="20" y="717" width="1024" height="54" />
+        <symbol id="2:60392" name="Size=middle, Bordered=True, Content Type=Text" x="20" y="94" width="1024" height="46" />
+        <symbol id="2:60394" name="Size=middle, Bordered=True, Content Type=Slot" x="20" y="563" width="1024" height="46" />
+        <symbol id="2:60396" name="Size=middle, Bordered=False, Content Type=Text" x="20" y="322" width="1024" height="46" />
+        <symbol id="2:60398" name="Size=middle, Bordered=False, Content Type=Slot" x="20" y="791" width="1024" height="46" />
+        <symbol id="2:60400" name="Size=small, Bordered=True, Content Type=Text" x="20" y="160" width="1024" height="38" />
+        <symbol id="2:60402" name="Size=small, Bordered=True, Content Type=Slot" x="20" y="629" width="1024" height="38" />
+        <symbol id="2:60404" name="Size=small, Bordered=False, Content Type=Text" x="20" y="388" width="1024" height="38" />
+        <symbol id="2:60406" name="Size=small, Bordered=False, Content Type=Slot" x="20" y="857" width="1024" height="38" />
+      </frame>
+      <frame id="2:60408" name=".Footer" x="3246" y="80" width="1064" height="926">
+        <symbol id="2:60409" name="Size=large, Bordered=True, Content Type=Text" x="20" y="20" width="1024" height="54" />
+        <symbol id="2:60411" name="Size=large, Bordered=True, Content Type=Slot" x="20" y="489" width="1024" height="54" />
+        <symbol id="2:60413" name="Size=large, Bordered=False, Content Type=Text" x="20" y="248" width="1024" height="54" />
+        <symbol id="2:60415" name="Size=large, Bordered=False, Content Type=Slot" x="20" y="717" width="1024" height="54" />
+        <symbol id="2:60417" name="Size=middle, Bordered=True, Content Type=Text" x="20" y="94" width="1024" height="46" />
+        <symbol id="2:60419" name="Size=middle, Bordered=True, Content Type=Slot" x="20" y="563" width="1024" height="46" />
+        <symbol id="2:60421" name="Size=middle, Bordered=False, Content Type=Text" x="20" y="322" width="1024" height="46" />
+        <symbol id="2:60423" name="Size=middle, Bordered=False, Content Type=Slot" x="20" y="791" width="1024" height="46" />
+        <symbol id="2:60425" name="Size=small, Bordered=True, Content Type=Text" x="20" y="160" width="1024" height="38" />
+        <symbol id="2:60427" name="Size=small, Bordered=True, Content Type=Slot" x="20" y="629" width="1024" height="38" />
+        <symbol id="2:60429" name="Size=small, Bordered=False, Content Type=Text" x="20" y="388" width="1024" height="38" />
+        <symbol id="2:60431" name="Size=small, Bordered=False, Content Type=Slot" x="20" y="857" width="1024" height="38" />
+      </frame>
+      <frame id="2:60433" name=".Expanded" x="4390" y="80" width="1064" height="926">
+        <symbol id="2:60434" name="Size=large, Bordered=True, Content Type=Text" x="20" y="20" width="1024" height="54" />
+        <symbol id="2:60436" name="Size=large, Bordered=True, Content Type=Slot" x="20" y="489" width="1024" height="54" />
+        <symbol id="2:60438" name="Size=large, Bordered=False, Content Type=Text" x="20" y="248" width="1024" height="54" />
+        <symbol id="2:60440" name="Size=large, Bordered=False, Content Type=Slot" x="20" y="717" width="1024" height="54" />
+        <symbol id="2:60442" name="Size=middle, Bordered=True, Content Type=Text" x="20" y="94" width="1024" height="46" />
+        <symbol id="2:60444" name="Size=middle, Bordered=True, Content Type=Slot" x="20" y="563" width="1024" height="46" />
+        <symbol id="2:60446" name="Size=middle, Bordered=False, Content Type=Text" x="20" y="322" width="1024" height="46" />
+        <symbol id="2:60448" name="Size=middle, Bordered=False, Content Type=Slot" x="20" y="791" width="1024" height="46" />
+        <symbol id="2:60450" name="Size=small, Bordered=True, Content Type=Text" x="20" y="160" width="1024" height="38" />
+        <symbol id="2:60452" name="Size=small, Bordered=True, Content Type=Slot" x="20" y="629" width="1024" height="38" />
+        <symbol id="2:60454" name="Size=small, Bordered=False, Content Type=Text" x="20" y="388" width="1024" height="38" />
+        <symbol id="2:60456" name="Size=small, Bordered=False, Content Type=Slot" x="20" y="857" width="1024" height="38" />
+      </frame>
+      <frame id="2:60458" name=".Table Pagination - Bottom" x="6678" y="80" width="1064" height="478">
+        <symbol id="2:60459" name="Position=bottomLeft, Size=False" x="20" y="20" width="1024" height="64" />
+        <symbol id="2:60461" name="Position=bottomLeft, Size=True" x="20" y="250.5" width="1024" height="56" />
+        <symbol id="2:60463" name="Position=bottomCenter, Size=False" x="20" y="96" width="1024" height="64" />
+        <symbol id="2:60465" name="Position=bottomCenter, Size=True" x="20" y="326.5" width="1024" height="56" />
+        <symbol id="2:60467" name="Position=bottomRight, Size=False" x="20" y="172" width="1024" height="64" />
+        <symbol id="2:60469" name="Position=bottomRight, Size=True" x="20" y="402.5" width="1024" height="56" />
+      </frame>
+      <frame id="2:60471" name=".Table Pagination - Top" x="5534" y="80" width="1064" height="515">
+        <symbol id="2:60472" name="Position=topRight, Size=False" x="20" y="20" width="1024" height="64" />
+        <symbol id="2:60474" name="Position=topRight, Size=True" x="20" y="281" width="1024" height="56" />
+        <symbol id="2:60476" name="Position=topCenter, Size=False" x="20" y="96" width="1024" height="64" />
+        <symbol id="2:60478" name="Position=topCenter, Size=True" x="20" y="357" width="1024" height="56" />
+        <symbol id="2:60480" name="Position=bottomRight, Size=False" x="20" y="177.5" width="1024" height="64" />
+        <symbol id="2:60482" name="Position=bottomRight, Size=True" x="20" y="438.5" width="1024" height="56" />
+      </frame>
+      <frame id="2:60484" name=".Sorter" x="9621" y="80" width="200" height="116">
+        <symbol id="2:60485" name="State=default, Direction=Down" x="20" y="20" width="16" height="12" />
+        <symbol id="2:60487" name="State=default, Direction=Up" x="65" y="20" width="16" height="12" />
+        <symbol id="2:60489" name="State=default, Direction=Both" x="106" y="20" width="16" height="20" />
+        <symbol id="2:60492" name="State=hover, Direction=Down" x="20" y="52" width="16" height="12" />
+        <symbol id="2:60494" name="State=hover, Direction=Up" x="65" y="52" width="16" height="12" />
+        <symbol id="2:60496" name="State=hover, Direction=Both" x="106" y="52" width="16" height="20" />
+        <symbol id="2:60499" name="State=active, Direction=Down" x="20" y="84" width="16" height="12" />
+        <symbol id="2:60501" name="State=active, Direction=Up" x="65" y="84" width="16" height="12" />
+        <symbol id="2:60503" name="State=active, Direction=Both" x="106" y="84" width="16" height="20" />
+      </frame>
+      <frame id="2:60506" name=".Filter Button" x="9621" y="276" width="100" height="170">
+        <symbol id="2:60507" name="State=default, Search=False" x="20" y="20" width="20" height="30" />
+        <symbol id="2:60509" name="State=default, Search=True" x="60" y="20" width="20" height="30" />
+        <symbol id="2:60511" name="State=hover, Search=False" x="20" y="70" width="20" height="30" />
+        <symbol id="2:60513" name="State=hover, Search=True" x="60" y="70" width="20" height="30" />
+        <symbol id="2:60515" name="State=active, Search=False" x="20" y="120" width="20" height="30" />
+        <symbol id="2:60517" name="State=active, Search=True" x="60" y="120" width="20" height="30" />
+      </frame>
+      <frame id="2:60519" name=".Table Cell Content" x="9206" y="80" width="335" height="324">
+        <symbol id="2:60520" name="Type=Input" x="20" y="20" width="134" height="32" />
+        <symbol id="2:60522" name="Type=Badge" x="20" y="272" width="74" height="22" />
+        <symbol id="2:60524" name="Type=Checkbox" x="20" y="200" width="16" height="22" />
+        <symbol id="2:60526" name="Type=Radio" x="52" y="200" width="16" height="22" />
+        <symbol id="2:60528" name="Type=Expand" x="20" y="236" width="16" height="22" />
+        <symbol id="2:60530" name="Type=Dragger" x="20" y="156" width="24" height="24" />
+        <symbol id="2:60532" name="Type=Link" x="20" y="72" width="140" height="22" />
+        <symbol id="2:60538" name="Type=Tag" x="20" y="114" width="217" height="22" />
+      </frame>
+      <frame id="2:60542" name=".Row Expand Button" x="9901" y="80" width="127" height="128">
+        <symbol id="2:60543" name="State=default, Open=False" x="20" y="20" width="16" height="16" />
+        <symbol id="2:60545" name="State=default, Open=True" x="63.5" y="20" width="16" height="16" />
+        <symbol id="2:60547" name="State=hover, Open=False" x="20" y="56" width="16" height="16" />
+        <symbol id="2:60549" name="State=hover, Open=True" x="63.5" y="56" width="16" height="16" />
+        <symbol id="2:60551" name="State=active, Open=False" x="20" y="92" width="16" height="16" />
+        <symbol id="2:60553" name="State=active, Open=True" x="63.5" y="92" width="16" height="16" />
+      </frame>
+      <symbol id="2:60555" name=".Table Header Cell Content" x="9801" y="276" width="16" height="22" />
+      <frame id="2:60560" name=".Filter" x="7822" y="80" width="1304" height="445">
+        <symbol id="2:60561" name="filterMode=menu, Search=False" x="20" y="20" width="198" height="190" />
+        <symbol id="2:60575" name="filterMode=menu, Search=True" x="568" y="20" width="320" height="80" />
+        <symbol id="2:60584" name="filterMode=tree, Search=False" x="294" y="25.5" width="198" height="266" />
+      </frame>
+    </frame>
+  </section>
 </canvas>

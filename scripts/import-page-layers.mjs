@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { verifySnapshot } from "./verify-layers.mjs";
+import { contentHash, verifySnapshot } from "./verify-layers.mjs";
 
 const input = process.argv[2];
 if (!input) throw new Error("Usage: node scripts/import-page-layers.mjs <snapshot directory>");
@@ -22,6 +22,7 @@ try {
     const prefix = page.id.replace(":", "_") + "-";
     const offsets = files.filter(file => file.startsWith(prefix) && /^\d+\.json$/.test(file.slice(prefix.length)))
       .map(file => Number(file.slice(prefix.length, -5))).sort((a, b) => a - b);
+    const original = contentHash();
     const styles = [], layers = [], lookup = new Map();
     for (const start of offsets) {
       assert.equal(start, layers.length, "Noncontiguous window " + page.id + "/" + start);
@@ -34,6 +35,7 @@ try {
         return lookup.get(key);
       });
       for (const layer of part.layers) {
+        original.append(layer, part.styles);
         layer.style = refs[layer.style];
         for (const run of layer.runs ?? []) run.style = refs[run.style];
         for (const prop of Object.values(layer.properties ?? {})) {
@@ -42,7 +44,7 @@ try {
         layers.push(layer);
       }
     }
-    const source = { count, hidden, h };
+    const source = { count, hidden, h, sha256: original.hex() };
     verifySnapshot({ pageId: page.id, layers, styles }, page, source);
     page.nodeSnapshot = page.layers.replace("figma/layers/", "figma/nodes/").replace(/\.xml$/, ".json");
     const lines = values => values.map(value => "    " + JSON.stringify(value)).join(",\n");

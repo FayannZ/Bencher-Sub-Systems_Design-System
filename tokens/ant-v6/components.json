@@ -367,8 +367,8 @@
           "label": "primaryColor",
           "description": "Text color of primary button",
           "values": {
-            "Light": "colorTextLightSolid",
-            "Dark": "colorTextLightSolid"
+            "Light": "colorOnPrimary",
+            "Dark": "colorOnPrimary"
           }
         },
         {
@@ -455,6 +455,16 @@
           "values": {
             "Light": "0",
             "Dark": "0"
+          }
+        },
+        {
+          "id": "232:1234",
+          "name": "Typography/codeBorderRadius",
+          "label": "codeBorderRadius",
+          "description": "Corner radius of inline code backgrounds.",
+          "values": {
+            "Light": "borderRadiusXS",
+            "Dark": "borderRadiusXS"
           }
         }
       ]
@@ -1058,8 +1068,8 @@
           "label": "darkItemSelectedColor",
           "description": "Color of selected menu item in dark mode",
           "values": {
-            "Light": "colorTextLightSolid",
-            "Dark": "colorTextLightSolid"
+            "Light": "colorOnPrimary",
+            "Dark": "colorOnPrimary"
           }
         },
         {
@@ -1126,10 +1136,10 @@
           "id": "2:35480",
           "name": "Menu/horizontalItemBorderRadius",
           "label": "horizontalItemBorderRadius",
-          "description": "Border radius of horizontal menu item",
+          "description": "Horizontal menu items use square corners (0 px).",
           "values": {
-            "Light": "0",
-            "Dark": "0"
+            "Light": "borderRadiusZero",
+            "Dark": "borderRadiusZero"
           }
         },
         {
@@ -3463,8 +3473,8 @@
           "label": "buttonSolidCheckedColor",
           "description": "Color of checked solid Radio button text",
           "values": {
-            "Light": "colorTextLightSolid",
-            "Dark": "colorTextLightSolid"
+            "Light": "colorOnPrimary",
+            "Dark": "colorOnPrimary"
           }
         },
         {
@@ -4972,130 +4982,390 @@
           "id": "2:42055",
           "name": "Card/actionsBg",
           "label": "actionsBg",
-          "description": "Background color of card actions",
+          "description": "Action bar · surface/base",
           "values": {
-            "Light": "colorBgContainer",
-            "Dark": "colorBgContainer"
+            "Light": "#FFFFFF",
+            "Dark": "#1C2532"
           }
         },
         {
           "id": "2:42079",
           "name": "Card/actionsLiMargin",
           "label": "actionsLiMargin",
-          "description": "Margin of each item in card actions",
+          "description": "Vertical action inset · actions/padding",
           "values": {
             "Light": "12px 0",
             "Dark": "12px 0"
           }
         },
         {
-          "id": "2:42092",
-          "name": "Card/bodyPadding",
-          "label": "bodyPadding",
-          "description": "Padding of card body",
-          "values": {
-            "Light": "paddingLG",
-            "Dark": "paddingLG"
-          }
-        },
-        {
           "id": "2:42107",
           "name": "Card/bodyPaddingSM",
           "label": "bodyPaddingSM",
-          "description": "Padding of small card body",
+          "description": "Small body · padding/sm",
           "values": {
-            "Light": "12",
-            "Dark": "12"
+            "Light": "12 px",
+            "Dark": "12 px"
+          }
+        },
+        {
+          "id": "2:42092",
+          "name": "Card/bodyPadding",
+          "label": "bodyPadding",
+          "description": "Standard body · padding/md",
+          "values": {
+            "Light": "24 px",
+            "Dark": "24 px"
+          }
+        },
+        {
+          "id": "253:1132",
+          "name": "Card/bodyPaddingLG",
+          "label": "bodyPaddingLG",
+          "description": "Large body · padding/lg",
+          "values": {
+            "Light": "32 px",
+            "Dark": "32 px"
           }
         },
         {
           "id": "2:42120",
           "name": "Card/extraColor",
           "label": "extraColor",
-          "description": "Text color of extra area",
+          "description": "Header link · action/active",
           "values": {
-            "Light": "colorText",
-            "Dark": "colorText"
+            "Light": "#1769FF",
+            "Dark": "#8BB4FF"
           }
         },
         {
           "id": "2:42144",
           "name": "Card/headerBg",
           "label": "headerBg",
-          "description": "Background color of card header",
+          "description": "Card header · surface/base",
           "values": {
-            "Light": "transparent",
-            "Dark": "transparent"
+            "Light": "#FFFFFF",
+            "Dark": "#1C2532"
           }
         },
         {
-          "id": "2:42168",
-          "name": "Card/headerFontSize",
-          "label": "headerFontSize",
-          "description": "Font size of card header",
+          "id": "253:1145",
+          "name": "Card/innerHeaderBg",
+          "label": "innerHeaderBg",
+          "description": "Inner card header · surface/inner-header",
           "values": {
-            "Light": "fontSizeLG",
-            "Dark": "fontSizeLG"
+            "Light": "#F6F8FC",
+            "Dark": "#222E3F"
           }
         },
         {
           "id": "2:42183",
           "name": "Card/headerFontSizeSM",
           "label": "headerFontSizeSM",
-          "description": "Font size of small card header",
+          "description": "Small title text · header/font-size/sm",
           "values": {
-            "Light": "fontSize",
-            "Dark": "fontSize"
+            "Light": "14 px",
+            "Dark": "14 px"
           }
         },
         {
-          "id": "2:42198",
-          "name": "Card/headerHeight",
-          "label": "headerHeight",
-          "description": "Height of card header",
+          "id": "2:42168",
+          "name": "Card/headerFontSize",
+          "label": "headerFontSize",
+          "description": "Standard title text · header/font-size/md",
           "values": {
-            "Light": "56",
-            "Dark": "56"
+            "Light": "16 px",
+            "Dark": "16 px"
+          }
+        },
+        {
+          "id": "253:1165",
+          "name": "Card/headerFontSizeLG",
+          "label": "headerFontSizeLG",
+          "description": "Large title text · header/font-size/lg",
+          "values": {
+            "Light": "18 px",
+            "Dark": "18 px"
           }
         },
         {
           "id": "2:42211",
           "name": "Card/headerHeightSM",
           "label": "headerHeightSM",
-          "description": "Height of small card header",
+          "description": "Small header without tabs · header/height/sm",
           "values": {
-            "Light": "38",
-            "Dark": "38"
+            "Light": "44 px",
+            "Dark": "44 px"
           }
         },
         {
-          "id": "2:42224",
-          "name": "Card/headerPadding",
-          "label": "headerPadding",
-          "description": "Padding of card head",
+          "id": "2:42198",
+          "name": "Card/headerHeight",
+          "label": "headerHeight",
+          "description": "Standard header without tabs · header/height/md",
           "values": {
-            "Light": "24",
-            "Dark": "24"
+            "Light": "56 px",
+            "Dark": "56 px"
+          }
+        },
+        {
+          "id": "253:1178",
+          "name": "Card/headerHeightLG",
+          "label": "headerHeightLG",
+          "description": "Large header without tabs · header/height/lg",
+          "values": {
+            "Light": "68 px",
+            "Dark": "68 px"
           }
         },
         {
           "id": "2:42237",
           "name": "Card/headerPaddingSM",
           "label": "headerPaddingSM",
-          "description": "Padding of small card head",
+          "description": "Small header inline padding · padding/sm",
           "values": {
-            "Light": "12",
-            "Dark": "12"
+            "Light": "12 px",
+            "Dark": "12 px"
+          }
+        },
+        {
+          "id": "2:42224",
+          "name": "Card/headerPadding",
+          "label": "headerPadding",
+          "description": "Standard header inline padding · padding/md",
+          "values": {
+            "Light": "24 px",
+            "Dark": "24 px"
+          }
+        },
+        {
+          "id": "253:1191",
+          "name": "Card/headerPaddingLG",
+          "label": "headerPaddingLG",
+          "description": "Large header inline padding · padding/lg",
+          "values": {
+            "Light": "32 px",
+            "Dark": "32 px"
+          }
+        },
+        {
+          "id": "253:1204",
+          "name": "Card/borderRadiusSM",
+          "label": "borderRadiusSM",
+          "description": "Small outer radius · radius/sm",
+          "values": {
+            "Light": "16 px  ·  borderRadiusLG",
+            "Dark": "16 px  ·  borderRadiusLG"
+          }
+        },
+        {
+          "id": "253:1217",
+          "name": "Card/borderRadius",
+          "label": "borderRadius",
+          "description": "Standard outer radius · radius/md",
+          "values": {
+            "Light": "20 px  ·  borderRadiusXL",
+            "Dark": "20 px  ·  borderRadiusXL"
+          }
+        },
+        {
+          "id": "253:1230",
+          "name": "Card/borderRadiusLG",
+          "label": "borderRadiusLG",
+          "description": "Large outer radius · radius/lg",
+          "values": {
+            "Light": "24 px  ·  borderRadiusXXL",
+            "Dark": "24 px  ·  borderRadiusXXL"
           }
         },
         {
           "id": "2:42250",
           "name": "Card/tabsMarginBottom",
           "label": "tabsMarginBottom",
-          "description": "Margin bottom of tabs component",
+          "description": "Figma auto layout · space below tabs",
           "values": {
-            "Light": "-17",
-            "Dark": "-17"
+            "Light": "0 px",
+            "Dark": "0 px"
+          }
+        },
+        {
+          "id": "253:1243",
+          "name": "Card/borderWidth",
+          "label": "borderWidth",
+          "description": "Border and dividers · border/width",
+          "values": {
+            "Light": "1 px",
+            "Dark": "1 px"
+          }
+        },
+        {
+          "id": "253:1256",
+          "name": "Card/surfaceBg",
+          "label": "surfaceBg",
+          "description": "Card surface · surface/base",
+          "values": {
+            "Light": "#FFFFFF",
+            "Dark": "#1C2532"
+          }
+        },
+        {
+          "id": "253:1276",
+          "name": "Card/borderColor",
+          "label": "borderColor",
+          "description": "Optional inside border · stroke/border",
+          "values": {
+            "Light": "#36587F  ·  12%",
+            "Dark": "#C2DBFF  ·  14%"
+          }
+        },
+        {
+          "id": "253:1296",
+          "name": "Card/dividerColor",
+          "label": "dividerColor",
+          "description": "Header and action separators · stroke/divider",
+          "values": {
+            "Light": "#36587F  ·  9%",
+            "Dark": "#C2DBFF  ·  10%"
+          }
+        },
+        {
+          "id": "253:1316",
+          "name": "Card/titleColor",
+          "label": "titleColor",
+          "description": "Card and meta title · text/title",
+          "values": {
+            "Light": "#172538",
+            "Dark": "#F2F6FC"
+          }
+        },
+        {
+          "id": "253:1336",
+          "name": "Card/bodyColor",
+          "label": "bodyColor",
+          "description": "Body and meta description · text/body",
+          "values": {
+            "Light": "#526479",
+            "Dark": "#C0CEE0"
+          }
+        },
+        {
+          "id": "253:1356",
+          "name": "Card/actionColor",
+          "label": "actionColor",
+          "description": "Action icon · action/default",
+          "values": {
+            "Light": "#60738C",
+            "Dark": "#A4B7CF"
+          }
+        },
+        {
+          "id": "253:1376",
+          "name": "Card/actionHoverColor",
+          "label": "actionHoverColor",
+          "description": "Icon hover · action/active → colorPrimary",
+          "values": {
+            "Light": "#1769FF",
+            "Dark": "#8BB4FF"
+          }
+        },
+        {
+          "id": "253:1396",
+          "name": "Card/shadowContact",
+          "label": "shadowContact",
+          "description": "Near shadow · shadow/default/contact",
+          "values": {
+            "Light": "#284566  ·  7%",
+            "Dark": "#020817  ·  20%"
+          }
+        },
+        {
+          "id": "253:1416",
+          "name": "Card/shadowAmbient",
+          "label": "shadowAmbient",
+          "description": "Diffuse shadow · shadow/default/ambient",
+          "values": {
+            "Light": "#284566  ·  9%",
+            "Dark": "#020817  ·  26%"
+          }
+        },
+        {
+          "id": "253:1436",
+          "name": "Card/shadowHoverContact",
+          "label": "shadowHoverContact",
+          "description": "Hover · near · shadow/hover/contact",
+          "values": {
+            "Light": "#284566  ·  9%",
+            "Dark": "#020817  ·  24%"
+          }
+        },
+        {
+          "id": "253:1456",
+          "name": "Card/shadowHoverAmbient",
+          "label": "shadowHoverAmbient",
+          "description": "Hover · diffuse · shadow/hover/ambient",
+          "values": {
+            "Light": "#284566  ·  13%",
+            "Dark": "#020817  ·  34%"
+          }
+        },
+        {
+          "id": "253:1476",
+          "name": "Card/shadowSM",
+          "label": "shadowSM",
+          "description": "Small · default · 2 layers",
+          "values": {
+            "Light": "Card/sm/default",
+            "Dark": "Card/sm/default"
+          }
+        },
+        {
+          "id": "253:1489",
+          "name": "Card/shadowHoverSM",
+          "label": "shadowHoverSM",
+          "description": "Small · clickable hover · 2 layers",
+          "values": {
+            "Light": "Card/sm/hover",
+            "Dark": "Card/sm/hover"
+          }
+        },
+        {
+          "id": "253:1502",
+          "name": "Card/shadow",
+          "label": "shadow",
+          "description": "Standard · default · 2 layers",
+          "values": {
+            "Light": "Card/md/default",
+            "Dark": "Card/md/default"
+          }
+        },
+        {
+          "id": "253:1515",
+          "name": "Card/shadowHover",
+          "label": "shadowHover",
+          "description": "Standard · clickable hover · 2 layers",
+          "values": {
+            "Light": "Card/md/hover",
+            "Dark": "Card/md/hover"
+          }
+        },
+        {
+          "id": "253:1528",
+          "name": "Card/shadowLG",
+          "label": "shadowLG",
+          "description": "Large · default · 2 layers",
+          "values": {
+            "Light": "Card/lg/default",
+            "Dark": "Card/lg/default"
+          }
+        },
+        {
+          "id": "253:1541",
+          "name": "Card/shadowHoverLG",
+          "label": "shadowHoverLG",
+          "description": "Large · clickable hover · 2 layers",
+          "values": {
+            "Light": "Card/lg/hover",
+            "Dark": "Card/lg/hover"
           }
         }
       ]
@@ -5915,8 +6185,8 @@
           "label": "stickyScrollBarBorderRadius",
           "description": "Border radius of sticky scrollbar",
           "values": {
-            "Light": "100",
-            "Dark": "100"
+            "Light": "borderRadiusFull",
+            "Dark": "borderRadiusFull"
           }
         }
       ]
@@ -6091,8 +6361,8 @@
           "label": "directoryNodeSelectedColor",
           "description": "Text color of selected directory node",
           "values": {
-            "Light": "colorTextLightSolid",
-            "Dark": "colorTextLightSolid"
+            "Light": "colorOnPrimary",
+            "Dark": "colorOnPrimary"
           }
         },
         {
@@ -6407,8 +6677,8 @@
           "label": "lineBorderRadius",
           "description": "Border radius of line progress bar",
           "values": {
-            "Light": "100",
-            "Dark": "100"
+            "Light": "borderRadiusFull",
+            "Dark": "borderRadiusFull"
           }
         },
         {

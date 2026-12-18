@@ -1,4 +1,4 @@
-<canvas id="2:10" name="Ant v6 · Typography" x="0" y="0" width="0" height="0">
+<canvas id="2:10" name="03 · 字阶 Typography" x="0" y="0" width="0" height="0">
   <section id="2:70570" name="Typography" x="0" y="0" width="3611" height="4517">
     <instance id="2:70571" name=".Component Cover" x="20" y="20" width="3483" height="274" />
     <frame id="2:70572" name=" " x="10" y="320" width="3591" height="4187">
@@ -137,7 +137,7 @@
         <symbol id="2:71248" name="Type=danger, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True" x="514.5" y="324" width="460" height="36" />
         <symbol id="2:71252" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=False" x="24" y="384" width="99" height="39" />
         <symbol id="2:71258" name="Type=default, Disabled=False, Mark=False, Code=True, Keyboard=False, Ellipsis=True" x="514.5" y="384" width="99" height="39" />
-        <symbol id="2:71264" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False" x="24" y="444" width="38" height="39" />
+        <symbol id="2:71264" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=False" x="24" y="444" width="38" height="61" />
         <symbol id="2:71270" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=True, Ellipsis=True" x="514.5" y="444" width="38" height="39" />
         <symbol id="2:71276" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=False" x="24" y="504" width="84" height="36" />
         <symbol id="2:71281" name="Type=default, Disabled=False, Mark=True, Code=False, Keyboard=False, Ellipsis=True" x="515" y="504" width="84" height="36" />
@@ -146,15 +146,15 @@
         <symbol id="2:71287" name="State=default, Strong=False" x="24" y="24" width="72" height="22" />
         <symbol id="2:71289" name="State=hover, Strong=False" x="24" y="94" width="72" height="22" />
         <symbol id="2:71291" name="State=active, Strong=False" x="24" y="164" width="72" height="22" />
-        <symbol id="2:71293" name="State=default, Strong=True" x="163" y="24" width="77" height="22" />
-        <symbol id="2:71295" name="State=hover, Strong=True" x="163" y="94" width="77" height="22" />
-        <symbol id="2:71297" name="State=active, Strong=True" x="163" y="164" width="77" height="22" />
+        <symbol id="2:71293" name="State=default, Strong=True" x="163" y="24" width="76" height="22" />
+        <symbol id="2:71295" name="State=hover, Strong=True" x="163" y="94" width="76" height="22" />
+        <symbol id="2:71297" name="State=active, Strong=True" x="163" y="164" width="76" height="22" />
       </frame>
       <frame id="30:106" name="中文样例 / Chinese specimens" x="80" y="2090" width="2900" height="2017">
         <text id="30:107" name="中文样例" x="0" y="0" width="128" height="38" />
-        <text id="30:108" name="CHINESE SPECIMENS  /  ZH-CN" x="0" y="48" width="211" height="17" />
+        <text id="30:108" name="CHINESE SPECIMENS  /  ZH-CN" x="0" y="48" width="212" height="17" />
         <frame id="30:109" name="Text / 中文" x="0" y="100" width="560" height="904">
-          <text id="30:110" name="Text" x="0" y="0" width="44" height="25" />
+          <text id="30:110" name="Text" x="0" y="0" width="45" height="25" />
           <frame id="30:111" name="Text · 中文样例" x="0" y="40" width="560" height="864">
             <instance id="34:935" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=False" x="24" y="24" width="108" height="22" />
             <instance id="34:953" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False, Strong=True" x="294" y="24" width="108" height="22" />
@@ -195,7 +195,7 @@
           </frame>
         </frame>
         <frame id="30:204" name="Title / 中文" x="0" y="1030" width="2900" height="987">
-          <text id="30:205" name="Title" x="0" y="0" width="45" height="25" />
+          <text id="30:205" name="Title" x="0" y="0" width="47" height="25" />
           <frame id="30:206" name="Title · 中文样例" x="0" y="40" width="2900" height="947">
             <instance id="34:1549" name="Level=1, Type=default, Ellipsis=False, Disabled=False, Mark=False, Code=False" x="24" y="24" width="258" height="59" />
             <instance id="34:1566" name="Level=1, Type=default, Ellipsis=False, Disabled=True, Mark=False, Code=False" x="384" y="24" width="258" height="59" />
@@ -280,7 +280,7 @@
           </frame>
         </frame>
         <frame id="30:457" name="Paragraph / 中文" x="650" y="100" width="560" height="590">
-          <text id="30:458" name="Paragraph" x="0" y="0" width="106" height="25" />
+          <text id="30:458" name="Paragraph" x="0" y="0" width="107" height="25" />
           <frame id="30:459" name="Paragraph · 中文样例" x="0" y="40" width="560" height="550">
             <instance id="34:2919" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=False" x="24" y="24" width="108" height="36" />
             <instance id="34:2935" name="Type=default, Disabled=False, Mark=False, Code=False, Keyboard=False, Ellipsis=True" x="294" y="24" width="108" height="36" />
@@ -316,5 +316,161 @@
       </frame>
     </frame>
   </section>
-  <section id="2:71299" name="Sub components" x="3730" y="0" width="1440" height="590" />
+  <section id="2:71299" name="Sub components" x="3730" y="0" width="1440" height="590">
+    <instance id="2:71300" name=".Component Cover" x="20" y="20" width="1400" height="128" />
+    <frame id="2:71301" name=" " x="10" y="174" width="1420" height="406">
+      <frame id="2:71302" name=".copyable" x="80" y="80" width="58" height="246">
+        <symbol id="2:71303" name="State=default" x="20" y="20" width="18" height="14" />
+        <symbol id="2:71305" name="State=hover" x="20" y="84" width="18" height="14" />
+        <symbol id="2:71308" name="State=active" x="20" y="148" width="18" height="14" />
+        <symbol id="2:71311" name="State=pressed" x="20" y="212" width="18" height="14" />
+      </frame>
+      <frame id="2:71314" name=".editable" x="218" y="80" width="58" height="182">
+        <symbol id="2:71315" name="State=default" x="20" y="20" width="18" height="14" />
+        <symbol id="2:71317" name="State=hover" x="20" y="84" width="18" height="14" />
+        <symbol id="2:71320" name="State=active" x="20" y="148" width="18" height="14" />
+      </frame>
+    </frame>
+  </section>
+  <frame id="210:1494" name="Bencher · Typography Playgrounds" x="5290" y="0" width="2424" height="2311">
+    <frame id="210:1495" name="01 / Brand display · H0" x="48" y="48" width="2328" height="176">
+      <frame id="2:75712" name="Bencher · H0 display guide" x="0" y="0" width="1140" height="176">
+        <text id="2:75713" name="Index" x="56" y="34" width="1028" height="22" />
+        <text id="2:75714" name="Title" x="56" y="68" width="1028" height="40" />
+        <text id="2:75715" name="Guidance" x="56" y="120" width="1028" height="22" />
+      </frame>
+      <frame id="2:74430" name="H0 type specimen" x="1188" y="0" width="1140" height="176">
+        <text id="2:74431" name="Display size / H0" x="24" y="66" width="120" height="44" />
+        <frame id="2:74432" name="Bilingual title" x="168" y="24" width="754" height="128">
+          <text id="2:74433" name="H0 / 中文" x="0" y="0" width="754" height="56" />
+          <text id="2:74434" name="H0 / Latin" x="0" y="72" width="754" height="56" />
+        </frame>
+        <text id="2:74435" name="展示字重与字距" x="946" y="65.5" width="170" height="45" />
+      </frame>
+    </frame>
+    <frame id="210:1496" name="02–03 / Typography Playgrounds" x="48" y="272" width="2328" height="1991">
+      <frame id="210:1497" name="中文与英文 / Bilingual" x="0" y="0" width="1140" height="1991">
+        <text id="2:75716" name="Playground section label / 中文与英文" x="0" y="0" width="325" height="22" />
+        <frame id="2:74436" name="Typography Playground / 中文与英文" x="0" y="38" width="1140" height="1953">
+          <frame id="2:74437" name="展示标题与导读" x="56" y="48" width="1028" height="212">
+            <frame id="2:74438" name="展示标题与导读" x="0" y="0" width="1028" height="164">
+              <text id="2:74439" name="标题 · H1" x="0" y="0" width="1028" height="40" />
+              <frame id="2:74440" name="导读引用" x="0" y="56" width="1028" height="108">
+                <rounded-rectangle id="2:74441" name="引用竖线" x="0" y="0" width="4" height="108" />
+                <frame id="2:74442" name="引用内容" x="4" y="0" width="1024" height="108">
+                  <text id="2:74443" name="引用正文" x="20" y="10" width="1004" height="88" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="2:74444" name="章节一 · 标题与正文" x="56" y="260" width="1028" height="962">
+            <rounded-rectangle id="2:74445" name="段落分隔线" x="0" y="0" width="1028" height="1" />
+            <frame id="2:74446" name="章节标题与正文" x="0" y="33" width="1028" height="126">
+              <text id="2:74447" name="章节标题 · H2" x="0" y="0" width="1028" height="36" />
+              <text id="2:74448" name="章节正文" x="0" y="48" width="1028" height="44" />
+              <text id="2:74449" name="英文正文 · Paragraph" x="0" y="104" width="1028" height="22" />
+            </frame>
+            <frame id="2:74450" name="宽幅图像区" x="0" y="191" width="1028" height="771">
+              <frame id="2:74451" name="图像占位 · 4:3" x="0" y="0" width="1028" height="771">
+                <frame id="2:74452" name="图片标记 · 山峰与圆点" x="466" y="352.5" width="96" height="66">
+                  <vector id="2:74453" name="Vector" x="11.5" y="0.5" width="17" height="17" />
+                  <vector id="2:74454" name="Vector" x="0" y="18" width="96" height="48" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="2:74455" name="章节二 · 引用与强调" x="56" y="1222" width="1028" height="238">
+            <frame id="2:74456" name="章节标题" x="0" y="32" width="1028" height="32">
+              <text id="2:74457" name="章节标题 · H3" x="0" y="0" width="1028" height="32" />
+            </frame>
+            <frame id="2:74458" name="引用段" x="0" y="80" width="1028" height="64">
+              <frame id="2:74459" name="团队说明" x="0" y="0" width="1028" height="64">
+                <rounded-rectangle id="2:74460" name="引用竖线" x="0" y="0" width="4" height="64" />
+                <frame id="2:74461" name="引用内容" x="4" y="0" width="1024" height="64">
+                  <text id="2:74462" name="引用正文" x="20" y="10" width="1004" height="44" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="2:74463" name="行内强调示例" x="0" y="160" width="1028" height="78">
+              <text id="2:74464" name="中文段落 · Strong 与 Inline Code" x="0" y="0" width="1028" height="44" />
+              <text id="2:74465" name="英文段落 · Strong" x="0" y="56" width="1028" height="22" />
+            </frame>
+          </frame>
+          <frame id="2:74466" name="章节三 · 列表与层级" x="56" y="1460" width="1028" height="417">
+            <rounded-rectangle id="2:74467" name="段落分隔线" x="0" y="48" width="1028" height="1" />
+            <frame id="2:74468" name="章节标题与说明" x="0" y="81" width="1028" height="88">
+              <text id="2:74469" name="章节标题 · H4" x="0" y="0" width="1028" height="28" />
+              <text id="2:74470" name="章节正文" x="0" y="44" width="1028" height="44" />
+            </frame>
+            <frame id="2:74471" name="申请清单" x="0" y="201" width="1028" height="216">
+              <text id="2:74472" name="清单标题 · H5" x="0" y="0" width="1028" height="24" />
+              <text id="2:74473" name="清单说明 · Strong" x="0" y="32" width="1028" height="22" />
+              <text id="2:74474" name="嵌套无序列表" x="0" y="62" width="1028" height="154" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="210:1498" name="English" x="1188" y="0" width="1140" height="1991">
+        <text id="209:799" name="Playground section label / English" x="0" y="0" width="316" height="22" />
+        <frame id="209:760" name="Typography Playground / English" x="0" y="38" width="1140" height="1953">
+          <frame id="209:761" name="Opening" x="56" y="48" width="1028" height="212">
+            <frame id="209:762" name="Headline and introduction" x="0" y="0" width="1028" height="164">
+              <text id="209:763" name="Title / H1" x="0" y="0" width="1028" height="40" />
+              <frame id="209:764" name="Opening quote" x="0" y="56" width="1028" height="108">
+                <rounded-rectangle id="209:765" name="Quote rule" x="0" y="0" width="4" height="108" />
+                <frame id="209:766" name="Quote content" x="4" y="0" width="1024" height="108">
+                  <text id="209:767" name="Introduction" x="20" y="10" width="1004" height="88" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="209:768" name="Section 1 / Title and paragraphs" x="56" y="260" width="1028" height="962">
+            <rounded-rectangle id="209:769" name="Divider" x="0" y="0" width="1028" height="1" />
+            <frame id="209:770" name="Heading and supporting text" x="0" y="33" width="1028" height="126">
+              <text id="209:771" name="Title / H2" x="0" y="0" width="1028" height="36" />
+              <text id="209:772" name="Paragraph / Context" x="0" y="48" width="1028" height="44" />
+              <text id="209:773" name="Paragraph / Example" x="0" y="104" width="1028" height="22" />
+            </frame>
+            <frame id="209:774" name="Wide image" x="0" y="191" width="1028" height="771">
+              <frame id="209:775" name="Image placeholder / 4 by 3" x="0" y="0" width="1028" height="771">
+                <frame id="209:776" name="Image symbol" x="466" y="352.5" width="96" height="66">
+                  <vector id="209:777" name="Sun" x="11.5" y="0.5" width="17" height="17" />
+                  <vector id="209:778" name="Mountains" x="0" y="18" width="96" height="48" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="209:779" name="Section 2 / Quote and emphasis" x="56" y="1222" width="1028" height="238">
+            <frame id="209:780" name="Heading" x="0" y="32" width="1028" height="32">
+              <text id="209:781" name="Title / H3" x="0" y="0" width="1028" height="32" />
+            </frame>
+            <frame id="209:782" name="Quotation" x="0" y="80" width="1028" height="64">
+              <frame id="209:783" name="Team quote" x="0" y="0" width="1028" height="64">
+                <rounded-rectangle id="209:784" name="Quote rule" x="0" y="0" width="4" height="64" />
+                <frame id="209:785" name="Quote content" x="4" y="0" width="1024" height="64">
+                  <text id="209:786" name="Paragraph / Quote" x="20" y="10" width="1004" height="44" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="209:787" name="Inline emphasis" x="0" y="160" width="1028" height="78">
+              <text id="209:788" name="Paragraph / Strong and code" x="0" y="0" width="1028" height="44" />
+              <text id="209:789" name="Paragraph / Strong" x="0" y="56" width="1028" height="22" />
+            </frame>
+          </frame>
+          <frame id="209:790" name="Section 3 / Lists and hierarchy" x="56" y="1460" width="1028" height="417">
+            <rounded-rectangle id="209:791" name="Divider" x="0" y="48" width="1028" height="1" />
+            <frame id="209:792" name="Heading and explanation" x="0" y="81" width="1028" height="88">
+              <text id="209:793" name="Title / H4" x="0" y="0" width="1028" height="28" />
+              <text id="209:794" name="Paragraph / List guidance" x="0" y="44" width="1028" height="44" />
+            </frame>
+            <frame id="209:795" name="Application checklist" x="0" y="201" width="1028" height="216">
+              <text id="209:796" name="Title / H5" x="0" y="0" width="1028" height="24" />
+              <text id="209:797" name="Strong / Checklist label" x="0" y="32" width="1028" height="22" />
+              <text id="209:798" name="Nested bulleted list" x="0" y="62" width="1028" height="154" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
 </canvas>

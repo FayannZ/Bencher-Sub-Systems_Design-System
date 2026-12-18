@@ -65,7 +65,7 @@ try {
     "--noEmit", "--target", "ES2022", "--module", "ESNext", "--moduleResolution", "Bundler",
     "--jsx", "react-jsx", "--noUncheckedSideEffectImports", join(dir, "app.tsx")], { stdio: "inherit" });
   await build({ stdin: { contents: readFileSync("test/browser-app.tsx", "utf8"), loader: "tsx", resolveDir: dir },
-    bundle: true, minify: true, outfile: join(dir, "app.js"), define: { "process.env.NODE_ENV": '"production"' } });
+    bundle: true, minify: true, loader: { ".woff2": "file" }, outfile: join(dir, "app.js"), define: { "process.env.NODE_ENV": '"production"' } });
   writeFileSync(join(dir, "index.html"), '<!doctype html><link rel="stylesheet" href="app.css"><div id="root"></div><script src="app.js"></script>');
   browser = await chromium.launch({ executablePath: process.env.CHROMIUM_EXECUTABLE_PATH });
   for (const mode of ["light", "dark"]) {
@@ -78,11 +78,19 @@ try {
     const primary = page.locator("#brand-primary");
     const input = primary.locator("input.ant-input");
     await input.focus();
-    const buttonPaint = buttons.styles[buttons.nodes.get("2:49710").style].fills[0].color;
-    const rgb = [buttonPaint.r, buttonPaint.g, buttonPaint.b].map(v => Math.round(v * 255));
-    const expectedPrimary = "rgb(" + rgb.join(", ") + ")";
+    const swatches = JSON.parse(readFileSync("tokens/brand.json"));
+    const modeId = swatches.collection.modes.find(m => m.name.toLowerCase() === mode).modeId;
+    function rgb(variable) {
+      const c = variable.valuesByMode[modeId];
+      if (c.type === "VARIABLE_ALIAS") return rgb(swatches.variables.find(v => v.id === c.id));
+      return "rgb(" + [c.r, c.g, c.b].map(v => Math.round(v * 255)).join(", ") + ")";
+    }
+    const color = name => rgb(swatches.variables.find(v => v.name === name));
+    const expectedPrimary = color("colorPrimary");
+    assert.equal(await primary.locator(".brand-identity").evaluate(el => getComputedStyle(el).color), color("identity/blue"));
+    assert.equal(await primary.locator(".ant-btn-primary").evaluate(el => getComputedStyle(el).color), color("colorOnPrimary"));
     for (const [selector, field] of [
-      [".brand-base", "color"], [".brand-identity", "color"], [".workspace-primary", "color"],
+      [".brand-base", "color"], [".workspace-primary", "color"],
       [".ant-btn-primary", "backgroundColor"], ["a.ant-typography", "color"],
       ["input.ant-input", "borderTopColor"], [".ant-tabs-ink-bar", "backgroundColor"],
       [".ant-tabs-tab-active .ant-tabs-tab-btn", "color"], [".ant-menu-item-selected", "color"],
@@ -93,7 +101,10 @@ try {
       await page.waitForFunction(({ selector, field, expectedPrimary }) => {
         const el = document.querySelector("#brand-primary " + selector);
         return el && getComputedStyle(el)[field] === expectedPrimary;
-      }, { selector, field, expectedPrimary }, { timeout: 4000 });
+      }, { selector, field, expectedPrimary }, { timeout: 4000 }).catch(async () => {
+        throw Error(mode + " " + selector + " " + field + " expected " + expectedPrimary + " saw " +
+          await target.evaluate((el, prop) => getComputedStyle(el)[prop], field));
+      });
       assert.equal(await target.evaluate((el, prop) => getComputedStyle(el)[prop], field),
         expectedPrimary, mode + " " + selector + " " + field);
     }
@@ -111,6 +122,36 @@ try {
     const cdp = await page.context().newCDPSession(page);
     await cdp.send("DOM.enable"); await cdp.send("CSS.enable");
     const { root } = await cdp.send("DOM.getDocument");
+    await page.evaluate(async () => {
+      await document.fonts.load('14px Inter', 'Review');
+      await document.fonts.load('14px "Noto Sans SC"', '复核说明');
+      await document.fonts.ready;
+    });
+    const { nodeId } = await cdp.send("DOM.querySelector", { nodeId: root.nodeId, selector: "#bilingual" });
+    const { fonts } = await cdp.send("CSS.getPlatformFontsForNode", { nodeId });
+    for (const family of ["Inter", "Noto Sans SC"]) {
+      assert.ok(fonts.some(f => f.isCustomFont && f.familyName.includes(family) && f.glyphCount), JSON.stringify(fonts));
+    }
+    for (const [size, expected] of [["sm", [16, 0, 44, 14, 0]], ["md", [20, 24, 56, 16, 1]], ["lg", [24, 32, 68, 18, 1]]]) {
+      const card = page.locator("#card-" + size);
+      const actual = await card.evaluate(el => {
+        const css = selector => getComputedStyle(selector ? el.querySelector(selector) : el);
+        return [css().borderTopLeftRadius, css(".ant-card-body").paddingLeft, css(".ant-card-head").height,
+          css(".ant-card-head").fontSize, css().borderTopWidth].map(v => parseFloat(v));
+      });
+      assert.deepEqual(actual, expected, mode + " " + size + " Card");
+    }
+    const large = page.locator("#card-lg");
+    const shadow = await large.evaluate(el => getComputedStyle(el).boxShadow);
+    assert.equal(shadow.match(/rgba?\(/g)?.length, 2);
+    // The modal fixture intentionally stays open over the other examples.
+    const cardNode = await cdp.send("DOM.querySelector", { nodeId: root.nodeId, selector: "#card-lg" });
+    await cdp.send("CSS.forcePseudoState", { nodeId: cardNode.nodeId, forcedPseudoClasses: ["hover"] });
+    await large.evaluate(el => getComputedStyle(el).boxShadow);
+    await large.evaluate(el => Promise.all(el.getAnimations().map(a => a.finished)));
+    assert.notEqual(await large.evaluate(el => getComputedStyle(el).boxShadow), shadow);
+    await large.evaluate(el => el.click());
+    assert.equal(await large.locator(".ant-card-meta-title").innerText(), "Clicked");
     for (const state of ["hover", "active"]) {
       const { nodeIds } = await cdp.send("DOM.querySelectorAll", { nodeId: root.nodeId, selector: '[data-state="' + state + '"]' });
       for (let i = 0; i < nodeIds.length; i += 40) await Promise.all(nodeIds.slice(i, i + 40).map(nodeId =>

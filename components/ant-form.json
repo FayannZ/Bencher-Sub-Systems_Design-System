@@ -1,6 +1,6 @@
 {
   "pageId": "2:12",
-  "pageName": "Ant v6 · Form",
+  "pageName": "15 · 表单 Form",
   "components": [
     {
       "id": "2:73114",
@@ -46,7 +46,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input />\n</Form.Item>",
           "style": 0
         },
         {
@@ -58,7 +58,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.Password /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input.Password />\n</Form.Item>",
           "style": 0
         },
         {
@@ -70,7 +70,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, InputNumber } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;InputNumber /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, InputNumber } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <InputNumber />\n</Form.Item>",
           "style": 0
         },
         {
@@ -82,7 +82,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Select } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Select options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Select } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Select options={options} />\n</Form.Item>",
           "style": 0
         },
         {
@@ -94,7 +94,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Mentions } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Mentions options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Mentions } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Mentions options={options} />\n</Form.Item>",
           "style": 0
         },
         {
@@ -106,7 +106,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, AutoComplete } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;AutoComplete options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, AutoComplete } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <AutoComplete options={options} />\n</Form.Item>",
           "style": 0
         },
         {
@@ -118,7 +118,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, DatePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;DatePicker /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, DatePicker } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <DatePicker />\n</Form.Item>",
           "style": 0
         },
         {
@@ -130,7 +130,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, DatePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;DatePicker.RangePicker /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, DatePicker } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <DatePicker.RangePicker />\n</Form.Item>",
           "style": 0
         },
         {
@@ -142,7 +142,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, TimePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;TimePicker /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, TimePicker } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <TimePicker />\n</Form.Item>",
           "style": 0
         },
         {
@@ -154,7 +154,7 @@
           },
           "width": 320,
           "height": 106,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.TextArea /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input.TextArea />\n</Form.Item>",
           "style": 0
         },
         {
@@ -166,7 +166,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Checkbox } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Checkbox&gt;Checkbox&lt;/Checkbox&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Checkbox } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Checkbox>Checkbox</Checkbox>\n</Form.Item>",
           "style": 0
         },
         {
@@ -178,7 +178,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Radio } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Radio.Group options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Radio } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Radio.Group options={options} />\n</Form.Item>",
           "style": 0
         },
         {
@@ -190,7 +190,7 @@
           },
           "width": 320,
           "height": 76,
-          "description": "import { Form, Switch } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Switch /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Switch } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Switch />\n</Form.Item>",
           "style": 0
         },
         {
@@ -202,7 +202,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.Search /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input.Search />\n</Form.Item>",
           "style": 0
         },
         {
@@ -214,7 +214,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input addonBefore=\"http://\" /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input addonBefore=\"http://\" />\n</Form.Item>",
           "style": 0
         },
         {
@@ -226,7 +226,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, Segmented } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Segmented options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Segmented } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Segmented options={options} />\n</Form.Item>",
           "style": 0
         },
         {
@@ -238,7 +238,7 @@
           },
           "width": 320,
           "height": 86,
-          "description": "import { Form, ColorPicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;ColorPicker /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, ColorPicker } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <ColorPicker />\n</Form.Item>",
           "style": 0
         },
         {
@@ -250,7 +250,7 @@
           },
           "width": 320,
           "height": 88,
-          "description": "import { Form, Slider } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Slider /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Slider } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Slider />\n</Form.Item>",
           "style": 0
         },
         {
@@ -262,7 +262,7 @@
           },
           "width": 320,
           "height": 74,
-          "description": "import { Form, Rate } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Rate /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Rate } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Rate />\n</Form.Item>",
           "style": 0
         }
       ],
@@ -368,7 +368,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input />\n</Form.Item>",
           "style": 4
         },
         {
@@ -380,7 +380,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.Password /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input.Password />\n</Form.Item>",
           "style": 4
         },
         {
@@ -392,7 +392,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, InputNumber } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;InputNumber /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, InputNumber } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <InputNumber />\n</Form.Item>",
           "style": 4
         },
         {
@@ -404,7 +404,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Select } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Select options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Select } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Select options={options} />\n</Form.Item>",
           "style": 4
         },
         {
@@ -416,7 +416,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Mentions } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Mentions options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Mentions } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Mentions options={options} />\n</Form.Item>",
           "style": 4
         },
         {
@@ -428,7 +428,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, AutoComplete } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;AutoComplete options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, AutoComplete } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <AutoComplete options={options} />\n</Form.Item>",
           "style": 4
         },
         {
@@ -440,7 +440,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, DatePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;DatePicker /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, DatePicker } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <DatePicker />\n</Form.Item>",
           "style": 4
         },
         {
@@ -452,7 +452,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, DatePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;DatePicker.RangePicker /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, DatePicker } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <DatePicker.RangePicker />\n</Form.Item>",
           "style": 4
         },
         {
@@ -464,7 +464,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, TimePicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;TimePicker /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, TimePicker } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <TimePicker />\n</Form.Item>",
           "style": 4
         },
         {
@@ -476,7 +476,7 @@
           },
           "width": 452,
           "height": 76,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.TextArea /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input.TextArea />\n</Form.Item>",
           "style": 4
         },
         {
@@ -488,7 +488,7 @@
           },
           "width": 452,
           "height": 140,
-          "description": "import { Form, Checkbox } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Checkbox&gt;Checkbox&lt;/Checkbox&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Checkbox } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Checkbox>Checkbox</Checkbox>\n</Form.Item>",
           "style": 4
         },
         {
@@ -500,7 +500,7 @@
           },
           "width": 452,
           "height": 140,
-          "description": "import { Form, Radio } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Radio.Group options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Radio } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Radio.Group options={options} />\n</Form.Item>",
           "style": 4
         },
         {
@@ -512,7 +512,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Switch } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Switch /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Switch } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Switch />\n</Form.Item>",
           "style": 4
         },
         {
@@ -524,7 +524,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input.Search /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input.Search />\n</Form.Item>",
           "style": 4
         },
         {
@@ -536,7 +536,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Input addonBefore=\"http://\" /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Input addonBefore=\"http://\" />\n</Form.Item>",
           "style": 4
         },
         {
@@ -548,7 +548,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Segmented } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Segmented options={options} /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Segmented } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Segmented options={options} />\n</Form.Item>",
           "style": 4
         },
         {
@@ -560,7 +560,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, ColorPicker } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;ColorPicker /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, ColorPicker } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <ColorPicker />\n</Form.Item>",
           "style": 4
         },
         {
@@ -572,7 +572,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Slider } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Slider /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Slider } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Slider />\n</Form.Item>",
           "style": 4
         },
         {
@@ -584,7 +584,7 @@
           },
           "width": 452,
           "height": 56,
-          "description": "import { Form, Rate } from 'antd';\n\n&lt;Form.Item label=\"Label\" name=\"field\"&gt;\n  &lt;Rate /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Rate } from 'antd';\n\n<Form.Item label=\"Label\" name=\"field\">\n  <Rate />\n</Form.Item>",
           "style": 4
         }
       ],
@@ -751,7 +751,7 @@
           },
           "width": 320,
           "height": 30,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\">\n  <Input />\n</Form.Item>",
           "style": 9
         },
         {
@@ -765,7 +765,7 @@
           },
           "width": 320,
           "height": 30,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\">\n  <Input />\n</Form.Item>",
           "style": 9
         },
         {
@@ -779,8 +779,8 @@
           },
           "width": 51,
           "height": 32,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
-          "style": 18
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\">\n  <Input />\n</Form.Item>",
+          "style": 10
         },
         {
           "id": "2:73359",
@@ -793,8 +793,8 @@
           },
           "width": 51,
           "height": 32,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\" labelAlign=\"right\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
-          "style": 19
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\" labelAlign=\"right\">\n  <Input />\n</Form.Item>",
+          "style": 11
         },
         {
           "id": "2:73371",
@@ -807,8 +807,8 @@
           },
           "width": 65,
           "height": 32,
-          "description": "import { Form, Input } from 'antd';\n\n&lt;Form.Item label=\"Label\"&gt;\n  &lt;Input /&gt;\n&lt;/Form.Item&gt;",
-          "style": 18
+          "description": "import { Form, Input } from 'antd';\n\n<Form.Item label=\"Label\">\n  <Input />\n</Form.Item>",
+          "style": 10
         }
       ],
       "defaultLayer": {
@@ -829,7 +829,7 @@
             "y": 4,
             "width": 20,
             "height": 14,
-            "style": 10,
+            "style": 12,
             "children": [
               {
                 "id": "2:73329",
@@ -839,7 +839,7 @@
                 "y": 0,
                 "width": 14,
                 "height": 14,
-                "style": 11,
+                "style": 13,
                 "source": {
                   "id": "2:82570",
                   "key": "f184cfa7ac402f424d263ce21da08251d9dc07ea",
@@ -856,7 +856,7 @@
             "y": 0,
             "width": 11,
             "height": 22,
-            "style": 12,
+            "style": 14,
             "source": {
               "id": "2:73416",
               "key": "e47b57b2048f40d35dca0ab37afd0c163eba0cf0",
@@ -871,7 +871,7 @@
             "y": 0,
             "width": 36,
             "height": 22,
-            "style": 13,
+            "style": 15,
             "runs": [
               {
                 "characters": "Label",
@@ -879,11 +879,11 @@
                 "end": 5,
                 "fontSize": 14,
                 "fontName": {
-                  "family": "SF Pro",
+                  "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "wght": 400,
-                    "wdth": 100
+                    "slnt": 0,
+                    "wght": 400
                   }
                 },
                 "textDecoration": "NONE",
@@ -914,7 +914,21 @@
                     }
                   }
                 ],
-                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:240:124990"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                  }
+                }
               }
             ]
           },
@@ -926,7 +940,7 @@
             "y": 0,
             "width": 68,
             "height": 22,
-            "style": 14,
+            "style": 16,
             "children": [
               {
                 "id": "2:73333",
@@ -936,7 +950,7 @@
                 "y": 0,
                 "width": 64,
                 "height": 22,
-                "style": 15,
+                "style": 17,
                 "runs": [
                   {
                     "characters": "(optional)",
@@ -944,11 +958,11 @@
                     "end": 10,
                     "fontSize": 14,
                     "fontName": {
-                      "family": "SF Pro",
+                      "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "wght": 400,
-                        "wdth": 100
+                        "slnt": 0,
+                        "wght": 400
                       }
                     },
                     "textDecoration": "NONE",
@@ -979,7 +993,21 @@
                         }
                       }
                     ],
-                    "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                    "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+                    "boundVariables": {
+                      "fontSize": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                      },
+                      "fontFamily": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:240:124990"
+                      },
+                      "fontWeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                      }
+                    }
                   }
                 ]
               }
@@ -993,7 +1021,7 @@
             "y": 5,
             "width": 16,
             "height": 12,
-            "style": 14,
+            "style": 16,
             "children": [
               {
                 "id": "2:73335",
@@ -1003,7 +1031,7 @@
                 "y": 0,
                 "width": 12,
                 "height": 12,
-                "style": 16,
+                "style": 18,
                 "source": {
                   "id": "2:82568",
                   "key": "1b40e1f15e612c2ef506417e82bb03ff7518e6b8",
@@ -1018,7 +1046,7 @@
                 "y": -44,
                 "width": 47,
                 "height": 34,
-                "style": 17,
+                "style": 19,
                 "source": {
                   "id": "2:600",
                   "key": "5daf39024f1b27e49bcca8dde83ce12b1ab3e25b",
@@ -1059,6 +1087,7 @@
           },
           "width": 312,
           "height": 24,
+          "description": "",
           "style": 20
         },
         {
@@ -1070,6 +1099,7 @@
           },
           "width": 312,
           "height": 24,
+          "description": "",
           "style": 21
         },
         {
@@ -1081,6 +1111,7 @@
           },
           "width": 312,
           "height": 46,
+          "description": "",
           "style": 22
         },
         {
@@ -1092,6 +1123,7 @@
           },
           "width": 312,
           "height": 68,
+          "description": "",
           "style": 22
         }
       ],
@@ -1137,6 +1169,7 @@
           },
           "width": 312,
           "height": 22,
+          "description": "",
           "style": 0
         },
         {
@@ -1148,6 +1181,7 @@
           },
           "width": 312,
           "height": 22,
+          "description": "",
           "style": 0
         }
       ],
@@ -1177,11 +1211,11 @@
                 "end": 40,
                 "fontSize": 14,
                 "fontName": {
-                  "family": "SF Pro",
+                  "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "wght": 400,
-                    "wdth": 100
+                    "slnt": 0,
+                    "wght": 400
                   }
                 },
                 "textDecoration": "NONE",
@@ -1212,7 +1246,21 @@
                     }
                   }
                 ],
-                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:240:124990"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                  }
+                }
               }
             ]
           }
@@ -1248,6 +1296,7 @@
           },
           "width": 312,
           "height": 22,
+          "description": "",
           "style": 24
         },
         {
@@ -1259,6 +1308,7 @@
           },
           "width": 312,
           "height": 22,
+          "description": "",
           "style": 24
         },
         {
@@ -1270,6 +1320,7 @@
           },
           "width": 312,
           "height": 22,
+          "description": "",
           "style": 24
         },
         {
@@ -1281,6 +1332,7 @@
           },
           "width": 312,
           "height": 22,
+          "description": "",
           "style": 24
         }
       ],
@@ -1310,11 +1362,11 @@
                 "end": 22,
                 "fontSize": 14,
                 "fontName": {
-                  "family": "SF Pro",
+                  "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "wght": 400,
-                    "wdth": 100
+                    "slnt": 0,
+                    "wght": 400
                   }
                 },
                 "textDecoration": "NONE",
@@ -1345,7 +1397,21 @@
                     }
                   }
                 ],
-                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:240:124990"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                  }
+                }
               }
             ]
           }
@@ -1379,6 +1445,7 @@
           },
           "width": 11,
           "height": 22,
+          "description": "",
           "style": 26
         },
         {
@@ -1390,7 +1457,8 @@
           },
           "width": 46,
           "height": 22,
-          "style": 28
+          "description": "",
+          "style": 27
         }
       ],
       "defaultLayer": {
@@ -1411,7 +1479,7 @@
             "y": 0,
             "width": 7,
             "height": 22,
-            "style": 27,
+            "style": 28,
             "runs": [
               {
                 "characters": "*",
@@ -1419,11 +1487,11 @@
                 "end": 1,
                 "fontSize": 14,
                 "fontName": {
-                  "family": "SF Pro",
+                  "family": "Inter",
                   "style": "Regular",
                   "variationSettings": {
-                    "wght": 400,
-                    "wdth": 100
+                    "slnt": 0,
+                    "wght": 400
                   }
                 },
                 "textDecoration": "NONE",
@@ -1454,7 +1522,21 @@
                     }
                   }
                 ],
-                "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+                "boundVariables": {
+                  "fontSize": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                  },
+                  "fontFamily": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:240:124990"
+                  },
+                  "fontWeight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                  }
+                }
               }
             ]
           }
@@ -1585,27 +1667,27 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
-      "cornerRadius": 6,
-      "topLeftRadius": 6,
-      "topRightRadius": 6,
-      "bottomLeftRadius": 6,
-      "bottomRightRadius": 6,
+      "cornerRadius": 10,
+      "topLeftRadius": 10,
+      "topRightRadius": 10,
+      "bottomLeftRadius": 10,
+      "bottomRightRadius": 10,
       "boundVariables": {
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+          "id": "VariableID:228:765"
         },
         "topRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+          "id": "VariableID:228:765"
         },
         "bottomLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+          "id": "VariableID:228:765"
         },
         "bottomRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+          "id": "VariableID:228:765"
         },
         "fills": [
           {
@@ -1787,7 +1869,6 @@
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": false,
-      "minHeight": 32,
       "constraints": {
         "horizontal": "MIN",
         "vertical": "MIN"
@@ -1801,6 +1882,7 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0,
+      "minHeight": 32,
       "boundVariables": {
         "minHeight": {
           "type": "VARIABLE_ALIAS",
@@ -1839,6 +1921,74 @@
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:fe036cc2b6a1cb2a07ba5cd42c3c6c33046145d4/4277:493"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6d17f651119d71ece92ff72b89b3f5dab17e8f93/4277:525"
+        }
+      }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MAX",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6d17f651119d71ece92ff72b89b3f5dab17e8f93/4277:525"
         }
       }
     },
@@ -1968,7 +2118,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
       "boundVariables": {
         "fills": [
           {
@@ -1985,7 +2135,7 @@
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+            "id": "VariableID:240:124990"
           }
         ],
         "fontWeight": [
@@ -2060,7 +2210,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
       "boundVariables": {
         "fills": [
           {
@@ -2077,7 +2227,7 @@
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+            "id": "VariableID:240:124990"
           }
         ],
         "fontWeight": [
@@ -2205,74 +2355,6 @@
       "effectStyleId": "S:f510230171feffaff30d14316afea7cc2bc52e45,50:103"
     },
     {
-      "layoutMode": "HORIZONTAL",
-      "layoutWrap": "NO_WRAP",
-      "layoutSizingHorizontal": "HUG",
-      "layoutSizingVertical": "FIXED",
-      "primaryAxisAlignItems": "MIN",
-      "counterAxisAlignItems": "CENTER",
-      "paddingTop": 0,
-      "paddingRight": 0,
-      "paddingBottom": 0,
-      "paddingLeft": 0,
-      "itemSpacing": 0,
-      "counterAxisSpacing": 0,
-      "clipsContent": false,
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "opacity": 1,
-      "visible": true,
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "cornerRadius": 0,
-      "topLeftRadius": 0,
-      "topRightRadius": 0,
-      "bottomLeftRadius": 0,
-      "bottomRightRadius": 0,
-      "boundVariables": {
-        "height": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:6d17f651119d71ece92ff72b89b3f5dab17e8f93/4277:525"
-        }
-      }
-    },
-    {
-      "layoutMode": "HORIZONTAL",
-      "layoutWrap": "NO_WRAP",
-      "layoutSizingHorizontal": "HUG",
-      "layoutSizingVertical": "FIXED",
-      "primaryAxisAlignItems": "MAX",
-      "counterAxisAlignItems": "CENTER",
-      "paddingTop": 0,
-      "paddingRight": 0,
-      "paddingBottom": 0,
-      "paddingLeft": 0,
-      "itemSpacing": 0,
-      "counterAxisSpacing": 0,
-      "clipsContent": false,
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "opacity": 1,
-      "visible": true,
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "cornerRadius": 0,
-      "topLeftRadius": 0,
-      "topRightRadius": 0,
-      "bottomLeftRadius": 0,
-      "bottomRightRadius": 0,
-      "boundVariables": {
-        "height": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:6d17f651119d71ece92ff72b89b3f5dab17e8f93/4277:525"
-        }
-      }
-    },
-    {
       "layoutMode": "VERTICAL",
       "layoutWrap": "NO_WRAP",
       "layoutSizingHorizontal": "FIXED",
@@ -2320,7 +2402,6 @@
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": false,
-      "minHeight": 24,
       "constraints": {
         "horizontal": "MIN",
         "vertical": "MIN"
@@ -2334,6 +2415,7 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0,
+      "minHeight": 24,
       "boundVariables": {
         "minHeight": {
           "type": "VARIABLE_ALIAS",
@@ -2355,7 +2437,6 @@
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": false,
-      "minHeight": 24,
       "constraints": {
         "horizontal": "MIN",
         "vertical": "MIN"
@@ -2369,6 +2450,7 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0,
+      "minHeight": 24,
       "boundVariables": {
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
@@ -2411,7 +2493,7 @@
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
       "fillStyleId": "S:6ce8ca601e9098e736229c694b48ecd487efefb0,508:5411",
-      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
       "boundVariables": {
         "fills": [
           {
@@ -2428,7 +2510,7 @@
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+            "id": "VariableID:240:124990"
           }
         ],
         "fontWeight": [
@@ -2497,7 +2579,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
       "boundVariables": {
         "fills": [
           {
@@ -2514,7 +2596,7 @@
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+            "id": "VariableID:240:124990"
           }
         ],
         "fontWeight": [
@@ -2529,6 +2611,40 @@
       "layoutMode": "VERTICAL",
       "layoutWrap": "NO_WRAP",
       "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 4,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:222a8bddb0ad224c913bea77e3ddeacd97dbb04a/508:4805"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "CENTER",
@@ -2589,7 +2705,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
       "boundVariables": {
         "fills": [
           {
@@ -2606,7 +2722,7 @@
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+            "id": "VariableID:240:124990"
           }
         ],
         "fontWeight": [
@@ -2615,40 +2731,6 @@
             "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
           }
         ]
-      }
-    },
-    {
-      "layoutMode": "VERTICAL",
-      "layoutWrap": "NO_WRAP",
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "HUG",
-      "primaryAxisAlignItems": "CENTER",
-      "counterAxisAlignItems": "CENTER",
-      "paddingTop": 0,
-      "paddingRight": 4,
-      "paddingBottom": 0,
-      "paddingLeft": 0,
-      "itemSpacing": 0,
-      "counterAxisSpacing": 0,
-      "clipsContent": false,
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "opacity": 1,
-      "visible": true,
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "cornerRadius": 0,
-      "topLeftRadius": 0,
-      "topRightRadius": 0,
-      "bottomLeftRadius": 0,
-      "bottomRightRadius": 0,
-      "boundVariables": {
-        "paddingRight": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:222a8bddb0ad224c913bea77e3ddeacd97dbb04a/508:4805"
-        }
       }
     }
   ]

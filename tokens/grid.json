@@ -78,34 +78,6 @@
       ]
     },
     {
-      "id": "S:c4e40db2782b49005cf6891dd38ec699cb1bf828,",
-      "key": "c4e40db2782b49005cf6891dd38ec699cb1bf828",
-      "name": "Ant v6 Grid/Stretch/Desktop · 24 col",
-      "description": "Ant Design System v6 Community Figma preset. 1440px reference frame · 24 visual columns · 16px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
-      "layoutGrids": [
-        {
-          "pattern": "COLUMNS",
-          "visible": true,
-          "color": {
-            "r": 0.20392157137393951,
-            "g": 0.5764706134796143,
-            "b": 1,
-            "a": 0.20000000298023224
-          },
-          "gutterSize": 16,
-          "alignment": "STRETCH",
-          "count": 24,
-          "offset": 0,
-          "boundVariables": {
-            "gutterSize": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:162:891"
-            }
-          }
-        }
-      ]
-    },
-    {
       "id": "S:c1fe023a6033ab6399762df6f553b23ee8d806d0,",
       "key": "c1fe023a6033ab6399762df6f553b23ee8d806d0",
       "name": "Ant v6 Grid/Page/Desktop SM · 12 col",
@@ -129,34 +101,6 @@
               "type": "VARIABLE_ALIAS",
               "id": "VariableID:162:889"
             },
-            "gutterSize": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:162:891"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "S:659b635766fb65e97bdcbe96e224d3dfd14f5768,",
-      "key": "659b635766fb65e97bdcbe96e224d3dfd14f5768",
-      "name": "Ant v6 Grid/Stretch/Desktop SM · 12 col",
-      "description": "Ant Design System v6 Community Figma preset. 1024px reference frame · 12 visual columns · 16px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
-      "layoutGrids": [
-        {
-          "pattern": "COLUMNS",
-          "visible": true,
-          "color": {
-            "r": 0.20392157137393951,
-            "g": 0.5764706134796143,
-            "b": 1,
-            "a": 0.20000000298023224
-          },
-          "gutterSize": 16,
-          "alignment": "STRETCH",
-          "count": 12,
-          "offset": 0,
-          "boundVariables": {
             "gutterSize": {
               "type": "VARIABLE_ALIAS",
               "id": "VariableID:162:891"
@@ -198,34 +142,6 @@
       ]
     },
     {
-      "id": "S:6c72270e46161ed81ce9758b224382b5f5e09e2c,",
-      "key": "6c72270e46161ed81ce9758b224382b5f5e09e2c",
-      "name": "Ant v6 Grid/Stretch/Tablet · 12 col",
-      "description": "Ant Design System v6 Community Figma preset. 768px reference frame · 12 visual columns · 12px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
-      "layoutGrids": [
-        {
-          "pattern": "COLUMNS",
-          "visible": true,
-          "color": {
-            "r": 0.20392157137393951,
-            "g": 0.5764706134796143,
-            "b": 1,
-            "a": 0.20000000298023224
-          },
-          "gutterSize": 12,
-          "alignment": "STRETCH",
-          "count": 12,
-          "offset": 0,
-          "boundVariables": {
-            "gutterSize": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:162:892"
-            }
-          }
-        }
-      ]
-    },
-    {
       "id": "S:f9a1b84c0db0bd31fe9527762c8b078d94eb4aed,",
       "key": "f9a1b84c0db0bd31fe9527762c8b078d94eb4aed",
       "name": "Ant v6 Grid/Page/Mobile · 6 col",
@@ -252,6 +168,90 @@
             "gutterSize": {
               "type": "VARIABLE_ALIAS",
               "id": "VariableID:162:893"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "S:c4e40db2782b49005cf6891dd38ec699cb1bf828,",
+      "key": "c4e40db2782b49005cf6891dd38ec699cb1bf828",
+      "name": "Ant v6 Grid/Stretch/Desktop · 24 col",
+      "description": "Ant Design System v6 Community Figma preset. 1440px reference frame · 24 visual columns · 16px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.20392157137393951,
+            "g": 0.5764706134796143,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 16,
+          "alignment": "STRETCH",
+          "count": 24,
+          "offset": 0,
+          "boundVariables": {
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:891"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "S:659b635766fb65e97bdcbe96e224d3dfd14f5768,",
+      "key": "659b635766fb65e97bdcbe96e224d3dfd14f5768",
+      "name": "Ant v6 Grid/Stretch/Desktop SM · 12 col",
+      "description": "Ant Design System v6 Community Figma preset. 1024px reference frame · 12 visual columns · 16px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.20392157137393951,
+            "g": 0.5764706134796143,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 16,
+          "alignment": "STRETCH",
+          "count": 12,
+          "offset": 0,
+          "boundVariables": {
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:891"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "S:6c72270e46161ed81ce9758b224382b5f5e09e2c,",
+      "key": "6c72270e46161ed81ce9758b224382b5f5e09e2c",
+      "name": "Ant v6 Grid/Stretch/Tablet · 12 col",
+      "description": "Ant Design System v6 Community Figma preset. 768px reference frame · 12 visual columns · 12px gutter · 0px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 0.20392157137393951,
+            "g": 0.5764706134796143,
+            "b": 1,
+            "a": 0.20000000298023224
+          },
+          "gutterSize": 12,
+          "alignment": "STRETCH",
+          "count": 12,
+          "offset": 0,
+          "boundVariables": {
+            "gutterSize": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:162:892"
             }
           }
         }

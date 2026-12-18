@@ -2,101 +2,101 @@
   <frame id="148:775" name="Bencher · 阴影 Shadow" x="128" y="128" width="1344" height="1663">
     <frame id="148:776" name="阴影规范" x="72" y="56" width="1200" height="146">
       <frame id="148:777" name="Bencher Design" x="0" y="0" width="1200" height="18">
-        <frame id="148:778" name="Foundations" x="0" y="0" width="259" height="18">
+        <frame id="148:778" name="Foundations" x="0" y="0" width="252" height="18">
           <rounded-rectangle id="148:779" name="Bencher blue" x="0" y="3" width="12" height="12" />
-          <text id="148:780" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="237" height="18" />
+          <text id="148:780" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="230" height="18" />
         </frame>
-        <text id="148:781" name="04   /   EFFECT STYLES" x="1026" y="0" width="174" height="18" />
+        <text id="148:781" name="04   /   EFFECT STYLES" x="1052" y="0" width="148" height="18" />
       </frame>
       <frame id="148:782" name="阴影 Shadow" x="0" y="34" width="1200" height="56">
         <text id="148:783" name="阴影" x="0" y="0" width="96" height="56" />
-        <text id="148:784" name="Shadow" x="112" y="0" width="188" height="56" />
+        <text id="148:784" name="Shadow" x="112" y="0" width="190" height="56" />
       </frame>
-      <text id="148:785" name="根据背景明暗选择 Light 或 Dark，再按元素与背景的距离选择阴影等级。元素离背景越远，阴影的偏移和模糊范围通常越大。" x="0" y="106" width="774" height="23" />
+      <text id="148:785" name="根据背景明暗选择 Light 或 Dark，再按元素与背景的距离选择阴影等级。元素离背景越远，阴影的偏移和模糊范围通常越大。" x="0" y="106" width="775" height="23" />
       <rounded-rectangle id="148:786" name="分隔线" x="0" y="145" width="1200" height="1" />
     </frame>
     <frame id="148:787" name="Shadow/Light" x="72" y="250" width="1200" height="316">
       <frame id="148:788" name="表面与阴影色" x="0" y="0" width="1200" height="36">
-        <frame id="148:789" name="样式组" x="0" y="0" width="231" height="36">
+        <frame id="148:789" name="样式组" x="0" y="0" width="222" height="36">
           <text id="148:790" name="浅色表面" x="0" y="0" width="112" height="36" />
-          <text id="148:791" name="Shadow/Light" x="130" y="7" width="101" height="22" />
+          <text id="148:791" name="Shadow/Light" x="130" y="7" width="92" height="22" />
         </frame>
-        <frame id="148:792" name="投影颜色" x="1065" y="6.5" width="135" height="23">
+        <frame id="148:792" name="投影颜色" x="1067" y="6.5" width="133" height="23">
           <text id="148:793" name="阴影色" x="0" y="0" width="42" height="23" />
           <rounded-rectangle id="148:794" name="投影基色" x="52" y="4.5" width="14" height="14" />
-          <text id="148:795" name="#101828" x="76" y="0.5" width="59" height="22" />
+          <text id="148:795" name="#101828" x="76" y="0.5" width="57" height="22" />
         </frame>
       </frame>
       <frame id="148:796" name="Light · 7 个等级" x="0" y="56" width="1200" height="260">
         <frame id="148:797" name="shadow-xsmall" x="40" y="32" width="124" height="162">
-          <text id="148:798" name="shadow-xsmall" x="12" y="0" width="100" height="22" />
+          <text id="148:798" name="shadow-xsmall" x="11" y="0" width="102" height="22" />
           <rounded-rectangle id="148:799" name="Shadow/Light/xsmall" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:800" name="shadow-small" x="206" y="32" width="124" height="162">
-          <text id="148:801" name="shadow-small" x="15.5" y="0" width="93" height="22" />
+          <text id="148:801" name="shadow-small" x="15" y="0" width="94" height="22" />
           <rounded-rectangle id="148:802" name="Shadow/Light/small" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:803" name="shadow-medium" x="372" y="32" width="124" height="162">
-          <text id="148:804" name="shadow-medium" x="7" y="0" width="110" height="22" />
+          <text id="148:804" name="shadow-medium" x="5.5" y="0" width="113" height="22" />
           <rounded-rectangle id="148:805" name="Shadow/Light/medium" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:806" name="shadow-large" x="538" y="32" width="124" height="162">
-          <text id="148:807" name="shadow-large" x="16.5" y="0" width="91" height="22" />
+          <text id="148:807" name="shadow-large" x="15.5" y="0" width="93" height="22" />
           <rounded-rectangle id="148:808" name="Shadow/Light/large" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:809" name="shadow-xlarge" x="704" y="32" width="124" height="162">
-          <text id="148:810" name="shadow-xlarge" x="13" y="0" width="98" height="22" />
+          <text id="148:810" name="shadow-xlarge" x="12" y="0" width="100" height="22" />
           <rounded-rectangle id="148:811" name="Shadow/Light/xlarge" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:812" name="shadow-xxlarge" x="870" y="32" width="124" height="162">
-          <text id="148:813" name="shadow-xxlarge" x="9" y="0" width="106" height="22" />
+          <text id="148:813" name="shadow-xxlarge" x="8" y="0" width="108" height="22" />
           <rounded-rectangle id="148:814" name="Shadow/Light/xxlarge" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:815" name="shadow-xxxlarge" x="1036" y="32" width="124" height="162">
-          <text id="148:816" name="shadow-xxxlarge" x="5" y="0" width="114" height="22" />
+          <text id="148:816" name="shadow-xxxlarge" x="4" y="0" width="116" height="22" />
           <rounded-rectangle id="148:817" name="Shadow/Light/xxxlarge" x="0" y="38" width="124" height="124" />
         </frame>
       </frame>
     </frame>
     <frame id="148:818" name="Shadow/Dark" x="72" y="614" width="1200" height="316">
       <frame id="148:819" name="表面与阴影色" x="0" y="0" width="1200" height="36">
-        <frame id="148:820" name="样式组" x="0" y="0" width="223" height="36">
+        <frame id="148:820" name="样式组" x="0" y="0" width="220" height="36">
           <text id="148:821" name="深色表面" x="0" y="0" width="112" height="36" />
-          <text id="148:822" name="Shadow/Dark" x="130" y="7" width="93" height="22" />
+          <text id="148:822" name="Shadow/Dark" x="130" y="7" width="90" height="22" />
         </frame>
-        <frame id="148:823" name="投影颜色" x="1065" y="6.5" width="135" height="23">
+        <frame id="148:823" name="投影颜色" x="1062" y="6.5" width="138" height="23">
           <text id="148:824" name="阴影色" x="0" y="0" width="42" height="23" />
           <rounded-rectangle id="148:825" name="投影基色" x="52" y="4.5" width="14" height="14" />
-          <text id="148:826" name="#000000" x="76" y="0.5" width="59" height="22" />
+          <text id="148:826" name="#000000" x="76" y="0.5" width="62" height="22" />
         </frame>
       </frame>
       <frame id="148:827" name="Dark · 7 个等级" x="0" y="56" width="1200" height="260">
         <frame id="148:828" name="shadow-xsmall" x="40" y="32" width="124" height="162">
-          <text id="148:829" name="shadow-xsmall" x="12" y="0" width="100" height="22" />
+          <text id="148:829" name="shadow-xsmall" x="11" y="0" width="102" height="22" />
           <rounded-rectangle id="148:830" name="Shadow/Dark/xsmall" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:831" name="shadow-small" x="206" y="32" width="124" height="162">
-          <text id="148:832" name="shadow-small" x="15.5" y="0" width="93" height="22" />
+          <text id="148:832" name="shadow-small" x="15" y="0" width="94" height="22" />
           <rounded-rectangle id="148:833" name="Shadow/Dark/small" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:834" name="shadow-medium" x="372" y="32" width="124" height="162">
-          <text id="148:835" name="shadow-medium" x="7" y="0" width="110" height="22" />
+          <text id="148:835" name="shadow-medium" x="5.5" y="0" width="113" height="22" />
           <rounded-rectangle id="148:836" name="Shadow/Dark/medium" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:837" name="shadow-large" x="538" y="32" width="124" height="162">
-          <text id="148:838" name="shadow-large" x="16.5" y="0" width="91" height="22" />
+          <text id="148:838" name="shadow-large" x="15.5" y="0" width="93" height="22" />
           <rounded-rectangle id="148:839" name="Shadow/Dark/large" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:840" name="shadow-xlarge" x="704" y="32" width="124" height="162">
-          <text id="148:841" name="shadow-xlarge" x="13" y="0" width="98" height="22" />
+          <text id="148:841" name="shadow-xlarge" x="12" y="0" width="100" height="22" />
           <rounded-rectangle id="148:842" name="Shadow/Dark/xlarge" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:843" name="shadow-xxlarge" x="870" y="32" width="124" height="162">
-          <text id="148:844" name="shadow-xxlarge" x="9" y="0" width="106" height="22" />
+          <text id="148:844" name="shadow-xxlarge" x="8" y="0" width="108" height="22" />
           <rounded-rectangle id="148:845" name="Shadow/Dark/xxlarge" x="0" y="38" width="124" height="124" />
         </frame>
         <frame id="148:846" name="shadow-xxxlarge" x="1036" y="32" width="124" height="162">
-          <text id="148:847" name="shadow-xxxlarge" x="5" y="0" width="114" height="22" />
+          <text id="148:847" name="shadow-xxxlarge" x="4" y="0" width="116" height="22" />
           <rounded-rectangle id="148:848" name="Shadow/Dark/xxxlarge" x="0" y="38" width="124" height="124" />
         </frame>
       </frame>
@@ -104,7 +104,7 @@
     <frame id="148:849" name="投影参数 · Light &amp; Dark" x="72" y="978" width="1200" height="564">
       <frame id="148:850" name="读表说明" x="0" y="0" width="1200" height="67">
         <text id="148:851" name="投影参数" x="0" y="0" width="112" height="36" />
-        <text id="148:852" name="浅色与深色样式仅阴影色不同。双层投影按 Figma 效果面板中的顺序列出，使用时保留两层。" x="0" y="44" width="579" height="23" />
+        <text id="148:852" name="浅色与深色样式仅阴影色不同。双层投影按 Figma 效果面板中的顺序列出，使用时保留两层。" x="0" y="44" width="580" height="23" />
       </frame>
       <frame id="148:853" name="7 个等级 · 11 层投影参数" x="0" y="87" width="1200" height="477">
         <frame id="148:854" name="参数名" x="0" y="0" width="1200" height="46">
@@ -189,134 +189,134 @@
       </frame>
     </frame>
     <frame id="148:925" name="来源与署名" x="72" y="1590" width="1200" height="23">
-      <frame id="148:926" name="社区文件" x="0" y="0.5" width="360" height="22">
-        <text id="148:927" name="原始社区文件" x="0" y="0" width="126" height="22" />
-        <text id="148:928" name="by Shawn Mahbub" x="142" y="0" width="126" height="22" />
-        <text id="148:929" name="CC BY 4.0" x="284" y="0" width="76" height="22" />
+      <frame id="148:926" name="社区文件" x="0" y="0.5" width="334" height="22">
+        <text id="148:927" name="原始社区文件" x="0" y="0" width="111" height="22" />
+        <text id="148:928" name="by Shawn Mahbub" x="127" y="0" width="123" height="22" />
+        <text id="148:929" name="CC BY 4.0" x="266" y="0" width="68" height="22" />
       </frame>
-      <text id="148:930" name="Bencher 适配版 · 保留原稿投影参数，统一命名并重新排版" x="828" y="0" width="372" height="23" />
+      <text id="148:930" name="Bencher 适配版 · 保留原稿投影参数，统一命名并重新排版" x="826" y="0" width="374" height="23" />
     </frame>
   </frame>
   <frame id="154:770" name="Bencher · 模糊 Blur" x="1600" y="128" width="1344" height="1571">
     <frame id="154:771" name="模糊规范" x="72" y="56" width="1200" height="146">
       <frame id="154:772" name="Bencher Design" x="0" y="0" width="1200" height="18">
-        <frame id="154:773" name="Foundations" x="0" y="0" width="259" height="18">
+        <frame id="154:773" name="Foundations" x="0" y="0" width="252" height="18">
           <rounded-rectangle id="154:774" name="Bencher blue" x="0" y="3" width="12" height="12" />
-          <text id="154:775" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="237" height="18" />
+          <text id="154:775" name="BENCHER DESIGN  /  FOUNDATIONS" x="22" y="0" width="230" height="18" />
         </frame>
-        <text id="154:776" name="04   /   EFFECT STYLES" x="1026" y="0" width="174" height="18" />
+        <text id="154:776" name="04   /   EFFECT STYLES" x="1052" y="0" width="148" height="18" />
       </frame>
       <frame id="154:777" name="模糊 Blur" x="0" y="34" width="1200" height="56">
         <text id="154:778" name="模糊" x="0" y="0" width="96" height="56" />
-        <text id="154:779" name="Blur" x="112" y="0" width="98" height="56" />
+        <text id="154:779" name="Blur" x="112" y="0" width="95" height="56" />
       </frame>
       <text id="154:780" name="在内容上方叠加半透明蒙层，用背景模糊弱化下方细节，让前景更易辨认。模糊半径越大，背景越柔和。" x="0" y="106" width="644" height="23" />
       <rounded-rectangle id="154:781" name="分隔线" x="0" y="145" width="1200" height="1" />
     </frame>
     <frame id="154:782" name="Blur/Light" x="72" y="250" width="1200" height="320">
       <frame id="154:783" name="样式与蒙层" x="0" y="0" width="1200" height="36">
-        <frame id="154:784" name="样式组" x="0" y="0" width="214" height="36">
+        <frame id="154:784" name="样式组" x="0" y="0" width="194" height="36">
           <text id="154:785" name="浅色蒙层" x="0" y="0" width="112" height="36" />
-          <text id="154:786" name="Blur/Light" x="130" y="7" width="84" height="22" />
+          <text id="154:786" name="Blur/Light" x="130" y="7" width="64" height="22" />
         </frame>
-        <frame id="154:787" name="蒙层填充" x="1037" y="6.5" width="163" height="23">
+        <frame id="154:787" name="蒙层填充" x="1043" y="6.5" width="157" height="23">
           <text id="154:788" name="填充" x="0" y="0" width="28" height="23" />
           <rounded-rectangle id="154:789" name="蒙层基色" x="38" y="4.5" width="14" height="14" />
-          <text id="154:790" name="#FFFFFF  20%" x="62" y="0.5" width="101" height="22" />
+          <text id="154:790" name="#FFFFFF  20%" x="62" y="0.5" width="95" height="22" />
         </frame>
       </frame>
       <frame id="154:791" name="Light · 5 个等级" x="0" y="56" width="1200" height="264">
         <frame id="154:792" name="blur-none" x="64" y="32" width="124" height="200">
-          <text id="154:793" name="blur-none" x="30" y="0" width="64" height="22" />
+          <text id="154:793" name="blur-none" x="29" y="0" width="66" height="22" />
           <frame id="153:760" name="Blur/Light/none · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:794" name="透明对照层" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:795" name="0 px" x="45" y="178" width="34" height="22" />
+          <text id="154:795" name="0 px" x="47.5" y="178" width="29" height="22" />
         </frame>
         <frame id="154:796" name="blur-small" x="301" y="32" width="124" height="200">
           <text id="154:797" name="blur-small" x="28.5" y="0" width="67" height="22" />
           <frame id="154:798" name="Blur/Light/small · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:799" name="Blur/Light/small" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:800" name="8 px" x="45" y="178" width="34" height="22" />
+          <text id="154:800" name="8 px" x="47.5" y="178" width="29" height="22" />
         </frame>
         <frame id="154:801" name="blur-medium" x="538" y="32" width="124" height="200">
-          <text id="154:802" name="blur-medium" x="20" y="0" width="84" height="22" />
+          <text id="154:802" name="blur-medium" x="19" y="0" width="86" height="22" />
           <frame id="154:803" name="Blur/Light/medium · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:804" name="Blur/Light/medium" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:805" name="16 px" x="41" y="178" width="42" height="22" />
+          <text id="154:805" name="16 px" x="44.5" y="178" width="35" height="22" />
         </frame>
         <frame id="154:806" name="blur-large" x="775" y="32" width="124" height="200">
-          <text id="154:807" name="blur-large" x="29.5" y="0" width="65" height="22" />
+          <text id="154:807" name="blur-large" x="29" y="0" width="66" height="22" />
           <frame id="154:808" name="Blur/Light/large · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:809" name="Blur/Light/large" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:810" name="24 px" x="41" y="178" width="42" height="22" />
+          <text id="154:810" name="24 px" x="43.5" y="178" width="37" height="22" />
         </frame>
         <frame id="154:811" name="blur-xlarge" x="1012" y="32" width="124" height="200">
-          <text id="154:812" name="blur-xlarge" x="26" y="0" width="72" height="22" />
+          <text id="154:812" name="blur-xlarge" x="25.5" y="0" width="73" height="22" />
           <frame id="154:813" name="Blur/Light/xlarge · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:814" name="Blur/Light/xlarge" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:815" name="40 px" x="41" y="178" width="42" height="22" />
+          <text id="154:815" name="40 px" x="43" y="178" width="38" height="22" />
         </frame>
       </frame>
     </frame>
     <frame id="154:816" name="Blur/Dark" x="72" y="618" width="1200" height="320">
       <frame id="154:817" name="样式与蒙层" x="0" y="0" width="1200" height="36">
-        <frame id="154:818" name="样式组" x="0" y="0" width="206" height="36">
+        <frame id="154:818" name="样式组" x="0" y="0" width="192" height="36">
           <text id="154:819" name="深色蒙层" x="0" y="0" width="112" height="36" />
-          <text id="154:820" name="Blur/Dark" x="130" y="7" width="76" height="22" />
+          <text id="154:820" name="Blur/Dark" x="130" y="7" width="62" height="22" />
         </frame>
-        <frame id="154:821" name="蒙层填充" x="1037" y="6.5" width="163" height="23">
+        <frame id="154:821" name="蒙层填充" x="1039" y="6.5" width="161" height="23">
           <text id="154:822" name="填充" x="0" y="0" width="28" height="23" />
           <rounded-rectangle id="154:823" name="蒙层基色" x="38" y="4.5" width="14" height="14" />
-          <text id="154:824" name="#344054  20%" x="62" y="0.5" width="101" height="22" />
+          <text id="154:824" name="#344054  20%" x="62" y="0.5" width="99" height="22" />
         </frame>
       </frame>
       <frame id="154:825" name="Dark · 5 个等级" x="0" y="56" width="1200" height="264">
         <frame id="154:826" name="blur-none" x="64" y="32" width="124" height="200">
-          <text id="154:827" name="blur-none" x="30" y="0" width="64" height="22" />
+          <text id="154:827" name="blur-none" x="29" y="0" width="66" height="22" />
           <frame id="154:828" name="Blur/Dark/none · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:829" name="透明对照层" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:830" name="0 px" x="45" y="178" width="34" height="22" />
+          <text id="154:830" name="0 px" x="47.5" y="178" width="29" height="22" />
         </frame>
         <frame id="154:831" name="blur-small" x="301" y="32" width="124" height="200">
           <text id="154:832" name="blur-small" x="28.5" y="0" width="67" height="22" />
           <frame id="154:833" name="Blur/Dark/small · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:834" name="Blur/Dark/small" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:835" name="8 px" x="45" y="178" width="34" height="22" />
+          <text id="154:835" name="8 px" x="47.5" y="178" width="29" height="22" />
         </frame>
         <frame id="154:836" name="blur-medium" x="538" y="32" width="124" height="200">
-          <text id="154:837" name="blur-medium" x="20" y="0" width="84" height="22" />
+          <text id="154:837" name="blur-medium" x="19" y="0" width="86" height="22" />
           <frame id="154:838" name="Blur/Dark/medium · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:839" name="Blur/Dark/medium" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:840" name="16 px" x="41" y="178" width="42" height="22" />
+          <text id="154:840" name="16 px" x="44.5" y="178" width="35" height="22" />
         </frame>
         <frame id="154:841" name="blur-large" x="775" y="32" width="124" height="200">
-          <text id="154:842" name="blur-large" x="29.5" y="0" width="65" height="22" />
+          <text id="154:842" name="blur-large" x="29" y="0" width="66" height="22" />
           <frame id="154:843" name="Blur/Dark/large · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:844" name="Blur/Dark/large" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:845" name="24 px" x="41" y="178" width="42" height="22" />
+          <text id="154:845" name="24 px" x="43.5" y="178" width="37" height="22" />
         </frame>
         <frame id="154:846" name="blur-xlarge" x="1012" y="32" width="124" height="200">
-          <text id="154:847" name="blur-xlarge" x="26" y="0" width="72" height="22" />
+          <text id="154:847" name="blur-xlarge" x="25.5" y="0" width="73" height="22" />
           <frame id="154:848" name="Blur/Dark/xlarge · 样例" x="0" y="38" width="124" height="124">
             <rounded-rectangle id="154:849" name="Blur/Dark/xlarge" x="0" y="0" width="124" height="124" />
           </frame>
-          <text id="154:850" name="40 px" x="41" y="178" width="42" height="22" />
+          <text id="154:850" name="40 px" x="43" y="178" width="38" height="22" />
         </frame>
       </frame>
     </frame>
     <frame id="154:851" name="模糊参数 · Light &amp; Dark" x="72" y="986" width="1200" height="464">
       <frame id="154:852" name="说明" x="0" y="0" width="1200" height="67">
         <text id="154:853" name="模糊参数" x="0" y="0" width="112" height="36" />
-        <text id="154:854" name="Light 和 Dark 的模糊半径相同。效果样式只保存模糊设置，应用时需另设蒙层的填充色和不透明度。" x="0" y="44" width="620" height="23" />
+        <text id="154:854" name="Light 和 Dark 的模糊半径相同。效果样式只保存模糊设置，应用时需另设蒙层的填充色和不透明度。" x="0" y="44" width="621" height="23" />
       </frame>
       <frame id="154:855" name="5 个等级 · 模糊与填充" x="0" y="87" width="1200" height="306">
         <frame id="154:856" name="参数名" x="0" y="0" width="1200" height="46">
@@ -369,16 +369,144 @@
       </frame>
       <frame id="154:897" name="蒙层与效果的应用位置" x="0" y="413" width="1200" height="51">
         <rounded-rectangle id="154:898" name="Bencher blue" x="0" y="14" width="3" height="23" />
-        <text id="154:899" name="将 small 至 xlarge 应用在蒙层上，底图保持清晰。需要显示原图时，使用 none 并移除蒙层填充。" x="17" y="14" width="603" height="23" />
+        <text id="154:899" name="将 small 至 xlarge 应用在蒙层上，底图保持清晰。需要显示原图时，使用 none 并移除蒙层填充。" x="17" y="14" width="605" height="23" />
       </frame>
     </frame>
     <frame id="154:900" name="来源与署名" x="72" y="1498" width="1200" height="23">
-      <frame id="154:901" name="社区文件" x="0" y="0.5" width="360" height="22">
-        <text id="154:902" name="原始社区文件" x="0" y="0" width="126" height="22" />
-        <text id="154:903" name="by Shawn Mahbub" x="142" y="0" width="126" height="22" />
-        <text id="154:904" name="CC BY 4.0" x="284" y="0" width="76" height="22" />
+      <frame id="154:901" name="社区文件" x="0" y="0.5" width="334" height="22">
+        <text id="154:902" name="原始社区文件" x="0" y="0" width="111" height="22" />
+        <text id="154:903" name="by Shawn Mahbub" x="127" y="0" width="123" height="22" />
+        <text id="154:904" name="CC BY 4.0" x="266" y="0" width="68" height="22" />
       </frame>
-      <text id="154:905" name="Bencher 适配版 · 按原稿样式定义校正浅色 small 示例" x="856" y="0" width="344" height="23" />
+      <text id="154:905" name="Bencher 适配版 · 按原稿样式定义校正浅色 small 示例" x="855" y="0" width="345" height="23" />
     </frame>
+  </frame>
+  <frame id="252:7912" name="Card · 双层投影参数" x="128" y="1891" width="1344" height="1558">
+    <frame id="252:7913" name="卡片投影" x="48" y="48" width="1248" height="123">
+      <text id="252:7914" name="BENCHER   /   04     SHADOW     +     CARD" x="0" y="0" width="300" height="23" />
+      <text id="252:7915" name="卡片投影" x="0" y="31" width="152" height="57" />
+      <text id="252:7916" name="近处阴影贴近卡片边缘，弥散阴影向下展开。参数依次为水平偏移、垂直偏移、模糊、扩展，单位均为 px。" x="0" y="96" width="1248" height="27" />
+    </frame>
+    <frame id="252:7917" name="取值对照" x="48" y="203" width="1248" height="419">
+      <frame id="252:7918" name="投影样式" x="1" y="1" width="1248" height="51">
+        <text id="252:7919" name="投影样式" x="22" y="14" width="246" height="23" />
+        <text id="252:7920" name="圆角" x="268" y="14" width="118" height="23" />
+        <text id="252:7921" name="近处阴影" x="386" y="14" width="226" height="23" />
+        <text id="252:7922" name="弥散阴影" x="612" y="14" width="230" height="23" />
+        <text id="252:7923" name="浅色透明度" x="842" y="14" width="192" height="23" />
+        <text id="252:7924" name="深色透明度" x="1034" y="14" width="192" height="23" />
+      </frame>
+      <frame id="252:7925" name="Card/sm/default" x="1" y="53" width="1248" height="60">
+        <text id="252:7926" name="Card/sm/default" x="22" y="18" width="246" height="24" />
+        <text id="252:7927" name="16 px" x="268" y="18" width="118" height="24" />
+        <text id="252:7928" name="0   2   5   -2" x="386" y="18" width="226" height="24" />
+        <text id="252:7929" name="0   6   16   -5" x="612" y="18" width="230" height="24" />
+        <text id="252:7930" name="7% / 9%" x="842" y="18" width="192" height="24" />
+        <text id="252:7931" name="20% / 26%" x="1034" y="18" width="192" height="24" />
+      </frame>
+      <frame id="252:7932" name="Card/sm/hover" x="1" y="114" width="1248" height="60">
+        <text id="252:7933" name="Card/sm/hover" x="22" y="18" width="246" height="24" />
+        <text id="252:7934" name="16 px" x="268" y="18" width="118" height="24" />
+        <text id="252:7935" name="0   3   8   -2" x="386" y="18" width="226" height="24" />
+        <text id="252:7936" name="0   10   24   -6" x="612" y="18" width="230" height="24" />
+        <text id="252:7937" name="9% / 13%" x="842" y="18" width="192" height="24" />
+        <text id="252:7938" name="24% / 34%" x="1034" y="18" width="192" height="24" />
+      </frame>
+      <frame id="252:7939" name="Card/md/default" x="1" y="175" width="1248" height="60">
+        <text id="252:7940" name="Card/md/default" x="22" y="18" width="246" height="24" />
+        <text id="252:7941" name="20 px" x="268" y="18" width="118" height="24" />
+        <text id="252:7942" name="0   2   7   -2" x="386" y="18" width="226" height="24" />
+        <text id="252:7943" name="0   10   28   -8" x="612" y="18" width="230" height="24" />
+        <text id="252:7944" name="7% / 9%" x="842" y="18" width="192" height="24" />
+        <text id="252:7945" name="20% / 26%" x="1034" y="18" width="192" height="24" />
+      </frame>
+      <frame id="252:7946" name="Card/md/hover" x="1" y="236" width="1248" height="60">
+        <text id="252:7947" name="Card/md/hover" x="22" y="18" width="246" height="24" />
+        <text id="252:7948" name="20 px" x="268" y="18" width="118" height="24" />
+        <text id="252:7949" name="0   4   12   -3" x="386" y="18" width="226" height="24" />
+        <text id="252:7950" name="0   16   36   -9" x="612" y="18" width="230" height="24" />
+        <text id="252:7951" name="9% / 13%" x="842" y="18" width="192" height="24" />
+        <text id="252:7952" name="24% / 34%" x="1034" y="18" width="192" height="24" />
+      </frame>
+      <frame id="252:7953" name="Card/lg/default" x="1" y="297" width="1248" height="60">
+        <text id="252:7954" name="Card/lg/default" x="22" y="18" width="246" height="24" />
+        <text id="252:7955" name="24 px" x="268" y="18" width="118" height="24" />
+        <text id="252:7956" name="0   3   10   -3" x="386" y="18" width="226" height="24" />
+        <text id="252:7957" name="0   16   40   -12" x="612" y="18" width="230" height="24" />
+        <text id="252:7958" name="7% / 9%" x="842" y="18" width="192" height="24" />
+        <text id="252:7959" name="20% / 26%" x="1034" y="18" width="192" height="24" />
+      </frame>
+      <frame id="252:7960" name="Card/lg/hover" x="1" y="358" width="1248" height="60">
+        <text id="252:7961" name="Card/lg/hover" x="22" y="18" width="246" height="24" />
+        <text id="252:7962" name="24 px" x="268" y="18" width="118" height="24" />
+        <text id="252:7963" name="0   5   16   -4" x="386" y="18" width="226" height="24" />
+        <text id="252:7964" name="0   22   52   -13" x="612" y="18" width="230" height="24" />
+        <text id="252:7965" name="9% / 13%" x="842" y="18" width="192" height="24" />
+        <text id="252:7966" name="24% / 34%" x="1034" y="18" width="192" height="24" />
+      </frame>
+    </frame>
+    <frame id="252:7967" name="Card · Light" x="48" y="654" width="1248" height="384">
+      <text id="252:7968" name="浅色投影   #284566" x="48" y="40" width="177" height="30" />
+      <frame id="252:7969" name="Default · 阴影样例" x="48" y="104" width="1152" height="103">
+        <frame id="252:7970" name="Card/sm/default" x="0" y="0" width="352" height="103">
+          <text id="252:7971" name="Card/sm/default" x="28" y="26" width="125" height="24" />
+          <text id="252:7972" name="16 px 圆角" x="28" y="54" width="72" height="23" />
+        </frame>
+        <frame id="252:7973" name="Card/md/default" x="400" y="0" width="352" height="103">
+          <text id="252:7974" name="Card/md/default" x="28" y="26" width="127" height="24" />
+          <text id="252:7975" name="20 px 圆角" x="28" y="54" width="74" height="23" />
+        </frame>
+        <frame id="252:7976" name="Card/lg/default" x="800" y="0" width="352" height="103">
+          <text id="252:7977" name="Card/lg/default" x="28" y="26" width="116" height="24" />
+          <text id="252:7978" name="24 px 圆角" x="28" y="54" width="74" height="23" />
+        </frame>
+      </frame>
+      <frame id="252:7979" name="Hover · 阴影样例" x="48" y="241" width="1152" height="103">
+        <frame id="252:7980" name="Card/sm/hover" x="0" y="0" width="352" height="103">
+          <text id="252:7981" name="Card/sm/hover" x="28" y="26" width="115" height="24" />
+          <text id="252:7982" name="16 px 圆角" x="28" y="54" width="72" height="23" />
+        </frame>
+        <frame id="252:7983" name="Card/md/hover" x="400" y="0" width="352" height="103">
+          <text id="252:7984" name="Card/md/hover" x="28" y="26" width="116" height="24" />
+          <text id="252:7985" name="20 px 圆角" x="28" y="54" width="74" height="23" />
+        </frame>
+        <frame id="252:7986" name="Card/lg/hover" x="800" y="0" width="352" height="103">
+          <text id="252:7987" name="Card/lg/hover" x="28" y="26" width="106" height="24" />
+          <text id="252:7988" name="24 px 圆角" x="28" y="54" width="74" height="23" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="252:7989" name="Card · Dark" x="48" y="1070" width="1248" height="384">
+      <text id="252:7990" name="深色投影   #020817" x="48" y="40" width="177" height="30" />
+      <frame id="252:7991" name="Default · 阴影样例" x="48" y="104" width="1152" height="103">
+        <frame id="252:7992" name="Card/sm/default" x="0" y="0" width="352" height="103">
+          <text id="252:7993" name="Card/sm/default" x="28" y="26" width="125" height="24" />
+          <text id="252:7994" name="16 px 圆角" x="28" y="54" width="72" height="23" />
+        </frame>
+        <frame id="252:7995" name="Card/md/default" x="400" y="0" width="352" height="103">
+          <text id="252:7996" name="Card/md/default" x="28" y="26" width="127" height="24" />
+          <text id="252:7997" name="20 px 圆角" x="28" y="54" width="74" height="23" />
+        </frame>
+        <frame id="252:7998" name="Card/lg/default" x="800" y="0" width="352" height="103">
+          <text id="252:7999" name="Card/lg/default" x="28" y="26" width="116" height="24" />
+          <text id="252:8000" name="24 px 圆角" x="28" y="54" width="74" height="23" />
+        </frame>
+      </frame>
+      <frame id="252:8001" name="Hover · 阴影样例" x="48" y="241" width="1152" height="103">
+        <frame id="252:8002" name="Card/sm/hover" x="0" y="0" width="352" height="103">
+          <text id="252:8003" name="Card/sm/hover" x="28" y="26" width="115" height="24" />
+          <text id="252:8004" name="16 px 圆角" x="28" y="54" width="72" height="23" />
+        </frame>
+        <frame id="252:8005" name="Card/md/hover" x="400" y="0" width="352" height="103">
+          <text id="252:8006" name="Card/md/hover" x="28" y="26" width="116" height="24" />
+          <text id="252:8007" name="20 px 圆角" x="28" y="54" width="74" height="23" />
+        </frame>
+        <frame id="252:8008" name="Card/lg/hover" x="800" y="0" width="352" height="103">
+          <text id="252:8009" name="Card/lg/hover" x="28" y="26" width="106" height="24" />
+          <text id="252:8010" name="24 px 圆角" x="28" y="54" width="74" height="23" />
+        </frame>
+      </frame>
+    </frame>
+    <text id="252:8011" name="每列透明度依次对应近处阴影和弥散阴影。描边开关不改变投影，悬停态仅用于可点击的卡片。" x="48" y="1486" width="1248" height="24" />
   </frame>
 </canvas>

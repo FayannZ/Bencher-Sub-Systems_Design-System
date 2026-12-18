@@ -1,4 +1,4 @@
-<canvas id="2:75719" name="Ant v6 · Tabs" x="0" y="0" width="0" height="0">
+<canvas id="2:75719" name="17 · 标签页 Tabs" x="0" y="0" width="0" height="0">
   <section id="2:76226" name="Tabs" x="0" y="2.2737367544323206e-13" width="2750" height="2030">
     <instance id="2:76227" name=".Component Cover" x="20" y="20" width="2710" height="274" />
     <frame id="2:76228" name=" " x="10" y="320" width="2730" height="1700">
@@ -7,18 +7,18 @@
         <symbol id="2:76246" name="Tab Placement=top, Size=middle, Card=False, Centered=True" x="20" y="1126" width="560" height="46" />
         <symbol id="2:76262" name="Tab Placement=top, Size=middle, Card=True, Centered=False" x="665" y="20" width="560" height="40" />
         <symbol id="2:76278" name="Tab Placement=top, Size=middle, Card=True, Centered=True" x="665" y="1126" width="560" height="40" />
-        <symbol id="2:76294" name="Tab Placement=left, Size=middle, Card=False, Centered=False" x="20" y="452" width="85" height="254" />
-        <symbol id="2:76310" name="Tab Placement=left, Size=middle, Card=True, Centered=False" x="665" y="452" width="71" height="208" />
-        <symbol id="2:76326" name="Tab Placement=right, Size=middle, Card=False, Centered=False" x="20" y="761" width="85" height="254" />
-        <symbol id="2:76342" name="Tab Placement=right, Size=middle, Card=True, Centered=False" x="665" y="761" width="71" height="208" />
-        <symbol id="2:76358" name="Tab Placement=left, Size=small, Card=False, Centered=False" x="144.5" y="452" width="85" height="254" />
-        <symbol id="2:76374" name="Tab Placement=left, Size=small, Card=True, Centered=False" x="789.5" y="452" width="71" height="188" />
-        <symbol id="2:76390" name="Tab Placement=right, Size=small, Card=False, Centered=False" x="144.5" y="761" width="85" height="254" />
-        <symbol id="2:76406" name="Tab Placement=right, Size=small, Card=True, Centered=False" x="789.5" y="761" width="71" height="188" />
-        <symbol id="2:76422" name="Tab Placement=left, Size=large, Card=False, Centered=False" x="269" y="452" width="90" height="264" />
-        <symbol id="2:76438" name="Tab Placement=left, Size=large, Card=True, Centered=False" x="914" y="452" width="76" height="208" />
-        <symbol id="2:76454" name="Tab Placement=right, Size=large, Card=False, Centered=False" x="269" y="761" width="90" height="264" />
-        <symbol id="2:76470" name="Tab Placement=right, Size=large, Card=True, Centered=False" x="914" y="761" width="76" height="208" />
+        <symbol id="2:76294" name="Tab Placement=left, Size=middle, Card=False, Centered=False" x="20" y="452" width="86" height="254" />
+        <symbol id="2:76310" name="Tab Placement=left, Size=middle, Card=True, Centered=False" x="665" y="452" width="72" height="208" />
+        <symbol id="2:76326" name="Tab Placement=right, Size=middle, Card=False, Centered=False" x="20" y="761" width="86" height="254" />
+        <symbol id="2:76342" name="Tab Placement=right, Size=middle, Card=True, Centered=False" x="665" y="761" width="72" height="208" />
+        <symbol id="2:76358" name="Tab Placement=left, Size=small, Card=False, Centered=False" x="144.5" y="452" width="86" height="254" />
+        <symbol id="2:76374" name="Tab Placement=left, Size=small, Card=True, Centered=False" x="789.5" y="452" width="72" height="188" />
+        <symbol id="2:76390" name="Tab Placement=right, Size=small, Card=False, Centered=False" x="144.5" y="761" width="86" height="254" />
+        <symbol id="2:76406" name="Tab Placement=right, Size=small, Card=True, Centered=False" x="789.5" y="761" width="72" height="188" />
+        <symbol id="2:76422" name="Tab Placement=left, Size=large, Card=False, Centered=False" x="269" y="452" width="91" height="264" />
+        <symbol id="2:76438" name="Tab Placement=left, Size=large, Card=True, Centered=False" x="914" y="452" width="77" height="208" />
+        <symbol id="2:76454" name="Tab Placement=right, Size=large, Card=False, Centered=False" x="269" y="761" width="91" height="264" />
+        <symbol id="2:76470" name="Tab Placement=right, Size=large, Card=True, Centered=False" x="914" y="761" width="77" height="208" />
         <symbol id="2:76486" name="Tab Placement=bottom, Size=middle, Card=False, Centered=False" x="20" y="234" width="560" height="46" />
         <symbol id="2:76502" name="Tab Placement=bottom, Size=middle, Card=False, Centered=True" x="20" y="1340" width="560" height="46" />
         <symbol id="2:76518" name="Tab Placement=bottom, Size=middle, Card=True, Centered=False" x="665" y="234" width="560" height="40" />
@@ -52,5 +52,121 @@
       </frame>
     </frame>
   </section>
-  <section id="2:76831" name="Sub components" x="2950" y="2.2737367544323206e-13" width="1375" height="1467" />
+  <section id="2:76831" name="Sub components" x="2950" y="2.2737367544323206e-13" width="1375" height="1467">
+    <instance id="2:76832" name=".Component Cover" x="20" y="20" width="1332" height="128" />
+    <frame id="2:76833" name=" " x="10" y="174" width="1355" height="1283">
+      <frame id="2:76834" name=".Tab Item" x="80" y="80" width="663" height="1123">
+        <symbol id="2:76835" name="Tab Position=top, Size=middle, State=default, Current=False, Disabled=False" x="20.5" y="25" width="25" height="46" />
+        <symbol id="2:76839" name="Tab Position=top, Size=middle, State=hover, Current=False, Disabled=False" x="131.25" y="25" width="25" height="46" />
+        <symbol id="2:76843" name="Tab Position=top, Size=middle, State=active, Current=False, Disabled=False" x="266" y="25" width="25" height="46" />
+        <symbol id="2:76847" name="Tab Position=bottom, Size=middle, State=default, Current=False, Disabled=False" x="20.5" y="341" width="25" height="46" />
+        <symbol id="2:76851" name="Tab Position=bottom, Size=middle, State=hover, Current=False, Disabled=False" x="131.25" y="341" width="25" height="46" />
+        <symbol id="2:76855" name="Tab Position=bottom, Size=middle, State=active, Current=False, Disabled=False" x="266" y="341" width="25" height="46" />
+        <symbol id="2:76859" name="Tab Position=top, Size=middle, State=default, Current=True, Disabled=False" x="414" y="25" width="25" height="46" />
+        <symbol id="2:76864" name="Tab Position=top, Size=middle, State=default, Current=False, Disabled=True" x="566" y="25" width="25" height="46" />
+        <symbol id="2:76868" name="Tab Position=bottom, Size=middle, State=default, Current=False, Disabled=True" x="566" y="341" width="25" height="46" />
+        <symbol id="2:76872" name="Tab Position=bottom, Size=middle, State=default, Current=True, Disabled=False" x="414" y="341" width="25" height="46" />
+        <symbol id="2:76877" name="Tab Position=top, Size=small, State=default, Current=False, Disabled=False" x="20.5" y="99" width="25" height="38" />
+        <symbol id="2:76881" name="Tab Position=top, Size=small, State=hover, Current=False, Disabled=False" x="131.25" y="99" width="25" height="38" />
+        <symbol id="2:76885" name="Tab Position=top, Size=small, State=active, Current=False, Disabled=False" x="266" y="99" width="25" height="38" />
+        <symbol id="2:76889" name="Tab Position=bottom, Size=small, State=default, Current=False, Disabled=False" x="20.5" y="401.25" width="25" height="38" />
+        <symbol id="2:76893" name="Tab Position=bottom, Size=small, State=hover, Current=False, Disabled=False" x="131.25" y="401.25" width="25" height="38" />
+        <symbol id="2:76897" name="Tab Position=bottom, Size=small, State=active, Current=False, Disabled=False" x="266" y="401.25" width="25" height="38" />
+        <symbol id="2:76901" name="Tab Position=top, Size=small, State=default, Current=True, Disabled=False" x="414" y="99" width="25" height="38" />
+        <symbol id="2:76906" name="Tab Position=top, Size=small, State=default, Current=False, Disabled=True" x="566" y="99" width="25" height="38" />
+        <symbol id="2:76910" name="Tab Position=bottom, Size=small, State=default, Current=False, Disabled=True" x="566" y="401.25" width="25" height="38" />
+        <symbol id="2:76914" name="Tab Position=bottom, Size=small, State=default, Current=True, Disabled=False" x="414" y="401.25" width="25" height="38" />
+        <symbol id="2:76919" name="Tab Position=top, Size=large, State=default, Current=False, Disabled=False" x="20.5" y="165" width="29" height="56" />
+        <symbol id="2:76923" name="Tab Position=top, Size=large, State=hover, Current=False, Disabled=False" x="131.25" y="165" width="29" height="56" />
+        <symbol id="2:76927" name="Tab Position=top, Size=large, State=active, Current=False, Disabled=False" x="266" y="165" width="29" height="56" />
+        <symbol id="2:76931" name="Tab Position=bottom, Size=large, State=default, Current=False, Disabled=False" x="20.5" y="451.5" width="29" height="56" />
+        <symbol id="2:76935" name="Tab Position=bottom, Size=large, State=hover, Current=False, Disabled=False" x="131.25" y="451.5" width="29" height="56" />
+        <symbol id="2:76939" name="Tab Position=bottom, Size=large, State=active, Current=False, Disabled=False" x="266" y="451.5" width="29" height="56" />
+        <symbol id="2:76943" name="Tab Position=top, Size=large, State=default, Current=True, Disabled=False" x="414" y="165" width="29" height="56" />
+        <symbol id="2:76948" name="Tab Position=top, Size=large, State=default, Current=False, Disabled=True" x="566" y="165" width="29" height="56" />
+        <symbol id="2:76952" name="Tab Position=bottom, Size=large, State=default, Current=False, Disabled=True" x="566" y="451.5" width="29" height="56" />
+        <symbol id="2:76956" name="Tab Position=bottom, Size=large, State=default, Current=True, Disabled=False" x="414" y="451.5" width="29" height="56" />
+        <symbol id="2:76961" name="Tab Position=left, Size=middle, State=default, Current=False, Disabled=False" x="20.5" y="606" width="73" height="38" />
+        <symbol id="2:76965" name="Tab Position=left, Size=middle, State=hover, Current=False, Disabled=False" x="131.25" y="606" width="73" height="38" />
+        <symbol id="2:76969" name="Tab Position=left, Size=middle, State=active, Current=False, Disabled=False" x="266" y="606" width="73" height="38" />
+        <symbol id="2:76973" name="Tab Position=left, Size=middle, State=default, Current=True, Disabled=False" x="414" y="610" width="73" height="38" />
+        <symbol id="2:76978" name="Tab Position=left, Size=middle, State=default, Current=False, Disabled=True" x="566" y="610" width="73" height="38" />
+        <symbol id="2:76982" name="Tab Position=left, Size=small, State=default, Current=False, Disabled=False" x="20.5" y="678" width="73" height="38" />
+        <symbol id="2:76986" name="Tab Position=left, Size=small, State=hover, Current=False, Disabled=False" x="131.25" y="678" width="73" height="38" />
+        <symbol id="2:76990" name="Tab Position=left, Size=small, State=active, Current=False, Disabled=False" x="266" y="678" width="73" height="38" />
+        <symbol id="2:76994" name="Tab Position=left, Size=small, State=default, Current=True, Disabled=False" x="414" y="682" width="73" height="38" />
+        <symbol id="2:76999" name="Tab Position=left, Size=small, State=default, Current=False, Disabled=True" x="566" y="682" width="73" height="38" />
+        <symbol id="2:77003" name="Tab Position=left, Size=large, State=default, Current=False, Disabled=False" x="20.5" y="750" width="77" height="40" />
+        <symbol id="2:77007" name="Tab Position=left, Size=large, State=hover, Current=False, Disabled=False" x="131.25" y="750" width="77" height="40" />
+        <symbol id="2:77011" name="Tab Position=left, Size=large, State=active, Current=False, Disabled=False" x="266" y="750" width="77" height="40" />
+        <symbol id="2:77015" name="Tab Position=left, Size=large, State=default, Current=True, Disabled=False" x="414" y="754" width="77" height="40" />
+        <symbol id="2:77020" name="Tab Position=left, Size=large, State=default, Current=False, Disabled=True" x="566" y="754" width="77" height="40" />
+        <symbol id="2:77024" name="Tab Position=right, Size=middle, State=default, Current=False, Disabled=False" x="20.5" y="910" width="73" height="38" />
+        <symbol id="2:77028" name="Tab Position=right, Size=middle, State=hover, Current=False, Disabled=False" x="131.25" y="910" width="73" height="38" />
+        <symbol id="2:77032" name="Tab Position=right, Size=middle, State=active, Current=False, Disabled=False" x="266" y="910" width="73" height="38" />
+        <symbol id="2:77036" name="Tab Position=right, Size=middle, State=default, Current=True, Disabled=False" x="414" y="922" width="73" height="38" />
+        <symbol id="2:77041" name="Tab Position=right, Size=middle, State=default, Current=False, Disabled=True" x="566" y="922" width="73" height="38" />
+        <symbol id="2:77045" name="Tab Position=right, Size=small, State=default, Current=False, Disabled=False" x="20.5" y="978" width="73" height="38" />
+        <symbol id="2:77049" name="Tab Position=right, Size=small, State=hover, Current=False, Disabled=False" x="131.25" y="978" width="73" height="38" />
+        <symbol id="2:77053" name="Tab Position=right, Size=small, State=active, Current=False, Disabled=False" x="266" y="978" width="73" height="38" />
+        <symbol id="2:77057" name="Tab Position=right, Size=small, State=default, Current=True, Disabled=False" x="414" y="990" width="73" height="38" />
+        <symbol id="2:77062" name="Tab Position=right, Size=small, State=default, Current=False, Disabled=True" x="566" y="990" width="73" height="38" />
+        <symbol id="2:77066" name="Tab Position=right, Size=large, State=default, Current=False, Disabled=False" x="20.5" y="1046" width="77" height="40" />
+        <symbol id="2:77070" name="Tab Position=right, Size=large, State=hover, Current=False, Disabled=False" x="131.25" y="1046" width="77" height="40" />
+        <symbol id="2:77074" name="Tab Position=right, Size=large, State=active, Current=False, Disabled=False" x="266" y="1046" width="77" height="40" />
+        <symbol id="2:77078" name="Tab Position=right, Size=large, State=default, Current=True, Disabled=False" x="414" y="1058" width="77" height="40" />
+        <symbol id="2:77083" name="Tab Position=right, Size=large, State=default, Current=False, Disabled=True" x="566" y="1058" width="77" height="40" />
+      </frame>
+      <frame id="2:77087" name=".Tab Card Item" x="823" y="80" width="452" height="793">
+        <symbol id="2:77088" name="Tab Position=top, Size=middle, Current=False, Disabled=False, Add Item=False" x="20" y="20" width="59" height="40" />
+        <symbol id="2:77094" name="Tab Position=top, Size=middle, Current=False, Disabled=False, Add Item=True" x="392" y="20" width="40" height="40" />
+        <symbol id="2:77097" name="Tab Position=bottom, Size=middle, Current=False, Disabled=False, Add Item=False" x="20" y="221" width="59" height="40" />
+        <symbol id="2:77103" name="Tab Position=bottom, Size=middle, Current=False, Disabled=False, Add Item=True" x="392" y="221" width="40" height="40" />
+        <symbol id="2:77106" name="Tab Position=left, Size=middle, Current=False, Disabled=False, Add Item=False" x="20" y="408" width="59" height="40" />
+        <symbol id="2:77112" name="Tab Position=left, Size=middle, Current=False, Disabled=False, Add Item=True" x="392" y="408" width="40" height="40" />
+        <symbol id="2:77115" name="Tab Position=right, Size=middle, Current=False, Disabled=False, Add Item=False" x="20" y="621" width="59" height="40" />
+        <symbol id="2:77121" name="Tab Position=right, Size=middle, Current=False, Disabled=False, Add Item=True" x="392" y="621" width="40" height="40" />
+        <symbol id="2:77124" name="Tab Position=top, Size=middle, Current=False, Disabled=True, Add Item=False" x="280.5" y="20" width="59" height="40" />
+        <symbol id="2:77128" name="Tab Position=bottom, Size=middle, Current=False, Disabled=True, Add Item=False" x="280.5" y="221" width="59" height="40" />
+        <symbol id="2:77132" name="Tab Position=left, Size=middle, Current=False, Disabled=True, Add Item=False" x="280.5" y="408" width="59" height="40" />
+        <symbol id="2:77136" name="Tab Position=right, Size=middle, Current=False, Disabled=True, Add Item=False" x="280.5" y="621" width="59" height="40" />
+        <symbol id="2:77140" name="Tab Position=top, Size=middle, Current=True, Disabled=False, Add Item=False" x="145" y="20" width="59" height="40" />
+        <symbol id="2:77146" name="Tab Position=bottom, Size=middle, Current=True, Disabled=False, Add Item=False" x="145" y="221" width="59" height="40" />
+        <symbol id="2:77152" name="Tab Position=left, Size=middle, Current=True, Disabled=False, Add Item=False" x="145" y="408" width="58" height="40" />
+        <symbol id="2:77158" name="Tab Position=right, Size=middle, Current=True, Disabled=False, Add Item=False" x="145" y="621" width="58" height="40" />
+        <symbol id="2:77164" name="Tab Position=top, Size=large, Current=False, Disabled=False, Add Item=False" x="20" y="132" width="63" height="40" />
+        <symbol id="2:77170" name="Tab Position=top, Size=large, Current=False, Disabled=False, Add Item=True" x="392" y="132" width="40" height="40" />
+        <symbol id="2:77173" name="Tab Position=bottom, Size=large, Current=False, Disabled=False, Add Item=False" x="20" y="333" width="63" height="40" />
+        <symbol id="2:77179" name="Tab Position=bottom, Size=large, Current=False, Disabled=False, Add Item=True" x="392" y="333" width="40" height="40" />
+        <symbol id="2:77182" name="Tab Position=left, Size=large, Current=False, Disabled=False, Add Item=False" x="20" y="520" width="63" height="40" />
+        <symbol id="2:77188" name="Tab Position=left, Size=large, Current=False, Disabled=False, Add Item=True" x="392" y="520" width="40" height="40" />
+        <symbol id="2:77191" name="Tab Position=right, Size=large, Current=False, Disabled=False, Add Item=False" x="20" y="733" width="63" height="40" />
+        <symbol id="2:77197" name="Tab Position=right, Size=large, Current=False, Disabled=False, Add Item=True" x="392" y="733" width="40" height="40" />
+        <symbol id="2:77200" name="Tab Position=top, Size=large, Current=False, Disabled=True, Add Item=False" x="280.5" y="132" width="63" height="40" />
+        <symbol id="2:77204" name="Tab Position=bottom, Size=large, Current=False, Disabled=True, Add Item=False" x="280.5" y="333" width="63" height="40" />
+        <symbol id="2:77208" name="Tab Position=left, Size=large, Current=False, Disabled=True, Add Item=False" x="280.5" y="520" width="63" height="40" />
+        <symbol id="2:77212" name="Tab Position=right, Size=large, Current=False, Disabled=True, Add Item=False" x="280.5" y="733" width="63" height="40" />
+        <symbol id="2:77216" name="Tab Position=top, Size=large, Current=True, Disabled=False, Add Item=False" x="145" y="132" width="63" height="40" />
+        <symbol id="2:77222" name="Tab Position=bottom, Size=large, Current=True, Disabled=False, Add Item=False" x="145" y="333" width="63" height="40" />
+        <symbol id="2:77228" name="Tab Position=left, Size=large, Current=True, Disabled=False, Add Item=False" x="145" y="520" width="62" height="40" />
+        <symbol id="2:77234" name="Tab Position=right, Size=large, Current=True, Disabled=False, Add Item=False" x="145" y="733" width="62" height="40" />
+        <symbol id="2:77240" name="Tab Position=top, Size=small, Current=False, Disabled=False, Add Item=False" x="20" y="78" width="59" height="36" />
+        <symbol id="2:77246" name="Tab Position=top, Size=small, Current=False, Disabled=False, Add Item=True" x="392" y="78" width="40" height="36" />
+        <symbol id="2:77249" name="Tab Position=bottom, Size=small, Current=False, Disabled=False, Add Item=False" x="20" y="279" width="59" height="36" />
+        <symbol id="2:77255" name="Tab Position=bottom, Size=small, Current=False, Disabled=False, Add Item=True" x="392" y="279" width="40" height="36" />
+        <symbol id="2:77258" name="Tab Position=left, Size=small, Current=False, Disabled=False, Add Item=False" x="20" y="466" width="59" height="36" />
+        <symbol id="2:77264" name="Tab Position=left, Size=small, Current=False, Disabled=False, Add Item=True" x="392" y="466" width="40" height="36" />
+        <symbol id="2:77267" name="Tab Position=right, Size=small, Current=False, Disabled=False, Add Item=False" x="20" y="679" width="59" height="36" />
+        <symbol id="2:77273" name="Tab Position=right, Size=small, Current=False, Disabled=False, Add Item=True" x="392" y="679" width="40" height="36" />
+        <symbol id="2:77276" name="Tab Position=top, Size=small, Current=False, Disabled=True, Add Item=False" x="280.5" y="78" width="59" height="36" />
+        <symbol id="2:77280" name="Tab Position=bottom, Size=small, Current=False, Disabled=True, Add Item=False" x="280.5" y="279" width="59" height="36" />
+        <symbol id="2:77284" name="Tab Position=left, Size=small, Current=False, Disabled=True, Add Item=False" x="280.5" y="466" width="59" height="36" />
+        <symbol id="2:77288" name="Tab Position=right, Size=small, Current=False, Disabled=True, Add Item=False" x="280.5" y="679" width="59" height="36" />
+        <symbol id="2:77292" name="Tab Position=top, Size=small, Current=True, Disabled=False, Add Item=False" x="145" y="78" width="59" height="36" />
+        <symbol id="2:77298" name="Tab Position=bottom, Size=small, Current=True, Disabled=False, Add Item=False" x="145" y="279" width="59" height="36" />
+        <symbol id="2:77304" name="Tab Position=left, Size=small, Current=True, Disabled=False, Add Item=False" x="145" y="466" width="58" height="36" />
+        <symbol id="2:77310" name="Tab Position=right, Size=small, Current=True, Disabled=False, Add Item=False" x="145" y="679" width="58" height="36" />
+      </frame>
+    </frame>
+  </section>
 </canvas>

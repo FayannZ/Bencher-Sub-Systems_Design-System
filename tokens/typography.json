@@ -1,0 +1,50 @@
+{
+  "collection": {
+    "id": "VariableCollectionId:240:124988",
+    "key": "b40ad8a783212059df1ba4dfa2f664aff645fe2b",
+    "name": "Bencher · Typography",
+    "modes": [
+      {
+        "name": "Default",
+        "modeId": "240:0"
+      }
+    ],
+    "defaultModeId": "240:0",
+    "variableIds": [
+      "VariableID:240:124989",
+      "VariableID:240:124990"
+    ]
+  },
+  "variables": [
+    {
+      "id": "VariableID:240:124989",
+      "key": "1a04b2780ee48a9d0881eecd0b7f9e86c14d7024",
+      "name": "fontFamily/Chinese",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "中文汉字、全角标点和中文排版使用的字族。",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "240:0": "Noto Sans SC"
+      }
+    },
+    {
+      "id": "VariableID:240:124990",
+      "key": "17b1ddf44dc675cb9dfac32db96c30d197f3aaab",
+      "name": "fontFamily/English",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Latin letters, numbers and English typography.",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "codeSyntax": {},
+      "valuesByMode": {
+        "240:0": "Inter"
+      }
+    }
+  ]
+}

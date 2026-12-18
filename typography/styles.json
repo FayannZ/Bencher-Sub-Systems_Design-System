@@ -1,66 +1,16 @@
 [
   {
-    "id": "S:a5c6cfad0dce54b7337ee5f084a3de84069b0459,",
-    "key": "a5c6cfad0dce54b7337ee5f084a3de84069b0459",
-    "name": "Brand/Display/H0 · Latin",
-    "description": "",
-    "fontName": {
-      "family": "Geist",
-      "style": "Bold",
-      "variationSettings": {
-        "wght": 700
-      }
-    },
-    "fontSize": 48,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 56
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "ORIGINAL",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {}
-  },
-  {
-    "id": "S:cd68c3d08a4bb16dbef01a7d89920d34643987da,",
-    "key": "cd68c3d08a4bb16dbef01a7d89920d34643987da",
-    "name": "Brand/Display/H0 · CJK",
-    "description": "",
-    "fontName": {
-      "family": "Noto Sans SC",
-      "style": "Bold",
-      "variationSettings": {
-        "wght": 700
-      }
-    },
-    "fontSize": 48,
-    "lineHeight": {
-      "unit": "PIXELS",
-      "value": 56
-    },
-    "letterSpacing": {
-      "unit": "PERCENT",
-      "value": 0
-    },
-    "textCase": "ORIGINAL",
-    "textDecoration": "NONE",
-    "paragraphSpacing": 0,
-    "paragraphIndent": 0,
-    "boundVariables": {}
-  },
-  {
     "id": "S:967fa7f749624a182490183eba6d8df1c68961cf,",
     "key": "967fa7f749624a182490183eba6d8df1c68961cf",
     "name": "Brand/Wordmark",
     "description": "",
     "fontName": {
-      "family": "Share Tech Mono",
-      "style": "Regular"
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
     },
     "fontSize": 22,
     "lineHeight": {
@@ -75,7 +25,12 @@
     "textDecoration": "NONE",
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
-    "boundVariables": {}
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      }
+    }
   },
   {
     "id": "S:8cbaffc39fe82854ac254e71e3d3d2ffa91404c3,",
@@ -83,9 +38,10 @@
     "name": "Brand/Meta",
     "description": "",
     "fontName": {
-      "family": "Geist Mono",
+      "family": "Inter",
       "style": "Regular",
       "variationSettings": {
+        "slnt": 0,
         "wght": 400
       }
     },
@@ -102,7 +58,12 @@
     "textDecoration": "NONE",
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
-    "boundVariables": {}
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      }
+    }
   },
   {
     "id": "S:f72aa3196be341f7ab28a3e7f8b188638d5658c7,",
@@ -129,7 +90,12 @@
     "textDecoration": "NONE",
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
-    "boundVariables": {}
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      }
+    }
   },
   {
     "id": "S:669f73a66769318513339d9c55c9a922a3da82f8,",
@@ -137,9 +103,10 @@
     "name": "Brand/Grid glyph",
     "description": "",
     "fontName": {
-      "family": "Geist Mono",
+      "family": "Inter",
       "style": "Regular",
       "variationSettings": {
+        "slnt": 0,
         "wght": 400
       }
     },
@@ -156,7 +123,110 @@
     "textDecoration": "NONE",
     "paragraphSpacing": 0,
     "paragraphIndent": 0,
-    "boundVariables": {}
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      }
+    }
+  },
+  {
+    "id": "S:ab7c415d5363e737b2fdac54b72fbf88b69f6224,",
+    "key": "ab7c415d5363e737b2fdac54b72fbf88b69f6224",
+    "name": "Brand/Note · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 23
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      }
+    }
+  },
+  {
+    "id": "S:a5c6cfad0dce54b7337ee5f084a3de84069b0459,",
+    "key": "a5c6cfad0dce54b7337ee5f084a3de84069b0459",
+    "name": "Brand/Display/H0 · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      }
+    }
+  },
+  {
+    "id": "S:cd68c3d08a4bb16dbef01a7d89920d34643987da,",
+    "key": "cd68c3d08a4bb16dbef01a7d89920d34643987da",
+    "name": "Brand/Display/H0 · CJK",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 48,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 56
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      }
+    }
   },
   {
     "id": "S:b25af4aaa64e46bedcf29d27c7b0eccfb0fc17d3,",
@@ -164,11 +234,11 @@
     "name": "Brand/Heading/H1 · Latin",
     "description": "",
     "fontName": {
-      "family": "SF Pro",
+      "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "wght": 700,
-        "wdth": 100
+        "slnt": 0,
+        "wght": 700
       }
     },
     "fontSize": 32,
@@ -191,7 +261,7 @@
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+        "id": "VariableID:240:124990"
       },
       "lineHeight": {
         "type": "VARIABLE_ALIAS",
@@ -233,6 +303,10 @@
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:36:672"
       },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      },
       "lineHeight": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:36:673"
@@ -249,11 +323,11 @@
     "name": "Brand/Heading/H2 · Latin",
     "description": "",
     "fontName": {
-      "family": "SF Pro",
+      "family": "Inter",
       "style": "Bold",
       "variationSettings": {
-        "wght": 700,
-        "wdth": 100
+        "slnt": 0,
+        "wght": 700
       }
     },
     "fontSize": 28,
@@ -276,7 +350,7 @@
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+        "id": "VariableID:240:124990"
       },
       "lineHeight": {
         "type": "VARIABLE_ALIAS",
@@ -318,9 +392,815 @@
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:36:676"
       },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      },
       "lineHeight": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:36:677"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:498f7d175093c68eac1dc21faf37226530ce9b78,",
+    "key": "498f7d175093c68eac1dc21faf37226530ce9b78",
+    "name": "Bencher/listItemMetaHeader · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+      }
+    }
+  },
+  {
+    "id": "S:5cb3dbe7a0979136d4de6f72364fc2e5d5e872ba,",
+    "key": "5cb3dbe7a0979136d4de6f72364fc2e5d5e872ba",
+    "name": "Bencher/progressXLargeFontSize · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fb2acedcd42bfbb11500d87a6da4d042e0cf5405/4284:17"
+      }
+    }
+  },
+  {
+    "id": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+    "key": "f0f8e0faea9e3521ea5688288842c4cc817afb65",
+    "name": "Bencher/Base/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+      }
+    }
+  },
+  {
+    "id": "S:31f75afac48c6840cad11c334d1c92d4215ccf2b,",
+    "key": "31f75afac48c6840cad11c334d1c92d4215ccf2b",
+    "name": "Bencher/Base/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:8eb5ddd44e5ff238b4df09249f66c0342cbf04f9,",
+    "key": "8eb5ddd44e5ff238b4df09249f66c0342cbf04f9",
+    "name": "Bencher/Base/Regular · CJK",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+      }
+    }
+  },
+  {
+    "id": "S:cafac02b0513a16d99fc6f5ae1ca762d125aa33f,",
+    "key": "cafac02b0513a16d99fc6f5ae1ca762d125aa33f",
+    "name": "Bencher/Large/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+      }
+    }
+  },
+  {
+    "id": "S:b84f7b7f98225993fd28b90f24e044c16d809eb8,",
+    "key": "b84f7b7f98225993fd28b90f24e044c16d809eb8",
+    "name": "Bencher/Large/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:430418a462778e9266ac2d07db70e1738dfa2dab,",
+    "key": "430418a462778e9266ac2d07db70e1738dfa2dab",
+    "name": "Bencher/Large/Regular · CJK",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Regular",
+      "variationSettings": {
+        "wght": 400
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:eb32b126528370e4d5bc9482c20caef0b77bbfd7/508:4861"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+      }
+    }
+  },
+  {
+    "id": "S:1341f34f9c21041b744960eb0954f88b9b0fff83,",
+    "key": "1341f34f9c21041b744960eb0954f88b9b0fff83",
+    "name": "Bencher/Heading/3 · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 24,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 32
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:fb2acedcd42bfbb11500d87a6da4d042e0cf5405/4284:17"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:474ca8c9f12d5fd711cb2cd4066c069ebcdb754e,",
+    "key": "474ca8c9f12d5fd711cb2cd4066c069ebcdb754e",
+    "name": "Bencher/Heading/4 · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 20,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:036530b8e7d8a069cb60adf24c61cb2477f660f6/4284:30"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:ecfe753ed1cf2c079f5bc1ec4d20ba80b8b37cd5,",
+    "key": "ecfe753ed1cf2c079f5bc1ec4d20ba80b8b37cd5",
+    "name": "Bencher/Heading/5 · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:88e64507bdf101ad0400f4f527e2c7744f6ab710/4284:36"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:421f471e3e8b84c1e4346f9e2b7c6694436bfd0d,",
+    "key": "421f471e3e8b84c1e4346f9e2b7c6694436bfd0d",
+    "name": "Bencher/Small/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 12,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:8737ebc64456bab67f7b53c97783b5cf82102357/508:4829"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+      }
+    }
+  },
+  {
+    "id": "S:ce0303e3a6251624ebab4dbebaf2772fe7b1bc0e,",
+    "key": "ce0303e3a6251624ebab4dbebaf2772fe7b1bc0e",
+    "name": "Bencher/Small/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 12,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:8737ebc64456bab67f7b53c97783b5cf82102357/508:4829"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:7a3787a3c927a7939e6442a42016ef6adf0b59d0,",
+    "key": "7a3787a3c927a7939e6442a42016ef6adf0b59d0",
+    "name": "Bencher/Typography/Code/Inline · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      }
+    }
+  },
+  {
+    "id": "S:c847f36596d7cf15af9094fdb1bc9669ce0bb5e5,",
+    "key": "c847f36596d7cf15af9094fdb1bc9669ce0bb5e5",
+    "name": "Bencher/XXSmall/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 10,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 15
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "UPPER",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:3216d89dc7a723e1387e43b9d590afd6834d8487/936:14"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+      }
+    }
+  },
+  {
+    "id": "S:ba5481173f4c63a8d18a6d28043636a601893a44,",
+    "key": "ba5481173f4c63a8d18a6d28043636a601893a44",
+    "name": "Bencher/XXSmall/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 10,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 15
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "UPPER",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:3216d89dc7a723e1387e43b9d590afd6834d8487/936:14"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:2aa9f1da6596686e2fd780ec16f069b4fa7a2d55,",
+    "key": "2aa9f1da6596686e2fd780ec16f069b4fa7a2d55",
+    "name": "Bencher/XSmall/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 11,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:0814ff5af7c07203510b5f35b108553a3ba959f3/936:11"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+      }
+    }
+  },
+  {
+    "id": "S:02dba4e80ad1ed6a5a9afb5be065ace654435a84,",
+    "key": "02dba4e80ad1ed6a5a9afb5be065ace654435a84",
+    "name": "Bencher/XSmall/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 11,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:0814ff5af7c07203510b5f35b108553a3ba959f3/936:11"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:427e453d8709675063f8f127568d2ce565e645fe/4689:32"
+      }
+    }
+  },
+  {
+    "id": "S:2571c630f3a103f657ee413516d4461bcba99a20,",
+    "key": "2571c630f3a103f657ee413516d4461bcba99a20",
+    "name": "Bencher/Huge/Regular · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Regular",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 400
+      }
+    },
+    "fontSize": 20,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:2cfbff35803deb84b898504c47cfee6009917e9e/508:4850"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+      }
+    }
+  },
+  {
+    "id": "S:d2b80b55ca28ec6f3d7e8996f17e37c3b79b3a5e,",
+    "key": "d2b80b55ca28ec6f3d7e8996f17e37c3b79b3a5e",
+    "name": "Bencher/Huge/Strong · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Bold",
+      "variationSettings": {
+        "slnt": 0,
+        "wght": 700
+      }
+    },
+    "fontSize": 20,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:2cfbff35803deb84b898504c47cfee6009917e9e/508:4850"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
       },
       "fontWeight": {
         "type": "VARIABLE_ALIAS",

@@ -1,0 +1,90 @@
+import { readFileSync } from "node:fs";
+
+const read = path => JSON.parse(readFileSync(new URL("../" + path + ".json", import.meta.url)));
+const brand = read("tokens/brand");
+const card = read("tokens/card");
+const fonts = read("tokens/typography");
+const radius = read("tokens/radius");
+const spacing = read("tokens/spacing");
+const variables = new Map();
+for (const set of [brand, card, fonts, radius, spacing]) {
+  for (const v of set.variables) {
+    const collection = set.collection ?? set.collections.find(c => c.id === v.collection);
+    variables.set(v.id, { ...v, collection });
+  }
+}
+
+function raw(v, mode) {
+  const { modes, defaultModeId } = variables.get(v.id).collection;
+  const key = modes.find(m => m.name === mode)?.modeId ?? defaultModeId;
+  return v.valuesByMode[key];
+}
+function color(c) {
+  const rgb = [c.r, c.g, c.b].map(n => Math.round(n * 255));
+  return c.a === 1 ? "#" + rgb.map(n => n.toString(16).padStart(2, "0")).join("") :
+    "rgba(" + rgb.join(", ") + ", " + Number(c.a.toFixed(5)) + ")";
+}
+function resolve(v, mode, path = []) {
+  if (path.includes(v.id)) throw Error("Circular Figma variable " + v.name);
+  const value = raw(v, mode);
+  if (value.type === "VARIABLE_ALIAS") return resolve(variables.get(value.id), mode, [...path, v.id]);
+  return v.type === "COLOR" ? color(value) : value;
+}
+function name(v) {
+  const radiusKey = { borderRadiusXL: "xl", borderRadiusXXL: "xxl" }[v.name];
+  if (radiusKey) return "--ws-radius-" + radiusKey;
+  return v.codeSyntax.WEB?.match(/^var\((--[\w-]+)\)$/)?.[1] ?? "--bencher-" + v.name.replaceAll("/", "-");
+}
+function ref(id) {
+  return "var(" + name(variables.get(id)) + ")";
+}
+function cssValue(v, mode) {
+  const value = raw(v, mode);
+  if (value.type === "VARIABLE_ALIAS") return ref(value.id);
+  if (v.type === "COLOR") return color(value);
+  if (v.type === "STRING") return JSON.stringify(value);
+  const unit = v.name.endsWith("-ms") ? "ms" : v.name === "hero/trail-limit" ? "" : "px";
+  return value + unit;
+}
+export const brandValue = (key, mode) => resolve(brand.variables.find(v => v.name === key), mode);
+export const cardValue = (key, mode) => resolve(card.variables.find(v => v.name === key), mode);
+const families = ["English", "Chinese"].map(lang => resolve(fonts.variables.find(v => v.name === "fontFamily/" + lang)));
+export const fontStack = families.map(f => JSON.stringify(f)).join(", ") + ", sans-serif";
+
+function theme(mode) {
+  const selector = mode === "Dark" ? '[data-bencher-theme="dark"]' : ':root, [data-bencher-theme="light"]';
+  const lines = [];
+  for (const v of [...brand.variables, ...fonts.variables, ...card.variables]) {
+    resolve(v, mode);
+    lines.push("  " + name(v) + ": " + cssValue(v, mode) + ";");
+  }
+  // Each nested theme must also re-resolve aliases and shadow colors locally.
+  for (const style of card.styles) {
+    const layers = style.effects.filter(e => e.visible).reverse().map(e => {
+      const lengths = [e.offset.x, e.offset.y, e.radius, e.spread].map(n => n + "px").join(" ");
+      return lengths + " " + ref(e.boundVariables.color.id);
+    });
+    lines.push("  --ws-" + style.name.toLowerCase().replaceAll("/", "-") + ": " + layers.join(", ") + ";");
+  }
+  return selector + " {\n" + lines.join("\n") + "\n}";
+}
+function textClass(s) {
+  const cls = s.name.replace(/^Brand\//, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const family = variables.get(s.boundVariables.fontFamily.id);
+  if (resolve(family) !== s.fontName.family) throw Error("Font binding mismatch " + s.name);
+  const fallback = families.find(f => f !== s.fontName.family);
+  const length = (field, value) => variables.has(s.boundVariables[field]?.id) ? ref(s.boundVariables[field].id) : value + "px";
+  return [
+    ".bencher-" + cls + " {",
+    "  font-family: " + ref(family.id) + ", " + JSON.stringify(fallback) + ", sans-serif;",
+    "  font-weight: " + (s.fontName.variationSettings?.wght ?? (s.fontName.style === "Bold" ? 700 : 400)) + ";",
+    "  font-size: " + length("fontSize", s.fontSize) + ";",
+    "  line-height: " + length("lineHeight", s.lineHeight.value) + ";",
+    "  letter-spacing: " + s.letterSpacing.value / 100 + "em;",
+    "}",
+  ].join("\n");
+}
+export const libraryCss = [
+  "/* Generated from Bencher variables, Card effects and local text styles. */",
+  theme("Light"), theme("Dark"), ...read("typography/styles").map(textClass),
+].join("\n\n") + "\n";

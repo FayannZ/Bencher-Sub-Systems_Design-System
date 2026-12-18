@@ -1,0 +1,1012 @@
+{
+  "collection": {
+    "id": "VariableCollectionId:250:2137",
+    "key": "dae91d58e50a680e40f7249df7f697e5b75ae4d7",
+    "name": "Bencher · Card",
+    "modes": [
+      {
+        "name": "Light",
+        "modeId": "250:0"
+      },
+      {
+        "name": "Dark",
+        "modeId": "250:1"
+      }
+    ],
+    "defaultModeId": "250:0",
+    "variableIds": [
+      "VariableID:250:2138",
+      "VariableID:250:2139",
+      "VariableID:250:2140",
+      "VariableID:250:2141",
+      "VariableID:250:2142",
+      "VariableID:250:2143",
+      "VariableID:250:2144",
+      "VariableID:250:2145",
+      "VariableID:250:2146",
+      "VariableID:250:2147",
+      "VariableID:250:2148",
+      "VariableID:250:2149",
+      "VariableID:250:2150",
+      "VariableID:250:2151",
+      "VariableID:250:2152",
+      "VariableID:250:2153",
+      "VariableID:250:2154",
+      "VariableID:250:2155",
+      "VariableID:250:2156",
+      "VariableID:250:2157",
+      "VariableID:250:2158",
+      "VariableID:250:2159",
+      "VariableID:250:2160",
+      "VariableID:250:2161",
+      "VariableID:250:2162",
+      "VariableID:250:2163"
+    ]
+  },
+  "variables": [
+    {
+      "id": "VariableID:250:2138",
+      "key": "67e3c51b2c57b6229a9b25bd45f5483762034e97",
+      "name": "radius/sm",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "small · 16 px，跟随 Bencher 圆角刻度。",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-radius-sm)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:766"
+        },
+        "250:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:766"
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2139",
+      "key": "a84bcb4149ac908ffe69bd549017dbfa7bc8b9f6",
+      "name": "padding/sm",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "small · 正文四边与标题左右留白。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-padding-sm)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:862"
+        },
+        "250:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:862"
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2140",
+      "key": "8029b3b490f843985a2cbe958afc391488f74051",
+      "name": "header/height/sm",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "small · 单行标题栏高度，不含标签页。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-header-height-sm)"
+      },
+      "valuesByMode": {
+        "250:0": 44,
+        "250:1": 44
+      }
+    },
+    {
+      "id": "VariableID:250:2141",
+      "key": "a6678f835e2331d889788017005ed37b2d0cf74c",
+      "name": "header/font-size/sm",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "small · 卡片标题字号。",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-header-font-size-sm)"
+      },
+      "valuesByMode": {
+        "250:0": 14,
+        "250:1": 14
+      }
+    },
+    {
+      "id": "VariableID:250:2142",
+      "key": "9425e05723ede27c27e18b52517a5167d5ab15b6",
+      "name": "radius/md",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "medium · 20 px，跟随 Bencher 圆角刻度。",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-radius-md)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:767"
+        },
+        "250:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:767"
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2143",
+      "key": "0b328f41ac31f0694307ab5368b0e1d41c9ca708",
+      "name": "padding/md",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "medium · 正文四边与标题左右留白。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-padding-md)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:861"
+        },
+        "250:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:861"
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2144",
+      "key": "824d310df07a88fda15cbbb12cdf3c6be0718544",
+      "name": "header/height/md",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "medium · 单行标题栏高度，不含标签页。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-header-height-md)"
+      },
+      "valuesByMode": {
+        "250:0": 56,
+        "250:1": 56
+      }
+    },
+    {
+      "id": "VariableID:250:2145",
+      "key": "8fa748e1660050f5b6537fc9cd556cb7229ccca5",
+      "name": "header/font-size/md",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "medium · 卡片标题字号。",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-header-font-size-md)"
+      },
+      "valuesByMode": {
+        "250:0": 16,
+        "250:1": 16
+      }
+    },
+    {
+      "id": "VariableID:250:2146",
+      "key": "6842704e4500febf5963828d7474987606ea5572",
+      "name": "radius/lg",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "large · 24 px，跟随 Bencher 圆角刻度。",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-radius-lg)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:768"
+        },
+        "250:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:768"
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2147",
+      "key": "d89b196ac8b46b487c998e65f265866a8bdffb90",
+      "name": "padding/lg",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "large · 正文四边与标题左右留白。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-padding-lg)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:776"
+        },
+        "250:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:776"
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2148",
+      "key": "79f9c8775c187da9fde8889451cd7b6b5140def1",
+      "name": "header/height/lg",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "large · 单行标题栏高度，不含标签页。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-header-height-lg)"
+      },
+      "valuesByMode": {
+        "250:0": 68,
+        "250:1": 68
+      }
+    },
+    {
+      "id": "VariableID:250:2149",
+      "key": "32c9c011740da168fc13fc081fe08811d72b81dd",
+      "name": "header/font-size/lg",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "large · 卡片标题字号。",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-header-font-size-lg)"
+      },
+      "valuesByMode": {
+        "250:0": 18,
+        "250:1": 18
+      }
+    },
+    {
+      "id": "VariableID:250:2150",
+      "key": "f44826fefe332baaf7d16c9dc341301a87585d6f",
+      "name": "actions/padding",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "底部操作区上下留白。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-actions-padding)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        },
+        "250:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2151",
+      "key": "a91469253256502a34bc9e46c4f60fa894df8529",
+      "name": "border/width",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "外框与内部分隔线。",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-border-width)"
+      },
+      "valuesByMode": {
+        "250:0": 1,
+        "250:1": 1
+      }
+    },
+    {
+      "id": "VariableID:250:2152",
+      "key": "930ccfc5fa6627bd5a552cdcde621516144326f4",
+      "name": "surface/base",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "卡面、普通标题栏及操作区共用底色。",
+      "scopes": [
+        "FRAME_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-surface-base)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "250:1": {
+          "r": 0.10980392247438431,
+          "g": 0.14509804546833038,
+          "b": 0.19607843458652496,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2153",
+      "key": "076c419fed40faff4725ec2c54f742d93760d26f",
+      "name": "surface/inner-header",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "内嵌卡片标题栏底色。",
+      "scopes": [
+        "FRAME_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-surface-inner-header)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.9647058844566345,
+          "g": 0.9725490212440491,
+          "b": 0.9882352948188782,
+          "a": 1
+        },
+        "250:1": {
+          "r": 0.13333334028720856,
+          "g": 0.18039216101169586,
+          "b": 0.24705882370471954,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2154",
+      "key": "c4c5b8eed6a2403e967f3b947d3879f0950c6b7f",
+      "name": "stroke/border",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "Bordered 打开时显示内描边。",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-stroke-border)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.21176470816135406,
+          "g": 0.3450980484485626,
+          "b": 0.49803921580314636,
+          "a": 0.11999999731779099
+        },
+        "250:1": {
+          "r": 0.7607843279838562,
+          "g": 0.8588235378265381,
+          "b": 1,
+          "a": 0.14000000059604645
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2155",
+      "key": "f3a411326abccb018e6dbcdece94fa1c28fbaa74",
+      "name": "stroke/divider",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "标题、操作区和操作项之间的分隔线。",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-stroke-divider)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.21176470816135406,
+          "g": 0.3450980484485626,
+          "b": 0.49803921580314636,
+          "a": 0.09000000357627869
+        },
+        "250:1": {
+          "r": 0.7607843279838562,
+          "g": 0.8588235378265381,
+          "b": 1,
+          "a": 0.10000000149011612
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2156",
+      "key": "07df89072d904e2710abcc38a056a6c37df81abe",
+      "name": "text/title",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "标题及元信息名称。",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-text-title)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.09019608050584793,
+          "g": 0.14509804546833038,
+          "b": 0.21960784494876862,
+          "a": 1
+        },
+        "250:1": {
+          "r": 0.9490196108818054,
+          "g": 0.9647058844566345,
+          "b": 0.9882352948188782,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2157",
+      "key": "a60d71ad811c1509685715afa77d0644acf4c396",
+      "name": "text/body",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "正文及元信息说明。",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-text-body)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.32156863808631897,
+          "g": 0.3921568691730499,
+          "b": 0.4745098054409027,
+          "a": 1
+        },
+        "250:1": {
+          "r": 0.7529411911964417,
+          "g": 0.8078431487083435,
+          "b": 0.8784313797950745,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2158",
+      "key": "847d156f4e285e7e2fa4077dc4360aabb5b7f53f",
+      "name": "action/default",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "操作区图标。",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-action-default)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.3764705955982208,
+          "g": 0.45098039507865906,
+          "b": 0.5490196347236633,
+          "a": 1
+        },
+        "250:1": {
+          "r": 0.6431372761726379,
+          "g": 0.7176470756530762,
+          "b": 0.8117647171020508,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2159",
+      "key": "a333f6de0bb07b2de56300453b9e452ad765700f",
+      "name": "action/active",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "标题链接、活动页签、悬停图标。Light 跟随 colorPrimary，Dark 固定引用 colorPrimaryDark，与品牌 Dark 共用源变量。",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-action-active)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:187:167923"
+        },
+        "250:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:819"
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2160",
+      "key": "c885c0e05d0e9b26228945d9ed84667b2b5ad306",
+      "name": "shadow/default/contact",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "默认态近处投影。",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-shadow-default-contact)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.1568627506494522,
+          "g": 0.2705882489681244,
+          "b": 0.4000000059604645,
+          "a": 0.07000000029802322
+        },
+        "250:1": {
+          "r": 0.007843137718737125,
+          "g": 0.0313725508749485,
+          "b": 0.09019608050584793,
+          "a": 0.20000000298023224
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2161",
+      "key": "11f2a20cf577faf93c646378707ca9d3c37a0db5",
+      "name": "shadow/default/ambient",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "默认态弥散投影。",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-shadow-default-ambient)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.1568627506494522,
+          "g": 0.2705882489681244,
+          "b": 0.4000000059604645,
+          "a": 0.09000000357627869
+        },
+        "250:1": {
+          "r": 0.007843137718737125,
+          "g": 0.0313725508749485,
+          "b": 0.09019608050584793,
+          "a": 0.25999999046325684
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2162",
+      "key": "51752842101f9a70fa5af8a525302cfd9a0e6b0f",
+      "name": "shadow/hover/contact",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "悬停态近处投影。",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-shadow-hover-contact)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.1568627506494522,
+          "g": 0.2705882489681244,
+          "b": 0.4000000059604645,
+          "a": 0.09000000357627869
+        },
+        "250:1": {
+          "r": 0.007843137718737125,
+          "g": 0.0313725508749485,
+          "b": 0.09019608050584793,
+          "a": 0.23999999463558197
+        }
+      }
+    },
+    {
+      "id": "VariableID:250:2163",
+      "key": "b3b97fd4d386bafd3dc29e8d8b54dda63e6757fe",
+      "name": "shadow/hover/ambient",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:250:2137",
+      "description": "悬停态弥散投影。",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-card-shadow-hover-ambient)"
+      },
+      "valuesByMode": {
+        "250:0": {
+          "r": 0.1568627506494522,
+          "g": 0.2705882489681244,
+          "b": 0.4000000059604645,
+          "a": 0.12999999523162842
+        },
+        "250:1": {
+          "r": 0.007843137718737125,
+          "g": 0.0313725508749485,
+          "b": 0.09019608050584793,
+          "a": 0.3400000035762787
+        }
+      }
+    }
+  ],
+  "styles": [
+    {
+      "id": "S:de14dda96631d904d51553165878c1bfc218dfb0,",
+      "key": "de14dda96631d904d51553165878c1bfc218dfb0",
+      "name": "Card/sm/default",
+      "description": "small · 16 px 圆角 · 默认。双层投影颜色跟随 Bencher · Card 主题。",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 5,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2160"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.07000000029802322
+          },
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2161"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.09000000357627869
+          },
+          "offset": {
+            "x": 0,
+            "y": 6
+          },
+          "spread": -5,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:f6c28b03c08d7e1b4633df2e0c5597fb684b550e,",
+      "key": "f6c28b03c08d7e1b4633df2e0c5597fb684b550e",
+      "name": "Card/sm/hover",
+      "description": "small · 16 px 圆角 · 可点击卡片悬停。双层投影颜色跟随 Bencher · Card 主题。",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2162"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.09000000357627869
+          },
+          "offset": {
+            "x": 0,
+            "y": 3
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 24,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2163"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.12999999523162842
+          },
+          "offset": {
+            "x": 0,
+            "y": 10
+          },
+          "spread": -6,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:f2c7b40581d2a7a96ac0d75a52ddfed81da55fc2,",
+      "key": "f2c7b40581d2a7a96ac0d75a52ddfed81da55fc2",
+      "name": "Card/md/default",
+      "description": "medium · 20 px 圆角 · 默认。双层投影颜色跟随 Bencher · Card 主题。",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 7,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2160"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.07000000029802322
+          },
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 28,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2161"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.09000000357627869
+          },
+          "offset": {
+            "x": 0,
+            "y": 10
+          },
+          "spread": -8,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:288a9b66e6765fc7842bd3f85201b3a395a62a09,",
+      "key": "288a9b66e6765fc7842bd3f85201b3a395a62a09",
+      "name": "Card/md/hover",
+      "description": "medium · 20 px 圆角 · 可点击卡片悬停。双层投影颜色跟随 Bencher · Card 主题。",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 12,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2162"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.09000000357627869
+          },
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "spread": -3,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 36,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2163"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.12999999523162842
+          },
+          "offset": {
+            "x": 0,
+            "y": 16
+          },
+          "spread": -9,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:c555287df53313827ae6c9538d20f855ef34a6fe,",
+      "key": "c555287df53313827ae6c9538d20f855ef34a6fe",
+      "name": "Card/lg/default",
+      "description": "large · 24 px 圆角 · 默认。双层投影颜色跟随 Bencher · Card 主题。",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 10,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2160"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.07000000029802322
+          },
+          "offset": {
+            "x": 0,
+            "y": 3
+          },
+          "spread": -3,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 40,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2161"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.09000000357627869
+          },
+          "offset": {
+            "x": 0,
+            "y": 16
+          },
+          "spread": -12,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:b1987ced4aeedd2ee1a638431c1a06067f136b16,",
+      "key": "b1987ced4aeedd2ee1a638431c1a06067f136b16",
+      "name": "Card/lg/hover",
+      "description": "large · 24 px 圆角 · 可点击卡片悬停。双层投影颜色跟随 Bencher · Card 主题。",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2162"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.09000000357627869
+          },
+          "offset": {
+            "x": 0,
+            "y": 5
+          },
+          "spread": -4,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 52,
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2163"
+            }
+          },
+          "color": {
+            "r": 0.1568627506494522,
+            "g": 0.2705882489681244,
+            "b": 0.4000000059604645,
+            "a": 0.12999999523162842
+          },
+          "offset": {
+            "x": 0,
+            "y": 22
+          },
+          "spread": -13,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    }
+  ]
+}

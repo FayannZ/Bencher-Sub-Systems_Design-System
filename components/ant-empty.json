@@ -1,6 +1,6 @@
 {
   "pageId": "2:75731",
-  "pageName": "Ant v6 · Empty",
+  "pageName": "29 · 空状态 Empty",
   "components": [
     {
       "id": "2:86846",
@@ -55,7 +55,7 @@
           },
           "width": 600,
           "height": 130,
-          "description": "import { Empty } from 'antd';\n\n&lt;Empty /&gt;",
+          "description": "import { Empty } from 'antd';\n\n<Empty />",
           "style": 0
         },
         {
@@ -68,8 +68,8 @@
           },
           "width": 600,
           "height": 134,
-          "description": "import { Empty } from 'antd';\n\n&lt;Empty /&gt;",
-          "style": 8
+          "description": "import { Empty } from 'antd';\n\n<Empty />",
+          "style": 1
         },
         {
           "id": "2:86863",
@@ -81,8 +81,8 @@
           },
           "width": 600,
           "height": 81,
-          "description": "import { Empty } from 'antd';\n\n&lt;Empty /&gt;",
-          "style": 9
+          "description": "import { Empty } from 'antd';\n\n<Empty />",
+          "style": 2
         },
         {
           "id": "2:86871",
@@ -94,7 +94,7 @@
           },
           "width": 600,
           "height": 90,
-          "description": "import { Empty } from 'antd';\n\n&lt;Empty description=\"Customize Description\" /&gt;",
+          "description": "import { Empty } from 'antd';\n\n<Empty description=\"Customize Description\" />",
           "style": 0
         }
       ],
@@ -116,7 +116,7 @@
             "y": 0,
             "width": 584,
             "height": 130,
-            "style": 1,
+            "style": 3,
             "children": [
               {
                 "id": "2:86849",
@@ -126,7 +126,7 @@
                 "y": 0,
                 "width": 584,
                 "height": 100,
-                "style": 2,
+                "style": 4,
                 "children": [
                   {
                     "id": "2:86850",
@@ -136,7 +136,7 @@
                     "y": 0,
                     "width": 134,
                     "height": 100,
-                    "style": 3,
+                    "style": 5,
                     "source": {
                       "id": "2:86880",
                       "key": "7981225b2999238d1893da1a98d6ca7505939b73",
@@ -153,7 +153,7 @@
                 "y": 108,
                 "width": 584,
                 "height": 22,
-                "style": 4,
+                "style": 6,
                 "children": [
                   {
                     "id": "2:86852",
@@ -163,7 +163,7 @@
                     "y": 0,
                     "width": 584,
                     "height": 22,
-                    "style": 5,
+                    "style": 7,
                     "runs": [
                       {
                         "characters": "No Data",
@@ -171,11 +171,11 @@
                         "end": 7,
                         "fontSize": 14,
                         "fontName": {
-                          "family": "SF Pro",
+                          "family": "Inter",
                           "style": "Regular",
                           "variationSettings": {
-                            "wght": 400,
-                            "wdth": 100
+                            "slnt": 0,
+                            "wght": 400
                           }
                         },
                         "textDecoration": "NONE",
@@ -206,7 +206,21 @@
                             }
                           }
                         ],
-                        "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                        "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+                        "boundVariables": {
+                          "fontSize": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                          },
+                          "fontFamily": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:240:124990"
+                          },
+                          "fontWeight": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                          }
+                        }
                       }
                     ]
                   }
@@ -222,7 +236,7 @@
             "y": 130,
             "width": 584,
             "height": 48,
-            "style": 6,
+            "style": 8,
             "children": [
               {
                 "id": "2:86854",
@@ -230,9 +244,9 @@
                 "type": "INSTANCE",
                 "x": 238,
                 "y": 16,
-                "width": 108,
+                "width": 109,
                 "height": 32,
-                "style": 7,
+                "style": 9,
                 "source": {
                   "id": "2:1189",
                   "key": "c49b7936999fe1702439f871b41f563b841f12f4",
@@ -273,8 +287,8 @@
           },
           "width": 200,
           "height": 151,
-          "description": "import { Empty } from 'antd';\n\n&lt;Empty /&gt;",
-          "style": 3
+          "description": "import { Empty } from 'antd';\n\n<Empty />",
+          "style": 5
         },
         {
           "id": "2:86892",
@@ -285,8 +299,8 @@
           },
           "width": 64,
           "height": 40,
-          "description": "import { Empty } from 'antd';\n\n&lt;Empty image={Empty.PRESENTED_IMAGE_SIMPLE} /&gt;",
-          "style": 17
+          "description": "import { Empty } from 'antd';\n\n<Empty image={Empty.PRESENTED_IMAGE_SIMPLE} />",
+          "style": 10
         },
         {
           "id": "2:86898",
@@ -297,8 +311,8 @@
           },
           "width": 128.9488525390625,
           "height": 79.3431625366211,
-          "description": "import { Empty } from 'antd';\n\n&lt;Empty image=\"https://example.com/empty.png\" /&gt;",
-          "style": 18
+          "description": "import { Empty } from 'antd';\n\n<Empty image=\"https://example.com/empty.png\" />",
+          "style": 11
         },
         {
           "id": "103:4432",
@@ -310,7 +324,7 @@
           "width": 134,
           "height": 100,
           "description": "用于职位已关闭的空状态。原稿为卡片尺寸 134 × 100 px。需要切换尺寸时，请使用 Empty Image / Closed Job 的 Size 属性。",
-          "style": 19
+          "style": 12
         }
       ],
       "defaultLayer": {
@@ -321,7 +335,7 @@
         "y": 20,
         "width": 200,
         "height": 151,
-        "style": 3,
+        "style": 5,
         "children": [
           {
             "id": "2:86881",
@@ -331,7 +345,7 @@
             "y": 0,
             "width": 160,
             "height": 151.22799682617188,
-            "style": 10,
+            "style": 13,
             "children": [
               {
                 "id": "2:86882",
@@ -341,7 +355,7 @@
                 "y": 31.670000076293945,
                 "width": 135.593994140625,
                 "height": 119.55799865722656,
-                "style": 10,
+                "style": 13,
                 "children": [
                   {
                     "id": "2:86883",
@@ -351,7 +365,7 @@
                     "y": 125.89200019836426,
                     "width": 135.593994140625,
                     "height": 25.33599853515625,
-                    "style": 11
+                    "style": 14
                   },
                   {
                     "id": "2:86884",
@@ -361,7 +375,7 @@
                     "y": 69.67400550842285,
                     "width": 108.47500610351562,
                     "height": 47.05299758911133,
-                    "style": 12
+                    "style": 15
                   },
                   {
                     "id": "2:86885",
@@ -371,7 +385,7 @@
                     "y": 90.90500068664551,
                     "width": 94.76800537109375,
                     "height": 40.77099609375,
-                    "style": 13
+                    "style": 16
                   },
                   {
                     "id": "2:86886",
@@ -381,7 +395,7 @@
                     "y": 31.670000076293945,
                     "width": 75.93299865722656,
                     "height": 101.34400177001953,
-                    "style": 14
+                    "style": 17
                   },
                   {
                     "id": "2:86887",
@@ -391,7 +405,7 @@
                     "y": 41.623000144958496,
                     "width": 108.4749984741211,
                     "height": 100.43899536132812,
-                    "style": 15
+                    "style": 18
                   }
                 ]
               },
@@ -403,7 +417,7 @@
                 "y": 0,
                 "width": 45.197998046875,
                 "height": 36.194000244140625,
-                "style": 15
+                "style": 18
               },
               {
                 "id": "2:86889",
@@ -413,7 +427,7 @@
                 "y": 15.735000610351562,
                 "width": 23.503000259399414,
                 "height": 5.630000114440918,
-                "style": 10,
+                "style": 13,
                 "children": [
                   {
                     "id": "2:86890",
@@ -423,7 +437,7 @@
                     "y": 15.735000610351562,
                     "width": 5.697999954223633,
                     "height": 5.630000114440918,
-                    "style": 16
+                    "style": 19
                   },
                   {
                     "id": "2:86891",
@@ -433,7 +447,7 @@
                     "y": 16.087000608444214,
                     "width": 14.244000434875488,
                     "height": 4.926000118255615,
-                    "style": 16
+                    "style": 19
                   }
                 ]
               }
@@ -529,7 +543,7 @@
             "y": 0,
             "width": 134,
             "height": 100,
-            "style": 19,
+            "style": 12,
             "source": {
               "id": "103:4432",
               "key": "a6c56bbf7d5d79925b2eb640c9616fa450e6c616",
@@ -574,6 +588,98 @@
           "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
         },
         "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 32,
+      "paddingRight": 8,
+      "paddingBottom": 32,
+      "paddingLeft": 8,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:92b7b9ec9856ec95902e693d676cc5959493b8ed/508:4796"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:92b7b9ec9856ec95902e693d676cc5959493b8ed/508:4796"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        },
+        "paddingBottom": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
         }
@@ -747,7 +853,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
       "boundVariables": {
         "fills": [
           {
@@ -764,7 +870,7 @@
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+            "id": "VariableID:240:124990"
           }
         ],
         "fontWeight": [
@@ -869,11 +975,11 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
-      "cornerRadius": 6,
-      "topLeftRadius": 6,
-      "topRightRadius": 6,
-      "bottomLeftRadius": 6,
-      "bottomRightRadius": 6,
+      "cornerRadius": 10,
+      "topLeftRadius": 10,
+      "topRightRadius": 10,
+      "bottomLeftRadius": 10,
+      "bottomRightRadius": 10,
       "effects": [
         {
           "type": "DROP_SHADOW",
@@ -924,19 +1030,19 @@
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+          "id": "VariableID:228:765"
         },
         "topRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+          "id": "VariableID:228:765"
         },
         "bottomLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+          "id": "VariableID:228:765"
         },
         "bottomRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:f334d822f186535914f77cebd298e1c9a0bff03d/4213:7"
+          "id": "VariableID:228:765"
         },
         "strokeTopWeight": {
           "type": "VARIABLE_ALIAS",
@@ -979,16 +1085,16 @@
       }
     },
     {
-      "layoutMode": "VERTICAL",
+      "layoutMode": "NONE",
       "layoutWrap": "NO_WRAP",
       "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "HUG",
+      "layoutSizingVertical": "FIXED",
       "primaryAxisAlignItems": "MIN",
-      "counterAxisAlignItems": "CENTER",
-      "paddingTop": 32,
-      "paddingRight": 8,
-      "paddingBottom": 32,
-      "paddingLeft": 8,
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": false,
@@ -998,43 +1104,81 @@
       },
       "opacity": 1,
       "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
       "cornerRadius": 0,
       "topLeftRadius": 0,
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
-      "bottomRightRadius": 0,
-      "boundVariables": {
-        "paddingLeft": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
-        },
-        "paddingTop": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:92b7b9ec9856ec95902e693d676cc5959493b8ed/508:4796"
-        },
-        "paddingRight": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
-        },
-        "paddingBottom": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:92b7b9ec9856ec95902e693d676cc5959493b8ed/508:4796"
-        }
-      }
+      "bottomRightRadius": 0
     },
     {
-      "layoutMode": "VERTICAL",
+      "layoutMode": "NONE",
       "layoutWrap": "NO_WRAP",
       "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "HUG",
+      "layoutSizingVertical": "FIXED",
       "primaryAxisAlignItems": "MIN",
-      "counterAxisAlignItems": "CENTER",
-      "paddingTop": 8,
-      "paddingRight": 8,
-      "paddingBottom": 8,
-      "paddingLeft": 8,
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 10,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
+    },
+    {
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": false,
@@ -1050,25 +1194,7 @@
       "topLeftRadius": 0,
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
-      "bottomRightRadius": 0,
-      "boundVariables": {
-        "paddingLeft": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
-        },
-        "paddingTop": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
-        },
-        "paddingRight": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
-        },
-        "paddingBottom": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
-        }
-      }
+      "bottomRightRadius": 0
     },
     {
       "layoutSizingHorizontal": "FIXED",
@@ -1288,118 +1414,6 @@
           }
         ]
       }
-    },
-    {
-      "layoutMode": "NONE",
-      "layoutWrap": "NO_WRAP",
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "primaryAxisAlignItems": "MIN",
-      "counterAxisAlignItems": "MIN",
-      "paddingTop": 0,
-      "paddingRight": 0,
-      "paddingBottom": 0,
-      "paddingLeft": 0,
-      "itemSpacing": 0,
-      "counterAxisSpacing": 0,
-      "clipsContent": false,
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "opacity": 1,
-      "visible": true,
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": false,
-          "opacity": 1,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 1,
-            "g": 1,
-            "b": 1
-          },
-          "boundVariables": {}
-        }
-      ],
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "cornerRadius": 0,
-      "topLeftRadius": 0,
-      "topRightRadius": 0,
-      "bottomLeftRadius": 0,
-      "bottomRightRadius": 0
-    },
-    {
-      "layoutMode": "NONE",
-      "layoutWrap": "NO_WRAP",
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "primaryAxisAlignItems": "MIN",
-      "counterAxisAlignItems": "MIN",
-      "paddingTop": 0,
-      "paddingRight": 0,
-      "paddingBottom": 0,
-      "paddingLeft": 0,
-      "itemSpacing": 10,
-      "counterAxisSpacing": 0,
-      "clipsContent": true,
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "opacity": 1,
-      "visible": true,
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": false,
-          "opacity": 1,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 1,
-            "g": 1,
-            "b": 1
-          },
-          "boundVariables": {}
-        }
-      ],
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "cornerRadius": 0,
-      "topLeftRadius": 0,
-      "topRightRadius": 0,
-      "bottomLeftRadius": 0,
-      "bottomRightRadius": 0
-    },
-    {
-      "layoutMode": "NONE",
-      "layoutWrap": "NO_WRAP",
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "primaryAxisAlignItems": "MIN",
-      "counterAxisAlignItems": "MIN",
-      "paddingTop": 0,
-      "paddingRight": 0,
-      "paddingBottom": 0,
-      "paddingLeft": 0,
-      "itemSpacing": 0,
-      "counterAxisSpacing": 0,
-      "clipsContent": false,
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "opacity": 1,
-      "visible": true,
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "cornerRadius": 0,
-      "topLeftRadius": 0,
-      "topRightRadius": 0,
-      "bottomLeftRadius": 0,
-      "bottomRightRadius": 0
     },
     {
       "layoutMode": "HORIZONTAL",

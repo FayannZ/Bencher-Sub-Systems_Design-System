@@ -2499,7 +2499,7 @@
       "name": "grid/margin-sm",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "平板与手机页面左右边距 · 16 px。视口宽度 &lt; 992 px，页面左右各 16 px。",
+      "description": "平板与手机页面左右边距 · 16 px。视口宽度 < 992 px，页面左右各 16 px。",
       "scopes": [
         "GAP"
       ],
@@ -2559,7 +2559,7 @@
       "name": "grid/gutter-sm",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "手机栏间距 · 8 px。视口宽度 &lt; 768 px，相邻栅格列之间。",
+      "description": "手机栏间距 · 8 px。视口宽度 < 768 px，相邻栅格列之间。",
       "scopes": [
         "GAP"
       ],

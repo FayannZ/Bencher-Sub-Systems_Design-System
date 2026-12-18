@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
-import { bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
+import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
   type ClosedJobImageSize, type ShadowLevel, type BlurLevel } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
@@ -125,6 +125,21 @@ function PrimaryExamples() {
   </section>;
 }
 
+function CardExamples() {
+  const [clicked, setClicked] = useState(false);
+  const sample: CardProps = { size: cardSize({ width: 640, height: 360 }), title: "界面 Design" };
+  return <section id="card-examples">
+    <Card {...sample} id="card-lg" hoverable onClick={() => setClicked(true)}>
+      <span id="bilingual">复核说明 Review</span>
+      <Card.Meta title={clicked ? "Clicked" : "Ready"} />
+    </Card>
+    <Card id="card-md" size={cardGroupSize([{ width: 400 }, { width: 800, height: 500 }])} title="Header"
+      extra="Link" actions={[<a key="open">Open</a>]}>Body</Card>
+    <Card id="card-sm" type="inner" title="Inner" noPadding variant="borderless">Body</Card>
+    <Card><Card.Grid>Grid</Card.Grid></Card>
+  </section>;
+}
+
 function App() {
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
@@ -132,6 +147,7 @@ function App() {
     <Effects mode={dark ? "dark" : "light"} />
     <GridExample />
     <PrimaryExamples />
+    <CardExamples />
     {window.variants.map(({ id, color, variant, shape, size, disabled, only, state }) =>
       <Button key={id} data-id={id} data-state={state} color={color} variant={variant} size={size}
         shape={shape} disabled={disabled} startIcon={icon(only ? {size: "var(--ant-button-only-icon-size" +

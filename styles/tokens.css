@@ -15,10 +15,14 @@
   --ws-space-6: 24px;
   --ws-space-8: 32px;
   --ws-space-12: 48px;
-  --ws-radius-xs: 2px;
-  --ws-radius-sm: 4px;
-  --ws-radius: 6px;
-  --ws-radius-lg: 8px;
+  --ws-radius-zero: 0px;
+  --ws-radius-xl: 20px;
+  --ws-radius-xxl: 24px;
+  --ws-radius-outer: 6px;
+  --ws-radius-xs: 4px;
+  --ws-radius-sm: 6px;
+  --ws-radius: 10px;
+  --ws-radius-lg: 16px;
   --ws-radius-pill: 9999px;
   --ws-font-size-sm: 12px;
   --ws-font-size: 14px;
@@ -32,9 +36,10 @@
   --ws-control-height: 32px;
   --ws-control-height-lg: 40px;
   --ws-sidebar-width: 256px;
-  --ws-color-primary: #1769ff;
-  --ws-color-primary-hover: #4096ff;
-  --ws-color-primary-active: #0958d9;
+  --ws-color-on-primary: #ffffff;
+  --ws-color-primary: #1769FF;
+  --ws-color-primary-hover: #4096FF;
+  --ws-color-primary-active: #0958D9;
   --ws-color-success: #52c41a;
   --ws-color-warning: #faad14;
   --ws-color-error: #ff4d4f;
@@ -47,8 +52,8 @@
   --ws-color-bg-elevated: #ffffff;
   --ws-color-border: #d9d9d9;
   --ws-color-border-secondary: #f0f0f0;
-  --ws-font-family: "SF Pro", system-ui, "Noto Sans SC", sans-serif;
-  --ws-font-mono: "SFMono-Regular", ui-monospace, monospace;
+  --ws-font-family: "Inter", "Noto Sans SC", sans-serif;
+  --ws-font-mono: "Inter", "Noto Sans SC", sans-serif;
   --ws-font-weight-strong: 700;
   --ws-line-height: 1.5709999799728394;
   --ws-line-height-h1: 1.25;
@@ -77,8 +82,10 @@
 }
 
 [data-bencher-theme="dark"] {
-  --ws-color-primary-hover: #3c89e8;
-  --ws-color-primary-active: #1554ad;
+  --ws-color-on-primary: #101826;
+  --ws-color-primary: #8BB4FF;
+  --ws-color-primary-hover: #A8C7FF;
+  --ws-color-primary-active: #74A5FF;
   --ws-color-success: #73d13d;
   --ws-color-warning: #d89614;
   --ws-color-error: #dc4446;

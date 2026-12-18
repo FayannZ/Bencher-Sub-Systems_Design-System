@@ -1,6 +1,6 @@
 {
   "pageId": "2:75727",
-  "pageName": "Ant v6 · Checkbox",
+  "pageName": "25 · 复选框 Checkbox",
   "components": [
     {
       "id": "2:83527",
@@ -67,9 +67,9 @@
             "Indeterminate": "False",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -85,7 +85,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox />",
           "style": 0
         },
         {
@@ -99,9 +99,9 @@
             "Indeterminate": "False",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -117,7 +117,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox />",
           "style": 0
         },
         {
@@ -131,9 +131,9 @@
             "Indeterminate": "False",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox checked>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -149,7 +149,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox checked />",
           "style": 0
         },
         {
@@ -163,9 +163,9 @@
             "Indeterminate": "False",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox checked>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -181,7 +181,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox checked />",
           "style": 0
         },
         {
@@ -195,9 +195,9 @@
             "Indeterminate": "True",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox indeterminate&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox indeterminate>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -213,7 +213,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox indeterminate /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox indeterminate />",
           "style": 0
         },
         {
@@ -227,9 +227,9 @@
             "Indeterminate": "True",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox indeterminate&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox indeterminate>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -245,7 +245,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox indeterminate /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox indeterminate />",
           "style": 0
         },
         {
@@ -259,9 +259,9 @@
             "Indeterminate": "False",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox disabled&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox disabled>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -277,7 +277,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox disabled /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox disabled />",
           "style": 0
         },
         {
@@ -291,9 +291,9 @@
             "Indeterminate": "False",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked disabled&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox checked disabled>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -309,7 +309,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked disabled /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox checked disabled />",
           "style": 0
         },
         {
@@ -323,9 +323,9 @@
             "Indeterminate": "True",
             "Show Label": "True"
           },
-          "width": 98,
+          "width": 99,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked indeterminate disabled&gt;Checkbox&lt;/Checkbox&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox checked indeterminate disabled>Checkbox</Checkbox>",
           "style": 0
         },
         {
@@ -341,7 +341,7 @@
           },
           "width": 16,
           "height": 16,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox checked indeterminate disabled /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox checked indeterminate disabled />",
           "style": 0
         }
       ],
@@ -351,7 +351,7 @@
         "type": "COMPONENT",
         "x": 20,
         "y": 20,
-        "width": 98,
+        "width": 99,
         "height": 22,
         "style": 0,
         "children": [
@@ -383,7 +383,7 @@
             "type": "FRAME",
             "x": 16,
             "y": 0,
-            "width": 82,
+            "width": 83,
             "height": 22,
             "style": 3,
             "children": [
@@ -393,7 +393,7 @@
                 "type": "TEXT",
                 "x": 8,
                 "y": 0,
-                "width": 66,
+                "width": 67,
                 "height": 22,
                 "style": 4,
                 "runs": [
@@ -403,11 +403,11 @@
                     "end": 8,
                     "fontSize": 14,
                     "fontName": {
-                      "family": "SF Pro",
+                      "family": "Inter",
                       "style": "Regular",
                       "variationSettings": {
-                        "wght": 400,
-                        "wdth": 100
+                        "slnt": 0,
+                        "wght": 400
                       }
                     },
                     "textDecoration": "NONE",
@@ -438,7 +438,21 @@
                         }
                       }
                     ],
-                    "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216"
+                    "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
+                    "boundVariables": {
+                      "fontSize": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:45c410517ba969e52f5b27a61bfe986128adc5ab/508:5318"
+                      },
+                      "fontFamily": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:240:124990"
+                      },
+                      "fontWeight": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:07cad9ad1a426980dfcbf47ab3baeabfdd4eff09/1392:202"
+                      }
+                    }
                   }
                 ]
               }
@@ -472,9 +486,9 @@
           "values": {
             "Direction": "horizontal"
           },
-          "width": 416,
+          "width": 420,
           "height": 22,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox.Group options={['Apple', 'Pear', 'Orange']} /&gt;",
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox.Group options={['Apple', 'Pear', 'Orange']} />",
           "style": 5
         },
         {
@@ -484,10 +498,10 @@
           "values": {
             "Direction": "vertical"
           },
-          "width": 98,
+          "width": 99,
           "height": 112,
-          "description": "import { Checkbox } from 'antd';\n\n&lt;Checkbox.Group style={{ display: 'flex', flexDirection: 'column' }} options={['Apple', 'Pear', 'Orange']} /&gt;",
-          "style": 7
+          "description": "import { Checkbox } from 'antd';\n\n<Checkbox.Group style={{ display: 'flex', flexDirection: 'column' }} options={['Apple', 'Pear', 'Orange']} />",
+          "style": 6
         }
       ],
       "defaultLayer": {
@@ -496,7 +510,7 @@
         "type": "COMPONENT",
         "x": 20,
         "y": 20,
-        "width": 416,
+        "width": 420,
         "height": 22,
         "style": 5,
         "children": [
@@ -506,7 +520,7 @@
             "type": "INSTANCE",
             "x": 0,
             "y": 0,
-            "width": 98,
+            "width": 99,
             "height": 22,
             "style": 0,
             "source": {
@@ -519,9 +533,9 @@
             "id": "2:83615",
             "name": "Checkbox",
             "type": "INSTANCE",
-            "x": 106,
+            "x": 107,
             "y": 0,
-            "width": 98,
+            "width": 99,
             "height": 22,
             "style": 0,
             "source": {
@@ -534,9 +548,9 @@
             "id": "2:83616",
             "name": "Checkbox",
             "type": "INSTANCE",
-            "x": 212,
+            "x": 214,
             "y": 0,
-            "width": 98,
+            "width": 99,
             "height": 22,
             "style": 0,
             "source": {
@@ -549,9 +563,9 @@
             "id": "2:83617",
             "name": "Checkbox",
             "type": "INSTANCE",
-            "x": 318,
+            "x": 321,
             "y": 0,
-            "width": 98,
+            "width": 99,
             "height": 22,
             "style": 0,
             "source": {
@@ -566,9 +580,9 @@
             "type": "INSTANCE",
             "x": 0,
             "y": 120,
-            "width": 98,
+            "width": 99,
             "height": 22,
-            "style": 6,
+            "style": 7,
             "source": {
               "id": "2:83528",
               "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
@@ -581,9 +595,9 @@
             "type": "INSTANCE",
             "x": 0,
             "y": 150,
-            "width": 98,
+            "width": 99,
             "height": 22,
-            "style": 6,
+            "style": 7,
             "source": {
               "id": "2:83528",
               "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
@@ -596,9 +610,9 @@
             "type": "INSTANCE",
             "x": 0,
             "y": 180,
-            "width": 98,
+            "width": 99,
             "height": 22,
-            "style": 6,
+            "style": 7,
             "source": {
               "id": "2:83528",
               "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
@@ -611,9 +625,9 @@
             "type": "INSTANCE",
             "x": 0,
             "y": 210,
-            "width": 98,
+            "width": 99,
             "height": 22,
-            "style": 6,
+            "style": 7,
             "source": {
               "id": "2:83528",
               "key": "b6e8131ba5984856a83c486abe49a47aa9775da2",
@@ -741,11 +755,11 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
-      "cornerRadius": 4,
-      "topLeftRadius": 4,
-      "topRightRadius": 4,
-      "bottomLeftRadius": 4,
-      "bottomRightRadius": 4,
+      "cornerRadius": 6,
+      "topLeftRadius": 6,
+      "topRightRadius": 6,
+      "bottomLeftRadius": 6,
+      "bottomRightRadius": 6,
       "boundVariables": {
         "width": {
           "type": "VARIABLE_ALIAS",
@@ -757,19 +771,19 @@
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:ba35d414ce163b84227685f57abb42830f8273c8/4213:9"
+          "id": "VariableID:228:764"
         },
         "topRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:ba35d414ce163b84227685f57abb42830f8273c8/4213:9"
+          "id": "VariableID:228:764"
         },
         "bottomLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:ba35d414ce163b84227685f57abb42830f8273c8/4213:9"
+          "id": "VariableID:228:764"
         },
         "bottomRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:ba35d414ce163b84227685f57abb42830f8273c8/4213:9"
+          "id": "VariableID:228:764"
         },
         "fills": [
           {
@@ -853,7 +867,7 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "OUTSIDE",
-      "textStyleId": "S:bcb11a670d43b0889bf85d1ff1198acede93de7a,1395:216",
+      "textStyleId": "S:f0f8e0faea9e3521ea5688288842c4cc817afb65,",
       "boundVariables": {
         "fills": [
           {
@@ -870,7 +884,7 @@
         "fontFamily": [
           {
             "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2996ac22b55ff6d97ac85f2fe3a13cbcd2d98cfa/508:5315"
+            "id": "VariableID:240:124990"
           }
         ],
         "fontWeight": [
@@ -888,6 +902,54 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "MIN",
       "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 8,
+      "counterAxisSpacing": 0,
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.009999999776482582,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9340580701828003,
+            "g": 0.8833333253860474,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
+        }
+      }
+    },
+    {
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "MIN",
       "paddingTop": 0,
       "paddingRight": 0,
       "paddingBottom": 0,
@@ -956,54 +1018,6 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0
-    },
-    {
-      "layoutMode": "VERTICAL",
-      "layoutWrap": "NO_WRAP",
-      "layoutSizingHorizontal": "HUG",
-      "layoutSizingVertical": "HUG",
-      "primaryAxisAlignItems": "CENTER",
-      "counterAxisAlignItems": "MIN",
-      "paddingTop": 0,
-      "paddingRight": 0,
-      "paddingBottom": 0,
-      "paddingLeft": 0,
-      "itemSpacing": 8,
-      "counterAxisSpacing": 0,
-      "clipsContent": true,
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "opacity": 1,
-      "visible": true,
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": true,
-          "opacity": 0.009999999776482582,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 0.9340580701828003,
-            "g": 0.8833333253860474,
-            "b": 1
-          },
-          "boundVariables": {}
-        }
-      ],
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "cornerRadius": 0,
-      "topLeftRadius": 0,
-      "topRightRadius": 0,
-      "bottomLeftRadius": 0,
-      "bottomRightRadius": 0,
-      "boundVariables": {
-        "itemSpacing": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:5b5e4e378423d9db76600454d9b8af3ceb0f770d/508:4791"
-        }
-      }
     }
   ]
 }

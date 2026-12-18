@@ -88,3 +88,79 @@
   font-size: var(--ws-popconfirm-icon-size);
   --bencher-slot-icon-size: 1em;
 }
+
+[class*="-typography"] code {
+  border-radius: var(--ws-radius-xs);
+  font-family: var(--ws-font-mono);
+}
+
+/* Keep variables local to each Card, including nested Card Inner instances. */
+.bencher-card-sm {
+  --card-radius: var(--ws-card-radius-sm);
+  --card-inset: var(--ws-card-padding-sm);
+  --card-height: var(--ws-card-header-height-sm);
+  --card-title-size: var(--ws-card-header-font-size-sm);
+  --card-shadow: var(--ws-card-sm-default);
+  --card-hover: var(--ws-card-sm-hover);
+}
+.bencher-card-md {
+  --card-radius: var(--ws-card-radius-md);
+  --card-inset: var(--ws-card-padding-md);
+  --card-height: var(--ws-card-header-height-md);
+  --card-title-size: var(--ws-card-header-font-size-md);
+  --card-shadow: var(--ws-card-md-default);
+  --card-hover: var(--ws-card-md-hover);
+}
+.bencher-card-lg {
+  --card-radius: var(--ws-card-radius-lg);
+  --card-inset: var(--ws-card-padding-lg);
+  --card-height: var(--ws-card-header-height-lg);
+  --card-title-size: var(--ws-card-header-font-size-lg);
+  --card-shadow: var(--ws-card-lg-default);
+  --card-hover: var(--ws-card-lg-hover);
+}
+.bencher-card.bencher-card {
+  background: var(--ws-card-surface-base);
+  color: var(--ws-card-text-body);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+.bencher-card[class*="-card-bordered"] {
+  border: var(--ws-card-border-width) solid var(--ws-card-stroke-border);
+}
+.bencher-card[class*="-card-hoverable"]:hover {
+  box-shadow: var(--card-hover);
+  border-color: var(--ws-card-stroke-border);
+}
+.bencher-card.bencher-card > [class*="-card-head"] {
+  min-height: var(--card-height);
+  padding-inline: var(--card-inset);
+  color: var(--ws-card-text-title);
+  font-size: var(--card-title-size);
+  border-color: var(--ws-card-stroke-divider);
+  border-radius: var(--card-radius) var(--card-radius) 0 0;
+}
+.bencher-card[class*="-card-type-inner"] > [class*="-card-head"] {
+  background: var(--ws-card-surface-inner-header);
+}
+.bencher-card > [class*="-card-head"] > [class*="-card-head-wrapper"] > [class*="-card-extra"] {
+  color: var(--ws-card-action-active);
+}
+.bencher-card:not([class*="-card-contain-grid"]) > [class*="-card-body"] {
+  padding: var(--card-inset);
+}
+.bencher-card.bencher-card-flush > [class*="-card-body"] {
+  padding: 0;
+}
+.bencher-card.bencher-card > [class*="-card-actions"] {
+  border-color: var(--ws-card-stroke-divider);
+  border-radius: 0 0 var(--card-radius) var(--card-radius);
+}
+.bencher-card.bencher-card > [class*="-card-actions"] > li {
+  margin-block: var(--ws-card-actions-padding);
+  color: var(--ws-card-action-default);
+  border-color: var(--ws-card-stroke-divider);
+}
+.bencher-card.bencher-card > [class*="-card-actions"] > li > span:hover {
+  color: var(--ws-card-action-active);
+}
