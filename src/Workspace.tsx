@@ -38,6 +38,7 @@ export interface NavbarProps extends Omit<DivProps, "onSelect"> {
   account?: ReactNode;
   /** Name and role tag alongside the account control on the 224px rail only. */
   accountDetails?: ReactNode;
+  /** Limit a collapsed rail to 60px, preserving the narrower 52px mobile width. */
   collapsed?: boolean;
   onCollapsedChange?: (value: boolean) => void;
   width?: typeof workspaceMetrics.rail[keyof typeof workspaceMetrics.rail];
@@ -50,7 +51,7 @@ export function Navbar({ items, brand, account, accountDetails, selectedKey, def
   const folded = collapsed ?? (width === workspaceMetrics.rail.folded || width === workspaceMetrics.rail.mobile);
   const toggleLabel = folded ? "展开侧栏" : "收起侧栏";
   return <div {...props} className={cx("bencher-navbar", className)} data-short={compactHeight || undefined}
-    style={{ width, ...style }}>
+    data-collapsed={folded || undefined} style={{ width, ...style }}>
     <div className="bn-brand" data-default-brand={brand == null || undefined}
       role={brand == null ? "img" : undefined} aria-label={brand == null ? "Bencher AI" : undefined}>
       {brand ?? <>

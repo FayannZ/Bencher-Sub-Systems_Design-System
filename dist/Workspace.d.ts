@@ -26,6 +26,7 @@ export interface NavbarProps extends Omit<DivProps, "onSelect"> {
     account?: ReactNode;
     /** Name and role tag alongside the account control on the 224px rail only. */
     accountDetails?: ReactNode;
+    /** Limit a collapsed rail to 60px, preserving the narrower 52px mobile width. */
     collapsed?: boolean;
     onCollapsedChange?: (value: boolean) => void;
     width?: typeof workspaceMetrics.rail[keyof typeof workspaceMetrics.rail];

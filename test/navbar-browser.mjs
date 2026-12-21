@@ -33,6 +33,31 @@ export async function checkNavigation(browser, url) {
     }
   }
   try {
+    // Without WorkspaceLayout the collapsed prop alone must switch the branding.
+    await page.goto(url + "?standalone-navbar");
+    await toggle.waitFor();
+    for (const width of [224, 140]) {
+      await page.setViewportSize({ width, height: 420 });
+      for (const expanded of [false, true]) {
+        const brand = page.getByRole("img", { name: "Bencher AI" });
+        const logo = await brand.locator(".bn-logo").boundingBox();
+        const mark = await brand.locator(".bn-wordmark").boundingBox();
+        const rail = (await page.locator(".bencher-navbar").boundingBox()).width;
+        assert.equal(rail, expanded ? width : 60);
+        assert.equal(logo.width, expanded ? (width === 224 ? 28 : 24) : 32);
+        if (expanded) assert.equal(mark.height, 28);
+        else {
+          assert.equal(mark, null);
+          assert.equal(logo.x + logo.width / 2, rail / 2);
+        }
+        await toggle.click();
+      }
+    }
+    await page.setViewportSize({ width: 52, height: 420 });
+    assert.equal((await page.locator(".bencher-navbar").boundingBox()).width, 52);
+    assert.equal(await page.locator(".bn-wordmark").boundingBox(), null);
+    await page.setViewportSize({ width: 1280, height: 720 });
+
     // Record the first mounted frame of a direct link, before an effect could correct it.
     await page.addInitScript(() => {
       const observer = new MutationObserver(() => {

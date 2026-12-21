@@ -80,6 +80,8 @@
   color: var(--ws-menu-vertical-item-color);
   font-family: var(--ws-font-family);
 }
+/* Standalone Navbar has no shell grid to shrink it when the host sets collapsed. */
+.bencher-navbar[data-collapsed] { max-width: var(--ws-rail-folded); }
 .bn-shell > .bencher-navbar { background: transparent; }
 .bencher-navbar > :is(nav, .bn-brand, .bn-footer) { margin-inline: 12px; }
 .bencher-navbar > nav {

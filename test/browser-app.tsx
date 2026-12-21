@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
+import { Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
   FilterRow, GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
@@ -174,7 +174,18 @@ function NavigationFixture() {
   </WorkspaceLayout>;
 }
 
+function StandaloneNavbar() {
+  const [collapsed, setCollapsed] = useState(true);
+  return <div style={{ height: 420 }}>
+    <Navbar items={[{ key: "tasks", label: "我的题目" }]} collapsed={collapsed} onCollapsedChange={setCollapsed} />
+  </div>;
+}
+
 function App() {
+  if (location.search === "?standalone-navbar") {
+    document.body.style.margin = "0";
+    return <StandaloneNavbar />;
+  }
   if (location.search === "?navbar") {
     document.body.style.margin = "0";
     return <NavigationFixture />;
