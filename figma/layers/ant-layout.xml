@@ -2180,26 +2180,26 @@
     <symbol id="452:18959" name="WS / 课程页" x="80" y="5038.1875" width="1154" height="960.359375" />
   </section>
   <section id="454:119317" name="WS · 主框筛选行  /  Filter row" x="16180" y="0" width="1600" height="952">
-    <frame id="454:137669" name="主框筛选行 · 等宽布局" x="80" y="80" width="1440" height="800">
+    <frame id="454:137669" name="主框筛选行 · 等宽布局" x="80" y="80" width="1440" height="792">
       <frame id="454:137670" name="适用条件" x="56" y="56" width="1328" height="76">
         <frame id="454:137671" name="主框筛选行" x="0" y="0" width="1328" height="40">
           <text id="454:137672" name="主框筛选行" x="0" y="0" width="140" height="40" />
-          <text id="454:137673" name="Filter row" x="156" y="4" width="108" height="32" />
+          <text id="454:137673" name="Filter row" x="156" y="6" width="90" height="28" />
         </frame>
         <text id="454:137674" name="同一行有四个或更多输入框、搜索框或选择器时，所有控件等宽铺满可用区域。三项及以内保留原宽。" x="0" y="48" width="900" height="28" />
       </frame>
-      <frame id="454:137675" name="宽视口主框" x="56" y="164" width="1328" height="150">
-        <text id="454:137676" name="题目列表" x="29" y="29" width="96" height="32" />
-        <instance id="454:137677" name="WS / Filter Row" x="29" y="85" width="1270" height="32" />
+      <frame id="454:137675" name="宽视口主框" x="56" y="164" width="1328" height="146">
+        <text id="454:137676" name="题目列表" x="29" y="29" width="80" height="28" />
+        <instance id="454:137677" name="WS / Filter Row" x="29" y="81" width="1270" height="32" />
       </frame>
-      <frame id="454:137782" name="计算方法" x="56" y="346" width="1328" height="60">
+      <frame id="454:137782" name="计算方法" x="56" y="342" width="1328" height="60">
         <text id="454:137783" name="单项宽度 ＝（主框内宽 − 左右内边距之和 − 所有控件间距之和）÷ 可见控件数" x="0" y="0" width="691" height="28" />
         <text id="454:137784" name="主框内宽从描边内侧量起。五个控件之间有四处间距。搜索框和自带的搜索按钮合计一项，隐藏项不占宽度或间距。" x="0" y="36" width="816" height="24" />
       </frame>
-      <frame id="454:137785" name="四项示例与使用说明" x="56" y="438" width="1328" height="150">
-        <frame id="454:137786" name="窄视口主框" x="0" y="0" width="870" height="150">
-          <text id="454:137787" name="作业列表" x="17" y="29" width="96" height="32" />
-          <frame id="454:137788" name="筛选行 · 可增减控件" x="17" y="85" width="836" height="32">
+      <frame id="454:137785" name="四项示例与使用说明" x="56" y="434" width="1328" height="146">
+        <frame id="454:137786" name="窄视口主框" x="0" y="0" width="870" height="146">
+          <text id="454:137787" name="作业列表" x="17" y="29" width="80" height="28" />
+          <frame id="454:137788" name="筛选行 · 可增减控件" x="17" y="81" width="836" height="32">
             <frame id="454:178432" name="等宽列 · 输入作业编号" x="0" y="0" width="200" height="32">
               <instance id="454:137789" name="输入作业编号" x="0" y="0" width="200" height="32" />
             </frame>
@@ -2214,14 +2214,14 @@
             </frame>
           </frame>
         </frame>
-        <frame id="454:137858" name="复用提示" x="902" y="13" width="426" height="124">
+        <frame id="454:137858" name="复用提示" x="902" y="11" width="426" height="124">
           <text id="454:137859" name="如何调整控件数量" x="0" y="0" width="160" height="28" />
           <text id="454:137860" name="在下方组件的实例中开关第五项和第六项。" x="0" y="36" width="304" height="24" />
           <text id="454:137861" name="更多控件可复制左侧示例中的任一控件，" x="0" y="68" width="288" height="24" />
           <text id="454:137862" name="并将新增控件的宽度设为「填充容器」。" x="0" y="100" width="272" height="24" />
         </frame>
       </frame>
-      <frame id="454:137863" name="筛选行主组件" x="56" y="620" width="1328" height="124">
+      <frame id="454:137863" name="筛选行主组件" x="56" y="612" width="1328" height="124">
         <frame id="454:137864" name="复用方式" x="24" y="24" width="1280" height="28">
           <text id="454:137865" name="可复用组件" x="0" y="0" width="100" height="28" />
           <text id="454:137866" name="WS / Filter Row" x="116" y="2" width="116" height="24" />

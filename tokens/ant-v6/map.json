@@ -1005,8 +1005,8 @@
           "label": "fontSizeHeading3",
           "description": "Font size of h3 tag.",
           "values": {
-            "Light": "24",
-            "Dark": "24"
+            "Light": "20",
+            "Dark": "20"
           }
         },
         {
@@ -1085,8 +1085,8 @@
           "label": "lineHeightHeading3",
           "description": "Line height of h3 tag.",
           "values": {
-            "Light": "1.3329999446868896",
-            "Dark": "1.3329999446868896"
+            "Light": "1.4",
+            "Dark": "1.4"
           }
         },
         {

@@ -38,7 +38,7 @@ export function TypeSamples() {
 ```
 
 - `NumericText` 接受字符串或数字。独立数字使用 Geist Mono，中文和英文沿用各自的字体。表格可在数值列的 `render` 中使用它。标识符和色值可保留原来字体。公共变量为 `--bencher-fontFamily-Numeric`，数据样式示例为 `.bencher-numeric-base-regular`。
-- `MarketingText` 渲染可选择的英文正文，默认使用品牌色。五种字形为 `Square`、`Grid`、`Circle`、`Triangle`、`Line`。H0、H1、H3 的字号和行高分别为 48/56、28/40、24/32 px。可使用 `.bencher-marketing-pixel-square-h0` 等样式单独设置字阶。
+- `MarketingText` 渲染可选择的英文正文，默认使用品牌色。五种字形为 `Square`、`Grid`、`Circle`、`Triangle`、`Line`。H0、H1、H3 的字号和行高分别为 48/56、28/40、20/28 px。可使用 `.bencher-marketing-pixel-square-h0` 等样式单独设置字阶。
 - `GlyphInspector` 展示 Figma 原稿中大写 A 的 [10 个样张](assets/typography/)。每种字形都支持 `Solid` 和 `Anchors` 两种视图，默认 480 × 232 px。其他营销文案使用 `MarketingText`。
 - 日期面板将星期与日期分别设为 Inter 和 Geist Mono，翻页按钮使用图标库中的 4 个导航图标。月份、年份、周起始日和当天标记随语言和真实日期变化。
 

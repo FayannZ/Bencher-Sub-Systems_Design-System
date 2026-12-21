@@ -29,18 +29,19 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
     assert.equal(variable("radius"), theme.token.borderRadius + "px");
     assert.equal(variable("font-family"), theme.token.fontFamily);
     const modeId = brand.collection.modes.find(m => m.name === mode).modeId;
-    for (const [level, px, leading] of [[1, 28, 40], [2, 26, 36], [4, 18, 28]]) {
+    const resolve = ref => typeof ref === "number" ? ref : brand.variables.find(v => v.id === ref.id).valuesByMode[modeId];
+    for (const [level, px, leading] of [[1, 28, 40], [2, 26, 36], [3, 20, 28], [4, 18, 28]]) {
       const size = Number(value(`fontSizeHeading${level}`, mode));
       const lineHeight = Number(value(`lineHeightHeading${level}`, mode));
       const alias = typography.variables.find(v => v.name === "fontSize/H" + level);
       const ref = alias.valuesByMode[typography.collection.defaultModeId];
-      const atom = level === 4 ? ref : brand.variables.find(v => v.id === ref.id).valuesByMode[modeId];
+      const atom = resolve(ref);
       if (level !== 4) {
         const line = typography.variables.find(v => v.name === "lineHeight/H" + level);
         const lineRef = line.valuesByMode[typography.collection.defaultModeId];
-        assert.equal(brand.variables.find(v => v.id === lineRef.id).valuesByMode[modeId], leading);
+        assert.equal(resolve(lineRef), leading);
         const row = source("text-styles").groups.flatMap(g => g.rows).find(r => r.name === "Heading/" + level);
-        assert.equal(row.values["font-size"], `typography/h${level}-font-size · ${px} px`);
+        assert.equal(row.values["font-size"], level === 3 ? "fontSizeHeading3" : `typography/h${level}-font-size · ${px} px`);
         assert.equal(row.values["line-height"], leading + " px");
       }
       assert.equal(atom, px);
@@ -50,12 +51,20 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
       assert.ok(linked.length >= 2);
       for (const s of linked) {
         assert.equal(s.fontSize, size, s.name);
-        assert.deepEqual(s.lineHeight, { unit: "PIXELS", value: leading }, s.name);
+        // The grid glyph and progress label share the size only.
+        const ownLine = { "Brand/Grid glyph": 28, "Bencher/progressXLargeFontSize · Latin": 24 }[s.name];
+        assert.deepEqual(s.lineHeight, { unit: "PIXELS", value: ownLine ?? leading }, s.name);
       }
       assert.equal(variable(`font-size-h${level}`), size + "px");
       assert.equal(variable(`line-height-h${level}`), String(lineHeight));
       assert.equal(theme.token[`fontSizeHeading${level}`], size);
       assert.equal(theme.token[`lineHeightHeading${level}`], lineHeight);
+    }
+    for (const row of rows.filter(r => r.values[mode] === "fontSizeHeading3")) {
+      const [component, key] = row.name.split("/");
+      // Alert uses the fixed glyph in its description variant.
+      const expected = row.name === "Alert/withDescriptionIconSize" ? 24 : theme.token.fontSizeHeading3;
+      assert.equal(theme.components[component][key], expected, row.name);
     }
     assert.equal(variable("shadow-elevated"), theme.token.boxShadow);
     assert.equal(variable("shadow-button-primary"), theme.components.Button.primaryShadow);
@@ -72,14 +81,14 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
 test("heading labels in the Figma token board stay aligned with their values", () => {
   const { layers } = read("figma/nodes/ant-variables-tokens.json");
   const samples = new Map([...layers, ...read("figma/nodes/ant-typography.json").layers].map(n => [n.id, n]));
-  for (const row of rows.filter(r => /^(fontSize|lineHeight)Heading[124]$/.test(r.name))) {
+  for (const row of rows.filter(r => /^(fontSize|lineHeight)Heading[1-4]$/.test(r.name))) {
     const cells = layers.filter(n => n.parent === row.id && n.name !== row.name);
     assert.deepEqual(cells.map(n => n.name), [row.values.Light, row.values.Dark], row.name);
     for (const cell of cells) {
       assert.equal(layers.find(n => n.parent === cell.id && n.type === "TEXT")?.text, cell.name, cell.id);
     }
   }
-  for (const [id, level] of [["388:1149", 1], ["371:160108", 1], ["371:160122", 2]]) {
+  for (const [id, level] of [["388:1149", 1], ["371:160108", 1], ["371:160122", 2], ["388:1151", 3], ["371:160136", 3]]) {
     const size = Number(value("fontSizeHeading" + level, "Light"));
     const height = size * Number(value("lineHeightHeading" + level, "Light"));
     assert.equal(samples.get(id).text, `${size} / ${height}`, id);
@@ -87,15 +96,18 @@ test("heading labels in the Figma token board stay aligned with their values", (
 });
 
 test("heading aliases agree with all linked text runs, including invisible instances", () => {
+  const componentLines = new Set(typography.variables
+    .filter(v => ["lineHeight/Glyph", "lineHeight/Progress"].includes(v.name)).map(v => v.id));
   const bySize = new Map();
   const byStyle = new Map();
-  for (const level of [1, 2]) {
+  for (const level of [1, 2, 3]) {
     const alias = typography.variables.find(v => v.name === "fontSize/H" + level);
     const size = Number(value("fontSizeHeading" + level, "Light"));
     const line = size * Number(value("lineHeightHeading" + level, "Light"));
-    const spec = { size, line };
+    const spec = { level, size, line, lineId: typography.variables.find(v => v.name === "lineHeight/H" + level).id };
     bySize.set(alias.id, spec);
-    bySize.set(alias.valuesByMode[typography.collection.defaultModeId].id, spec);
+    const ref = alias.valuesByMode[typography.collection.defaultModeId];
+    if (ref.id) bySize.set(ref.id, spec);
     for (const s of styles.filter(s => s.name.split("/").some(part => part.split(" ")[0] === "H" + level))) {
       assert.equal(s.boundVariables.fontSize.id, alias.id, s.name);
       if (s.name.startsWith("Bencher/Numeric/")) assert.ok(s.description.includes(`${size} / ${line} px`), s.name);
@@ -107,15 +119,42 @@ test("heading aliases agree with all linked text runs, including invisible insta
     for (const layer of layers) {
       for (const run of layer.runs ?? []) {
         const s = table[run.style];
+        assert.ok(!s.boundVariables?.fontSize?.id.endsWith("/4284:17"), layer.id);
         const bound = bySize.get(s.boundVariables?.fontSize?.id);
         const linked = byStyle.get(s.textStyleId);
         if (!bound && !linked) continue;
         const id = page.name + " / " + layer.id;
         if (linked) assert.equal(bound, linked, id);
         assert.equal(s.fontSize, bound.size, id);
+        // Brand glyphs, progress labels and statistics only reuse the H3 size.
+        if (bound.level === 3 && !linked) {
+          if (componentLines.has(s.boundVariables?.lineHeight?.id)) continue;
+          if (layer.id.endsWith(";425:5209;425:5196")) continue;
+          assert.equal(s.boundVariables?.lineHeight?.id, bound.lineId, id);
+        }
         assert.deepEqual(s.lineHeight, { unit: "PIXELS", value: bound.line }, id);
       }
     }
+  }
+});
+
+test("all H3 title variants match their 28 px text and vertical padding", () => {
+  const { layers, styles } = read("figma/nodes/ant-typography.json");
+  const { components } = read("components/ant-typography.json");
+  const titles = components.flatMap(c => c.variants ?? []).filter(v => v.values.Level === "3");
+  assert.equal(titles.length, 16);
+  for (const title of titles) {
+    let node = layers.find(n => n.id === title.id);
+    assert.equal(title.height, node.height, title.id);
+    // The code variant has an extra padded wrapper.
+    while (node.type !== "TEXT") {
+      const child = layers.find(n => n.parent === node.id);
+      const style = styles[node.style];
+      assert.equal(node.height, child.height + style.paddingTop + style.paddingBottom, node.id);
+      node = child;
+    }
+    assert.equal(node.height, 28, node.id);
+    assert.equal(styles[node.runs[0].style].fontSize, 20, node.id);
   }
 });
 

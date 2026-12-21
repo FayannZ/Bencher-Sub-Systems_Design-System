@@ -18,7 +18,7 @@ export const light = {
         "fontSizeLG": 16,
         "fontSizeHeading1": 28,
         "fontSizeHeading2": 26,
-        "fontSizeHeading3": 24,
+        "fontSizeHeading3": 20,
         "fontSizeHeading4": 18,
         "fontSizeHeading5": 16,
         "controlHeightSM": 24,
@@ -45,6 +45,7 @@ export const light = {
         "lineHeight": 1.5709999799728394,
         "lineHeightHeading1": 1.4285714285714286,
         "lineHeightHeading2": 1.3846153846153846,
+        "lineHeightHeading3": 1.4,
         "lineHeightHeading4": 1.5555555555555556,
         "boxShadow": "0px 9px 28px 8px rgba(0, 0, 0, 0.05), 0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 6px 16px 0px rgba(0, 0, 0, 0.08)",
         "colorLink": "#1769FF",
@@ -120,7 +121,6 @@ export const light = {
         "marginXXL": 48,
         "lineHeightSM": 1.6666666269302368,
         "lineHeightLG": 1.5,
-        "lineHeightHeading3": 1.3329999446868896,
         "screenXS": 320,
         "screenXSMin": 320,
         "colorBgBlur": "rgba(255, 255, 255, 0)",
@@ -305,7 +305,7 @@ export const light = {
             "dotSize": 8,
             "iconFontSize": 14,
             "iconSize": 32,
-            "iconSizeSM": 24,
+            "iconSizeSM": 20,
             "iconTop": -0.5,
             "navArrowColor": "rgba(0, 0, 0, 0.25)",
             "navContentMaxWidth": "unset",
@@ -583,7 +583,7 @@ export const light = {
             "groupOverlapping": -8,
             "groupSpace": 4,
             "iconFontSize": 18,
-            "iconFontSizeLG": 24,
+            "iconFontSizeLG": 20,
             "iconFontSizeSM": 14,
             "textFontSize": 14,
             "textFontSizeLG": 14,
@@ -683,7 +683,7 @@ export const light = {
             "trackPadding": 2
         },
         "Statistic": {
-            "contentFontSize": 24,
+            "contentFontSize": 20,
             "titleFontSize": 14
         },
         "Table": {
@@ -793,7 +793,7 @@ export const light = {
             "extraMargin": "24px 0 0 0",
             "iconFontSize": 72,
             "subtitleFontSize": 14,
-            "titleFontSize": 24
+            "titleFontSize": 20
         },
         "Skeleton": {
             "blockRadius": 6,
@@ -839,7 +839,7 @@ export const dark = {
         "fontSizeLG": 16,
         "fontSizeHeading1": 28,
         "fontSizeHeading2": 26,
-        "fontSizeHeading3": 24,
+        "fontSizeHeading3": 20,
         "fontSizeHeading4": 18,
         "fontSizeHeading5": 16,
         "controlHeightSM": 24,
@@ -866,6 +866,7 @@ export const dark = {
         "lineHeight": 1.5709999799728394,
         "lineHeightHeading1": 1.4285714285714286,
         "lineHeightHeading2": 1.3846153846153846,
+        "lineHeightHeading3": 1.4,
         "lineHeightHeading4": 1.5555555555555556,
         "boxShadow": "0px 9px 28px 8px rgba(0, 0, 0, 0.05), 0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 6px 16px 0px rgba(0, 0, 0, 0.08)",
         "colorLink": "#8BB4FF",
@@ -941,7 +942,6 @@ export const dark = {
         "marginXXL": 48,
         "lineHeightSM": 1.6666666269302368,
         "lineHeightLG": 1.5,
-        "lineHeightHeading3": 1.3329999446868896,
         "screenXS": 320,
         "screenXSMin": 320,
         "colorBgBlur": "rgba(0, 0, 0, 0)",
@@ -1126,7 +1126,7 @@ export const dark = {
             "dotSize": 8,
             "iconFontSize": 14,
             "iconSize": 32,
-            "iconSizeSM": 24,
+            "iconSizeSM": 20,
             "iconTop": -0.5,
             "navArrowColor": "rgba(255, 255, 255, 0.25)",
             "navContentMaxWidth": "unset",
@@ -1404,7 +1404,7 @@ export const dark = {
             "groupOverlapping": -8,
             "groupSpace": 4,
             "iconFontSize": 18,
-            "iconFontSizeLG": 24,
+            "iconFontSizeLG": 20,
             "iconFontSizeSM": 14,
             "textFontSize": 14,
             "textFontSizeLG": 14,
@@ -1504,7 +1504,7 @@ export const dark = {
             "trackPadding": 2
         },
         "Statistic": {
-            "contentFontSize": 24,
+            "contentFontSize": 20,
             "titleFontSize": 14
         },
         "Table": {
@@ -1614,7 +1614,7 @@ export const dark = {
             "extraMargin": "24px 0 0 0",
             "iconFontSize": 72,
             "subtitleFontSize": 14,
-            "titleFontSize": 24
+            "titleFontSize": 20
         },
         "Skeleton": {
             "blockRadius": 6,

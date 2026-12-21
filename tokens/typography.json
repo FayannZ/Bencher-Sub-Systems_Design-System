@@ -318,7 +318,7 @@
       "name": "fontSize/H3",
       "type": "FLOAT",
       "collection": "VariableCollectionId:240:124988",
-      "description": "H3 · 字号 24 px",
+      "description": "H3 · 字号 20 px",
       "scopes": [
         "FONT_SIZE"
       ],
@@ -326,7 +326,7 @@
         "WEB": "var(--bencher-fontSize-H3)"
       },
       "valuesByMode": {
-        "240:0": 24
+        "240:0": 20
       }
     },
     {
@@ -335,7 +335,7 @@
       "name": "lineHeight/H3",
       "type": "FLOAT",
       "collection": "VariableCollectionId:240:124988",
-      "description": "H3 · 行高 32 px",
+      "description": "H3 · 行高 28 px",
       "scopes": [
         "LINE_HEIGHT"
       ],
@@ -343,7 +343,7 @@
         "WEB": "var(--bencher-lineHeight-H3)"
       },
       "valuesByMode": {
-        "240:0": 32
+        "240:0": 28
       }
     },
     {

@@ -59,7 +59,8 @@ const values = {
   "color-bg-layout": "colorBgLayout", "color-bg-container": "colorBgContainer", "color-bg-elevated": "colorBgElevated",
   "color-border": "colorBorder", "color-border-secondary": "colorBorderSecondary",
   "font-family": "fontFamily", "font-mono": "fontFamilyCode", "font-weight-strong": "fontWeightStrong", "line-height": "lineHeight",
-  "line-height-h1": "lineHeightHeading1", "line-height-h2": "lineHeightHeading2", "line-height-h4": "lineHeightHeading4",
+  "line-height-h1": "lineHeightHeading1", "line-height-h2": "lineHeightHeading2",
+  "line-height-h3": "lineHeightHeading3", "line-height-h4": "lineHeightHeading4",
   "shadow-elevated": "boxShadow", "shadow-button": "Button/defaultShadow", "shadow-button-primary": "Button/primaryShadow",
   "shadow-button-danger": "Button/dangerShadow",
 };
@@ -78,7 +79,7 @@ const globalKeys = [
   ),
   "paddingXXS", "paddingXS", "paddingSM", "padding", "paddingMD", "paddingLG", "paddingXL",
   "marginXXS", "marginXS", "marginSM", "margin", "marginMD", "marginLG", "marginXL", "marginXXL",
-  "lineHeightSM", "lineHeightLG", "lineHeightHeading3", "screenXS", "screenXSMin",
+  "lineHeightSM", "lineHeightLG", "screenXS", "screenXSMin",
   "colorBgBlur", "colorSplit", "colorHighlight", "colorErrorOutline", "colorWarningOutline",
   "controlItemBgActive", "controlItemBgActiveHover", "colorBgSolidActive", "controlOutline",
 ];

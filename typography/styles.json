@@ -146,7 +146,7 @@
         "slnt": 0
       }
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 28
@@ -548,7 +548,7 @@
         "slnt": 0
       }
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 24
@@ -861,10 +861,10 @@
         "slnt": 0
       }
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
-      "value": 32
+      "value": 28
     },
     "letterSpacing": {
       "unit": "PERCENT",
@@ -2096,7 +2096,7 @@
     "id": "S:a8b151d51dc8c26380b588cc86ad8f8ce79d1a77,",
     "key": "a8b151d51dc8c26380b588cc86ad8f8ce79d1a77",
     "name": "Bencher/Numeric/H3/SemiBold",
-    "description": "数字 · H3  24 / 32 px · 600。看板指标与大数字。",
+    "description": "数字 · H3  20 / 28 px · 600。看板指标与大数字。",
     "fontName": {
       "family": "Geist Mono",
       "style": "SemiBold",
@@ -2104,10 +2104,10 @@
         "wght": 600
       }
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
-      "value": 32
+      "value": 28
     },
     "letterSpacing": {
       "unit": "PERCENT",
@@ -2140,7 +2140,7 @@
     "id": "S:0226aff832e5852dd694198740b2a6ff13e1a9f6,",
     "key": "0226aff832e5852dd694198740b2a6ff13e1a9f6",
     "name": "Bencher/Numeric/H3/Strong",
-    "description": "数字 · H3  24 / 32 px · 700。看板指标与大数字。",
+    "description": "数字 · H3  20 / 28 px · 700。看板指标与大数字。",
     "fontName": {
       "family": "Geist Mono",
       "style": "Bold",
@@ -2148,10 +2148,10 @@
         "wght": 700
       }
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
-      "value": 32
+      "value": 28
     },
     "letterSpacing": {
       "unit": "PERCENT",
@@ -2535,10 +2535,10 @@
       "family": "Geist Pixel",
       "style": "Square"
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
-      "value": 32
+      "value": 28
     },
     "letterSpacing": {
       "unit": "PERCENT",
@@ -2658,10 +2658,10 @@
       "family": "Geist Pixel",
       "style": "Grid"
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
-      "value": 32
+      "value": 28
     },
     "letterSpacing": {
       "unit": "PERCENT",
@@ -2781,10 +2781,10 @@
       "family": "Geist Pixel",
       "style": "Circle"
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
-      "value": 32
+      "value": 28
     },
     "letterSpacing": {
       "unit": "PERCENT",
@@ -2904,10 +2904,10 @@
       "family": "Geist Pixel",
       "style": "Triangle"
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
-      "value": 32
+      "value": 28
     },
     "letterSpacing": {
       "unit": "PERCENT",
@@ -3027,10 +3027,10 @@
       "family": "Geist Pixel",
       "style": "Line"
     },
-    "fontSize": 24,
+    "fontSize": 20,
     "lineHeight": {
       "unit": "PIXELS",
-      "value": 32
+      "value": 28
     },
     "letterSpacing": {
       "unit": "PERCENT",

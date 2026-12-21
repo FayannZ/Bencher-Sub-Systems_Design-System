@@ -1251,7 +1251,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3}>Title</Typography.Title>",
           "style": 6
         },
@@ -1268,7 +1268,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} disabled>Title</Typography.Title>",
           "style": 6
         },
@@ -1285,7 +1285,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} type=\"secondary\">Title</Typography.Title>",
           "style": 6
         },
@@ -1302,7 +1302,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} type=\"success\">Title</Typography.Title>",
           "style": 6
         },
@@ -1319,7 +1319,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} type=\"warning\">Title</Typography.Title>",
           "style": 6
         },
@@ -1336,7 +1336,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} type=\"danger\">Title</Typography.Title>",
           "style": 6
         },
@@ -1353,7 +1353,7 @@
             "Code": "False"
           },
           "width": 140,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} mark>Title</Typography.Title>",
           "style": 6
         },
@@ -1370,7 +1370,7 @@
             "Code": "True"
           },
           "width": 152,
-          "height": 75,
+          "height": 71,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} code>Title</Typography.Title>",
           "style": 6
         },
@@ -1931,7 +1931,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} ellipsis>Title</Typography.Title>",
           "style": 6
         },
@@ -1948,7 +1948,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} disabled ellipsis>Title</Typography.Title>",
           "style": 6
         },
@@ -1965,7 +1965,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} type=\"secondary\" ellipsis>Title</Typography.Title>",
           "style": 6
         },
@@ -1982,7 +1982,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} type=\"success\" ellipsis>Title</Typography.Title>",
           "style": 6
         },
@@ -1999,7 +1999,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} type=\"warning\" ellipsis>Title</Typography.Title>",
           "style": 6
         },
@@ -2016,7 +2016,7 @@
             "Code": "False"
           },
           "width": 460,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} type=\"danger\" ellipsis>Title</Typography.Title>",
           "style": 6
         },
@@ -2033,7 +2033,7 @@
             "Code": "False"
           },
           "width": 140,
-          "height": 72,
+          "height": 68,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} mark ellipsis>Title</Typography.Title>",
           "style": 6
         },
@@ -2050,7 +2050,7 @@
             "Code": "True"
           },
           "width": 152,
-          "height": 75,
+          "height": 71,
           "description": "import { Typography } from 'antd';\n\n<Typography.Title level={3} code ellipsis>Title</Typography.Title>",
           "style": 6
         },

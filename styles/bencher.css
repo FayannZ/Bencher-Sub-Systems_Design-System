@@ -127,8 +127,8 @@
   --bencher-lineHeight-Large: 24px;
   --bencher-fontSize-Huge: 20px;
   --bencher-lineHeight-Huge: 28px;
-  --bencher-fontSize-H3: 24px;
-  --bencher-lineHeight-H3: 32px;
+  --bencher-fontSize-H3: 20px;
+  --bencher-lineHeight-H3: 28px;
   --bencher-fontSize-H2: var(--bencher-typography-h2-font-size);
   --bencher-lineHeight-H2: var(--bencher-typography-h2-line-height);
   --bencher-fontSize-H1: var(--bencher-typography-h1-font-size);
@@ -336,8 +336,8 @@
   --bencher-lineHeight-Large: 24px;
   --bencher-fontSize-Huge: 20px;
   --bencher-lineHeight-Huge: 28px;
-  --bencher-fontSize-H3: 24px;
-  --bencher-lineHeight-H3: 32px;
+  --bencher-fontSize-H3: 20px;
+  --bencher-lineHeight-H3: 28px;
   --bencher-fontSize-H2: var(--bencher-typography-h2-font-size);
   --bencher-lineHeight-H2: var(--bencher-typography-h2-line-height);
   --bencher-fontSize-H1: var(--bencher-typography-h1-font-size);
