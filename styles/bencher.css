@@ -16,9 +16,9 @@
   --bencher-hero-trail-limit: 12;
   --bencher-hero-symbol: var(--bencher-hero-surface);
   --bencher-action-primary: var(--bencher-colorPrimary);
-  --bencher-typography-h1-font-size: 32px;
+  --bencher-typography-h1-font-size: 28px;
   --bencher-typography-h1-line-height: 40px;
-  --bencher-typography-h2-font-size: 28px;
+  --bencher-typography-h2-font-size: 26px;
   --bencher-typography-h2-line-height: 36px;
   --bencher-colorPrimaryBase: var(--bencher-identity-blue);
   --bencher-colorPrimary: var(--bencher-colorPrimaryBase);
@@ -138,6 +138,8 @@
   --bencher-fontStyle-Marketing-Triangle: "Triangle";
   --bencher-fontStyle-Marketing-Line: "Line";
   --bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-SemiBold);
+  --bencher-fontSize-H4: 18px;
+  --bencher-Alert-fontWeightTitle: var(--bencher-fontWeight-Medium);
   --ws-card-radius-sm: var(--ws-radius-lg);
   --ws-card-padding-sm: var(--ws-spacing-inset-card-sm);
   --ws-card-header-height-sm: 44px;
@@ -194,9 +196,9 @@
   --bencher-hero-trail-limit: 12;
   --bencher-hero-symbol: var(--bencher-hero-surface);
   --bencher-action-primary: var(--bencher-colorPrimary);
-  --bencher-typography-h1-font-size: 32px;
+  --bencher-typography-h1-font-size: 28px;
   --bencher-typography-h1-line-height: 40px;
-  --bencher-typography-h2-font-size: 28px;
+  --bencher-typography-h2-font-size: 26px;
   --bencher-typography-h2-line-height: 36px;
   --bencher-colorPrimaryBase: var(--bencher-colorPrimaryDark);
   --bencher-colorPrimary: var(--bencher-colorPrimaryBase);
@@ -316,6 +318,8 @@
   --bencher-fontStyle-Marketing-Triangle: "Triangle";
   --bencher-fontStyle-Marketing-Line: "Line";
   --bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-SemiBold);
+  --bencher-fontSize-H4: 18px;
+  --bencher-Alert-fontWeightTitle: var(--bencher-fontWeight-Medium);
   --ws-card-radius-sm: var(--ws-radius-lg);
   --ws-card-padding-sm: var(--ws-spacing-inset-card-sm);
   --ws-card-header-height-sm: 44px;
@@ -519,7 +523,7 @@
 .bencher-bencher-heading-4-latin {
   font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
   font-weight: var(--bencher-fontWeight-Bold);
-  font-size: var(--bencher-fontSize-Huge);
+  font-size: var(--bencher-fontSize-H4);
   line-height: var(--bencher-lineHeight-Huge);
   letter-spacing: 0em;
 }
@@ -919,6 +923,30 @@
 .bencher-button-large-semibold-cjk {
   font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
   font-weight: var(--bencher-Button-fontWeightLGChinese);
+  font-size: var(--bencher-fontSize-Large);
+  line-height: var(--bencher-lineHeight-Large);
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-heading-4-cjk {
+  font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
+  font-weight: var(--bencher-fontWeight-Bold);
+  font-size: var(--bencher-fontSize-H4);
+  line-height: var(--bencher-lineHeight-Huge);
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-alert-title-base-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: var(--bencher-Alert-fontWeightTitle);
+  font-size: var(--bencher-fontSize-Base);
+  line-height: var(--bencher-lineHeight-Base);
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-alert-title-large-latin {
+  font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
+  font-weight: var(--bencher-Alert-fontWeightTitle);
   font-size: var(--bencher-fontSize-Large);
   line-height: var(--bencher-lineHeight-Large);
   letter-spacing: 0em;

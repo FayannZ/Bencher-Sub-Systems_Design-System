@@ -81,6 +81,9 @@ function Examples() {
     <Pagination total={100} /><Card size="small" title="Header">Content</Card><Empty />
     <DataTable pagination={false} columns={[{ title: "Name", dataIndex: "name" }]} dataSource={[{ key: 1, name: "Row" }]} />
     <Typography.Title>Title</Typography.Title>
+    <Typography.Title level={2}>章节标题 Section</Typography.Title>
+    <Typography.Title level={4}>卡片标题 Card</Typography.Title>
+    <MarketingText level="H1" id="pixel-title">BENCHER AI</MarketingText>
     <PageLayout sidebar="Side" header="Header"><Row><Col span={12}>Cell</Col></Row></PageLayout>
     <IconSlots /><NativeIcons /><SegmentedIcons />
     <div id="standalone">{icon()}</div><Input prefix={icon({ size: 23, id: "explicit" })} />

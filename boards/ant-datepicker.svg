@@ -6,7 +6,7 @@
 <path d="M52.3449 44.3431C52.3449 45.4998 51.4072 46.4375 50.2505 46.4375C49.0938 46.4375 48.1561 45.4998 48.1561 44.3431C48.1561 43.1864 49.0938 42.2487 50.2505 42.2487C51.4072 42.2487 52.3449 43.1864 52.3449 44.3431Z" fill="white"/>
 <path d="M57.9722 48.969C57.9722 50.1257 57.0345 51.0634 55.8778 51.0634C54.7211 51.0634 53.7834 50.1257 53.7834 48.969C53.7834 47.8123 54.7211 46.8746 55.8778 46.8746C57.0345 46.8746 57.9722 47.8123 57.9722 48.969Z" fill="white"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="76" y="57.8182">antuikit.com</tspan></text>
-<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="40" y="119.636">DatePicker</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="40" y="118.182">DatePicker</tspan></text>
 <text fill="#EBEBEB" fill-opacity="0.9" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="40" y="168.091">The DatePicker component lets users select dates or ranges from a calendar interface. It supports multiple formats, time </tspan><tspan x="40" y="190.091">selection, presets, and ranges, providing precise control for scheduling, filtering, or data input tasks.</tspan></text>
 <path d="M40 252C40 247.582 43.5817 244 48 244H254C258.418 244 262 247.582 262 252V266C262 270.418 258.418 274 254 274H48C43.5817 274 40 270.418 40 266V252Z" fill="white" fill-opacity="0.12"/>
 <g clip-path="url(#clip1_2_75728)">
@@ -1717,7 +1717,7 @@
 <path d="M3480.34 44.3431C3480.34 45.4998 3479.41 46.4375 3478.25 46.4375C3477.09 46.4375 3476.16 45.4998 3476.16 44.3431C3476.16 43.1864 3477.09 42.2487 3478.25 42.2487C3479.41 42.2487 3480.34 43.1864 3480.34 44.3431Z" fill="white"/>
 <path d="M3485.97 48.969C3485.97 50.1257 3485.03 51.0634 3483.88 51.0634C3482.72 51.0634 3481.78 50.1257 3481.78 48.969C3481.78 47.8123 3482.72 46.8746 3483.88 46.8746C3485.03 46.8746 3485.97 47.8123 3485.97 48.969Z" fill="white"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="3504" y="57.8182">antuikit.com</tspan></text>
-<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="3468" y="119.636">Sub Components</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="3468" y="118.182">Sub Components</tspan></text>
 <path d="M3438 182C3438 177.582 3441.58 174 3446 174H5504C5508.42 174 5512 177.582 5512 182V1151C5512 1155.42 5508.42 1159 5504 1159H3446C3441.58 1159 3438 1155.42 3438 1151V182Z" fill="white"/>
 <path d="M3518 262C3518 257.582 3521.58 254 3526 254H4190C4194.42 254 4198 257.582 4198 262V566C4198 570.418 4194.42 574 4190 574H3526C3521.58 574 3518 570.418 3518 566V262Z" fill="#EEE1FF" fill-opacity="0.01"/>
 <path d="M3518 262C3518 257.582 3521.58 254 3526 254H4190C4194.42 254 4198 257.582 4198 262V566C4198 570.418 4194.42 574 4190 574H3526C3521.58 574 3518 570.418 3518 566V262Z" stroke="#222529" stroke-dasharray="10 5"/>

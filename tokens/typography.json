@@ -50,7 +50,9 @@
       "VariableID:383:7863",
       "VariableID:383:7868",
       "VariableID:383:7873",
-      "VariableID:387:835"
+      "VariableID:387:835",
+      "VariableID:459:178384",
+      "VariableID:459:178385"
     ]
   },
   "variables": [
@@ -349,7 +351,7 @@
       "name": "fontSize/H2",
       "type": "FLOAT",
       "collection": "VariableCollectionId:240:124988",
-      "description": "H2 · 字号 28 px",
+      "description": "H2 · 字号 26 px",
       "scopes": [
         "FONT_SIZE"
       ],
@@ -389,7 +391,7 @@
       "name": "fontSize/H1",
       "type": "FLOAT",
       "collection": "VariableCollectionId:240:124988",
-      "description": "H1 · 字号 32 px",
+      "description": "H1 · 字号 28 px",
       "scopes": [
         "FONT_SIZE"
       ],
@@ -746,6 +748,43 @@
         "240:0": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:369:783"
+        }
+      }
+    },
+    {
+      "id": "VariableID:459:178384",
+      "key": "7ca97efbd4a2993b9b011bc8134daf60f26ff4a0",
+      "name": "fontSize/H4",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "H4 · 字号 18 px",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-fontSize-H4)"
+      },
+      "valuesByMode": {
+        "240:0": 18
+      }
+    },
+    {
+      "id": "VariableID:459:178385",
+      "key": "597d307d69463960a8d0dd3788c43af5f966c63a",
+      "name": "Alert/fontWeightTitle",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "Alert 标题 · Medium 500，适用于有描述和无描述的标题",
+      "scopes": [
+        "FONT_WEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Alert-fontWeightTitle)"
+      },
+      "valuesByMode": {
+        "240:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:369:782"
         }
       }
     }

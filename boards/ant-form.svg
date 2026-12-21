@@ -6,7 +6,7 @@
 <path d="M52.3449 45.343C52.3449 46.4997 51.4072 47.4374 50.2505 47.4374C49.0938 47.4374 48.1561 46.4997 48.1561 45.343C48.1561 44.1863 49.0938 43.2486 50.2505 43.2486C51.4072 43.2486 52.3449 44.1863 52.3449 45.343Z" fill="white"/>
 <path d="M57.9722 49.969C57.9722 51.1257 57.0345 52.0634 55.8778 52.0634C54.7211 52.0634 53.7834 51.1257 53.7834 49.969C53.7834 48.8123 54.7211 47.8746 55.8778 47.8746C57.0345 47.8746 57.9722 48.8123 57.9722 49.969Z" fill="white"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="76" y="58.8182">antuikit.com</tspan></text>
-<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="40" y="120.636">Form</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="40" y="119.182">Form</tspan></text>
 <text fill="#EBEBEB" fill-opacity="0.9" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="40" y="169.091">The Form component manages user input, validation, and data submission. It supports layout control, nested fields, and </tspan><tspan x="40" y="191.091">real-time feedback, making it ideal for creating structured, interactive, and accessible data-entry experiences.</tspan></text>
 <path d="M40 253C40 248.582 43.5817 245 48 245H214C218.418 245 222 248.582 222 253V267C222 271.418 218.418 275 214 275H48C43.5817 275 40 271.418 40 267V253Z" fill="white" fill-opacity="0.12"/>
 <g clip-path="url(#clip1_2_12)">
@@ -514,7 +514,7 @@
 <path d="M1812.34 44.3431C1812.34 45.4998 1811.41 46.4375 1810.25 46.4375C1809.09 46.4375 1808.16 45.4998 1808.16 44.3431C1808.16 43.1864 1809.09 42.2487 1810.25 42.2487C1811.41 42.2487 1812.34 43.1864 1812.34 44.3431Z" fill="white"/>
 <path d="M1817.97 48.969C1817.97 50.1257 1817.03 51.0634 1815.88 51.0634C1814.72 51.0634 1813.78 50.1257 1813.78 48.969C1813.78 47.8123 1814.72 46.8746 1815.88 46.8746C1817.03 46.8746 1817.97 47.8123 1817.97 48.969Z" fill="white"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="1836" y="57.8182">antuikit.com</tspan></text>
-<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="1800" y="119.636">Sub Components</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="1800" y="118.182">Sub Components</tspan></text>
 <path d="M1770 182C1770 177.582 1773.58 174 1778 174H3182C3186.42 174 3190 177.582 3190 182V638C3190 642.418 3186.42 646 3182 646H1778C1773.58 646 1770 642.418 1770 638V182Z" fill="white"/>
 <path d="M1850 262C1850 257.582 1853.58 254 1858 254H2202C2206.42 254 2210 257.582 2210 262V528C2210 532.418 2206.42 536 2202 536H1858C1853.58 536 1850 532.418 1850 528V262Z" fill="#EEE1FF" fill-opacity="0.01"/>
 <path d="M1850 262C1850 257.582 1853.58 254 1858 254H2202C2206.42 254 2210 257.582 2210 262V528C2210 532.418 2206.42 536 2202 536H1858C1853.58 536 1850 532.418 1850 528V262Z" stroke="#222529" stroke-dasharray="10 5"/>

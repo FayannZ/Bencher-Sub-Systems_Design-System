@@ -6,7 +6,7 @@
 <path d="M52.3449 44.3431C52.3449 45.4998 51.4072 46.4375 50.2505 46.4375C49.0938 46.4375 48.1561 45.4998 48.1561 44.3431C48.1561 43.1864 49.0938 42.2487 50.2505 42.2487C51.4072 42.2487 52.3449 43.1864 52.3449 44.3431Z" fill="white"/>
 <path d="M57.9722 48.969C57.9722 50.1257 57.0345 51.0634 55.8778 51.0634C54.7211 51.0634 53.7834 50.1257 53.7834 48.969C53.7834 47.8123 54.7211 46.8746 55.8778 46.8746C57.0345 46.8746 57.9722 47.8123 57.9722 48.969Z" fill="white"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="76" y="57.8182">antuikit.com</tspan></text>
-<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="40" y="119.636">Tabs</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="40" y="118.182">Tabs</tspan></text>
 <text fill="#EBEBEB" fill-opacity="0.9" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="40" y="168.091">The Tabs component organizes related content into separate sections that share the same space. It allows users to </tspan><tspan x="40" y="190.091">switch between views efficiently and supports different sizes, positions, and styles such as card or editable tabs.</tspan></text>
 <path d="M40 252C40 247.582 43.5817 244 48 244H212C216.418 244 220 247.582 220 252V266C220 270.418 216.418 274 212 274H48C43.5817 274 40 270.418 40 266V252Z" fill="white" fill-opacity="0.12"/>
 <g clip-path="url(#clip1_2_75719)">
@@ -1139,7 +1139,7 @@
 <path d="M3002.34 44.3431C3002.34 45.4998 3001.41 46.4375 3000.25 46.4375C2999.09 46.4375 2998.16 45.4998 2998.16 44.3431C2998.16 43.1864 2999.09 42.2487 3000.25 42.2487C3001.41 42.2487 3002.34 43.1864 3002.34 44.3431Z" fill="white"/>
 <path d="M3007.97 48.969C3007.97 50.1257 3007.03 51.0634 3005.88 51.0634C3004.72 51.0634 3003.78 50.1257 3003.78 48.969C3003.78 47.8123 3004.72 46.8746 3005.88 46.8746C3007.03 46.8746 3007.97 47.8123 3007.97 48.969Z" fill="white"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="3026" y="57.8182">antuikit.com</tspan></text>
-<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="2990" y="119.636">Sub Components</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="2990" y="118.182">Sub Components</tspan></text>
 <path d="M2960 182C2960 177.582 2963.58 174 2968 174H4307C4311.42 174 4315 177.582 4315 182V1449C4315 1453.42 4311.42 1457 4307 1457H2968C2963.58 1457 2960 1453.42 2960 1449V182Z" fill="white"/>
 <path d="M3040 262C3040 257.582 3043.58 254 3048 254H3695C3699.42 254 3703 257.582 3703 262V1369C3703 1373.42 3699.42 1377 3695 1377H3048C3043.58 1377 3040 1373.42 3040 1369V262Z" fill="#EEE1FF" fill-opacity="0.01"/>
 <path d="M3040 262C3040 257.582 3043.58 254 3048 254H3695C3699.42 254 3703 257.582 3703 262V1369C3703 1373.42 3699.42 1377 3695 1377H3048C3043.58 1377 3040 1373.42 3040 1369V262Z" stroke="#222529" stroke-dasharray="10 5"/>

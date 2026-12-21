@@ -1,11 +1,11 @@
 # Bencher-Sub-Systems_Design-System
 
-Bencher 子系统设计规范。图层、组件和图标资源同步于 2026-12-18。[打开 Figma 原稿](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System)
+Bencher 子系统设计规范。图层、组件和图标资源的基线为 2026-12-18。本次增量更新了 H1、H2、H4 和 Alert 标题。[打开 Figma 原稿](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System)
 
 ## 在项目中使用
 
 - WorkSpace 使用 React 组件、Ant Design 6 主题和公共 CSS 的方式见下节。
-- 引入 [公共样式](styles/styles.css) 即可使用 97 个品牌变量、71 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
+- 引入 [公共样式](styles/styles.css) 即可使用 97 个品牌变量、74 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
 - 从 [图标索引](assets/icons/index.json) 查找 5,241 个 Lucide 原稿变体（2,133 outlined、1,658 solid、1,450 duotone）及旧名称使用的兼容图形。品牌标志和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
 - 查阅 [Ant v6 规范表](tokens/ant-v6/) 中的 Seed、Map、Alias、Components、Colors、Responsive 和 Text Styles。JSON 保留原表中的明暗值、响应式列和别名，颜色透明度独立记录。
 
@@ -22,7 +22,7 @@ Bencher 子系统设计规范。图层、组件和图标资源同步于 2026-12-
 
 ### 数据、营销标题与字形样张
 
-[40 个本地字阶变量](tokens/typography.json) 定义字体、字号、行高和字重。数字和营销字体随包提供 Vercel Geist v1.10.0 的 WOFF2 文件及[许可](styles/fonts/geist/OFL.txt)。应用无需连接字体服务。
+[42 个本地字阶变量](tokens/typography.json) 定义字体、字号、行高和字重。数字和营销字体随包提供 Vercel Geist v1.10.0 的 WOFF2 文件及[许可](styles/fonts/geist/OFL.txt)。应用无需连接字体服务。
 
 ```tsx
 import { NumericText, MarketingText, GlyphInspector } from "@bencher/design-system";
@@ -38,7 +38,7 @@ export function TypeSamples() {
 ```
 
 - `NumericText` 接受字符串或数字。独立数字使用 Geist Mono，中文和英文沿用各自的字体。表格可在数值列的 `render` 中使用它。标识符和色值可保留原来字体。公共变量为 `--bencher-fontFamily-Numeric`，数据样式示例为 `.bencher-numeric-base-regular`。
-- `MarketingText` 渲染可选择的英文正文，默认使用品牌色。五种字形为 `Square`、`Grid`、`Circle`、`Triangle`、`Line`。H0、H1、H3 的字号和行高分别为 48/56、32/40、24/32 px。可使用 `.bencher-marketing-pixel-square-h0` 等样式单独设置字阶。
+- `MarketingText` 渲染可选择的英文正文，默认使用品牌色。五种字形为 `Square`、`Grid`、`Circle`、`Triangle`、`Line`。H0、H1、H3 的字号和行高分别为 48/56、28/40、24/32 px。可使用 `.bencher-marketing-pixel-square-h0` 等样式单独设置字阶。
 - `GlyphInspector` 展示 Figma 原稿中大写 A 的 [10 个样张](assets/typography/)。每种字形都支持 `Solid` 和 `Anchors` 两种视图，默认 480 × 232 px。其他营销文案使用 `MarketingText`。
 - 日期面板将星期与日期分别设为 Inter 和 Geist Mono，翻页按钮使用图标库中的 4 个导航图标。月份、年份、周起始日和当天标记随语言和真实日期变化。
 
@@ -119,7 +119,8 @@ AntD 的 `Row` 和 `Col` 始终按 24 个逻辑单位划分。[Grid 预设](toke
 | --- | --- |
 | `--ws-color-primary`、`--ws-color-bg-container` | 工作台操作和容器的语义色 |
 | `--ws-font-family`、`--ws-font-size`、`--ws-line-height` | 正文字体、字号和行高 |
-| `--ws-font-size-h1`、`--ws-line-height-h1`（H2 同理） | 与 AntD 标题对齐，H1 为 32/40 px，H2 为 28/36 px |
+| `--ws-font-size-h1`、`--ws-line-height-h1`（H2、H4 同理） | 与 AntD 标题对齐，H1 为 28/40 px，H2 为 26/36 px，H4 为 18/28 px，行高变量为无单位倍率 |
+| `--bencher-Alert-fontWeightTitle` | Alert 标题字重为 500，描述文字保持 400 |
 | `--ws-grid-columns`、`--ws-grid-gutter`、`--ws-grid-page-margin`、`--ws-grid-stretch-margin` | 当前视口的视觉栏数、栏间距、页面及内层边距 |
 | `--ws-space-4`、`--ws-radius` | 通用间距和圆角 |
 | `--ws-button-only-icon-size-sm`、`--ws-button-only-icon-size`、`--ws-button-only-icon-size-lg` | 默认纯图标按钮的图标尺寸，依次为 14、16、18 px |

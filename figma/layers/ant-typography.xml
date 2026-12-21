@@ -492,29 +492,29 @@
     <frame id="371:160053" name="使用场景" x="48" y="276" width="1440" height="124">
       <frame id="371:160054" name="独立指标" x="0" y="0" width="348" height="124">
         <text id="371:160055" name="独立指标" x="24" y="24" width="64" height="24" />
-        <frame id="371:160056" name="数值与单位" x="24" y="60" width="140" height="40">
-          <text id="371:160057" name="Numeric" x="0" y="0" width="116" height="40" />
-          <text id="371:160058" name="Unit" x="124" y="13" width="16" height="24" />
+        <frame id="371:160056" name="数值与单位" x="24" y="60" width="125" height="40">
+          <text id="371:160057" name="Numeric" x="0" y="0" width="101" height="40" />
+          <text id="371:160058" name="Unit" x="109" y="12" width="16" height="24" />
         </frame>
       </frame>
       <frame id="371:160059" name="进度" x="364" y="0" width="348" height="124">
         <text id="371:160060" name="进度" x="24" y="24" width="32" height="24" />
-        <frame id="371:160061" name="数值与单位" x="24" y="60" width="178" height="40">
-          <text id="371:160062" name="Numeric" x="0" y="0" width="154" height="40" />
-          <text id="371:160063" name="Unit" x="162" y="13" width="16" height="24" />
+        <frame id="371:160061" name="数值与单位" x="24" y="60" width="159" height="40">
+          <text id="371:160062" name="Numeric" x="0" y="0" width="135" height="40" />
+          <text id="371:160063" name="Unit" x="143" y="12" width="16" height="24" />
         </frame>
       </frame>
       <frame id="371:160064" name="参数" x="728" y="0" width="348" height="124">
         <text id="371:160065" name="参数" x="24" y="24" width="32" height="24" />
-        <frame id="371:160066" name="数值与单位" x="24" y="60" width="66" height="40">
-          <text id="371:160067" name="Numeric" x="0" y="0" width="39" height="40" />
-          <text id="371:160068" name="Unit" x="47" y="13" width="19" height="24" />
+        <frame id="371:160066" name="数值与单位" x="24" y="60" width="61" height="40">
+          <text id="371:160067" name="Numeric" x="0" y="0" width="34" height="40" />
+          <text id="371:160068" name="Unit" x="42" y="12" width="19" height="24" />
         </frame>
       </frame>
       <frame id="371:160069" name="截止时间" x="1092" y="0" width="348" height="124">
         <text id="371:160070" name="截止时间" x="24" y="24" width="64" height="24" />
-        <frame id="371:160071" name="数值与单位" x="24" y="60" width="96" height="40">
-          <text id="371:160072" name="Numeric" x="0" y="0" width="96" height="40" />
+        <frame id="371:160071" name="数值与单位" x="24" y="60" width="84" height="40">
+          <text id="371:160072" name="Numeric" x="0" y="0" width="84" height="40" />
         </frame>
       </frame>
     </frame>
@@ -569,7 +569,7 @@
           <text id="371:160106" name="H1" x="0" y="0" width="20" height="24" />
         </frame>
         <frame id="371:160107" name="字号与行高" x="212" y="21" width="188" height="22">
-          <text id="371:160108" name="32 / 40" x="0" y="0" width="59" height="22" />
+          <text id="371:160108" name="28 / 40" x="0" y="0" width="59" height="22" />
         </frame>
         <frame id="371:160109" name="Regular" x="400" y="21" width="240" height="22">
           <text id="371:160110" name="无此字重" x="0" y="0" width="14" height="22" />
@@ -578,10 +578,10 @@
           <text id="371:160112" name="无此字重" x="0" y="0" width="14" height="22" />
         </frame>
         <frame id="371:160113" name="SemiBold" x="880" y="12" width="240" height="40">
-          <text id="371:160114" name="H1 / SemiBold" x="0" y="0" width="116" height="40" />
+          <text id="371:160114" name="H1 / SemiBold" x="0" y="0" width="101" height="40" />
         </frame>
         <frame id="371:160115" name="Bold" x="1120" y="12" width="240" height="40">
-          <text id="371:160116" name="H1 / Bold" x="0" y="0" width="116" height="40" />
+          <text id="371:160116" name="H1 / Bold" x="0" y="0" width="101" height="40" />
         </frame>
       </frame>
       <rounded-rectangle id="371:160117" name="Divider" x="32" y="275" width="1376" height="1" />
@@ -590,7 +590,7 @@
           <text id="371:160120" name="H2" x="0" y="0" width="22" height="24" />
         </frame>
         <frame id="371:160121" name="字号与行高" x="212" y="19" width="188" height="22">
-          <text id="371:160122" name="28 / 36" x="0" y="0" width="59" height="22" />
+          <text id="371:160122" name="26 / 36" x="0" y="0" width="59" height="22" />
         </frame>
         <frame id="371:160123" name="Regular" x="400" y="19" width="240" height="22">
           <text id="371:160124" name="无此字重" x="0" y="0" width="14" height="22" />
@@ -599,10 +599,10 @@
           <text id="371:160126" name="无此字重" x="0" y="0" width="14" height="22" />
         </frame>
         <frame id="371:160127" name="SemiBold" x="880" y="12" width="240" height="36">
-          <text id="371:160128" name="H2 / SemiBold" x="0" y="0" width="101" height="36" />
+          <text id="371:160128" name="H2 / SemiBold" x="0" y="0" width="94" height="36" />
         </frame>
         <frame id="371:160129" name="Bold" x="1120" y="12" width="240" height="36">
-          <text id="371:160130" name="H2 / Bold" x="0" y="0" width="101" height="36" />
+          <text id="371:160130" name="H2 / Bold" x="0" y="0" width="94" height="36" />
         </frame>
       </frame>
       <rounded-rectangle id="371:160131" name="Divider" x="32" y="336" width="1376" height="1" />

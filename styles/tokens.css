@@ -27,10 +27,10 @@
   --ws-font-size-sm: 12px;
   --ws-font-size: 14px;
   --ws-font-size-lg: 16px;
-  --ws-font-size-h1: 32px;
-  --ws-font-size-h2: 28px;
+  --ws-font-size-h1: 28px;
+  --ws-font-size-h2: 26px;
   --ws-font-size-h3: 24px;
-  --ws-font-size-h4: 20px;
+  --ws-font-size-h4: 18px;
   --ws-font-size-h5: 16px;
   --ws-control-height-sm: 24px;
   --ws-control-height: 32px;
@@ -56,8 +56,9 @@
   --ws-font-mono: "Inter", "Noto Sans SC", sans-serif;
   --ws-font-weight-strong: 700;
   --ws-line-height: 1.5709999799728394;
-  --ws-line-height-h1: 1.25;
-  --ws-line-height-h2: 1.285714286;
+  --ws-line-height-h1: 1.4285714285714286;
+  --ws-line-height-h2: 1.3846153846153846;
+  --ws-line-height-h4: 1.5555555555555556;
   --ws-shadow-elevated: 0px 9px 28px 8px rgba(0, 0, 0, 0.05), 0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 6px 16px 0px rgba(0, 0, 0, 0.08);
   --ws-shadow-button: 0 2px 0 rgba(0,0,0,0.02);
   --ws-shadow-button-primary: 0 2px 0 rgba(5,145,255,0.1);

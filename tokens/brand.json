@@ -443,10 +443,12 @@
       "scopes": [
         "FONT_SIZE"
       ],
-      "codeSyntax": {},
+      "codeSyntax": {
+        "WEB": "var(--bencher-typography-h1-font-size)"
+      },
       "valuesByMode": {
-        "2:0": 32,
-        "324:1": 32
+        "2:0": 28,
+        "324:1": 28
       }
     },
     {
@@ -473,10 +475,12 @@
       "scopes": [
         "FONT_SIZE"
       ],
-      "codeSyntax": {},
+      "codeSyntax": {
+        "WEB": "var(--bencher-typography-h2-font-size)"
+      },
       "valuesByMode": {
-        "2:0": 28,
-        "324:1": 28
+        "2:0": 26,
+        "324:1": 26
       }
     },
     {

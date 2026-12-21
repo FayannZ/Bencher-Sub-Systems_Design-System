@@ -4,7 +4,11 @@ import test from "node:test";
 import { theme as antd } from "antd";
 import { bencherDarkTheme, bencherTheme } from "@bencher/design-system/theme";
 
-const source = name => JSON.parse(readFileSync(new URL(`../tokens/ant-v6/${name}.json`, import.meta.url)));
+const read = path => JSON.parse(readFileSync(new URL("../" + path, import.meta.url)));
+const brand = read("tokens/brand.json");
+const typography = read("tokens/typography.json");
+const styles = read("typography/styles.json");
+const source = name => read(`tokens/ant-v6/${name}.json`);
 const rows = ["seed", "map", "components"].flatMap(name => source(name).groups.flatMap(group => group.rows));
 const value = (name, mode) => rows.find(row => row.name === name).values[mode];
 const css = readFileSync(new URL("../styles/tokens.css", import.meta.url), "utf8");
@@ -24,9 +28,30 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
     assert.equal(variable("space-4"), theme.token.padding + "px");
     assert.equal(variable("radius"), theme.token.borderRadius + "px");
     assert.equal(variable("font-family"), theme.token.fontFamily);
-    for (const level of [1, 2]) {
+    const modeId = brand.collection.modes.find(m => m.name === mode).modeId;
+    for (const [level, px, leading] of [[1, 28, 40], [2, 26, 36], [4, 18, 28]]) {
       const size = Number(value(`fontSizeHeading${level}`, mode));
       const lineHeight = Number(value(`lineHeightHeading${level}`, mode));
+      const alias = typography.variables.find(v => v.name === "fontSize/H" + level);
+      const ref = alias.valuesByMode[typography.collection.defaultModeId];
+      const atom = level === 4 ? ref : brand.variables.find(v => v.id === ref.id).valuesByMode[modeId];
+      if (level !== 4) {
+        const line = typography.variables.find(v => v.name === "lineHeight/H" + level);
+        const lineRef = line.valuesByMode[typography.collection.defaultModeId];
+        assert.equal(brand.variables.find(v => v.id === lineRef.id).valuesByMode[modeId], leading);
+        const row = source("text-styles").groups.flatMap(g => g.rows).find(r => r.name === "Heading/" + level);
+        assert.equal(row.values["font-size"], `typography/h${level}-font-size · ${px} px`);
+        assert.equal(row.values["line-height"], leading + " px");
+      }
+      assert.equal(atom, px);
+      assert.equal(size, atom);
+      assert.equal(lineHeight, leading / size);
+      const linked = styles.filter(s => s.boundVariables.fontSize?.id === alias.id);
+      assert.ok(linked.length >= 2);
+      for (const s of linked) {
+        assert.equal(s.fontSize, size, s.name);
+        assert.deepEqual(s.lineHeight, { unit: "PIXELS", value: leading }, s.name);
+      }
       assert.equal(variable(`font-size-h${level}`), size + "px");
       assert.equal(variable(`line-height-h${level}`), String(lineHeight));
       assert.equal(theme.token[`fontSizeHeading${level}`], size);
@@ -43,6 +68,56 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
     }
   });
 }
+
+test("heading labels in the Figma token board stay aligned with their values", () => {
+  const { layers } = read("figma/nodes/ant-variables-tokens.json");
+  const samples = new Map([...layers, ...read("figma/nodes/ant-typography.json").layers].map(n => [n.id, n]));
+  for (const row of rows.filter(r => /^(fontSize|lineHeight)Heading[124]$/.test(r.name))) {
+    const cells = layers.filter(n => n.parent === row.id && n.name !== row.name);
+    assert.deepEqual(cells.map(n => n.name), [row.values.Light, row.values.Dark], row.name);
+    for (const cell of cells) {
+      assert.equal(layers.find(n => n.parent === cell.id && n.type === "TEXT")?.text, cell.name, cell.id);
+    }
+  }
+  for (const [id, level] of [["388:1149", 1], ["371:160108", 1], ["371:160122", 2]]) {
+    const size = Number(value("fontSizeHeading" + level, "Light"));
+    const height = size * Number(value("lineHeightHeading" + level, "Light"));
+    assert.equal(samples.get(id).text, `${size} / ${height}`, id);
+  }
+});
+
+test("heading aliases agree with all linked text runs, including invisible instances", () => {
+  const bySize = new Map();
+  const byStyle = new Map();
+  for (const level of [1, 2]) {
+    const alias = typography.variables.find(v => v.name === "fontSize/H" + level);
+    const size = Number(value("fontSizeHeading" + level, "Light"));
+    const line = size * Number(value("lineHeightHeading" + level, "Light"));
+    const spec = { size, line };
+    bySize.set(alias.id, spec);
+    bySize.set(alias.valuesByMode[typography.collection.defaultModeId].id, spec);
+    for (const s of styles.filter(s => s.name.split("/").some(part => part.split(" ")[0] === "H" + level))) {
+      assert.equal(s.boundVariables.fontSize.id, alias.id, s.name);
+      if (s.name.startsWith("Bencher/Numeric/")) assert.ok(s.description.includes(`${size} / ${line} px`), s.name);
+      byStyle.set(s.id, spec);
+    }
+  }
+  for (const page of read("figma/pages.json").pages) {
+    const { layers, styles: table } = read(page.nodeSnapshot);
+    for (const layer of layers) {
+      for (const run of layer.runs ?? []) {
+        const s = table[run.style];
+        const bound = bySize.get(s.boundVariables?.fontSize?.id);
+        const linked = byStyle.get(s.textStyleId);
+        if (!bound && !linked) continue;
+        const id = page.name + " / " + layer.id;
+        if (linked) assert.equal(bound, linked, id);
+        assert.equal(s.fontSize, bound.size, id);
+        assert.deepEqual(s.lineHeight, { unit: "PIXELS", value: bound.line }, id);
+      }
+    }
+  }
+});
 
 test("grid presets use viewport breakpoints and the matching Page and Stretch styles", () => {
   const grid = JSON.parse(readFileSync(new URL("../tokens/grid.json", import.meta.url)));

@@ -325,7 +325,7 @@
         "slnt": 0
       }
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -369,7 +369,7 @@
         "wght": 700
       }
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -414,7 +414,7 @@
         "slnt": 0
       }
     },
-    "fontSize": 28,
+    "fontSize": 26,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 36
@@ -458,7 +458,7 @@
         "wght": 700
       }
     },
-    "fontSize": 28,
+    "fontSize": 26,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 36
@@ -906,7 +906,7 @@
         "slnt": 0
       }
     },
-    "fontSize": 20,
+    "fontSize": 18,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 28
@@ -922,7 +922,7 @@
     "boundVariables": {
       "fontSize": {
         "type": "VARIABLE_ALIAS",
-        "id": "VariableID:369:771"
+        "id": "VariableID:459:178384"
       },
       "fontFamily": {
         "type": "VARIABLE_ALIAS",
@@ -2184,7 +2184,7 @@
     "id": "S:155b578d8efe010d36a37f6657d36d8d395f8789,",
     "key": "155b578d8efe010d36a37f6657d36d8d395f8789",
     "name": "Bencher/Numeric/H2/SemiBold",
-    "description": "数字 · H2  28 / 36 px · 600。看板指标与大数字。",
+    "description": "数字 · H2  26 / 36 px · 600。看板指标与大数字。",
     "fontName": {
       "family": "Geist Mono",
       "style": "SemiBold",
@@ -2192,7 +2192,7 @@
         "wght": 600
       }
     },
-    "fontSize": 28,
+    "fontSize": 26,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 36
@@ -2228,7 +2228,7 @@
     "id": "S:5bb6d951b02158649b809f904eca01b20dfdca72,",
     "key": "5bb6d951b02158649b809f904eca01b20dfdca72",
     "name": "Bencher/Numeric/H2/Strong",
-    "description": "数字 · H2  28 / 36 px · 700。看板指标与大数字。",
+    "description": "数字 · H2  26 / 36 px · 700。看板指标与大数字。",
     "fontName": {
       "family": "Geist Mono",
       "style": "Bold",
@@ -2236,7 +2236,7 @@
         "wght": 700
       }
     },
-    "fontSize": 28,
+    "fontSize": 26,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 36
@@ -2272,7 +2272,7 @@
     "id": "S:f56c759844fd816f9df10c59b6b832ff4d708613,",
     "key": "f56c759844fd816f9df10c59b6b832ff4d708613",
     "name": "Bencher/Numeric/H1/SemiBold",
-    "description": "数字 · H1  32 / 40 px · 600。看板指标与大数字。",
+    "description": "数字 · H1  28 / 40 px · 600。看板指标与大数字。",
     "fontName": {
       "family": "Geist Mono",
       "style": "SemiBold",
@@ -2280,7 +2280,7 @@
         "wght": 600
       }
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -2316,7 +2316,7 @@
     "id": "S:1c4c2241ded548804f1c2922df6168ce90fea87c,",
     "key": "1c4c2241ded548804f1c2922df6168ce90fea87c",
     "name": "Bencher/Numeric/H1/Strong",
-    "description": "数字 · H1  32 / 40 px · 700。看板指标与大数字。",
+    "description": "数字 · H1  28 / 40 px · 700。看板指标与大数字。",
     "fontName": {
       "family": "Geist Mono",
       "style": "Bold",
@@ -2324,7 +2324,7 @@
         "wght": 700
       }
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -2494,7 +2494,7 @@
       "family": "Geist Pixel",
       "style": "Square"
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -2617,7 +2617,7 @@
       "family": "Geist Pixel",
       "style": "Grid"
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -2740,7 +2740,7 @@
       "family": "Geist Pixel",
       "style": "Circle"
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -2863,7 +2863,7 @@
       "family": "Geist Pixel",
       "style": "Triangle"
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -2986,7 +2986,7 @@
       "family": "Geist Pixel",
       "style": "Line"
     },
-    "fontSize": 32,
+    "fontSize": 28,
     "lineHeight": {
       "unit": "PIXELS",
       "value": 40
@@ -3100,6 +3100,140 @@
       "fontWeight": {
         "type": "VARIABLE_ALIAS",
         "id": "VariableID:387:835"
+      }
+    }
+  },
+  {
+    "id": "S:6fbb0c4e8e7b3e334d0b375dd7f3115329086de8,",
+    "key": "6fbb0c4e8e7b3e334d0b375dd7f3115329086de8",
+    "name": "Bencher/Heading/4 · CJK",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 18,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 28
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:459:178384"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:772"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
+  },
+  {
+    "id": "S:27f13b539842dbe946ad8b89f78d9c84f206c2bd,",
+    "key": "27f13b539842dbe946ad8b89f78d9c84f206c2bd",
+    "name": "Bencher/Alert/Title/Base · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500,
+        "slnt": 0
+      }
+    },
+    "fontSize": 14,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 22
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:767"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:768"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:459:178385"
+      }
+    }
+  },
+  {
+    "id": "S:d0d1717e5070c48407600475d7cd80911c6eafa0,",
+    "key": "d0d1717e5070c48407600475d7cd80911c6eafa0",
+    "name": "Bencher/Alert/Title/Large · Latin",
+    "description": "",
+    "fontName": {
+      "family": "Inter",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500,
+        "slnt": 0
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:769"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124990"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:459:178385"
       }
     }
   }

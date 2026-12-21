@@ -69,6 +69,18 @@
   font-size: var(--ws-font-size-lg);
 }
 
+/* Title weight is independent of the description, actions and global strong weight. */
+[role="alert"][class*="-alert-"] > [class*="-alert-section"] > [class*="-alert-title"] {
+  font-weight: var(--bencher-Alert-fontWeightTitle);
+  line-height: var(--bencher-lineHeight-Base);
+}
+[role="alert"][class*="-alert-"] > [class*="-alert-section"] > [class*="-alert-description"] {
+  line-height: var(--bencher-lineHeight-Base);
+}
+[role="alert"][class*="-alert-with-description"] > [class*="-alert-section"] > [class*="-alert-title"] {
+  line-height: var(--bencher-lineHeight-Large);
+}
+
 /* Figma draws the stroke inside the Alert. Keep the authored content inset and
    transfer the native variant's border color to a non-layout border. */
 [role="alert"][class*="-alert-"]:not([class*="-alert-banner"]) {

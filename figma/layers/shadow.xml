@@ -19,9 +19,9 @@
     </frame>
     <frame id="148:787" name="Shadow/Light" x="72" y="246" width="1200" height="316">
       <frame id="148:788" name="表面与阴影色" x="0" y="0" width="1200" height="36">
-        <frame id="148:789" name="样式组" x="0" y="0" width="222" height="36">
-          <text id="148:790" name="浅色表面" x="0" y="0" width="112" height="36" />
-          <text id="148:791" name="Shadow/Light" x="130" y="7" width="92" height="22" />
+        <frame id="148:789" name="样式组" x="0" y="0" width="214" height="36">
+          <text id="148:790" name="浅色表面" x="0" y="0" width="104" height="36" />
+          <text id="148:791" name="Shadow/Light" x="122" y="7" width="92" height="22" />
         </frame>
         <frame id="148:792" name="投影颜色" x="1065" y="6.5" width="135" height="23">
           <text id="148:793" name="阴影色" x="0" y="0" width="42" height="23" />
@@ -62,9 +62,9 @@
     </frame>
     <frame id="148:818" name="Shadow/Dark" x="72" y="610" width="1200" height="316">
       <frame id="148:819" name="表面与阴影色" x="0" y="0" width="1200" height="36">
-        <frame id="148:820" name="样式组" x="0" y="0" width="220" height="36">
-          <text id="148:821" name="深色表面" x="0" y="0" width="112" height="36" />
-          <text id="148:822" name="Shadow/Dark" x="130" y="7" width="90" height="22" />
+        <frame id="148:820" name="样式组" x="0" y="0" width="212" height="36">
+          <text id="148:821" name="深色表面" x="0" y="0" width="104" height="36" />
+          <text id="148:822" name="Shadow/Dark" x="122" y="7" width="90" height="22" />
         </frame>
         <frame id="148:823" name="投影颜色" x="1065" y="6.5" width="135" height="23">
           <text id="148:824" name="阴影色" x="0" y="0" width="42" height="23" />
@@ -105,7 +105,7 @@
     </frame>
     <frame id="148:849" name="投影参数 · Light &amp; Dark" x="72" y="974" width="1200" height="564">
       <frame id="148:850" name="读表说明" x="0" y="0" width="1200" height="67">
-        <text id="148:851" name="投影参数" x="0" y="0" width="112" height="36" />
+        <text id="148:851" name="投影参数" x="0" y="0" width="104" height="36" />
         <text id="148:852" name="浅色与深色样式仅阴影色不同。双层投影按 Figma 效果面板中的顺序列出，使用时保留两层。" x="0" y="44" width="580" height="23" />
       </frame>
       <frame id="148:853" name="7 个等级 · 11 层投影参数" x="0" y="87" width="1200" height="477">
@@ -219,9 +219,9 @@
     </frame>
     <frame id="154:782" name="Blur/Light" x="72" y="246" width="1200" height="320">
       <frame id="154:783" name="样式与蒙层" x="0" y="0" width="1200" height="36">
-        <frame id="154:784" name="样式组" x="0" y="0" width="194" height="36">
-          <text id="154:785" name="浅色蒙层" x="0" y="0" width="112" height="36" />
-          <text id="154:786" name="Blur/Light" x="130" y="7" width="64" height="22" />
+        <frame id="154:784" name="样式组" x="0" y="0" width="186" height="36">
+          <text id="154:785" name="浅色蒙层" x="0" y="0" width="104" height="36" />
+          <text id="154:786" name="Blur/Light" x="122" y="7" width="64" height="22" />
         </frame>
         <frame id="154:787" name="蒙层填充" x="1046" y="6.5" width="154" height="23">
           <text id="154:788" name="填充" x="0" y="0" width="28" height="23" />
@@ -269,9 +269,9 @@
     </frame>
     <frame id="154:816" name="Blur/Dark" x="72" y="614" width="1200" height="320">
       <frame id="154:817" name="样式与蒙层" x="0" y="0" width="1200" height="36">
-        <frame id="154:818" name="样式组" x="0" y="0" width="192" height="36">
-          <text id="154:819" name="深色蒙层" x="0" y="0" width="112" height="36" />
-          <text id="154:820" name="Blur/Dark" x="130" y="7" width="62" height="22" />
+        <frame id="154:818" name="样式组" x="0" y="0" width="184" height="36">
+          <text id="154:819" name="深色蒙层" x="0" y="0" width="104" height="36" />
+          <text id="154:820" name="Blur/Dark" x="122" y="7" width="62" height="22" />
         </frame>
         <frame id="154:821" name="蒙层填充" x="1046" y="6.5" width="154" height="23">
           <text id="154:822" name="填充" x="0" y="0" width="28" height="23" />
@@ -319,7 +319,7 @@
     </frame>
     <frame id="154:851" name="模糊参数 · Light &amp; Dark" x="72" y="982" width="1200" height="464">
       <frame id="154:852" name="说明" x="0" y="0" width="1200" height="67">
-        <text id="154:853" name="模糊参数" x="0" y="0" width="112" height="36" />
+        <text id="154:853" name="模糊参数" x="0" y="0" width="104" height="36" />
         <text id="154:854" name="Light 和 Dark 的模糊半径相同。效果样式只保存模糊设置，应用时需另设蒙层的填充色和不透明度。" x="0" y="44" width="621" height="23" />
       </frame>
       <frame id="154:855" name="5 个等级 · 模糊与填充" x="0" y="87" width="1200" height="306">

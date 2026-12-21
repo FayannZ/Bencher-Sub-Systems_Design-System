@@ -233,6 +233,16 @@ try {
     if (mismatches.length) console.error(mode, mismatches.length, "Button mismatches", mismatches.slice(0, 6));
     await page.evaluate(() => Promise.all(document.getAnimations()
       .filter(a => Number.isFinite(a.effect?.getComputedTiming().endTime)).map(a => a.finished.catch(() => {}))));
+    const textMetrics = await page.locator("#examples").evaluate(root => {
+      const read = selector => {
+        const css = getComputedStyle(root.querySelector(selector));
+        return [css.fontSize, css.lineHeight, css.fontWeight].map(parseFloat);
+      };
+      return ["h1", "h2", "h4", "#pixel-title", ".ant-alert-title",
+        ".ant-alert-with-description .ant-alert-title", ".ant-alert-description"].map(read);
+    });
+    assert.deepEqual(textMetrics, [[28, 40, 700], [26, 36, 700], [18, 28, 700], [28, 40, 400],
+      [14, 22, 500], [16, 24, 500], [14, 22, 400]], mode + " heading and Alert typography");
     const examples = await page.locator("#examples").evaluate(root => {
       function read(selector, which = "height", index = 0) {
         const n = root.querySelectorAll(selector)[index];
