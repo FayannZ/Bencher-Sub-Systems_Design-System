@@ -195,6 +195,7 @@
   --bencher-Menu-itemBorderRadius: var(--ws-radius-md);
   --ws-radius-md: 12px;
   --ws-select-border-radius: 8px;
+  --ws-alert-border-radius: 8px;
   --ws-button-radius-lg: 12px;
   --bencher-fontFamily-Marketing-Square: "Geist Pixel Square";
   --bencher-fontFamily-Marketing-Grid: "Geist Pixel Grid";
@@ -404,6 +405,7 @@
   --bencher-Menu-itemBorderRadius: var(--ws-radius-md);
   --ws-radius-md: 12px;
   --ws-select-border-radius: 8px;
+  --ws-alert-border-radius: 8px;
   --ws-button-radius-lg: 12px;
   --bencher-fontFamily-Marketing-Square: "Geist Pixel Square";
   --bencher-fontFamily-Marketing-Grid: "Geist Pixel Grid";

@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { metrics, menuAlternateIcon, designPage, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
 import { bencherEffects } from "./surface-effects.mjs";
 import { bencherSpacing, gridLength, spacingCss } from "./spacing.mjs";
-import { buttonRadius, libraryCss, fontStack, brandValue, cardValue, workspaceValue } from "./library.mjs";
+import { alertRadius, buttonRadius, libraryCss, fontStack, brandValue, cardValue, workspaceValue } from "./library.mjs";
 
 const root = new URL("../", import.meta.url);
 function readRows(table) {
@@ -146,6 +146,8 @@ function makeTheme(mode) {
     components[component][tokenKey] = resolved;
   }
   for (const [name, measured] of Object.entries(metrics)) Object.assign(components[name], measured);
+  // AntD uses the large radius token for the Alert surface at every size.
+  components.Alert.borderRadiusLG = alertRadius;
   if (components.Modal.titleFontSize !== token.fontSizeHeading2 ||
       components.Modal.titleLineHeight !== token.lineHeightHeading2) {
     throw Error("Modal Base title differs from the local H2 scale");

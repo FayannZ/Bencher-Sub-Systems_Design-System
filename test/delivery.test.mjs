@@ -189,3 +189,36 @@ test("published brand variables and type classes match all Figma brand modes and
     }
   }
 });
+
+test("Alert surfaces share the local 8px radius across sizes, descriptions and banners", () => {
+  const load = file => JSON.parse(readFileSync(new URL("../" + file + ".json", import.meta.url)));
+  const { collection, variables } = load("tokens/radius");
+  const radius = variables.find(v => v.name === "Alert/borderRadius");
+  assert.equal(radius.valuesByMode[collection.defaultModeId], 8);
+  assert.equal(radius.codeSyntax.WEB, "var(--ws-alert-border-radius)");
+  for (const theme of [bencherTheme, bencherDarkTheme]) {
+    assert.equal(theme.components.Alert.borderRadiusLG, 8);
+  }
+  const check = (source, nodes) => {
+    for (const node of nodes) {
+      const style = source.styles[node.style];
+      assert.equal(style.cornerRadius, 8, node.id);
+      for (const key of ["topLeftRadius", "topRightRadius", "bottomLeftRadius", "bottomRightRadius"]) {
+        assert.equal(style[key], 8, node.id + " " + key);
+        assert.equal(style.boundVariables[key].id, radius.id, node.id + " " + key);
+      }
+    }
+  };
+  const catalog = load("components/ant-alert");
+  const alert = catalog.components.find(c => c.name === "Alert");
+  assert.equal(alert.variants.length, 24);
+  check(catalog, alert.variants);
+  const page = load("figma/nodes/ant-alert");
+  const variants = page.layers.filter(n => n.parent === alert.id);
+  assert.deepEqual(variants.map(v => v.id), alert.variants.map(v => v.id));
+  check(page, variants);
+  const overview = load("figma/nodes/ant-components-overview");
+  const instances = overview.layers.filter(n => n.id === "2:22246" || n.id === "I2:22293;2:22246");
+  assert.equal(instances.length, 2);
+  check(overview, instances);
+});

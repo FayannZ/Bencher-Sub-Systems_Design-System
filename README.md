@@ -222,6 +222,7 @@ AntD 的 `Row` 和 `Col` 始终按 24 个逻辑单位划分。[Grid 预设](toke
 | `--ws-font-size-h1`、`--ws-line-height-h1`（H2、H4 同理） | 与 AntD 标题对齐，H1 为 28/40 px，H2 为 26/36 px，H4 为 18/28 px，行高变量为无单位倍率 |
 | `--bencher-Alert-fontWeightTitle` | Alert 标题字重为 500，描述文字保持 400 |
 | `--ws-grid-columns`、`--ws-grid-gutter`、`--ws-grid-page-margin`、`--ws-grid-stretch-margin` | 当前视口的视觉栏数、栏间距、页面及内层边距 |
+| `--ws-alert-border-radius` | Alert 所有尺寸的四角均为 8 px，含横幅、带描述、描边与填充样式。内嵌操作按钮沿用 Button 规范 |
 | `--ws-space-4`、`--ws-radius` | 通用间距和圆角 |
 | `--ws-button-only-icon-size-sm`、`--ws-button-only-icon-size`、`--ws-button-only-icon-size-lg` | 默认纯图标按钮的图标尺寸，依次为 14、16、18 px |
 | `--ws-control-height-sm`、`--ws-control-height` | 小号和常规控件高度 |

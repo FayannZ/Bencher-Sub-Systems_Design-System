@@ -264,6 +264,14 @@ try {
     });
     assert.deepEqual(textMetrics, [[28, 40, 700], [26, 36, 700], [20, 28, 700], [18, 28, 700], [28, 40, 400],
       [14, 22, 500], [16, 24, 500], [14, 22, 400]], mode + " heading and Alert typography");
+    const corners = await page.locator("#examples .ant-alert").evaluateAll(alerts =>
+      alerts.map(node => {
+        const css = getComputedStyle(node);
+        return [css.borderTopLeftRadius, css.borderTopRightRadius, css.borderBottomRightRadius, css.borderBottomLeftRadius];
+      }));
+    assert.ok(corners.length >= 5);
+    assert.equal(await page.locator("#examples .ant-alert-banner").count(), 2);
+    for (const values of corners) assert.deepEqual(values, Array(4).fill("8px"), mode + " Alert corners including banners");
     const examples = await page.locator("#examples").evaluate(root => {
       function read(selector, which = "height", index = 0) {
         const n = root.querySelectorAll(selector)[index];
@@ -275,7 +283,7 @@ try {
         pickerSmall: read(".ant-picker-suffix [data-bencher-icon]"), pickerLarge: read(".ant-picker-suffix [data-bencher-icon]", "height", 1),
         select: read(".ant-select [data-bencher-icon]"), menu: read(".ant-menu [data-bencher-icon]"), tag: read(".ant-tag [data-bencher-icon]"),
         alert: read(".ant-alert-icon"), alertDescription: read(".ant-alert-with-description .ant-alert-icon"), alertCustom: read(".ant-alert [data-bencher-icon]"),
-        alertAction: read(".ant-alert", "height", 2), modalClose: read(".ant-modal-close-x svg"),
+        alertAction: read(".alert-with-action", "height"), modalClose: read(".ant-modal-close-x svg"),
         popconfirm: read(".ant-popconfirm-message-icon svg"), override: read("#override [data-bencher-icon]"),
         compact: read("#compact [data-bencher-icon]"), standalone: read("#standalone [data-bencher-icon]"), explicit: read("#explicit"),
         tabsSmall: read("#tabs-small .ant-tabs-tab"), tabsMiddle: read("#tabs-middle .ant-tabs-tab"), tabsLarge: read("#tabs-large .ant-tabs-tab"),

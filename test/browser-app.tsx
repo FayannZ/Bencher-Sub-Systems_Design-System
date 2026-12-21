@@ -71,7 +71,8 @@ function Examples() {
     <Select suffixIcon={icon()} options={[{ value: "One" }]} />
     <Menu items={[{ key: "one", icon: icon(), label: "Menu" }]} />
     <Alert title="Alert" showIcon /><Alert title="Alert" description="Description" showIcon />
-    <Alert title="Alert" showIcon icon={icon()} action={<Button size="small">UNDO</Button>} />
+    <Alert className="alert-with-action" title="Alert" showIcon icon={icon()} action={<Button size="small">UNDO</Button>} />
+    <Alert banner title="Banner" /><Alert banner title="Banner" description="Description" />
     <Modal open title="Modal" getContainer={false} mask={false}
       afterOpenChange={open => { document.documentElement.dataset.modalReady = String(open); }}><span>Content</span></Modal>
     <Popconfirm open title="Confirm" getPopupContainer={node => node.parentElement!}><button>Open</button></Popconfirm>

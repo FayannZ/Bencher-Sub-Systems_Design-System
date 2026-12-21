@@ -30,7 +30,8 @@
       "VariableID:228:778",
       "VariableID:377:24792",
       "VariableID:442:47201",
-      "VariableID:485:180095"
+      "VariableID:485:180095",
+      "VariableID:626:1174"
     ]
   },
   "variables": [
@@ -370,6 +371,23 @@
       ],
       "codeSyntax": {
         "WEB": "var(--ws-select-border-radius)"
+      },
+      "valuesByMode": {
+        "228:0": 8
+      }
+    },
+    {
+      "id": "VariableID:626:1174",
+      "key": "0846908d4820db5a581eb2f7723ee2467da7d02e",
+      "name": "Alert/borderRadius",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:228:760",
+      "description": "所有尺寸的 Alert 外框统一为 8 px，包含带描述、无描述、横幅、描边和填充变体。内嵌操作沿用各自组件的圆角。",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-alert-border-radius)"
       },
       "valuesByMode": {
         "228:0": 8

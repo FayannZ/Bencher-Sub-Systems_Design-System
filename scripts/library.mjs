@@ -50,6 +50,7 @@ function cssValue(v, mode) {
   const unit = v.name.endsWith("-ms") ? "ms" : v.name === "hero/trail-limit" ? "" : "px";
   return value + unit;
 }
+export const alertRadius = resolve(radius.variables.find(v => v.name === "Alert/borderRadius"));
 export const buttonRadius = resolve(radius.variables.find(v => v.name === "Button/borderRadiusLG"));
 export const brandValue = (key, mode) => resolve(brand.variables.find(v => v.name === key), mode);
 export const cardValue = (key, mode) => resolve(card.variables.find(v => v.name === key), mode);
@@ -61,7 +62,7 @@ function theme(mode) {
   const selector = mode === "Dark" ? '[data-bencher-theme="dark"]' : ':root, [data-bencher-theme="light"]';
   const lines = [];
   for (const v of [...brand.variables, ...fonts.variables, ...card.variables, ...workspace.variables,
-    ...radius.variables.filter(v => ["borderRadiusMD", "Select/borderRadius", "Menu/itemBorderRadius"].includes(v.name))]) {
+    ...radius.variables.filter(v => ["borderRadiusMD", "Select/borderRadius", "Menu/itemBorderRadius", "Alert/borderRadius"].includes(v.name))]) {
     resolve(v, mode);
     lines.push("  " + name(v) + ": " + cssValue(v, mode) + ";");
     // Preserve the publisher's semantic name as well as Figma's WEB syntax.

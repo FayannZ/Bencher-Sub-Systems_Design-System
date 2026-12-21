@@ -15854,11 +15854,11 @@
       ],
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
-      "cornerRadius": 10,
-      "topLeftRadius": 10,
-      "topRightRadius": 10,
-      "bottomLeftRadius": 10,
-      "bottomRightRadius": 10,
+      "cornerRadius": 8,
+      "topLeftRadius": 8,
+      "topRightRadius": 8,
+      "bottomLeftRadius": 8,
+      "bottomRightRadius": 8,
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
@@ -15878,19 +15878,19 @@
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:228:765"
+          "id": "VariableID:626:1174"
         },
         "topRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:228:765"
+          "id": "VariableID:626:1174"
         },
         "bottomLeftRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:228:765"
+          "id": "VariableID:626:1174"
         },
         "bottomRightRadius": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:228:765"
+          "id": "VariableID:626:1174"
         },
         "strokeTopWeight": {
           "type": "VARIABLE_ALIAS",

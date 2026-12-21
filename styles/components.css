@@ -105,6 +105,11 @@
   margin-top: calc((var(--bencher-lineHeight-Large) - 1em) / 2);
 }
 
+/* AntD sets banner corners to zero independently of its theme radius. */
+[role="alert"][class*="-alert-"] {
+  border-radius: var(--ws-alert-border-radius);
+}
+
 /* Figma draws the stroke inside the Alert. Keep the authored content inset and
    transfer the native variant's border color to a non-layout border. */
 [role="alert"][class*="-alert-"]:not([class*="-alert-banner"]) {
