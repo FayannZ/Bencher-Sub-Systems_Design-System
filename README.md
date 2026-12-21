@@ -108,7 +108,7 @@ export function Workbench({ openDocs }: { openDocs: () => void }) {
 }
 ```
 
-- `Navbar`（也导出为 `WorkspaceSidebar`）和 `NavbarItem` 可单独使用。默认品牌区在 Bencher AI 字标左侧显示官方 `PixelArrow`。侧栏宽度为 224、140、60、52 px 时，标志依次为 28、24、12、12 px。传入 `brand` 可整体替换标志和字标。用 `account` 和 `icon` 自定义账户和菜单项图标。品牌字标专用 [Share Tech Mono Regular](styles/fonts/share-tech-mono/OFL.txt) 随包提供，正文仍使用 Inter 和 Noto Sans SC。
+- `Navbar`（也导出为 `WorkspaceSidebar`）和 `NavbarItem` 可单独使用。默认品牌区在 Bencher AI 字标左侧显示官方 `PixelArrow`。侧栏宽度为 224、140、60、52 px 时，标志依次为 28、24、12、12 px。传入 `brand` 可整体替换标志和字标。用 `account` 和 `icon` 自定义账户和菜单项图标。品牌字标专用 [Share Tech Mono Regular](styles/fonts/share-tech-mono/OFL.txt) 随包提供，正文仍使用 Inter 和 Noto Sans SC。仅 WT 顶部默认导航字标使用 700。Share Tech Mono 只有 Regular，Figma 与浏览器均使用同色 0.04em 描边模拟粗体，浏览器关闭合成加粗。通用品牌字标、菜单文字和自定义 `brand` 保持原样。
 - `WorkspaceGrid` 是背景装饰网格，传入 `grid={false}` 可关闭。`WorkspaceCourse` 通过 `heading`、`outline`、`children` 和 `references` 放入页头、目录、正文和参考资料。主区可用宽度不超过 850 px 时，目录变为可展开的单列。`WorkspaceCourseOutline` 的 `expanded` 和 `onExpandedChange` 可以控制展开状态。`WorkspaceCourseCover` 提供 16∶9 封面，通过 `chapter`、`heading`、`series`、`points`、`caption` 填入章节、标题、系列名、要点和字幕。
 - `FilterRow` 在 4 个或更多可见控件时等分宽度。搜索框与附带按钮计为一个控件。条件渲染、`hidden` 和内联 `display: none` 可从计数中排除。
 - 纵向 `Menu` 默认图标为 20 px，悬停、按下、危险和禁用变体为 14 px。工作台 `Navbar` 的默认图标在各状态下保持 20 px。传入显式尺寸可覆盖默认值。

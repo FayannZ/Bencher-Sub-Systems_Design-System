@@ -395,7 +395,7 @@ try {
     }
     // Mount the packed WorkSpace public entry separately from the legacy examples.
     const layout = JSON.parse(readFileSync("components/ant-layout.json")).components.find(c => c.name === "WS / Layout");
-    const source = JSON.parse(readFileSync("figma/nodes/ant-layout.json")).layers;
+    const { layers: source, styles: sourceStyles } = JSON.parse(readFileSync("figma/nodes/ant-layout.json"));
     assert.equal(layout.variants.length, 16);
     await page.goto(pathToFileURL(join(dir, "index.html")).href + "?workspace#" + mode);
     const toggle = page.locator(".bn-footer button");
@@ -428,6 +428,8 @@ try {
           loaded: logo.complete && logo.naturalWidth > 0 && getComputedStyle(logo).visibility === "visible",
           sectionGap: getComputedStyle(brand).getPropertyValue("--ws-spacing-region-sections").trim(),
           lines: Math.round(rect(mark)[3] / parseFloat(getComputedStyle(mark).lineHeight)),
+          weight: getComputedStyle(mark).fontWeight, synthesis: getComputedStyle(mark).fontSynthesis,
+          stroke: parseFloat(getComputedStyle(mark).webkitTextStrokeWidth),
           mark: getComputedStyle(mark).fontFamily, filters, cover,
           header: getComputedStyle(node("th")).backgroundColor,
           radius: getComputedStyle(node(".ant-select")).borderTopLeftRadius,
@@ -449,6 +451,9 @@ try {
       assert.ok(actual.brand[0][0] + actual.brand[0][2] < actual.brand[1][0], id);
       assert.equal(actual.lines, actual.shell[0][2] === 224 ? 1 : 2, id);
       assert.match(actual.mark, /Share Tech Mono/);
+      assert.equal(actual.weight, "700", id);
+      assert.equal(actual.synthesis, "none", id);
+      assert.ok(Math.abs(actual.stroke - sourceStyles[children[1].style].strokeWeight) < 0.001, id);
       assert.equal(actual.filters.length, 4);
       assert.ok(Math.max(...actual.filters) - Math.min(...actual.filters) < 0.1);
       assert.ok(Math.abs(actual.cover[2] * 9 / 16 - actual.cover[3]) < 0.1);

@@ -120,6 +120,12 @@
 }
 .bn-logo { display: block; flex: none; width: 28px; height: 28px; }
 .bn-wordmark { display: block; flex: none; width: 138px; white-space: nowrap; letter-spacing: -0.055em; font: 400 28px/28px var(--ws-font-wordmark), monospace; }
+.bencher-navbar > .bn-brand[data-default-brand] > .bn-wordmark {
+  /* Share Tech Mono ships only Regular. Match Figma's centered stroke without double bolding. */
+  font-weight: 700;
+  font-synthesis: none;
+  -webkit-text-stroke: 0.04em currentColor;
+}
 .bn-footer {
   display: flex; align-items: center; justify-content: space-between;
   flex: none; padding-top: 8px; margin-bottom: 12px;

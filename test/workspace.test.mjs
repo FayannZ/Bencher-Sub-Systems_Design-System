@@ -38,7 +38,7 @@ test("WorkSpace public slots and navigation render in the server response", () =
 test("Layout and Menu keep the official arrow to the left of every default wordmark", () => {
   const sizes = new Map([[200, 28], [132, 24], [52, 12], [44, 12]]);
   for (const page of ["ant-layout", "ant-menu"]) {
-    const { layers } = JSON.parse(read("figma/nodes/" + page + ".json"));
+    const { layers, styles } = JSON.parse(read("figma/nodes/" + page + ".json"));
     const children = new Map();
     for (const layer of layers) {
       if (!children.has(layer.parent)) children.set(layer.parent, []);
@@ -53,6 +53,13 @@ test("Layout and Menu keep the official arrow to the left of every default wordm
       assert.ok(icon.visible && text.visible && icon.width === icon.height, area.id);
       assert.equal(icon.width, sizes.get(area.width), area.id);
       assert.equal(text.text.replace(/\s+/g, " "), "Bencher AI", area.id);
+      const run = styles[text.runs[0].style];
+      const stroke = styles[text.style];
+      assert.equal(run.fontName.family, "Share Tech Mono", text.id);
+      assert.equal(run.boundVariables.fontFamily.id, "VariableID:466:2449", text.id);
+      assert.equal(stroke.strokeAlign, "CENTER", text.id);
+      assert.deepEqual(stroke.strokes, stroke.fills, text.id);
+      assert.ok(Math.abs(stroke.strokeWeight - run.fontSize * 0.04) < 0.00001, text.id);
       const x = n => n.transform[0][2];
       const center = n => n.transform[1][2] + n.height / 2;
       assert.ok(x(icon) >= 0 && x(icon) + icon.width < x(text), area.id);
