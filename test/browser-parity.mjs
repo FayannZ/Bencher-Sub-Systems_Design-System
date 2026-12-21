@@ -1,3 +1,4 @@
+import { checkNavigation } from "./navbar-browser.mjs";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
@@ -69,6 +70,7 @@ try {
     bundle: true, minify: true, loader: { ".woff2": "file", ".ttf": "file" }, outfile: join(dir, "app.js"), define: { "process.env.NODE_ENV": '"production"' } });
   writeFileSync(join(dir, "index.html"), '<!doctype html><link rel="stylesheet" href="app.css"><div id="root"></div><script src="app.js"></script>');
   browser = await chromium.launch({ executablePath: process.env.CHROMIUM_EXECUTABLE_PATH });
+  await checkNavigation(browser, pathToFileURL(join(dir, "index.html")).href);
   for (const mode of ["light", "dark"]) {
     const page = await browser.newPage();
     const errors = [];

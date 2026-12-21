@@ -33,6 +33,23 @@ export { Navbar as WorkspaceSidebar };
 export type WorkspaceSidebarProps = NavbarProps;
 export declare function WorkspaceGrid({ className, ...props }: DivProps): import("react").JSX.Element;
 export declare function WorkspaceDocumentButton({ children, className, ...props }: ButtonProps): import("react").JSX.Element;
+/** The host resolves the page before render. Keep overlays and filters out of pageId. */
+export type WorkspacePage = {
+    level: "primary";
+    menuKey: string;
+} | {
+    level: "secondary";
+    menuKey: string;
+    pageId: string;
+} | {
+    level: "hidden";
+};
+/** Opt-in navigation policy for a persistent WS/TF shell. Never key the editor by collapsed. */
+export declare function useWorkspaceNavbar(page: WorkspacePage): {
+    selectedKey: string | undefined;
+    collapsed: boolean;
+    onCollapsedChange(next: boolean): void;
+};
 export interface WorkspaceLayoutProps extends DivProps {
     navigation: Omit<NavbarProps, "width" | "collapsed" | "onCollapsedChange">;
     collapsed?: boolean;

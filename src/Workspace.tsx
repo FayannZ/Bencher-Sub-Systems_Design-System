@@ -1,4 +1,4 @@
-import { Children, Fragment, isValidElement, useState, type ComponentPropsWithoutRef, type ReactNode } from "react";
+import { Children, Fragment, isValidElement, useEffect, useState, type ComponentPropsWithoutRef, type ReactNode } from "react";
 import { BookOpenIcon, ChevronDownIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
 import { PixelArrow } from "./Brand.js";
 import { workspaceMetrics } from "./generated/workspace.js";
@@ -78,6 +78,40 @@ export function WorkspaceDocumentButton({ children, className, ...props }: Butto
     {children ?? <BookOpenIcon size={18} />}
   </button>;
 }
+/** The host resolves the page before render. Keep overlays and filters out of pageId. */
+export type WorkspacePage =
+  | { level: "primary"; menuKey: string }
+  | { level: "secondary"; menuKey: string; pageId: string }
+  | { level: "hidden" };
+
+/** Opt-in navigation policy for a persistent WS/TF shell. Never key the editor by collapsed. */
+export function useWorkspaceNavbar(page: WorkspacePage) {
+  const [primary, setPrimary] = useState(false);
+  const id = page.level === "secondary" ? page.pageId : null;
+  const [visit, setVisit] = useState({ id, collapsed: true });
+  // Reset during render so SSR, deep links and A → B → A all start folded.
+  if (visit.id !== id) setVisit({ id, collapsed: true });
+
+  useEffect(() => {
+    if (id === null) return;
+    // Restoring a document from the back/forward cache does not remount React.
+    function restore(event: PageTransitionEvent) {
+      if (event.persisted) setVisit({ id, collapsed: true });
+    }
+    window.addEventListener("pageshow", restore);
+    return () => window.removeEventListener("pageshow", restore);
+  }, [id]);
+
+  return {
+    selectedKey: page.level === "hidden" ? undefined : page.menuKey,
+    collapsed: id === null ? primary : visit.id !== id || visit.collapsed,
+    onCollapsedChange(next: boolean) {
+      if (id !== null) setVisit({ id, collapsed: next });
+      else if (page.level === "primary") setPrimary(next);
+    },
+  };
+}
+
 export interface WorkspaceLayoutProps extends DivProps {
   navigation: Omit<NavbarProps, "width" | "collapsed" | "onCollapsedChange">;
   collapsed?: boolean;

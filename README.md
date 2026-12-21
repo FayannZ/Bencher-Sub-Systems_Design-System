@@ -114,6 +114,65 @@ export function Workbench({ openDocs }: { openDocs: () => void }) {
 - 纵向 `Menu` 默认图标为 20 px，悬停、按下、危险和禁用变体为 14 px。工作台 `Navbar` 的默认图标在各状态下保持 20 px。传入显式尺寸可覆盖默认值。
 - 表头使用 [Bencher · Table](tokens/table.json) 的浅深模式值。保留原始 Ant v6 说明表，产品使用 `bencherTheme.components.Table` 或 `bencherDarkTheme.components.Table`。例如 `--ant-Table-headerBg` 引用 `--ws-table-header-bg`，浅色默认值为 `#e9edf3`。
 
+#### WS 与 TF 的 Navbar 开合规则
+
+[三种导航状态、主框宽度与流程图](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=560-10915)
+
+WS 和 TF 所有角色、项目和语言版本共用以下规则。宿主在首次渲染前解析页面，提供层级、所属菜单和独立页面标识。菜单直接对应的页面是一级页。独立占用主框的详情、编辑、作业、质检、复核、返修及更深层页面均按二级页处理。路径段数、项目和角色前缀、筛选参数、点击次数都不决定层级。
+
+| 场景 | Navbar 状态 |
+| --- | --- |
+| 首次进入一级页、一级菜单间切换 | 初始展开，之后沿用一级页手动偏好。 |
+| 点击、深链、刷新、前进或后退进入二级页 | 首帧收起并同步扩宽主框，所属一级菜单保持选中。 |
+| 二级页内手动展开或收起 | 立即生效，仅限本次停留。保留输入、焦点与滚动上下文，作业进度栏和批注栏独立。 |
+| 抽屉、弹窗、预览浮层、Tab、筛选、分页、编辑、语言切换、窗口缩放 | 保留状态。跨断点仅更新对应宽度。 |
+| 切题、切换独立作业页、离开后重入 | 重新收起，即使同一题目也不恢复上次临时展开。 |
+| 返回一级页 | 恢复一级页偏好，默认展开。二级操作不写入一级页或个人工作台的偏好。 |
+| 选择工作台、Bencher 个人工作台 | WS 选择页隐藏 Navbar。个人工作台保留自身行为。 |
+
+| 视口宽度 | 展开 | 收起 | 主框增加 |
+| --- | ---: | ---: | ---: |
+| > 930 px | 224 px | 60 px | 164 px |
+| 541–930 px | 140 px | 60 px | 80 px |
+| ≤ 540 px | 140 px | 52 px | 88 px |
+
+工作台铺满视口时按上表取值，嵌入式布局按实际容器宽度计算。复用现有布局变量、网格、内外间距和滚动方式。窄栏保留 20 × 20 px 一级图标、选中态、提示、紧凑品牌返回链接和账号入口。头像与 24 × 24 px 收放按钮沿中线纵向排列。按钮支持 Tab 聚焦及 Enter、空格触发。收起时图标指向展开方向，按钮名为「展开侧栏」，`aria-expanded=false`。展开时方向反转，按钮名为「收起侧栏」，`aria-expanded=true`。
+
+**宿主受控接入**
+
+在路由出口上层常驻调用 `useWorkspaceNavbar`。按解析结果更新 `page`，切勿在路由变化时用 `key` 重建布局或编辑器。独立页的 `pageId` 应区分系统、项目、作业类型和题号，例如 `ws:project1:review:42`。弹层、Tab、语言和筛选不进入标识。隐藏导航时仍要传入 `hidden`，使上一次二级页停留结束。通用 `Navbar` 和 `WorkspaceLayout` 的默认行为及已有受控属性保持不变。
+
+```tsx
+import { WorkspaceLayout, useWorkspaceNavbar, type WorkspacePage,
+  type NavbarEntry } from "@bencher/design-system";
+import type { ReactNode } from "react";
+
+function ProjectShell({ page, items, navigate, account, children }: {
+  page: WorkspacePage;
+  items: NavbarEntry[];
+  navigate: (key: string) => void;
+  account: ReactNode;
+  children: ReactNode;
+}) {
+  const { selectedKey, collapsed, onCollapsedChange } = useWorkspaceNavbar(page);
+  if (page.level === "hidden") return <>{children}</>;
+  return (
+    <WorkspaceLayout collapsed={collapsed} onCollapsedChange={onCollapsedChange}
+      navigation={{ items, selectedKey, onSelect: navigate, account,
+        brand: <a href="/personal" aria-label="返回个人工作台">{collapsed ? "AI" : "Bencher AI"}</a> }}>
+      {children}
+    </WorkspaceLayout>
+  );
+}
+```
+
+**回归路径**
+
+- WS 出题端从「领题中心 → 继续出题」和「我的题目 → 查看详情」进入同一作业页，均传入 `{ level: "secondary", menuKey: "tasks", pageId: "ws:project1:edit:42" }`。选中「我的题目」并收起。
+- WS 质检及复核端从「题目列表」打开详情抽屉，仍传 `{ level: "primary", menuKey: "queue" }`。进入质检或复核工作台后收起。手动展开再切换批注 Tab，保持展开。返回列表恢复原偏好。
+- TF「专家工作台」「上传题目」「我的题目」均为一级页。进入独立题目详情及返修页时分别使用不同的 `pageId`，两次都收起，父菜单均为「我的题目」。
+- `npm test` 检查服务端首帧与通用默认值。`npm run test:browser` 从打包产物验证受控交互、切题、刷新、历史记录、键盘和 931、930、541、540 px 的实际宽度。浏览器用例见 [导航测试](test/navbar-browser.mjs) 和 [受控宿主](test/browser-app.tsx)。
+
 ### 间距与响应式栅格
 
 [Spacing 画板](boards/spacing.png) 为 13 类场景定义了 90 条间距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。

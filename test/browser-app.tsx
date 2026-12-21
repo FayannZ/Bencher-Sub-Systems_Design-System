@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
+import { useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
   FilterRow, GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
@@ -145,7 +145,39 @@ function CardExamples() {
   </section>;
 }
 
+// This fixture models resolved destinations. A different URL may represent the same page.
+const destinations = {
+  claim: ["work", "领题中心"], tasks: ["tasks", "我的题目"],
+  review: ["review", "题目列表"], verify: ["verify", "题目列表"],
+  home: ["home", "专家工作台"], upload: ["upload", "上传题目"], mine: ["mine", "我的题目"],
+} as const;
+function NavigationFixture() {
+  const [hash, navigate] = useState(location.hash);
+  useEffect(() => {
+    const update = () => navigate(location.hash);
+    window.addEventListener("hashchange", update);
+    return () => window.removeEventListener("hashchange", update);
+  }, []);
+  const [path, query] = hash.slice(1).split("?");
+  const [menu, id] = path.split("/");
+  const [menuKey, label] = destinations[menu as keyof typeof destinations] ?? destinations.tasks;
+  const { selectedKey, ...control } = useWorkspaceNavbar(menu === "select" ? { level: "hidden" }
+    : id ? { level: "secondary", menuKey, pageId: menuKey + ":" + id } : { level: "primary", menuKey });
+  if (!selectedKey) return <div>选择工作台</div>;
+  return <WorkspaceLayout {...control} navigation={{ selectedKey, items: [{key: menuKey, label}],
+    brand: <a href="#personal" aria-label="返回个人工作台">AI</a>,
+    account: <button aria-label="账号菜单">张</button> }}>
+    <output>{hash}</output>
+    <input aria-label="批注" />
+    {query === "drawer" && <aside>详情</aside>}
+  </WorkspaceLayout>;
+}
+
 function App() {
+  if (location.search === "?navbar") {
+    document.body.style.margin = "0";
+    return <NavigationFixture />;
+  }
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
   if (location.search === "?workspace") {

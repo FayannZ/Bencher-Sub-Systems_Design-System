@@ -1,5 +1,5 @@
 import { jsx as _jsx, jsxs as _jsxs, Fragment as _Fragment } from "react/jsx-runtime";
-import { Children, Fragment, isValidElement, useState } from "react";
+import { Children, Fragment, isValidElement, useEffect, useState } from "react";
 import { BookOpenIcon, ChevronDownIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
 import { PixelArrow } from "./Brand.js";
 import { workspaceMetrics } from "./generated/workspace.js";
@@ -20,6 +20,36 @@ export function WorkspaceGrid({ className, ...props }) {
 }
 export function WorkspaceDocumentButton({ children, className, ...props }) {
     return _jsx("button", { type: "button", "aria-label": "\u6587\u6863\u5165\u53E3", ...props, className: cx("bencher-ws-doc", className), children: children ?? _jsx(BookOpenIcon, { size: 18 }) });
+}
+/** Opt-in navigation policy for a persistent WS/TF shell. Never key the editor by collapsed. */
+export function useWorkspaceNavbar(page) {
+    const [primary, setPrimary] = useState(false);
+    const id = page.level === "secondary" ? page.pageId : null;
+    const [visit, setVisit] = useState({ id, collapsed: true });
+    // Reset during render so SSR, deep links and A → B → A all start folded.
+    if (visit.id !== id)
+        setVisit({ id, collapsed: true });
+    useEffect(() => {
+        if (id === null)
+            return;
+        // Restoring a document from the back/forward cache does not remount React.
+        function restore(event) {
+            if (event.persisted)
+                setVisit({ id, collapsed: true });
+        }
+        window.addEventListener("pageshow", restore);
+        return () => window.removeEventListener("pageshow", restore);
+    }, [id]);
+    return {
+        selectedKey: page.level === "hidden" ? undefined : page.menuKey,
+        collapsed: id === null ? primary : visit.id !== id || visit.collapsed,
+        onCollapsedChange(next) {
+            if (id !== null)
+                setVisit({ id, collapsed: next });
+            else if (page.level === "primary")
+                setPrimary(next);
+        },
+    };
 }
 export function WorkspaceLayout({ navigation, collapsed, defaultCollapsed = false, onCollapsedChange, documentButton, grid = true, className, children, ...props }) {
     const [state, setState] = useState(defaultCollapsed);

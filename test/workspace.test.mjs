@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { createElement as h, Fragment } from "react";
 import { renderToStaticMarkup as render } from "react-dom/server";
 import {
-  Navbar, NavbarItem, WorkspaceLayout, WorkspaceSidebar, WorkspaceGrid,
+  useWorkspaceNavbar, Navbar, NavbarItem, WorkspaceLayout, WorkspaceSidebar, WorkspaceGrid,
   WorkspaceCourse, WorkspaceCourseCover, WorkspaceCourseOutline, WorkspaceDocumentButton, FilterRow, workspaceMetrics,
 } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
@@ -84,5 +84,20 @@ test("each Table Web alias resolves through the same public variable as the AntD
       assert.match(alias, /^var\(--ws-table-/);
       assert.equal(props.get(alias.slice(4, -1)), theme.components.Table[key]);
     }
+  }
+});
+
+test("the host decides the first frame without changing the uncontrolled default", () => {
+  const items = [{key:"tasks",label:"我的题目"}];
+  function Host({ page }) {
+    const {selectedKey, ...control} = useWorkspaceNavbar(page);
+    return h(WorkspaceLayout, {...control, navigation: {items, selectedKey}});
+  }
+  assert.match(render(h(WorkspaceLayout, {navigation:{items}})), /data-folded="false"/);
+  for (const level of ["primary", "secondary"]) {
+    const html = render(h(Host, {page:{level, menuKey:"tasks", pageId:"ws:edit:7"}}));
+    assert.ok(html.includes('data-folded="' + (level === "secondary") + '"'));
+    assert.ok(html.includes('aria-expanded="' + (level === "primary") + '"'));
+    assert.match(html, /aria-current="page"/);
   }
 });
