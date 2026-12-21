@@ -321,6 +321,64 @@ export function ClosedJob() {
 
 [Empty Image 插图](assets/empty/) 包含 `default`、`simple`、`custom` 和 [`closed-job`](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=103-4432)。需要图片地址时，可从同一入口导入 `emptyImages` 并读取 `emptyImages["closed-job"]`。所有插图都随包交付。
 
+### 全局加载插图
+
+[在 Figma 查看静态组件和选档规则](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=527-40923)。先判断哪个区域需要等待，再选择尺寸。宽高包含透明留白，所有尺寸共用同一份 [Bencher 动画](styles/loading/bencher-loading.svg)。
+
+| 尺寸 | 宽 × 高 | 适用范围 |
+| --- | --- | --- |
+| `page` | 268 × 200 px | 整页等待，视口宽度至少 768 px |
+| `panel` | 201 × 150 px | 主内容区、抽屉或弹窗单独等待，或视口宽度不足 768 px 时的整页等待 |
+| `card` | 134 × 100 px | 只有一张卡片或独立区块等待，其余内容仍可操作 |
+
+插图与文案整体居中。先为文案和 8 px 间距预留高度，剩余宽高不足时逐档缩小。卡片档仍放不下、按钮或行内加载时使用 `Spin`。内容就绪后立即移除加载状态。
+
+#### Web 接入
+
+在 Vite 中通过独立的资源路径按需导入。以下示例用于全页加载，面板和卡片只需替换图片尺寸。
+
+```tsx
+import loadingUrl from "@bencher/design-system/loading/bencher-loading.svg?url";
+
+export function PageLoading() {
+  return (
+    <div role="status" className="page-loading">
+      <img src={loadingUrl} width={268} height={200} alt="" />
+      <span>正在加载…</span>
+    </div>
+  );
+}
+```
+
+```css
+.page-loading {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100dvh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 22px;
+}
+.page-loading img { width: 268px; max-width: 100%; height: auto; }
+@media (width < 768px) { .page-loading img { width: 201px; } }
+```
+
+Next.js 等项目也可把所选 SVG 复制到应用的 `public/` 目录，用部署路径作为 `<img src>`。保留文件中的样式、图层 ID 和 `shape-rendering`，无需播放器。使用独立图片可避免不同实例的动画选择器相互影响。
+
+默认动画每 2.4 秒循环一次。屏幕箭头从左下角向右上角逐格点亮，整页档每格 8 × 8 px，三颗四芒星各上移 4 px 后回位。系统开启“减少动态效果”时自动显示静态图，无需再请求另一份文件。
+
+| 按需选择一份文件 | 原始字节 | gzip 参考字节 |
+| --- | ---: | ---: |
+| [默认动画](styles/loading/bencher-loading.svg) | 16,005 | 3,478 |
+| [强制静态](styles/loading/bencher-loading-static.svg) | 8,785 | 2,187 |
+| [供应商门户无标识动画](styles/loading/terminal.svg) | 10,536 | 2,526 |
+| [供应商门户无标识静态](styles/loading/terminal-static.svg) | 8,434 | 2,037 |
+
+gzip 数值按 Node.js 默认压缩设置测得，实际传输体积取决于服务端配置。四份文件均可通过 `@bencher/design-system/loading/<文件名>` 引用。
+
 ### 已有页面迁移
 
 把 WorkSpace 外层 `ConfigProvider` 接到 DS 主题后，直接从 `antd` 导入的已有组件也会继承该配置。管理布局的内层 `ConfigProvider` 及页面 CSS 仍可覆盖它。例如，要让管理页小按钮跟随 DS 的高度，需一并检查外层和内层的 `token.controlHeightSM`、`components.Button.controlHeightSM` 以及显式的 CSS 高度。

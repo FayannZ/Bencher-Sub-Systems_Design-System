@@ -17,6 +17,7 @@
       "types": "./dist/theme.d.ts",
       "import": "./dist/theme.js"
     },
+    "./loading/*.svg": "./styles/loading/*.svg",
     "./styles.css": {
       "types": "./styles/styles.d.ts",
       "default": "./styles/styles.css"
