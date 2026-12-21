@@ -273,9 +273,11 @@ TypeScript 可从包根入口或 `@bencher/design-system/theme` 导入 `bencherE
 | Table、Typography | `Table`、`DataTable`、`Typography.Title / Text / Paragraph / Link` |
 | Menu、Tabs、Select | `Menu`、`Tabs`、`Select`，用 `items` 或 `options` 配置子项 |
 | Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty`、`EmptyImage`、`ClosedJobImage` |
-| Modal、Message | `Modal`、`message`；用 `App.useApp()` 的 `modal` 和 `message` 继承当前主题 |
+| Modal、Message | `Modal`、`message`。用 `App.useApp()` 的 `modal` 和 `message` 继承当前主题 |
 | Pagination、Checkbox、DatePicker、Switch | `Pagination`、`Checkbox.Group`、`DatePicker.RangePicker`、`Switch` 及各自的基础控件 |
 | 品牌组件 | `PixelArrow`、`HeroGridTile`；单元格可随悬停激活，也可由 `active` 控制 |
+
+配合 `styles.css` 与 Bencher 主题，普通 `Modal` 的 `title` 使用 [H2](figma/nodes/ant-modal.json)（26px / 36px、700），标题下方留 8px。自定义标题可引用 `--ws-modal-title-font-size`、`--ws-modal-title-line-height`（倍数）和 `--ws-modal-title-font-weight`。确认框使用独立的 Dialog 字阶（16px / 24px、700）。
 
 ```tsx
 import { Button, Form, Icon, Input, Modal } from "@bencher/design-system";

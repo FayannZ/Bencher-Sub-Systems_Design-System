@@ -96,7 +96,14 @@ const modal = designPage("ant-modal");
 const message = designPage("ant-message");
 const alert = designPage("ant-alert");
 const baseAlert = { Type: "Success", Banner: "False", Variant: "outlined" };
-metrics.Modal = { fontSizeLG: glyph(modal, modal.variant(".Modal Close Icon", { Hover: "False" })).width };
+// The local Modal Base uses H2. AntD's shared title rows still describe Dialog.
+const modalBase = modal.variant(".Modal Base", { Dialog: "False", "Full Content": "False" });
+const modalTitle = modal.firstText(glyph(modal, modalBase, "Modal Title"));
+metrics.Modal = {
+  fontSizeLG: glyph(modal, modal.variant(".Modal Close Icon", { Hover: "False" })).width,
+  titleFontSize: modalTitle.fontSize,
+  titleLineHeight: modalTitle.lineHeight.value / modalTitle.fontSize,
+};
 metrics.Message = { fontSizeLG: glyph(message, message.variant("Message", { Type: "info" })).width };
 metrics.Alert = { withDescriptionIconSize: glyph(alert, alert.variant("Alert", { ...baseAlert, Description: "True" })).width };
 const compactAlert = alert.variant("Alert", { ...baseAlert, Description: "False" });

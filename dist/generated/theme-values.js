@@ -770,8 +770,8 @@ export const light = {
             "footerBg": "rgba(255, 255, 255, 0)",
             "headerBg": "#ffffff",
             "titleColor": "rgba(0, 0, 0, 0.88)",
-            "titleFontSize": 16,
-            "titleLineHeight": 1.5,
+            "titleFontSize": 26,
+            "titleLineHeight": 1.3846153846153846,
             "fontSizeLG": 18
         },
         "Notification": {
@@ -1591,8 +1591,8 @@ export const dark = {
             "footerBg": "rgba(27, 29, 33, 0)",
             "headerBg": "#1f1f1f",
             "titleColor": "rgba(255, 255, 255, 0.85)",
-            "titleFontSize": 16,
-            "titleLineHeight": 1.5,
+            "titleFontSize": 26,
+            "titleLineHeight": 1.3846153846153846,
             "fontSizeLG": 18
         },
         "Notification": {

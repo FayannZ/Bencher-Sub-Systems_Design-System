@@ -146,6 +146,10 @@ function makeTheme(mode) {
     components[component][tokenKey] = resolved;
   }
   for (const [name, measured] of Object.entries(metrics)) Object.assign(components[name], measured);
+  if (components.Modal.titleFontSize !== token.fontSizeHeading2 ||
+      components.Modal.titleLineHeight !== token.lineHeightHeading2) {
+    throw Error("Modal Base title differs from the local H2 scale");
+  }
   if (components.Button.borderRadiusLG !== buttonRadius) throw Error("Button radius differs from the local Figma variable");
   Object.assign(components.Card, {
     borderRadiusLG: cardValue("radius/md", mode),
@@ -163,6 +167,9 @@ function cssVariables(mode) {
     "button-only-icon-size-sm": metrics.Button.onlyIconSizeSM + "px",
     "button-only-icon-size": metrics.Button.onlyIconSize + "px",
     "button-only-icon-size-lg": metrics.Button.onlyIconSizeLG + "px",
+    "modal-title-font-size": "var(--ws-font-size-h2)",
+    "modal-title-line-height": "var(--ws-line-height-h2)",
+    "modal-title-font-weight": "var(--ws-font-weight-strong)",
     "menu-icon-size": metrics.Menu.iconSize + "px",
     "menu-alternate-icon-size": menuAlternateIcon + "px",
     "alert-icon-size": alertIconSize + "px",

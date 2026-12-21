@@ -4,6 +4,9 @@
   --ws-button-only-icon-size-sm: 14px;
   --ws-button-only-icon-size: 16px;
   --ws-button-only-icon-size-lg: 18px;
+  --ws-modal-title-font-size: var(--ws-font-size-h2);
+  --ws-modal-title-line-height: var(--ws-line-height-h2);
+  --ws-modal-title-font-weight: var(--ws-font-weight-strong);
   --ws-menu-icon-size: 20px;
   --ws-menu-alternate-icon-size: 14px;
   --ws-alert-icon-size: 16px;

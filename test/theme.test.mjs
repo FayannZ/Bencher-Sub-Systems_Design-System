@@ -18,6 +18,27 @@ function cssValue(block, key) {
   return block.match(new RegExp(`--ws-${key}: ([^;]+);`))?.[1];
 }
 
+test("Modal Base, its variants and the Radius example reference the local H2 style", () => {
+  const h2 = styles.find(s => s.name === "Brand/Heading/H2 · Latin");
+  for (const [page, count] of [["ant-modal", 12], ["radius", 1]]) {
+    const snapshot = read(`figma/nodes/${page}.json`);
+    const titles = snapshot.layers.filter(n => n.type === "TEXT" && n.name === "Modal Title");
+    assert.equal(titles.length, count);
+    for (const title of titles) {
+      assert.equal(title.height, h2.lineHeight.value, title.id);
+      assert.ok(title.runs.length);
+      for (const run of title.runs) {
+        const style = snapshot.styles[run.style];
+        assert.equal(style.textStyleId, h2.id, title.id);
+        assert.deepEqual(style.boundVariables, h2.boundVariables, title.id);
+        assert.equal(style.fontSize, h2.fontSize, title.id);
+        assert.deepEqual(style.lineHeight, h2.lineHeight, title.id);
+        assert.equal(style.fontName.variationSettings.wght, bencherTheme.token.fontWeightStrong, title.id);
+      }
+    }
+  }
+});
+
 for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]]) {
   test(`${mode} Figma values reach both the consumer stylesheet and AntD`, () => {
     const variable = name => (mode === "Dark" && cssValue(dark, name)) || cssValue(light, name);
@@ -28,6 +49,11 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
     assert.equal(variable("space-4"), theme.token.padding + "px");
     assert.equal(variable("radius"), theme.token.borderRadius + "px");
     assert.equal(variable("font-family"), theme.token.fontFamily);
+    assert.equal(theme.components.Modal.titleFontSize, theme.token.fontSizeHeading2);
+    assert.equal(theme.components.Modal.titleLineHeight, theme.token.lineHeightHeading2);
+    assert.equal(variable("modal-title-font-size"), "var(--ws-font-size-h2)");
+    assert.equal(variable("modal-title-line-height"), "var(--ws-line-height-h2)");
+    assert.equal(variable("modal-title-font-weight"), "var(--ws-font-weight-strong)");
     const modeId = brand.collection.modes.find(m => m.name === mode).modeId;
     const resolve = ref => typeof ref === "number" ? ref : brand.variables.find(v => v.id === ref.id).valuesByMode[modeId];
     for (const [level, px, leading] of [[1, 28, 40], [2, 26, 36], [3, 20, 28], [4, 18, 28]]) {

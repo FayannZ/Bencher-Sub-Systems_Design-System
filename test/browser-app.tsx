@@ -181,6 +181,15 @@ function StandaloneNavbar() {
   </div>;
 }
 
+function ConfirmExample() {
+  const [modal, holder] = Modal.useModal();
+  useEffect(() => {
+    const dialog = modal.confirm({ title: "Dialog title", content: "Content" });
+    return () => dialog.destroy();
+  }, [modal]);
+  return holder;
+}
+
 function App() {
   if (location.search === "?standalone-navbar") {
     document.body.style.margin = "0";
@@ -192,6 +201,11 @@ function App() {
   }
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
+  if (location.search === "?confirm") {
+    return <ConfigProvider prefixCls="wt" theme={dark ? bencherDarkTheme : bencherTheme}>
+      <ConfirmExample />
+    </ConfigProvider>;
+  }
   if (location.search === "?workspace") {
     document.body.style.margin = "0";
     return <ConfigProvider theme={dark ? bencherDarkTheme : bencherTheme}>

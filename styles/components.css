@@ -94,6 +94,17 @@
   line-height: var(--bencher-lineHeight-Large);
 }
 
+/* AntD shares the Modal title tokens with confirm dialogs. The Figma
+   Dialog title stays Large/Bold, including its first-line icon alignment. */
+[class*="-modal-confirm"] [class*="-modal-confirm-paragraph"] > [class*="-modal-confirm-title"] {
+  font-size: var(--bencher-fontSize-Large);
+  line-height: var(--bencher-lineHeight-Large);
+  font-weight: var(--bencher-fontWeight-Bold);
+}
+[class*="-modal-confirm"] [class*="-modal-confirm-body"][class*="-modal-confirm-body-has-title"] > .anticon {
+  margin-top: calc((var(--bencher-lineHeight-Large) - 1em) / 2);
+}
+
 /* Figma draws the stroke inside the Alert. Keep the authored content inset and
    transfer the native variant's border color to a non-layout border. */
 [role="alert"][class*="-alert-"]:not([class*="-alert-banner"]) {

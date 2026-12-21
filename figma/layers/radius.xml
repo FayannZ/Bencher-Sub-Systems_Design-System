@@ -1,5 +1,5 @@
 <canvas id="228:761" name="06 · 圆角 Radius" x="0" y="0" width="0" height="0">
-  <frame id="229:36161" name="圆角尺度 · Radius scale" x="80" y="80" width="950" height="1912">
+  <frame id="229:36161" name="圆角尺度 · Radius scale" x="80" y="80" width="950" height="1924">
     <text id="229:36162" name="品牌" x="46" y="46" width="185" height="21" />
     <text id="229:36163" name="标题" x="46" y="83" width="234" height="61" />
     <text id="229:36164" name="说明" x="46" y="160" width="858" height="25" />
@@ -131,8 +131,8 @@
       <instance id="229:36426" name="标准卡片 · 20 px · 实例" x="18" y="18" width="600" height="126" />
     </frame>
     <text id="229:36438" name="弹窗 · 16 px" x="46" y="1569" width="91" height="22" />
-    <frame id="229:36439" name="弹窗 · 16 px 预览" x="46" y="1607" width="858" height="259">
-      <instance id="229:36440" name="弹窗 · 16 px · 实例" x="18" y="18" width="538" height="223" />
+    <frame id="229:36439" name="弹窗 · 16 px 预览" x="46" y="1607" width="858" height="271">
+      <instance id="229:36440" name="弹窗 · 16 px · 实例" x="18" y="18" width="538" height="235" />
     </frame>
   </frame>
   <frame id="229:36238" name="组件圆角 · Component rules" x="1090" y="80" width="1150" height="2238">

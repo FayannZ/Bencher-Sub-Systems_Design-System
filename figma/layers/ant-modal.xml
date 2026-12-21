@@ -26,10 +26,10 @@
         <symbol id="2:81676" name="Mask=True, Blur=False" x="20" y="1064" width="1440" height="1024" />
         <symbol id="2:81677" name="Mask=False, Blur=False" x="20" y="2108" width="1440" height="1024" />
       </frame>
-      <frame id="2:81678" name=".Modal Base" x="1640" y="80" width="586" height="680">
-        <symbol id="2:81679" name="Dialog=False, Full Content=False" x="24" y="24" width="538" height="223" />
-        <symbol id="2:81687" name="Dialog=True, Full Content=False" x="24" y="271" width="416" height="138" />
-        <symbol id="2:81689" name="Dialog=False, Full Content=True" x="24" y="433" width="538" height="223" />
+      <frame id="2:81678" name=".Modal Base" x="1640" y="80" width="586" height="704">
+        <symbol id="2:81679" name="Dialog=False, Full Content=False" x="24" y="24" width="538" height="235" />
+        <symbol id="2:81687" name="Dialog=True, Full Content=False" x="24" y="283" width="416" height="138" />
+        <symbol id="2:81689" name="Dialog=False, Full Content=True" x="24" y="445" width="538" height="235" />
       </frame>
       <frame id="2:81697" name=".Dialog" x="1640" y="840" width="456" height="652">
         <symbol id="2:81698" name="Type=confirm" x="20" y="20" width="416" height="138" />

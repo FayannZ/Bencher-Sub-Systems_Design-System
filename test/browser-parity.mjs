@@ -76,13 +76,32 @@ try {
     const errors = [];
     page.on("pageerror", e => errors.push(e.message));
     await page.addInitScript(data => { window.variants = data; }, variants);
-    await page.goto(pathToFileURL(join(dir, "index.html")).href + "#" + mode);
+    const url = pathToFileURL(join(dir, "index.html")).href;
+    const checkTitle = async (selector, id) => {
+      const actual = await page.locator(selector).evaluate(el => {
+        const s = getComputedStyle(el);
+        return [parseFloat(s.fontSize), parseFloat(s.lineHeight), Number(s.fontWeight)];
+      });
+      const modal = pages.get("modal");
+      const run = modal.firstText(modal.nodes.get(id));
+      assert.deepEqual(actual, [run.fontSize, run.lineHeight.value, run.fontName.variationSettings.wght], selector);
+    };
+    await page.goto(url + "?confirm#" + mode);
+    await checkTitle(".wt-modal-confirm-title", "2:81704");
+    const offset = await page.locator(".wt-modal-confirm-body > .anticon").evaluate(el =>
+      parseFloat(getComputedStyle(el).marginTop) + el.offsetHeight / 2);
+    assert.equal(offset, nodeValue("modal", "2:81704") / 2);
+    await page.goto(url + "#" + mode);
     await page.locator("[data-id]").last().waitFor({ state: "attached" });
     await page.waitForFunction(() => !document.querySelector("[data-bencher-loading]"));
     const primary = page.locator("#brand-primary");
     const input = primary.locator("input.ant-input");
     // The open Modal example also requests focus on mount.
     await page.waitForFunction(() => document.documentElement.dataset.modalReady === "true");
+    await checkTitle(".ant-modal-title", "2:81681");
+    const header = await page.locator(".ant-modal-header").evaluate(el =>
+      el.offsetHeight + parseFloat(getComputedStyle(el).marginBottom));
+    assert.equal(header, nodeValue("modal", "2:81680"));
     await input.focus();
     const swatches = JSON.parse(readFileSync("tokens/brand.json"));
     const modeId = swatches.collection.modes.find(m => m.name.toLowerCase() === mode).modeId;
