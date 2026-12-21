@@ -30,7 +30,23 @@ export function designPage(slug) {
 const sizes = { small: "SM", middle: "", large: "LG" };
 const buttons = designPage("ant-button");
 const tabs = designPage("ant-tabs");
-export const metrics = { Button: {}, Tabs: {} };
+// The new navigation artwork does not use the generic Ant token table's text size.
+// Measure both themes and all 48 item variants, excluding nested extra/tag glyphs.
+const menu = designPage("ant-menu");
+const menuSizes = { normal: new Set(), alternate: new Set() };
+for (const theme of ["Light", "Dark"]) {
+  const family = menu.components.find(c => c.name === ".Menu item - " + theme);
+  for (const { id, values: v } of family.variants) {
+    const title = menu.children.get(id).find(n => n.name === "submenu-title");
+    const slot = menu.children.get(title.id).find(n => n.name === "Icon");
+    if (!slot || slot.width !== slot.height) throw Error("Missing or non-square menu icon " + id);
+    const normal = v.State === "default" && v.Danger === "False" && v.Disabled === "False";
+    menuSizes[normal ? "normal" : "alternate"].add(slot.width);
+  }
+}
+if (menuSizes.normal.size !== 1 || menuSizes.alternate.size !== 1) throw Error("Inconsistent menu state icon sizes");
+export const [menuAlternateIcon] = menuSizes.alternate;
+export const metrics = { Button: {}, Tabs: {}, Menu: { iconSize: [...menuSizes.normal][0] } };
 export const buttonSizes = {};
 function icons(node) {
   const slots = buttons.children.get(node.id).filter(n => n.type === "INSTANCE" && n.name === "Icon");

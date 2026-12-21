@@ -1840,7 +1840,7 @@
       "name": "shell/top",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "页面内容起始留白 · 24 px。主内容区顶部至第一项，不含系统安全区或固定栏高度。",
+      "description": "页面内容起始留白 · 28 px。主内容区顶部至第一项，不含系统安全区或固定栏高度。",
       "scopes": [
         "GAP"
       ],
@@ -1850,7 +1850,7 @@
       "valuesByMode": {
         "162:1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:162:774"
+          "id": "VariableID:162:775"
         }
       }
     },
@@ -2480,7 +2480,7 @@
       "name": "grid/margin",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "桌面页面左右边距 · 24 px。视口宽度 ≥ 992 px，页面左右各 24 px。",
+      "description": "桌面页面左右边距 · 28 px。视口宽度 ≥ 992 px，页面左右各 28 px。",
       "scopes": [
         "GAP"
       ],
@@ -2490,7 +2490,7 @@
       "valuesByMode": {
         "162:1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:162:774"
+          "id": "VariableID:162:775"
         }
       }
     },

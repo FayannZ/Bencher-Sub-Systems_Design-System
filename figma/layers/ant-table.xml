@@ -268,4 +268,120 @@
       </frame>
     </frame>
   </section>
+  <frame id="485:178715" name="Table / 表头配色对比 · WS 浅色模式" x="6558" y="1550" width="1120" height="612">
+    <frame id="485:178716" name="表头 / Table" x="32" y="32" width="1056" height="32">
+      <text id="485:178717" name="表头配色对比" x="0" y="0" width="132" height="32" />
+      <text id="485:178718" name="主框  #FAFBFC      /      表身  #FFFFFF" x="818" y="4" width="238" height="24" />
+    </frame>
+    <frame id="485:180126" name="更新前" x="32" y="96" width="1056" height="226">
+      <frame id="485:180127" name="表头配色" x="0" y="0" width="1056" height="24">
+        <text id="485:180128" name="更新前" x="0" y="0" width="51" height="24" />
+        <text id="485:180129" name="表头  #FAFAFA      分隔线  #F0F0F0" x="67" y="0" width="222" height="24" />
+      </frame>
+      <frame id="485:180134" name="题目列表" x="0" y="40" width="1056" height="92">
+        <frame id="485:180135" name="表头" x="0" y="0" width="1056" height="46">
+          <instance id="485:180136" name="题号" x="0" y="0" width="200" height="46" />
+          <instance id="485:180137" name="分类" x="200" y="0" width="182" height="46" />
+          <instance id="485:180138" name="状态" x="382" y="0" width="110" height="46" />
+          <instance id="485:180139" name="质检归属" x="492" y="0" width="126" height="46" />
+          <instance id="485:180140" name="复核归属" x="618" y="0" width="126" height="46" />
+          <instance id="485:180141" name="更新时间" x="744" y="0" width="212" height="46" />
+          <instance id="485:180142" name="操作" x="956" y="0" width="100" height="46" />
+        </frame>
+        <frame id="485:180143" name="数据行" x="0" y="46" width="1056" height="46">
+          <instance id="485:180144" name="1796718998684694052" x="0" y="0" width="200" height="46" />
+          <instance id="485:180145" name="营销增长与产业化" x="200" y="0" width="182" height="46" />
+          <instance id="485:180146" name="待质检" x="382" y="0" width="110" height="46" />
+          <instance id="485:180147" name="未认领" x="492" y="0" width="126" height="46" />
+          <instance id="485:180148" name="未认领" x="618" y="0" width="126" height="46" />
+          <instance id="485:180149" name="2026/12/21 14:56" x="744" y="0" width="212" height="46" />
+          <instance id="485:180150" name="详情" x="956" y="0" width="100" height="46" />
+        </frame>
+      </frame>
+      <frame id="485:180151" name="表头状态" x="0" y="148" width="1056" height="78">
+        <frame id="485:180152" name="默认" x="0" y="0" width="336" height="78">
+          <frame id="485:180153" name="状态与色值" x="0" y="0" width="336" height="24">
+            <text id="485:180154" name="默认" x="0" y="0" width="28" height="24" />
+            <text id="485:180155" name="#FAFAFA" x="277" y="0" width="59" height="24" />
+          </frame>
+          <frame id="485:180156" name="排序列" x="0" y="32" width="336" height="46">
+            <instance id="485:180157" name="更新时间" x="0" y="0" width="336" height="46" />
+          </frame>
+        </frame>
+        <frame id="485:180158" name="悬停" x="360" y="0" width="336" height="78">
+          <frame id="485:180159" name="状态与色值" x="0" y="0" width="336" height="24">
+            <text id="485:180160" name="悬停" x="0" y="0" width="28" height="24" />
+            <text id="485:180161" name="#F0F0F0" x="276" y="0" width="60" height="24" />
+          </frame>
+          <frame id="485:180162" name="排序列" x="0" y="32" width="336" height="46">
+            <instance id="485:180163" name="更新时间" x="0" y="0" width="336" height="46" />
+          </frame>
+        </frame>
+        <frame id="485:180164" name="排序激活" x="720" y="0" width="336" height="78">
+          <frame id="485:180165" name="状态与色值" x="0" y="0" width="336" height="24">
+            <text id="485:180166" name="排序激活" x="0" y="0" width="56" height="24" />
+            <text id="485:180167" name="#F0F0F0" x="276" y="0" width="60" height="24" />
+          </frame>
+          <frame id="485:180168" name="排序列" x="0" y="32" width="336" height="46">
+            <instance id="485:180169" name="更新时间" x="0" y="0" width="336" height="46" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="485:180130" name="更新后" x="32" y="354" width="1056" height="226">
+      <frame id="485:180131" name="表头配色" x="0" y="0" width="1056" height="24">
+        <text id="485:180132" name="更新后" x="0" y="0" width="51" height="24" />
+        <text id="485:180133" name="表头  #E9EDF3      分隔线  #C8D1DE" x="67" y="0" width="229" height="24" />
+      </frame>
+      <frame id="485:178719" name="题目列表" x="0" y="40" width="1056" height="92">
+        <frame id="485:178720" name="表头" x="0" y="0" width="1056" height="46">
+          <instance id="485:178721" name="题号" x="0" y="0" width="200" height="46" />
+          <instance id="485:178842" name="分类" x="200" y="0" width="182" height="46" />
+          <instance id="485:178963" name="状态" x="382" y="0" width="110" height="46" />
+          <instance id="485:179084" name="质检归属" x="492" y="0" width="126" height="46" />
+          <instance id="485:179205" name="复核归属" x="618" y="0" width="126" height="46" />
+          <instance id="485:179326" name="更新时间" x="744" y="0" width="212" height="46" />
+          <instance id="485:179447" name="操作" x="956" y="0" width="100" height="46" />
+        </frame>
+        <frame id="485:179568" name="数据行" x="0" y="46" width="1056" height="46">
+          <instance id="485:179569" name="1796718998684694052" x="0" y="0" width="200" height="46" />
+          <instance id="485:179573" name="营销增长与产业化" x="200" y="0" width="182" height="46" />
+          <instance id="485:179577" name="待质检" x="382" y="0" width="110" height="46" />
+          <instance id="485:179581" name="未认领" x="492" y="0" width="126" height="46" />
+          <instance id="485:179585" name="未认领" x="618" y="0" width="126" height="46" />
+          <instance id="485:179589" name="2026/12/21 14:56" x="744" y="0" width="212" height="46" />
+          <instance id="485:179593" name="详情" x="956" y="0" width="100" height="46" />
+        </frame>
+      </frame>
+      <frame id="485:179597" name="表头状态" x="0" y="148" width="1056" height="78">
+        <frame id="485:179598" name="默认" x="0" y="0" width="336" height="78">
+          <frame id="485:179599" name="状态与色值" x="0" y="0" width="336" height="24">
+            <text id="485:179600" name="默认" x="0" y="0" width="28" height="24" />
+            <text id="485:179601" name="#E9EDF3" x="274" y="0" width="62" height="24" />
+          </frame>
+          <frame id="485:179602" name="排序列" x="0" y="32" width="336" height="46">
+            <instance id="485:179603" name="更新时间" x="0" y="0" width="336" height="46" />
+          </frame>
+        </frame>
+        <frame id="485:179724" name="悬停" x="360" y="0" width="336" height="78">
+          <frame id="485:179725" name="状态与色值" x="0" y="0" width="336" height="24">
+            <text id="485:179726" name="悬停" x="0" y="0" width="28" height="24" />
+            <text id="485:179727" name="#DFE6EF" x="275" y="0" width="61" height="24" />
+          </frame>
+          <frame id="485:179728" name="排序列" x="0" y="32" width="336" height="46">
+            <instance id="485:179729" name="更新时间" x="0" y="0" width="336" height="46" />
+          </frame>
+        </frame>
+        <frame id="485:179850" name="排序激活" x="720" y="0" width="336" height="78">
+          <frame id="485:179851" name="状态与色值" x="0" y="0" width="336" height="24">
+            <text id="485:179852" name="排序激活" x="0" y="0" width="56" height="24" />
+            <text id="485:179853" name="#D3DFEE" x="273" y="0" width="63" height="24" />
+          </frame>
+          <frame id="485:179854" name="排序列" x="0" y="32" width="336" height="46">
+            <instance id="485:179855" name="更新时间" x="0" y="0" width="336" height="46" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
 </canvas>

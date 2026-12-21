@@ -6,8 +6,9 @@ const card = read("tokens/card");
 const fonts = read("tokens/typography");
 const radius = read("tokens/radius");
 const spacing = read("tokens/spacing");
+const workspace = read("tokens/workspace");
 const variables = new Map();
-for (const set of [brand, card, fonts, radius, spacing]) {
+for (const set of [brand, card, fonts, radius, spacing, workspace]) {
   for (const v of set.variables) {
     const collection = set.collection ?? set.collections.find(c => c.id === v.collection);
     variables.set(v.id, { ...v, collection });
@@ -31,6 +32,8 @@ function resolve(v, mode, path = []) {
   return v.type === "COLOR" ? color(value) : value;
 }
 function name(v) {
+  // Figma reuses --rail-width for two different states. Give each atom a stable name.
+  if (v.name.startsWith("rail/")) return "--ws-" + v.name.replace("/", "-");
   const radiusKey = { borderRadiusXL: "xl", borderRadiusXXL: "xxl" }[v.name];
   if (radiusKey) return "--ws-radius-" + radiusKey;
   return v.codeSyntax.WEB?.match(/^var\((--[\w-]+)\)$/)?.[1] ?? "--bencher-" + v.name.replaceAll("/", "-");
@@ -43,22 +46,28 @@ function cssValue(v, mode) {
   if (value.type === "VARIABLE_ALIAS") return ref(value.id);
   if (v.type === "COLOR") return color(value);
   if (v.type === "STRING") return JSON.stringify(value);
-  if (v.name.startsWith("fontWeight/")) return String(value);
+  if (v.name.startsWith("fontWeight/") || v.name === "filterRow/minCount") return String(value);
   const unit = v.name.endsWith("-ms") ? "ms" : v.name === "hero/trail-limit" ? "" : "px";
   return value + unit;
 }
 export const buttonRadius = resolve(radius.variables.find(v => v.name === "Button/borderRadiusLG"));
 export const brandValue = (key, mode) => resolve(brand.variables.find(v => v.name === key), mode);
 export const cardValue = (key, mode) => resolve(card.variables.find(v => v.name === key), mode);
+export const workspaceValue = key => resolve(workspace.variables.find(v => v.name === key), "Light");
 const families = ["English", "Chinese"].map(lang => resolve(fonts.variables.find(v => v.name === "fontFamily/" + lang)));
 export const fontStack = families.map(f => JSON.stringify(f)).join(", ") + ", sans-serif";
 
 function theme(mode) {
   const selector = mode === "Dark" ? '[data-bencher-theme="dark"]' : ':root, [data-bencher-theme="light"]';
   const lines = [];
-  for (const v of [...brand.variables, ...fonts.variables, ...card.variables]) {
+  for (const v of [...brand.variables, ...fonts.variables, ...card.variables, ...workspace.variables,
+    ...radius.variables.filter(v => ["borderRadiusMD", "Select/borderRadius", "Menu/itemBorderRadius"].includes(v.name))]) {
     resolve(v, mode);
     lines.push("  " + name(v) + ": " + cssValue(v, mode) + ";");
+    // Preserve the publisher's semantic name as well as Figma's WEB syntax.
+    const stable = "--bencher-" + v.name.replaceAll("/", "-");
+    if (stable !== name(v) && (brand.variables.includes(v) || fonts.variables.includes(v)))
+      lines.push("  " + stable + ": " + ref(v.id) + ";");
   }
   lines.push("  --ws-button-radius-lg: " + buttonRadius + "px;");
   for (const v of fonts.variables.filter(v => v.name.startsWith("fontStyle/Marketing/"))) {

@@ -1,5 +1,5 @@
 <canvas id="2:5" name="08 · 变量与设计令牌 Variables &amp; tokens" x="0" y="0" width="0" height="0">
-  <frame id="2:27573" name="Map" x="3100" y="0" width="1350" height="11843">
+  <frame id="2:27573" name="Map" x="3100" y="0" width="1350" height="11923">
     <frame id="2:27574" name="Header" x="100" y="100" width="1150" height="44">
       <frame id="2:27575" name="map" x="0" y="0" width="383.3333435058594" height="44">
         <text id="2:27576" name="map" x="16" y="12" width="30" height="20" />
@@ -11,7 +11,7 @@
         <text id="2:27580" name="Dark" x="16" y="12" width="32" height="20" />
       </frame>
     </frame>
-    <frame id="2:27581" name="default" x="100" y="160" width="1150" height="7881">
+    <frame id="2:27581" name="default" x="100" y="160" width="1150" height="7961">
       <frame id="2:27582" name="default" x="0" y="0" width="1150" height="1" />
       <frame id="2:27583" name="colorPrimaryBg" x="0" y="1" width="1150" height="80">
         <frame id="2:27584" name="colorPrimaryBg" x="0" y="0" width="383.3333435058594" height="80">
@@ -2403,7 +2403,27 @@
           <text id="2:29237" name="6" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29238" name="borderRadiusLG" x="0" y="5697" width="1150" height="80">
+      <frame id="442:53569" name="borderRadiusMD" x="0" y="5697" width="1150" height="80">
+        <frame id="442:53570" name="borderRadiusMD" x="0" y="0" width="383.3333435058594" height="80">
+          <frame id="442:53571" name="borderRadiusMD" x="16" y="12" width="351.3333435058594" height="20">
+            <frame id="442:53572" name="Frame" x="0" y="2" width="16" height="16">
+              <vector id="442:53573" name="Vector" x="5" y="5" width="6" height="6" />
+              <vector id="442:53574" name="Vector" x="2" y="2" width="12" height="12" />
+            </frame>
+            <text id="442:53575" name="borderRadiusMD" x="28" y="0" width="114" height="20" />
+          </frame>
+          <frame id="442:53576" name="Vertical and inline menu items use this radius across all states." x="16" y="36" width="351.3333435058594" height="32">
+            <text id="442:53577" name="Vertical and inline menu items use this radius across all states." x="28" y="0" width="323.3333435058594" height="32" />
+          </frame>
+        </frame>
+        <frame id="442:53578" name="12" x="383.3333435058594" y="0" width="383.33331298828125" height="80">
+          <text id="442:53579" name="12" x="16" y="12" width="17" height="20" />
+        </frame>
+        <frame id="442:53580" name="12" x="766.6666259765625" y="0" width="383.33331298828125" height="80">
+          <text id="442:53581" name="12" x="16" y="12" width="17" height="20" />
+        </frame>
+      </frame>
+      <frame id="2:29238" name="borderRadiusLG" x="0" y="5777" width="1150" height="80">
         <frame id="2:29239" name="borderRadiusLG" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29240" name="borderRadiusLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29241" name="Frame" x="0" y="2" width="16" height="16">
@@ -2423,7 +2443,7 @@
           <text id="2:29250" name="16" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29251" name="borderRadiusXL" x="0" y="5777" width="1150" height="64">
+      <frame id="2:29251" name="borderRadiusXL" x="0" y="5857" width="1150" height="64">
         <frame id="2:29252" name="borderRadiusXL" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29253" name="borderRadiusXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29254" name="Frame" x="0" y="2" width="16" height="16">
@@ -2443,7 +2463,7 @@
           <text id="2:29263" name="20" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29264" name="borderRadiusXXL" x="0" y="5841" width="1150" height="80">
+      <frame id="2:29264" name="borderRadiusXXL" x="0" y="5921" width="1150" height="80">
         <frame id="2:29265" name="borderRadiusXXL" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29266" name="borderRadiusXXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29267" name="Frame" x="0" y="2" width="16" height="16">
@@ -2463,7 +2483,7 @@
           <text id="2:29276" name="24" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29277" name="borderRadiusOuter" x="0" y="5921" width="1150" height="64">
+      <frame id="2:29277" name="borderRadiusOuter" x="0" y="6001" width="1150" height="64">
         <frame id="2:29278" name="borderRadiusOuter" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29279" name="borderRadiusOuter" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29280" name="Frame" x="0" y="2" width="16" height="16">
@@ -2483,7 +2503,7 @@
           <text id="2:29289" name="borderRadiusSM" x="16" y="12" width="111" height="20" />
         </frame>
       </frame>
-      <frame id="2:29290" name="colorWhite" x="0" y="5985" width="1150" height="64">
+      <frame id="2:29290" name="colorWhite" x="0" y="6065" width="1150" height="64">
         <frame id="2:29291" name="colorWhite" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29292" name="colorWhite" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29293" name="Frame" x="0" y="2" width="16" height="16">
@@ -2514,7 +2534,7 @@
           <text id="2:29311" name="#ffffff" x="48" y="12" width="40" height="20" />
         </frame>
       </frame>
-      <frame id="2:29312" name="colorBlack" x="0" y="6049" width="1150" height="44">
+      <frame id="2:29312" name="colorBlack" x="0" y="6129" width="1150" height="44">
         <frame id="2:29313" name="colorBlack" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29314" name="colorBlack" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29315" name="Frame" x="0" y="2" width="16" height="16">
@@ -2542,7 +2562,7 @@
           <text id="2:29331" name="#000000" x="48" y="12" width="60" height="20" />
         </frame>
       </frame>
-      <frame id="2:29332" name="fontSizeXL" x="0" y="6093" width="1150" height="64">
+      <frame id="2:29332" name="fontSizeXL" x="0" y="6173" width="1150" height="64">
         <frame id="2:29333" name="fontSizeXL" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29334" name="fontSizeXL" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29335" name="Frame" x="0" y="2" width="16" height="16">
@@ -2562,7 +2582,7 @@
           <text id="2:29344" name="20" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29345" name="fontSizeLG" x="0" y="6157" width="1150" height="64">
+      <frame id="2:29345" name="fontSizeLG" x="0" y="6237" width="1150" height="64">
         <frame id="2:29346" name="fontSizeLG" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29347" name="fontSizeLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29348" name="Frame" x="0" y="2" width="16" height="16">
@@ -2582,7 +2602,7 @@
           <text id="2:29357" name="16" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29358" name="fontSizeSM" x="0" y="6221" width="1150" height="64">
+      <frame id="2:29358" name="fontSizeSM" x="0" y="6301" width="1150" height="64">
         <frame id="2:29359" name="fontSizeSM" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29360" name="fontSizeSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29361" name="Frame" x="0" y="2" width="16" height="16">
@@ -2602,7 +2622,7 @@
           <text id="2:29370" name="12" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29371" name="fontSizeXS" x="0" y="6285" width="1150" height="64">
+      <frame id="2:29371" name="fontSizeXS" x="0" y="6365" width="1150" height="64">
         <frame id="2:29372" name="fontSizeXS" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29373" name="fontSizeXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29374" name="Frame" x="0" y="2" width="16" height="16">
@@ -2622,7 +2642,7 @@
           <text id="2:29383" name="11" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29384" name="fontSizeXXS" x="0" y="6349" width="1150" height="64">
+      <frame id="2:29384" name="fontSizeXXS" x="0" y="6429" width="1150" height="64">
         <frame id="2:29385" name="fontSizeXXS" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29386" name="fontSizeXXS" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29387" name="Frame" x="0" y="2" width="16" height="16">
@@ -2642,7 +2662,7 @@
           <text id="2:29396" name="10" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29397" name="fontSizeHeading1" x="0" y="6413" width="1150" height="64">
+      <frame id="2:29397" name="fontSizeHeading1" x="0" y="6493" width="1150" height="64">
         <frame id="2:29398" name="fontSizeHeading1" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29399" name="fontSizeHeading1" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29400" name="Frame" x="0" y="2" width="16" height="16">
@@ -2662,7 +2682,7 @@
           <text id="2:29409" name="28" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29410" name="fontSizeHeading2" x="0" y="6477" width="1150" height="64">
+      <frame id="2:29410" name="fontSizeHeading2" x="0" y="6557" width="1150" height="64">
         <frame id="2:29411" name="fontSizeHeading2" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29412" name="fontSizeHeading2" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29413" name="Frame" x="0" y="2" width="16" height="16">
@@ -2682,7 +2702,7 @@
           <text id="2:29422" name="26" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29423" name="fontSizeHeading3" x="0" y="6541" width="1150" height="64">
+      <frame id="2:29423" name="fontSizeHeading3" x="0" y="6621" width="1150" height="64">
         <frame id="2:29424" name="fontSizeHeading3" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29425" name="fontSizeHeading3" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29426" name="Frame" x="0" y="2" width="16" height="16">
@@ -2702,7 +2722,7 @@
           <text id="2:29435" name="24" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29436" name="fontSizeHeading4" x="0" y="6605" width="1150" height="64">
+      <frame id="2:29436" name="fontSizeHeading4" x="0" y="6685" width="1150" height="64">
         <frame id="2:29437" name="fontSizeHeading4" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29438" name="fontSizeHeading4" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29439" name="Frame" x="0" y="2" width="16" height="16">
@@ -2722,7 +2742,7 @@
           <text id="2:29448" name="18" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29449" name="fontSizeHeading5" x="0" y="6669" width="1150" height="64">
+      <frame id="2:29449" name="fontSizeHeading5" x="0" y="6749" width="1150" height="64">
         <frame id="2:29450" name="fontSizeHeading5" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29451" name="fontSizeHeading5" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29452" name="Frame" x="0" y="2" width="16" height="16">
@@ -2742,7 +2762,7 @@
           <text id="2:29461" name="16" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29462" name="lineHeight" x="0" y="6733" width="1150" height="64">
+      <frame id="2:29462" name="lineHeight" x="0" y="6813" width="1150" height="64">
         <frame id="2:29463" name="lineHeight" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29464" name="lineHeight" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29465" name="Frame" x="0" y="2" width="16" height="16">
@@ -2762,7 +2782,7 @@
           <text id="2:29474" name="1.5709999799728394" x="16" y="12" width="153" height="20" />
         </frame>
       </frame>
-      <frame id="2:29475" name="lineHeightLG" x="0" y="6797" width="1150" height="64">
+      <frame id="2:29475" name="lineHeightLG" x="0" y="6877" width="1150" height="64">
         <frame id="2:29476" name="lineHeightLG" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29477" name="lineHeightLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29478" name="Frame" x="0" y="2" width="16" height="16">
@@ -2782,7 +2802,7 @@
           <text id="2:29487" name="1.5" x="16" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:29488" name="lineHeightSM" x="0" y="6861" width="1150" height="64">
+      <frame id="2:29488" name="lineHeightSM" x="0" y="6941" width="1150" height="64">
         <frame id="2:29489" name="lineHeightSM" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29490" name="lineHeightSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29491" name="Frame" x="0" y="2" width="16" height="16">
@@ -2802,7 +2822,7 @@
           <text id="2:29500" name="1.6666666269302368" x="16" y="12" width="153" height="20" />
         </frame>
       </frame>
-      <frame id="2:29501" name="lineHeightHeading1" x="0" y="6925" width="1150" height="64">
+      <frame id="2:29501" name="lineHeightHeading1" x="0" y="7005" width="1150" height="64">
         <frame id="2:29502" name="lineHeightHeading1" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29503" name="lineHeightHeading1" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29504" name="Frame" x="0" y="2" width="16" height="16">
@@ -2822,7 +2842,7 @@
           <text id="2:29513" name="1.4285714285714286" x="16" y="12" width="153" height="20" />
         </frame>
       </frame>
-      <frame id="2:29514" name="lineHeightHeading2" x="0" y="6989" width="1150" height="64">
+      <frame id="2:29514" name="lineHeightHeading2" x="0" y="7069" width="1150" height="64">
         <frame id="2:29515" name="lineHeightHeading2" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29516" name="lineHeightHeading2" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29517" name="Frame" x="0" y="2" width="16" height="16">
@@ -2842,7 +2862,7 @@
           <text id="2:29526" name="1.3846153846153846" x="16" y="12" width="153" height="20" />
         </frame>
       </frame>
-      <frame id="2:29527" name="lineHeightHeading3" x="0" y="7053" width="1150" height="64">
+      <frame id="2:29527" name="lineHeightHeading3" x="0" y="7133" width="1150" height="64">
         <frame id="2:29528" name="lineHeightHeading3" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29529" name="lineHeightHeading3" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29530" name="Frame" x="0" y="2" width="16" height="16">
@@ -2862,7 +2882,7 @@
           <text id="2:29539" name="1.3329999446868896" x="16" y="12" width="153" height="20" />
         </frame>
       </frame>
-      <frame id="2:29540" name="lineHeightHeading4" x="0" y="7117" width="1150" height="64">
+      <frame id="2:29540" name="lineHeightHeading4" x="0" y="7197" width="1150" height="64">
         <frame id="2:29541" name="lineHeightHeading4" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29542" name="lineHeightHeading4" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29543" name="Frame" x="0" y="2" width="16" height="16">
@@ -2882,7 +2902,7 @@
           <text id="2:29552" name="1.5555555555555556" x="16" y="12" width="153" height="20" />
         </frame>
       </frame>
-      <frame id="2:29553" name="lineHeightHeading5" x="0" y="7181" width="1150" height="64">
+      <frame id="2:29553" name="lineHeightHeading5" x="0" y="7261" width="1150" height="64">
         <frame id="2:29554" name="lineHeightHeading5" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:29555" name="lineHeightHeading5" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29556" name="Frame" x="0" y="2" width="16" height="16">
@@ -2902,7 +2922,7 @@
           <text id="2:29565" name="1.5" x="16" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:29566" name="lineWidthBold" x="0" y="7245" width="1150" height="44">
+      <frame id="2:29566" name="lineWidthBold" x="0" y="7325" width="1150" height="44">
         <frame id="2:29567" name="lineWidthBold" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29568" name="lineWidthBold" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29569" name="Frame" x="0" y="2" width="16" height="16">
@@ -2919,7 +2939,7 @@
           <text id="2:29576" name="2" x="16" y="12" width="9" height="20" />
         </frame>
       </frame>
-      <frame id="2:29577" name="borderRadiusFull" x="0" y="7289" width="1150" height="44">
+      <frame id="2:29577" name="borderRadiusFull" x="0" y="7369" width="1150" height="44">
         <frame id="2:29578" name="borderRadiusFull" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29579" name="borderRadiusFull" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29580" name="Frame" x="0" y="2" width="16" height="16">
@@ -2936,7 +2956,7 @@
           <text id="2:29587" name="9999" x="16" y="12" width="34" height="20" />
         </frame>
       </frame>
-      <frame id="2:29588" name="colorFillContrast" x="0" y="7333" width="1150" height="96">
+      <frame id="2:29588" name="colorFillContrast" x="0" y="7413" width="1150" height="96">
         <frame id="2:29589" name="colorFillContrast" x="0" y="0" width="383.3333435058594" height="96">
           <frame id="2:29590" name="colorFillContrast" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29591" name="Frame" x="0" y="2" width="16" height="16">
@@ -2969,7 +2989,7 @@
           <text id="2:29611" name="30%" x="120" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:29612" name="colorBgBlur" x="0" y="7429" width="1150" height="80">
+      <frame id="2:29612" name="colorBgBlur" x="0" y="7509" width="1150" height="80">
         <frame id="2:29613" name="colorBgBlur" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29614" name="colorBgBlur" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29615" name="Frame" x="0" y="2" width="16" height="16">
@@ -3002,7 +3022,7 @@
           <text id="2:29635" name="0%" x="120" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29636" name="transparent" x="0" y="7509" width="1150" height="44">
+      <frame id="2:29636" name="transparent" x="0" y="7589" width="1150" height="44">
         <frame id="2:29637" name="transparent" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29638" name="transparent" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29639" name="Frame" x="0" y="2" width="16" height="16">
@@ -3032,7 +3052,7 @@
           <text id="2:29657" name="0%" x="115" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:29658" name="colorBgSolid" x="0" y="7553" width="1150" height="80">
+      <frame id="2:29658" name="colorBgSolid" x="0" y="7633" width="1150" height="80">
         <frame id="2:29659" name="colorBgSolid" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29660" name="colorBgSolid" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29661" name="Frame" x="0" y="2" width="16" height="16">
@@ -3066,7 +3086,7 @@
           <text id="2:29681" name="95%" x="100" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:29682" name="colorBgSolidHover" x="0" y="7633" width="1150" height="80">
+      <frame id="2:29682" name="colorBgSolidHover" x="0" y="7713" width="1150" height="80">
         <frame id="2:29683" name="colorBgSolidHover" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29684" name="colorBgSolidHover" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29685" name="Frame" x="0" y="2" width="16" height="16">
@@ -3098,7 +3118,7 @@
           <text id="2:29704" name="#ffffff" x="48" y="12" width="40" height="20" />
         </frame>
       </frame>
-      <frame id="2:29705" name="colorBgSolidActive" x="0" y="7713" width="1150" height="80">
+      <frame id="2:29705" name="colorBgSolidActive" x="0" y="7793" width="1150" height="80">
         <frame id="2:29706" name="colorBgSolidActive" x="0" y="0" width="383.3333435058594" height="80">
           <frame id="2:29707" name="colorBgSolidActive" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29708" name="Frame" x="0" y="2" width="16" height="16">
@@ -3131,7 +3151,7 @@
           <text id="2:29728" name="90%" x="120" y="12" width="26" height="20" />
         </frame>
       </frame>
-      <frame id="2:29729" name="colorErrorBgFilledHover" x="0" y="7793" width="1150" height="44">
+      <frame id="2:29729" name="colorErrorBgFilledHover" x="0" y="7873" width="1150" height="44">
         <frame id="2:29730" name="colorErrorBgFilledHover" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29731" name="colorErrorBgFilledHover" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29732" name="Frame" x="0" y="2" width="16" height="16">
@@ -3159,7 +3179,7 @@
           <text id="2:29748" name="#441e1f" x="48" y="12" width="54" height="20" />
         </frame>
       </frame>
-      <frame id="2:29749" name="colorErrorBgActive" x="0" y="7837" width="1150" height="44">
+      <frame id="2:29749" name="colorErrorBgActive" x="0" y="7917" width="1150" height="44">
         <frame id="2:29750" name="colorErrorBgActive" x="0" y="0" width="383.3333435058594" height="44">
           <frame id="2:29751" name="colorErrorBgActive" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:29752" name="Frame" x="0" y="2" width="16" height="16">
@@ -3188,7 +3208,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="104:844" name="Lucide · Icon Map" x="100" y="8057" width="1150" height="3686">
+    <frame id="104:844" name="Lucide · Icon Map" x="100" y="8137" width="1150" height="3686">
       <text id="104:845" name="Title" x="0" y="0" width="1120" height="34" />
       <text id="104:846" name="Usage" x="0" y="34" width="1100" height="18" />
       <frame id="105:179879" name="完整图标库" x="0" y="52" width="1150" height="50">
@@ -9860,7 +9880,7 @@
       </frame>
     </frame>
   </frame>
-  <frame id="2:33431" name="Components" x="6200" y="0" width="1350" height="44781">
+  <frame id="2:33431" name="Components" x="6200" y="0" width="1350" height="44845">
     <frame id="2:33432" name="Header" x="100" y="100" width="1150" height="44">
       <frame id="2:33433" name="components" x="0" y="0" width="383.3333435058594" height="44">
         <text id="2:33434" name="components" x="16" y="12" width="85" height="20" />
@@ -13285,14 +13305,14 @@
             <text id="2:35684" name="Radius of menu item" x="28" y="0" width="323.3333435058594" height="16" />
           </frame>
         </frame>
-        <frame id="2:35685" name="borderRadiusLG" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
-          <frame id="2:35686" name="borderRadiusLG" x="16" y="12" width="120" height="20">
-            <text id="2:35687" name="borderRadiusLG" x="6" y="0" width="108" height="20" />
+        <frame id="2:35685" name="borderRadiusMD" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
+          <frame id="2:35686" name="borderRadiusMD" x="16" y="12" width="124" height="20">
+            <text id="2:35687" name="borderRadiusMD" x="6" y="0" width="112" height="20" />
           </frame>
         </frame>
-        <frame id="2:35688" name="borderRadiusLG" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
-          <frame id="2:35689" name="borderRadiusLG" x="16" y="12" width="120" height="20">
-            <text id="2:35690" name="borderRadiusLG" x="6" y="0" width="108" height="20" />
+        <frame id="2:35688" name="borderRadiusMD" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
+          <frame id="2:35689" name="borderRadiusMD" x="16" y="12" width="124" height="20">
+            <text id="2:35690" name="borderRadiusMD" x="6" y="0" width="112" height="20" />
           </frame>
         </frame>
       </frame>
@@ -19357,7 +19377,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:39695" name="Select" x="100" y="23073" width="1150" height="1568">
+    <frame id="2:39695" name="Select" x="100" y="23073" width="1150" height="1632">
       <frame id="2:39696" name="Select" x="0" y="0" width="1150" height="32">
         <text id="2:39697" name="Select" x="16" y="6" width="43" height="20" />
       </frame>
@@ -19433,7 +19453,31 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39746" name="Select/clearBg" x="0" y="160" width="1150" height="64">
+      <frame id="485:180111" name="Select/borderRadius" x="0" y="160" width="1150" height="64">
+        <frame id="485:180112" name="borderRadius" x="0" y="0" width="383.3333435058594" height="64">
+          <frame id="485:180113" name="borderRadius" x="16" y="12" width="351.3333435058594" height="20">
+            <frame id="485:180114" name="Frame" x="0" y="2" width="16" height="16">
+              <vector id="485:180115" name="Vector" x="5" y="5" width="6" height="6" />
+              <vector id="485:180116" name="Vector" x="2" y="2" width="12" height="12" />
+            </frame>
+            <text id="485:180117" name="borderRadius" x="28" y="0" width="91" height="20" />
+          </frame>
+          <frame id="485:180118" name="Default selector corner radius" x="16" y="36" width="351.3333435058594" height="16">
+            <text id="485:180119" name="Default selector corner radius (px)" x="28" y="0" width="323.3333435058594" height="16" />
+          </frame>
+        </frame>
+        <frame id="485:180120" name="borderRadius" x="383.3333435058594" y="0" width="383.33331298828125" height="64">
+          <frame id="485:180121" name="borderRadius" x="16" y="12" width="21" height="20">
+            <text id="485:180122" name="8" x="6" y="0" width="9" height="20" />
+          </frame>
+        </frame>
+        <frame id="485:180123" name="borderRadius" x="766.6666259765625" y="0" width="383.33331298828125" height="64">
+          <frame id="485:180124" name="borderRadius" x="16" y="12" width="21" height="20">
+            <text id="485:180125" name="8" x="6" y="0" width="9" height="20" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="2:39746" name="Select/clearBg" x="0" y="224" width="1150" height="64">
         <frame id="2:39747" name="clearBg" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39748" name="clearBg" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39749" name="Frame" x="0" y="2" width="16" height="16">
@@ -19468,7 +19512,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39770" name="Select/hoverBorderColor" x="0" y="224" width="1150" height="64">
+      <frame id="2:39770" name="Select/hoverBorderColor" x="0" y="288" width="1150" height="64">
         <frame id="2:39771" name="hoverBorderColor" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39772" name="hoverBorderColor" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39773" name="Frame" x="0" y="2" width="16" height="16">
@@ -19503,7 +19547,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39794" name="Select/multipleItemBg" x="0" y="288" width="1150" height="64">
+      <frame id="2:39794" name="Select/multipleItemBg" x="0" y="352" width="1150" height="64">
         <frame id="2:39795" name="multipleItemBg" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39796" name="multipleItemBg" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39797" name="Frame" x="0" y="2" width="16" height="16">
@@ -19538,7 +19582,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39818" name="Select/multipleItemBorderColor" x="0" y="352" width="1150" height="64">
+      <frame id="2:39818" name="Select/multipleItemBorderColor" x="0" y="416" width="1150" height="64">
         <frame id="2:39819" name="multipleItemBorderColor" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39820" name="multipleItemBorderColor" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39821" name="Frame" x="0" y="2" width="16" height="16">
@@ -19573,7 +19617,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39842" name="Select/multipleItemBorderColorDisabled" x="0" y="416" width="1150" height="64">
+      <frame id="2:39842" name="Select/multipleItemBorderColorDisabled" x="0" y="480" width="1150" height="64">
         <frame id="2:39843" name="multipleItemBorderColorDisabled" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39844" name="multipleItemBorderColorDisabled" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39845" name="Frame" x="0" y="2" width="16" height="16">
@@ -19608,7 +19652,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39866" name="Select/multipleItemColorDisabled" x="0" y="480" width="1150" height="64">
+      <frame id="2:39866" name="Select/multipleItemColorDisabled" x="0" y="544" width="1150" height="64">
         <frame id="2:39867" name="multipleItemColorDisabled" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39868" name="multipleItemColorDisabled" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39869" name="Frame" x="0" y="2" width="16" height="16">
@@ -19643,7 +19687,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39890" name="Select/multipleItemHeight" x="0" y="544" width="1150" height="64">
+      <frame id="2:39890" name="Select/multipleItemHeight" x="0" y="608" width="1150" height="64">
         <frame id="2:39891" name="multipleItemHeight" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39892" name="multipleItemHeight" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39893" name="Frame" x="0" y="2" width="16" height="16">
@@ -19663,7 +19707,7 @@
           <text id="2:39902" name="24" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:39903" name="Select/multipleItemHeightLG" x="0" y="608" width="1150" height="64">
+      <frame id="2:39903" name="Select/multipleItemHeightLG" x="0" y="672" width="1150" height="64">
         <frame id="2:39904" name="multipleItemHeightLG" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39905" name="multipleItemHeightLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39906" name="Frame" x="0" y="2" width="16" height="16">
@@ -19683,7 +19727,7 @@
           <text id="2:39915" name="32" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:39916" name="Select/multipleItemHeightSM" x="0" y="672" width="1150" height="64">
+      <frame id="2:39916" name="Select/multipleItemHeightSM" x="0" y="736" width="1150" height="64">
         <frame id="2:39917" name="multipleItemHeightSM" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39918" name="multipleItemHeightSM" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39919" name="Frame" x="0" y="2" width="16" height="16">
@@ -19703,7 +19747,7 @@
           <text id="2:39928" name="16" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:39929" name="Select/multipleSelectorBgDisabled" x="0" y="736" width="1150" height="64">
+      <frame id="2:39929" name="Select/multipleSelectorBgDisabled" x="0" y="800" width="1150" height="64">
         <frame id="2:39930" name="multipleSelectorBgDisabled" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39931" name="multipleSelectorBgDisabled" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39932" name="Frame" x="0" y="2" width="16" height="16">
@@ -19738,7 +19782,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39953" name="Select/optionActiveBg" x="0" y="800" width="1150" height="64">
+      <frame id="2:39953" name="Select/optionActiveBg" x="0" y="864" width="1150" height="64">
         <frame id="2:39954" name="optionActiveBg" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39955" name="optionActiveBg" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39956" name="Frame" x="0" y="2" width="16" height="16">
@@ -19773,7 +19817,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39977" name="Select/optionFontSize" x="0" y="864" width="1150" height="64">
+      <frame id="2:39977" name="Select/optionFontSize" x="0" y="928" width="1150" height="64">
         <frame id="2:39978" name="optionFontSize" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39979" name="optionFontSize" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39980" name="Frame" x="0" y="2" width="16" height="16">
@@ -19797,7 +19841,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:39992" name="Select/optionHeight" x="0" y="928" width="1150" height="64">
+      <frame id="2:39992" name="Select/optionHeight" x="0" y="992" width="1150" height="64">
         <frame id="2:39993" name="optionHeight" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:39994" name="optionHeight" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:39995" name="Frame" x="0" y="2" width="16" height="16">
@@ -19821,7 +19865,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:40007" name="Select/optionLineHeight" x="0" y="992" width="1150" height="64">
+      <frame id="2:40007" name="Select/optionLineHeight" x="0" y="1056" width="1150" height="64">
         <frame id="2:40008" name="optionLineHeight" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40009" name="optionLineHeight" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40010" name="Frame" x="0" y="2" width="16" height="16">
@@ -19841,7 +19885,7 @@
           <text id="2:40019" name="1.5700000524520874" x="16" y="12" width="153" height="20" />
         </frame>
       </frame>
-      <frame id="2:40020" name="Select/optionPadding" x="0" y="1056" width="1150" height="64">
+      <frame id="2:40020" name="Select/optionPadding" x="0" y="1120" width="1150" height="64">
         <frame id="2:40021" name="optionPadding" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40022" name="optionPadding" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40023" name="Frame" x="0" y="2" width="16" height="16">
@@ -19861,7 +19905,7 @@
           <text id="2:40032" name="5px 12px" x="16" y="12" width="351.33331298828125" height="20" />
         </frame>
       </frame>
-      <frame id="2:40033" name="Select/optionSelectedBg" x="0" y="1120" width="1150" height="64">
+      <frame id="2:40033" name="Select/optionSelectedBg" x="0" y="1184" width="1150" height="64">
         <frame id="2:40034" name="optionSelectedBg" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40035" name="optionSelectedBg" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40036" name="Frame" x="0" y="2" width="16" height="16">
@@ -19896,7 +19940,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:40057" name="Select/optionSelectedColor" x="0" y="1184" width="1150" height="64">
+      <frame id="2:40057" name="Select/optionSelectedColor" x="0" y="1248" width="1150" height="64">
         <frame id="2:40058" name="optionSelectedColor" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40059" name="optionSelectedColor" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40060" name="Frame" x="0" y="2" width="16" height="16">
@@ -19931,7 +19975,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:40081" name="Select/optionSelectedFontWeight" x="0" y="1248" width="1150" height="64">
+      <frame id="2:40081" name="Select/optionSelectedFontWeight" x="0" y="1312" width="1150" height="64">
         <frame id="2:40082" name="optionSelectedFontWeight" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40083" name="optionSelectedFontWeight" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40084" name="Frame" x="0" y="2" width="16" height="16">
@@ -19955,7 +19999,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:40096" name="Select/selectorBg" x="0" y="1312" width="1150" height="64">
+      <frame id="2:40096" name="Select/selectorBg" x="0" y="1376" width="1150" height="64">
         <frame id="2:40097" name="selectorBg" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40098" name="selectorBg" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40099" name="Frame" x="0" y="2" width="16" height="16">
@@ -19990,7 +20034,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:40120" name="Select/showArrowPaddingInlineEnd" x="0" y="1376" width="1150" height="64">
+      <frame id="2:40120" name="Select/showArrowPaddingInlineEnd" x="0" y="1440" width="1150" height="64">
         <frame id="2:40121" name="showArrowPaddingInlineEnd" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40122" name="showArrowPaddingInlineEnd" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40123" name="Frame" x="0" y="2" width="16" height="16">
@@ -20010,7 +20054,7 @@
           <text id="2:40132" name="18" x="16" y="12" width="17" height="20" />
         </frame>
       </frame>
-      <frame id="2:40133" name="Select/singleItemHeightLG" x="0" y="1440" width="1150" height="64">
+      <frame id="2:40133" name="Select/singleItemHeightLG" x="0" y="1504" width="1150" height="64">
         <frame id="2:40134" name="singleItemHeightLG" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40135" name="singleItemHeightLG" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40136" name="Frame" x="0" y="2" width="16" height="16">
@@ -20034,7 +20078,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="2:40148" name="Select/zIndexPopup" x="0" y="1504" width="1150" height="64">
+      <frame id="2:40148" name="Select/zIndexPopup" x="0" y="1568" width="1150" height="64">
         <frame id="2:40149" name="zIndexPopup" x="0" y="0" width="383.3333435058594" height="64">
           <frame id="2:40150" name="zIndexPopup" x="16" y="12" width="351.3333435058594" height="20">
             <frame id="2:40151" name="Frame" x="0" y="2" width="16" height="16">
@@ -20055,7 +20099,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:40161" name="Slider" x="100" y="24657" width="1150" height="1184">
+    <frame id="2:40161" name="Slider" x="100" y="24721" width="1150" height="1184">
       <frame id="2:40162" name="Slider" x="0" y="0" width="1150" height="32">
         <text id="2:40163" name="Slider" x="16" y="6" width="39" height="20" />
       </frame>
@@ -20587,7 +20631,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:40519" name="Switch" x="100" y="25857" width="1150" height="864">
+    <frame id="2:40519" name="Switch" x="100" y="25921" width="1150" height="864">
       <frame id="2:40520" name="Switch" x="0" y="0" width="1150" height="32">
         <text id="2:40521" name="Switch" x="16" y="6" width="46" height="20" />
       </frame>
@@ -20867,7 +20911,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:40702" name="TimePicker" x="100" y="26737" width="1150" height="2592">
+    <frame id="2:40702" name="TimePicker" x="100" y="26801" width="1150" height="2592">
       <frame id="2:40703" name="TimePicker" x="0" y="0" width="1150" height="32">
         <text id="2:40704" name="TimePicker" x="16" y="6" width="76" height="20" />
       </frame>
@@ -21911,7 +21955,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:41396" name="Transfer" x="100" y="29345" width="1150" height="416">
+    <frame id="2:41396" name="Transfer" x="100" y="29409" width="1150" height="416">
       <frame id="2:41397" name="Transfer" x="0" y="0" width="1150" height="32">
         <text id="2:41398" name="Transfer" x="16" y="6" width="57" height="20" />
       </frame>
@@ -22044,7 +22088,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:41481" name="TreeSelect" x="100" y="29777" width="1150" height="416">
+    <frame id="2:41481" name="TreeSelect" x="100" y="29841" width="1150" height="416">
       <frame id="2:41482" name="TreeSelect" x="0" y="0" width="1150" height="32">
         <text id="2:41483" name="TreeSelect" x="16" y="6" width="73" height="20" />
       </frame>
@@ -22237,7 +22281,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:41610" name="Upload" x="100" y="30209" width="1150" height="96">
+    <frame id="2:41610" name="Upload" x="100" y="30273" width="1150" height="96">
       <frame id="2:41611" name="Upload" x="0" y="0" width="1150" height="32">
         <text id="2:41612" name="Upload" x="16" y="6" width="48" height="20" />
       </frame>
@@ -22277,7 +22321,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:41637" name="Avatar" x="100" y="30321" width="1150" height="800">
+    <frame id="2:41637" name="Avatar" x="100" y="30385" width="1150" height="800">
       <frame id="2:41638" name="Avatar" x="0" y="0" width="1150" height="32">
         <text id="2:41639" name="Avatar" x="16" y="6" width="44" height="20" />
       </frame>
@@ -22573,7 +22617,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:41825" name="Badge" x="100" y="31137" width="1150" height="524">
+    <frame id="2:41825" name="Badge" x="100" y="31201" width="1150" height="524">
       <frame id="2:41826" name="Badge" x="0" y="0" width="1150" height="32">
         <text id="2:41827" name="Badge" x="16" y="6" width="44" height="20" />
       </frame>
@@ -22751,7 +22795,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:41938" name="Calendar" x="100" y="31677" width="1150" height="416">
+    <frame id="2:41938" name="Calendar" x="100" y="31741" width="1150" height="416">
       <frame id="2:41939" name="Calendar" x="0" y="0" width="1150" height="32">
         <text id="2:41940" name="Calendar" x="16" y="6" width="61" height="20" />
       </frame>
@@ -22921,7 +22965,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:42052" name="Card" x="100" y="32109" width="1150" height="2528">
+    <frame id="2:42052" name="Card" x="100" y="32173" width="1150" height="2528">
       <frame id="2:42053" name="Card" x="0" y="0" width="1150" height="32">
         <text id="2:42054" name="Card" x="16" y="6" width="33" height="20" />
       </frame>
@@ -23853,7 +23897,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:42263" name="Carousel" x="100" y="34653" width="1150" height="480">
+    <frame id="2:42263" name="Carousel" x="100" y="34717" width="1150" height="480">
       <frame id="2:42264" name="Carousel" x="0" y="0" width="1150" height="32">
         <text id="2:42265" name="Carousel" x="16" y="6" width="60" height="20" />
       </frame>
@@ -24006,7 +24050,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:42361" name="Descriptions" x="100" y="35149" width="1150" height="672">
+    <frame id="2:42361" name="Descriptions" x="100" y="35213" width="1150" height="672">
       <frame id="2:42362" name="Descriptions" x="0" y="0" width="1150" height="32">
         <text id="2:42363" name="Descriptions" x="16" y="6" width="86" height="20" />
       </frame>
@@ -24298,7 +24342,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:42555" name="Image" x="100" y="35837" width="1150" height="252">
+    <frame id="2:42555" name="Image" x="100" y="35901" width="1150" height="252">
       <frame id="2:42556" name="Image" x="0" y="0" width="1150" height="32">
         <text id="2:42557" name="Image" x="16" y="6" width="42" height="20" />
       </frame>
@@ -24427,7 +24471,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:42646" name="List" x="100" y="36105" width="1150" height="736">
+    <frame id="2:42646" name="List" x="100" y="36169" width="1150" height="736">
       <frame id="2:42647" name="List" x="0" y="0" width="1150" height="32">
         <text id="2:42648" name="List" x="16" y="6" width="25" height="20" />
       </frame>
@@ -24702,7 +24746,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:42824" name="Popover" x="100" y="36857" width="1150" height="160">
+    <frame id="2:42824" name="Popover" x="100" y="36921" width="1150" height="160">
       <frame id="2:42825" name="Popover" x="0" y="0" width="1150" height="32">
         <text id="2:42826" name="Popover" x="16" y="6" width="56" height="20" />
       </frame>
@@ -24747,7 +24791,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:42853" name="Segmented" x="100" y="37033" width="1150" height="544">
+    <frame id="2:42853" name="Segmented" x="100" y="37097" width="1150" height="544">
       <frame id="2:42854" name="Segmented" x="0" y="0" width="1150" height="32">
         <text id="2:42855" name="Segmented" x="16" y="6" width="78" height="20" />
       </frame>
@@ -25021,7 +25065,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:43039" name="Statistic" x="100" y="37593" width="1150" height="160">
+    <frame id="2:43039" name="Statistic" x="100" y="37657" width="1150" height="160">
       <frame id="2:43040" name="Statistic" x="0" y="0" width="1150" height="32">
         <text id="2:43041" name="Statistic" x="16" y="6" width="56" height="20" />
       </frame>
@@ -25074,7 +25118,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:43072" name="Table" x="100" y="37769" width="1150" height="2048">
+    <frame id="2:43072" name="Table" x="100" y="37833" width="1150" height="2048">
       <frame id="2:43073" name="Table" x="0" y="0" width="1150" height="32">
         <text id="2:43074" name="Table" x="16" y="6" width="37" height="20" />
       </frame>
@@ -26000,7 +26044,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:43695" name="Tag" x="100" y="39833" width="1150" height="160">
+    <frame id="2:43695" name="Tag" x="100" y="39897" width="1150" height="160">
       <frame id="2:43696" name="Tag" x="0" y="0" width="1150" height="32">
         <text id="2:43697" name="Tag" x="16" y="6" width="25" height="20" />
       </frame>
@@ -26071,7 +26115,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:43744" name="Timeline" x="100" y="40009" width="1150" height="352">
+    <frame id="2:43744" name="Timeline" x="100" y="40073" width="1150" height="352">
       <frame id="2:43745" name="Timeline" x="0" y="0" width="1150" height="32">
         <text id="2:43746" name="Timeline" x="16" y="6" width="58" height="20" />
       </frame>
@@ -26210,7 +26254,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:43836" name="Tooltip" x="100" y="40377" width="1150" height="96">
+    <frame id="2:43836" name="Tooltip" x="100" y="40441" width="1150" height="96">
       <frame id="2:43837" name="Tooltip" x="0" y="0" width="1150" height="32">
         <text id="2:43838" name="Tooltip" x="16" y="6" width="47" height="20" />
       </frame>
@@ -26235,7 +26279,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:43852" name="Tour" x="100" y="40489" width="1150" height="288">
+    <frame id="2:43852" name="Tour" x="100" y="40553" width="1150" height="288">
       <frame id="2:43853" name="Tour" x="0" y="0" width="1150" height="32">
         <text id="2:43854" name="Tour" x="16" y="6" width="31" height="20" />
       </frame>
@@ -26344,7 +26388,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:43927" name="Tree" x="100" y="40793" width="1150" height="544">
+    <frame id="2:43927" name="Tree" x="100" y="40857" width="1150" height="544">
       <frame id="2:43928" name="Tree" x="0" y="0" width="1150" height="32">
         <text id="2:43929" name="Tree" x="16" y="6" width="31" height="20" />
       </frame>
@@ -26609,7 +26653,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44104" name="Alert" x="100" y="41353" width="1150" height="224">
+    <frame id="2:44104" name="Alert" x="100" y="41417" width="1150" height="224">
       <frame id="2:44105" name="Alert" x="0" y="0" width="1150" height="32">
         <text id="2:44106" name="Alert" x="16" y="6" width="33" height="20" />
       </frame>
@@ -26678,7 +26722,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44148" name="Drawer" x="100" y="41593" width="1150" height="224">
+    <frame id="2:44148" name="Drawer" x="100" y="41657" width="1150" height="224">
       <frame id="2:44149" name="Drawer" x="0" y="0" width="1150" height="32">
         <text id="2:44150" name="Drawer" x="16" y="6" width="49" height="20" />
       </frame>
@@ -26751,7 +26795,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44194" name="Message" x="100" y="41833" width="1150" height="224">
+    <frame id="2:44194" name="Message" x="100" y="41897" width="1150" height="224">
       <frame id="2:44195" name="Message" x="0" y="0" width="1150" height="32">
         <text id="2:44196" name="Message" x="16" y="6" width="62" height="20" />
       </frame>
@@ -26831,7 +26875,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44247" name="Modal" x="100" y="42073" width="1150" height="416">
+    <frame id="2:44247" name="Modal" x="100" y="42137" width="1150" height="416">
       <frame id="2:44248" name="Modal" x="0" y="0" width="1150" height="32">
         <text id="2:44249" name="Modal" x="16" y="6" width="42" height="20" />
       </frame>
@@ -27020,7 +27064,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44374" name="Notification" x="100" y="42505" width="1150" height="160">
+    <frame id="2:44374" name="Notification" x="100" y="42569" width="1150" height="160">
       <frame id="2:44375" name="Notification" x="0" y="0" width="1150" height="32">
         <text id="2:44376" name="Notification" x="16" y="6" width="79" height="20" />
       </frame>
@@ -27065,7 +27109,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44403" name="Progress" x="100" y="42681" width="1150" height="416">
+    <frame id="2:44403" name="Progress" x="100" y="42745" width="1150" height="416">
       <frame id="2:44404" name="Progress" x="0" y="0" width="1150" height="32">
         <text id="2:44405" name="Progress" x="16" y="6" width="60" height="20" />
       </frame>
@@ -27235,7 +27279,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44517" name="Popconfirm" x="100" y="43113" width="1150" height="96">
+    <frame id="2:44517" name="Popconfirm" x="100" y="43177" width="1150" height="96">
       <frame id="2:44518" name="Popconfirm" x="0" y="0" width="1150" height="32">
         <text id="2:44519" name="Popconfirm" x="16" y="6" width="78" height="20" />
       </frame>
@@ -27260,7 +27304,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44533" name="Result" x="100" y="43225" width="1150" height="288">
+    <frame id="2:44533" name="Result" x="100" y="43289" width="1150" height="288">
       <frame id="2:44534" name="Result" x="0" y="0" width="1150" height="32">
         <text id="2:44535" name="Result" x="16" y="6" width="43" height="20" />
       </frame>
@@ -27353,7 +27397,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44592" name="Skeleton" x="100" y="43529" width="1150" height="416">
+    <frame id="2:44592" name="Skeleton" x="100" y="43593" width="1150" height="416">
       <frame id="2:44593" name="Skeleton" x="0" y="0" width="1150" height="32">
         <text id="2:44594" name="Skeleton" x="16" y="6" width="59" height="20" />
       </frame>
@@ -27512,7 +27556,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44697" name="Spin" x="100" y="43961" width="1150" height="288">
+    <frame id="2:44697" name="Spin" x="100" y="44025" width="1150" height="288">
       <frame id="2:44698" name="Spin" x="0" y="0" width="1150" height="32">
         <text id="2:44699" name="Spin" x="16" y="6" width="30" height="20" />
       </frame>
@@ -27601,7 +27645,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="2:44754" name="Collapse" x="100" y="44265" width="1150" height="416">
+    <frame id="2:44754" name="Collapse" x="100" y="44329" width="1150" height="416">
       <frame id="2:44755" name="Collapse" x="0" y="0" width="1150" height="32">
         <text id="2:44756" name="Collapse" x="16" y="6" width="59" height="20" />
       </frame>
@@ -31707,6 +31751,89 @@
           <text id="388:1151" name="24 / 32" x="256" y="0" width="59" height="22" />
         </frame>
       </frame>
+    </frame>
+  </frame>
+  <frame id="454:178552" name="Bencher · WS Layout  /  主框筛选行" x="13480" y="0" width="1440" height="560">
+    <frame id="454:178553" name="主框筛选行" x="56" y="56" width="1328" height="40">
+      <text id="454:178554" name="主框筛选行" x="0" y="0" width="140" height="40" />
+      <text id="454:178555" name="Bencher · WS Layout" x="156" y="4" width="238" height="32" />
+    </frame>
+    <text id="454:178556" name="同一行达到启用数量后，输入框和选择器等宽铺满。宽度由自动布局计算，左右内边距由主框提供。" x="56" y="120" width="880" height="28" />
+    <frame id="454:178557" name="变量索引" x="56" y="172" width="1328" height="284">
+      <frame id="454:178558" name="变量" x="0" y="0" width="1328" height="56">
+        <frame id="454:178559" name="变量" x="16" y="16" width="270" height="24">
+          <text id="454:178560" name="变量" x="0" y="0" width="32" height="24" />
+        </frame>
+        <frame id="454:178561" name="当前值" x="302" y="16" width="112" height="24">
+          <text id="454:178562" name="当前值" x="0" y="0" width="48" height="24" />
+        </frame>
+        <frame id="454:178563" name="引用来源" x="430" y="16" width="326" height="24">
+          <text id="454:178564" name="引用来源" x="0" y="0" width="64" height="24" />
+        </frame>
+        <frame id="454:178565" name="使用规则" x="772" y="16" width="530" height="24">
+          <text id="454:178566" name="使用规则" x="0" y="0" width="64" height="24" />
+        </frame>
+      </frame>
+      <frame id="454:178567" name="filterRow/minCount" x="0" y="57" width="1328" height="56">
+        <frame id="454:178568" name="filterRow/minCount" x="16" y="16" width="270" height="24">
+          <text id="454:178569" name="filterRow/minCount" x="0" y="0" width="149" height="24" />
+        </frame>
+        <frame id="454:178570" name="4" x="302" y="16" width="112" height="24">
+          <text id="454:178571" name="4" x="0" y="0" width="10" height="24" />
+        </frame>
+        <frame id="454:178572" name="启用数量" x="430" y="16" width="326" height="24">
+          <text id="454:178573" name="启用数量" x="0" y="0" width="64" height="24" />
+        </frame>
+        <frame id="454:178574" name="按同一行的可见控件数判断，组合搜索框计一项。" x="772" y="16" width="530" height="24">
+          <text id="454:178575" name="按同一行的可见控件数判断，组合搜索框计一项。" x="0" y="0" width="352" height="24" />
+        </frame>
+      </frame>
+      <frame id="454:178576" name="filterRow/gap" x="0" y="114" width="1328" height="56">
+        <frame id="454:178577" name="filterRow/gap" x="16" y="16" width="270" height="24">
+          <text id="454:178578" name="filterRow/gap" x="0" y="0" width="103" height="24" />
+        </frame>
+        <frame id="454:178579" name="12" x="302" y="16" width="112" height="24">
+          <text id="454:178580" name="12" x="0" y="0" width="20" height="24" />
+        </frame>
+        <frame id="454:178581" name="controls/filters" x="430" y="16" width="326" height="24">
+          <text id="454:178582" name="controls/filters" x="0" y="0" width="110" height="24" />
+        </frame>
+        <frame id="454:178583" name="只用于相邻控件之间，首尾不额外留白。" x="772" y="16" width="530" height="24">
+          <text id="454:178584" name="只用于相邻控件之间，首尾不额外留白。" x="0" y="0" width="288" height="24" />
+        </frame>
+      </frame>
+      <frame id="454:178585" name="grid/margin" x="0" y="171" width="1328" height="56">
+        <frame id="454:178586" name="grid/margin" x="16" y="16" width="270" height="24">
+          <text id="454:178587" name="grid/margin" x="0" y="0" width="89" height="24" />
+        </frame>
+        <frame id="454:178588" name="24" x="302" y="16" width="112" height="24">
+          <text id="454:178589" name="24" x="0" y="0" width="20" height="24" />
+        </frame>
+        <frame id="454:178590" name="主框左右内边距" x="430" y="16" width="326" height="24">
+          <text id="454:178591" name="主框左右内边距" x="0" y="0" width="112" height="24" />
+        </frame>
+        <frame id="454:178592" name="常规视口下，左右各使用一次。" x="772" y="16" width="530" height="24">
+          <text id="454:178593" name="常规视口下，左右各使用一次。" x="0" y="0" width="224" height="24" />
+        </frame>
+      </frame>
+      <frame id="454:178594" name="grid/margin-sm" x="0" y="228" width="1328" height="56">
+        <frame id="454:178595" name="grid/margin-sm" x="16" y="16" width="270" height="24">
+          <text id="454:178596" name="grid/margin-sm" x="0" y="0" width="119" height="24" />
+        </frame>
+        <frame id="454:178597" name="16" x="302" y="16" width="112" height="24">
+          <text id="454:178598" name="16" x="0" y="0" width="20" height="24" />
+        </frame>
+        <frame id="454:178599" name="主框左右内边距" x="430" y="16" width="326" height="24">
+          <text id="454:178600" name="主框左右内边距" x="0" y="0" width="112" height="24" />
+        </frame>
+        <frame id="454:178601" name="视口宽度不超过 991 像素时使用。" x="772" y="16" width="530" height="24">
+          <text id="454:178602" name="视口宽度不超过 991 像素时使用。" x="0" y="0" width="244" height="24" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="454:178603" name="关联规范" x="56" y="480" width="1328" height="24">
+      <text id="454:178604" name="间距与内边距的单位为像素。" x="0" y="0" width="208" height="24" />
+      <text id="454:178605" name="查看布局页的主框示例与筛选行主组件" x="232" y="0" width="272" height="24" />
     </frame>
   </frame>
 </canvas>

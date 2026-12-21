@@ -66,7 +66,7 @@ try {
     "--noEmit", "--target", "ES2022", "--module", "ESNext", "--moduleResolution", "Bundler",
     "--jsx", "react-jsx", "--noUncheckedSideEffectImports", join(dir, "app.tsx")], { stdio: "inherit" });
   await build({ stdin: { contents: readFileSync("test/browser-app.tsx", "utf8"), loader: "tsx", resolveDir: dir },
-    bundle: true, minify: true, loader: { ".woff2": "file" }, outfile: join(dir, "app.js"), define: { "process.env.NODE_ENV": '"production"' } });
+    bundle: true, minify: true, loader: { ".woff2": "file", ".ttf": "file" }, outfile: join(dir, "app.js"), define: { "process.env.NODE_ENV": '"production"' } });
   writeFileSync(join(dir, "index.html"), '<!doctype html><link rel="stylesheet" href="app.css"><div id="root"></div><script src="app.js"></script>');
   browser = await chromium.launch({ executablePath: process.env.CHROMIUM_EXECUTABLE_PATH });
   for (const mode of ["light", "dark"]) {
@@ -119,9 +119,9 @@ try {
         const { boxShadow, backdropFilter, backgroundColor } = getComputedStyle(el);
         return [boxShadow, backdropFilter, backgroundColor];
       })));
-    assert.equal(effects.length, 12);
+    assert.equal(effects.length, 13);
     for (const [inline, css] of effects) assert.deepEqual(css, inline, mode + " CSS and TS effects");
-    assert.equal(effects.filter(([[shadow]]) => shadow !== "none").length, 7);
+    assert.equal(effects.filter(([[shadow]]) => shadow !== "none").length, 8);
     assert.equal(effects.filter(([[, filter]]) => filter !== "none").length, 4);
     const cdp = await page.context().newCDPSession(page);
     await cdp.send("DOM.enable"); await cdp.send("CSS.enable");
@@ -383,7 +383,7 @@ try {
           stacked, gap: Math.round(stacked ? b.top - a.bottom : b.left - a.right),
         };
       });
-      const margin = width >= 992 ? 24 : 16;
+      const margin = width >= 992 ? 28 : 16;
       const gutter = width >= 992 ? 16 : width >= 768 ? 12 : 8;
       assert.deepEqual(actualGrid, {
         columns: width >= 1200 ? 24 : width >= 768 ? 12 : 6,
@@ -391,6 +391,54 @@ try {
         stacked: width < 768, gap: width < 768 ? 16 : gutter,
       }, mode + " grid at " + width);
     }
+    // Mount the packed WorkSpace public entry separately from the legacy examples.
+    const layout = JSON.parse(readFileSync("components/ant-layout.json")).components.find(c => c.name === "WS / Layout");
+    const source = JSON.parse(readFileSync("figma/nodes/ant-layout.json")).layers;
+    assert.equal(layout.variants.length, 16);
+    await page.goto(pathToFileURL(join(dir, "index.html")).href + "?workspace#" + mode);
+    const toggle = page.locator(".bn-footer button");
+    await toggle.waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    for (const { id, width, height, values } of layout.variants) {
+      await page.setViewportSize({ width, height });
+      const folded = values["侧栏"] === "收起";
+      if ((await toggle.getAttribute("aria-expanded") === "true") === folded) await toggle.click();
+      const spec = source.filter(n => n.parent === id && n.name !== "网格背景");
+      assert.equal(spec.length, 3);
+      const actual = await page.evaluate(() => {
+        const rect = el => {
+          const { x, y, width, height } = el.getBoundingClientRect();
+          return [x, y, width, height];
+        };
+        const node = selector => document.querySelector(selector);
+        const mark = node(".bn-wordmark");
+        const filters = [...node(".bencher-filter-row").children].map(e => rect(e)[2]);
+        const cover = rect(node(".bencher-course-cover"));
+        return {
+          shell: [".bencher-navbar", ".bn-main", ".bencher-ws-doc"].map(s => rect(node(s))),
+          lines: Math.round(rect(mark)[3] / parseFloat(getComputedStyle(mark).lineHeight)),
+          mark: getComputedStyle(mark).fontFamily, filters, cover,
+          header: getComputedStyle(node("th")).backgroundColor,
+          radius: getComputedStyle(node(".ant-select")).borderTopLeftRadius,
+        };
+      });
+      assert.deepEqual(actual.shell, spec.map(n => [n.transform[0][2], n.transform[1][2], n.width, n.height]), id);
+      assert.equal(actual.lines, actual.shell[0][2] === 224 ? 1 : 2, id);
+      assert.match(actual.mark, /Share Tech Mono/);
+      assert.equal(actual.filters.length, 4);
+      assert.ok(Math.max(...actual.filters) - Math.min(...actual.filters) < 0.1);
+      assert.ok(Math.abs(actual.cover[2] * 9 / 16 - actual.cover[3]) < 0.1);
+      assert.equal(actual.header, mode === "light" ? "rgb(233, 237, 243)" : "rgb(13, 13, 13)");
+      assert.equal(actual.radius, "8px");
+    }
+    await page.setViewportSize({ width: 390, height: 844 });
+    const chapter = page.locator(".bn-chapters");
+    assert.equal(await chapter.isVisible(), false);
+    await page.locator(".bn-narrow-toggle").press("Enter");
+    assert.equal(await chapter.isVisible(), true);
+    await page.locator(".bencher-nav-item").last().press("Enter");
+    assert.equal(await page.locator(".bencher-nav-item").last().getAttribute("aria-current"), "page");
+    console.log(mode, layout.variants.length, "WS layout variants, wordmark, cover, filters, Table and keyboard passed");
     assert.deepEqual(errors, []);
     console.log(mode, "9 grid viewports,", effects.length, "effects,", actual.length, "Button variants,", slots.length, "Segmented icons and", Object.keys(expected).length, "component measurements passed");
     await page.close();

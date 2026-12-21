@@ -1,0 +1,225 @@
+{
+  "collection": {
+    "id": "VariableCollectionId:449:172547",
+    "key": "187287c9a73f27abfd3feebf1cd5f2f3eb0a38d0",
+    "name": "Bencher · WS Layout",
+    "modes": [
+      {
+        "name": "Light",
+        "modeId": "449:1"
+      }
+    ],
+    "defaultModeId": "449:1",
+    "variableIds": [
+      "VariableID:449:172548",
+      "VariableID:449:172549",
+      "VariableID:449:172550",
+      "VariableID:449:172551",
+      "VariableID:449:172552",
+      "VariableID:449:172553",
+      "VariableID:449:172554",
+      "VariableID:454:98404",
+      "VariableID:454:119315",
+      "VariableID:454:119316"
+    ]
+  },
+  "variables": [
+    {
+      "id": "VariableID:449:172548",
+      "key": "b1ad07818fe879c550c9bfdb39fdd5fc960dc8ff",
+      "name": "shell/background",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--rail)"
+      },
+      "valuesByMode": {
+        "449:1": {
+          "r": 0.9450980424880981,
+          "g": 0.9529411792755127,
+          "b": 0.9686274528503418,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:449:172549",
+      "key": "a87105b0c82caaad48a1cbafff08cc627bd2281d",
+      "name": "shell/grid-line",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--grid-line)"
+      },
+      "valuesByMode": {
+        "449:1": {
+          "r": 0.8666666746139526,
+          "g": 0.8901960849761963,
+          "b": 0.9215686321258545,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:449:172550",
+      "key": "3e9ee5587fb42ed46d84ef1cc8ef652f9e4af1c1",
+      "name": "shell/border",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ds-border-subtle)"
+      },
+      "valuesByMode": {
+        "449:1": {
+          "r": 0.9411764740943909,
+          "g": 0.9411764740943909,
+          "b": 0.9411764740943909,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:449:172551",
+      "key": "87ca1070c57066bfbacb9a82690670fa86d40415",
+      "name": "rail/expanded",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--rail-width)"
+      },
+      "valuesByMode": {
+        "449:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:794"
+        }
+      }
+    },
+    {
+      "id": "VariableID:449:172552",
+      "key": "25bb6230760320cba6cf85f5dff100954f433552",
+      "name": "rail/compact",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--rail-width)"
+      },
+      "valuesByMode": {
+        "449:1": 140
+      }
+    },
+    {
+      "id": "VariableID:449:172553",
+      "key": "c26cecc5780f228c6820521703b05b4650a30c5c",
+      "name": "rail/folded",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--rail-folded-width)"
+      },
+      "valuesByMode": {
+        "449:1": 60
+      }
+    },
+    {
+      "id": "VariableID:449:172554",
+      "key": "c3fb66ac42e108d7a24c05ab702f7c8bdc22e784",
+      "name": "rail/mobile",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--rail-folded-width)"
+      },
+      "valuesByMode": {
+        "449:1": 52
+      }
+    },
+    {
+      "id": "VariableID:454:98404",
+      "key": "de8e1a9e1a282f5c6b9532e7814b825ff695d99e",
+      "name": "shell/main-background",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "WS 浅色工作台主框底色。外框使用 shell/background，业务卡片沿用 surface/base。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-shell-main-background)"
+      },
+      "valuesByMode": {
+        "449:1": {
+          "r": 0.9803921580314636,
+          "g": 0.9843137264251709,
+          "b": 0.9882352948188782,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:454:119315",
+      "key": "7f4ac8d74b771f0da7e0c15b7f14e535715c3550",
+      "name": "filterRow/gap",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "主框筛选行内相邻控件的水平间距，沿用 controls/filters。行首和行尾不加间距。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-filter-row-gap)"
+      },
+      "valuesByMode": {
+        "449:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:824"
+        }
+      }
+    },
+    {
+      "id": "VariableID:454:119316",
+      "key": "4ffd4b5dd49a3edbb3789a0941e5118d1579786e",
+      "name": "filterRow/minCount",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:449:172547",
+      "description": "同一行可见输入框和选择器达到此数量时等宽铺满。组合搜索框计为一项。此值记录启用条件，布局由自动布局控制。",
+      "scopes": [],
+      "codeSyntax": {
+        "WEB": "var(--ws-filter-row-min-count)"
+      },
+      "valuesByMode": {
+        "449:1": 4
+      }
+    }
+  ]
+}

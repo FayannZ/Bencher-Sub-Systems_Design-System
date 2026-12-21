@@ -1257,8 +1257,8 @@
           "label": "itemBorderRadius",
           "description": "Radius of menu item",
           "values": {
-            "Light": "borderRadiusLG",
-            "Dark": "borderRadiusLG"
+            "Light": "borderRadiusMD",
+            "Dark": "borderRadiusMD"
           }
         },
         {
@@ -3617,6 +3617,16 @@
           "values": {
             "Light": "controlOutline",
             "Dark": "controlOutline"
+          }
+        },
+        {
+          "id": "485:180111",
+          "name": "Select/borderRadius",
+          "label": "borderRadius",
+          "description": "Default selector corner radius (px)",
+          "values": {
+            "Light": "8",
+            "Dark": "8"
           }
         },
         {

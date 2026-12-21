@@ -28,7 +28,9 @@
       "VariableID:228:776",
       "VariableID:228:777",
       "VariableID:228:778",
-      "VariableID:377:24792"
+      "VariableID:377:24792",
+      "VariableID:442:47201",
+      "VariableID:485:180095"
     ]
   },
   "variables": [
@@ -204,7 +206,7 @@
       "name": "Menu/itemBorderRadius",
       "type": "FLOAT",
       "collection": "VariableCollectionId:228:760",
-      "description": "",
+      "description": "纵向和内嵌菜单项，默认、悬停、按下及选中态统一引用 borderRadiusMD（12 px）。子菜单项和横向项另用各自变量。",
       "scopes": [
         "CORNER_RADIUS"
       ],
@@ -212,7 +214,7 @@
       "valuesByMode": {
         "228:0": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:228:766"
+          "id": "VariableID:442:47201"
         }
       }
     },
@@ -337,6 +339,40 @@
       "codeSyntax": {},
       "valuesByMode": {
         "228:0": 12
+      }
+    },
+    {
+      "id": "VariableID:442:47201",
+      "key": "f70abb96b6318f2b60b1c615bcfb614ba087ac27",
+      "name": "borderRadiusMD",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:228:760",
+      "description": "12 px · 中等圆角。用于纵向和内嵌菜单项。小卡片与表头保留 16 px。",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-radius-md)"
+      },
+      "valuesByMode": {
+        "228:0": 12
+      }
+    },
+    {
+      "id": "VariableID:485:180095",
+      "key": "e7453970a3938d9d8da5ffc7977879e6bd4f0e99",
+      "name": "Select/borderRadius",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:228:760",
+      "description": "默认尺寸选择器的外框圆角为 8 px。描边、填充和无边框款共用，覆盖各交互与校验状态。大号为 16 px，小号为 6 px，下划线款保持直角。",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-select-border-radius)"
+      },
+      "valuesByMode": {
+        "228:0": 8
       }
     }
   ]

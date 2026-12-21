@@ -11,3 +11,5 @@ export { EmptyImage, ClosedJobImage, emptyImages, closedJobImageSizes } from "./
 export { Card, cardSize, cardGroupSize } from "./Card.js";
 export { MarketingText, NumericText } from "./Typography.js";
 export { GlyphInspector } from "./GlyphInspector.js";
+export * from "./Workspace.js";
+export { workspaceMetrics } from "./generated/workspace.js";

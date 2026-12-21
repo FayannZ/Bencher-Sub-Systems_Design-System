@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
+import { WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
+  FilterRow, GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
   type ClosedJobImageSize, type ShadowLevel, type BlurLevel } from "@bencher/design-system";
@@ -147,6 +148,24 @@ function CardExamples() {
 function App() {
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
+  if (location.search === "?workspace") {
+    document.body.style.margin = "0";
+    return <ConfigProvider theme={dark ? bencherDarkTheme : bencherTheme}>
+      <WorkspaceLayout documentButton={<WorkspaceDocumentButton />} navigation={{
+        items: [{ key: "course", label: "项目必修" }, { key: "work", label: "领题中心" }],
+        defaultSelectedKey: "course",
+      }}>
+        <WorkspaceCourse outline="认识任务" references="参考文档">
+          <FilterRow>
+            <Input.Search /><Select /><Input /><input hidden /><Input />
+          </FilterRow>
+          <WorkspaceCourseCover chapter="第 1 章" heading="认识任务" points={["真实", "高价值", "有难度"]} />
+          <DataTable pagination={false} dataSource={[{ key: 1, value: "Bencher" }]}
+            columns={[{ title: "标题", dataIndex: "value" }]} />
+        </WorkspaceCourse>
+      </WorkspaceLayout>
+    </ConfigProvider>;
+  }
   return <ConfigProvider theme={dark ? bencherDarkTheme : bencherTheme}><Examples />
     <Effects mode={dark ? "dark" : "light"} />
     <GridExample />

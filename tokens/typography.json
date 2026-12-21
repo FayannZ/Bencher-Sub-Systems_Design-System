@@ -52,7 +52,8 @@
       "VariableID:383:7873",
       "VariableID:387:835",
       "VariableID:459:178384",
-      "VariableID:459:178385"
+      "VariableID:459:178385",
+      "VariableID:466:2449"
     ]
   },
   "variables": [
@@ -786,6 +787,23 @@
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:369:782"
         }
+      }
+    },
+    {
+      "id": "VariableID:466:2449",
+      "key": "cf34f211c06f5746b6fae680271667998ce27627",
+      "name": "fontFamily/Wordmark",
+      "type": "STRING",
+      "collection": "VariableCollectionId:240:124988",
+      "description": "仅用于 Bencher AI 品牌字标。普通英文使用 Inter。",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-font-wordmark)"
+      },
+      "valuesByMode": {
+        "240:0": "Share Tech Mono"
       }
     }
   ]

@@ -43,7 +43,7 @@ export const bencherEffects = {
   dark: { shadow: {}, blur: {} },
 };
 for (const { id, name, effects } of styles) {
-  const match = /^(Shadow|Blur)\/(Light|Dark)\/([a-z]+)$/.exec(name);
+  const match = /^(Shadow|Blur)\/(Light|Dark)\/([a-z]+(?:-[a-z]+)*)$/.exec(name);
   assert.ok(match, "Unknown effect " + name);
   const [, family, mode, level] = match;
   const group = bencherEffects[mode.toLowerCase()][family.toLowerCase()];

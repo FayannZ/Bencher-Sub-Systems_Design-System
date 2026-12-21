@@ -9,7 +9,7 @@ const { styles, pageId } = JSON.parse(read("tokens/effects.json"));
 const page = JSON.parse(read("figma/pages.json")).pages.find(p => p.id === pageId);
 const snapshot = JSON.parse(read(page.nodeSnapshot));
 const [light, dark] = read("styles/tokens.css").split('[data-bencher-theme="dark"]');
-const shadows = ["xsmall", "small", "medium", "large", "xlarge", "xxlarge", "xxxlarge"];
+const shadows = ["xsmall", "small", "medium", "medium-left", "large", "xlarge", "xxlarge", "xxxlarge"];
 const blurs = ["none", "small", "medium", "large", "xlarge"];
 
 test("each effect has a bound Figma specimen and public styles in both modes", () => {

@@ -112,7 +112,7 @@ export const bencherSpacing = {
         "seam": 0,
         "header-body": 24,
         "body-footer": 24,
-        "top": 24,
+        "top": 28,
         "bottom": 32,
         "feature": 48,
         "split": 16
@@ -154,7 +154,7 @@ export const bencherSpacing = {
         "collision": 8
     },
     "grid": {
-        "margin": 24,
+        "margin": 28,
         "margin-sm": 16,
         "gutter": 16,
         "gutter-md": 12,

@@ -11,11 +11,13 @@ const globals = ["colors", "seed", "map", "alias"].flatMap(rows);
 const components = rows("components");
 const definitions = new Map([...globals, ...components].map(row => [row.name, row.values]));
 const brand = JSON.parse(readFileSync(new URL("../tokens/brand.json", import.meta.url)));
+const table = JSON.parse(readFileSync(new URL("../tokens/table.json", import.meta.url)));
+const workspace = JSON.parse(readFileSync(new URL("../tokens/workspace.json", import.meta.url)));
 const card = JSON.parse(readFileSync(new URL("../tokens/card.json", import.meta.url)));
 function color(variable, mode) {
   const { modeId } = brand.collection.modes.find(m => m.name === mode);
-  const raw = variable.valuesByMode[modeId];
-  if (raw.type === "VARIABLE_ALIAS") return color(brand.variables.find(v => v.id === raw.id), mode);
+  const raw = variable.valuesByMode[modeId] ?? variable.valuesByMode[workspace.collection.defaultModeId];
+  if (raw.type === "VARIABLE_ALIAS") return color([...brand.variables, ...workspace.variables].find(v => v.id === raw.id), mode);
   return new FastColor({ r: Math.round(raw.r * 255), g: Math.round(raw.g * 255), b: Math.round(raw.b * 255), a: raw.a }).toHexString();
 }
 function resolve(name, mode) {
@@ -65,6 +67,14 @@ for (const [mode, config] of [["Light", bencherTheme], ["Dark", bencherDarkTheme
       }
       const component = ({ AutoComplete: "Select", TimePicker: "DatePicker" })[family] ?? family;
       const key = field === "circleTextFontSize 2" ? "circleIconFontSize" : field;
+      const local = table.variables.find(v => v.name === name);
+      if (local) {
+        const c = local.valuesByMode[table.collection.modes.find(m => m.name === mode).modeId];
+        const expected = c.type === "VARIABLE_ALIAS" ? resolve("colorBorderSecondary", mode)
+          : new FastColor({ r: Math.round(c.r * 255), g: Math.round(c.g * 255), b: Math.round(c.b * 255), a: c.a }).toHexString();
+        compare(config.components.Table[key], expected, name);
+        continue;
+      }
       compare(config.components[component][key], metrics[component]?.[key] ?? resolve(name, mode), name);
     }
     for (const [component, values] of Object.entries(metrics)) {
@@ -133,14 +143,16 @@ test("published brand variables and type classes match all Figma brand modes and
   const css = readFileSync(new URL("../styles/bencher.css", import.meta.url), "utf8");
   for (const [index, { modeId }] of collection.modes.entries()) {
     const blockCss = css.split('[data-bencher-theme="dark"]')[index];
-    const properties = new Map([...blockCss.matchAll(/(--bencher-[\w-]+): ([^;]+);/g)].map(match => match.slice(1)));
-    const key = name => "--bencher-" + name.replaceAll("/", "-");
+    const properties = new Map([...blockCss.matchAll(/(--[\w-]+): ([^;]+);/g)].map(match => match.slice(1)));
+    const published = [...variables, ...workspace.variables, ...json("tokens/typography.json").variables];
+    const key = name => published.find(v => v.name === name)?.codeSyntax.WEB?.match(/^var\((--[\w-]+)\)$/)?.[1]
+      ?? "--bencher-" + name.replaceAll("/", "-");
     for (const variable of variables) {
       const value = variable.valuesByMode[modeId];
       const actual = properties.get(key(variable.name));
       if (variable.codeSyntax.WEB) assert.equal(variable.codeSyntax.WEB, "var(" + key(variable.name) + ")");
       if (value.type === "VARIABLE_ALIAS") {
-        assert.equal(actual, "var(" + key(variables.find(v => v.id === value.id).name) + ")");
+        assert.equal(actual, "var(" + key(published.find(v => v.id === value.id).name) + ")");
       } else if (variable.type === "COLOR") {
         const color = new FastColor({ r: Math.round(value.r * 255), g: Math.round(value.g * 255), b: Math.round(value.b * 255), a: value.a });
         assert.equal(new FastColor(actual).toHexString(), color.toHexString(), variable.name);

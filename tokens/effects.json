@@ -122,6 +122,52 @@
       ]
     },
     {
+      "id": "S:98a69eae7537d17c56f128ca55f6203238f96a76,",
+      "key": "98a69eae7537d17c56f128ca55f6203238f96a76",
+      "name": "Shadow/Light/medium-left",
+      "description": "shadow-medium-left · 浅色分栏界面。直接应用于右侧主框，向左侧导航或列表投影。\n1 · X -14  Y 0  Blur 32  Spread -10  #101828 8%\n2 · X -4  Y 0  Blur 12  Spread -5  #101828 3%\n分栏专用。宽幅柔影表现悬浮高度，近处轻影勾勒主框边界。\nShadows &amp; Blurs · Shawn Mahbub · CC BY 4.0\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 32,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": -14,
+            "y": 0
+          },
+          "spread": -10,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 12,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.029999999329447746
+          },
+          "offset": {
+            "x": -4,
+            "y": 0
+          },
+          "spread": -5,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
       "id": "S:b1cd21e6650fdcc40e2e2ad2555b16b0408096b7,",
       "key": "b1cd21e6650fdcc40e2e2ad2555b16b0408096b7",
       "name": "Shadow/Light/large",
@@ -381,6 +427,52 @@
             "y": 2
           },
           "spread": -2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:19467ba31faa0e6cdd50c03d2e199123ac3e732e,",
+      "key": "19467ba31faa0e6cdd50c03d2e199123ac3e732e",
+      "name": "Shadow/Dark/medium-left",
+      "description": "shadow-medium-left · 深色分栏界面。直接应用于右侧主框，向左侧导航或列表投影。\n1 · X -14  Y 0  Blur 32  Spread -10  #000000 8%\n2 · X -4  Y 0  Blur 12  Spread -5  #000000 3%\n分栏专用。宽幅柔影表现悬浮高度，近处轻影勾勒主框边界。\nShadows &amp; Blurs · Shawn Mahbub · CC BY 4.0\nhttps://www.figma.com/community/file/1151805113017054107/shadows-blurs",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 32,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": -14,
+            "y": 0
+          },
+          "spread": -10,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 12,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.029999999329447746
+          },
+          "offset": {
+            "x": -4,
+            "y": 0
+          },
+          "spread": -5,
           "blendMode": "NORMAL",
           "showShadowBehindNode": false
         }

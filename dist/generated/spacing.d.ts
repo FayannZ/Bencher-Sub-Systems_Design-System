@@ -111,7 +111,7 @@ export declare const bencherSpacing: {
         readonly seam: 0;
         readonly "header-body": 24;
         readonly "body-footer": 24;
-        readonly top: 24;
+        readonly top: 28;
         readonly bottom: 32;
         readonly feature: 48;
         readonly split: 16;
@@ -153,7 +153,7 @@ export declare const bencherSpacing: {
         readonly collision: 8;
     };
     readonly grid: {
-        readonly margin: 24;
+        readonly margin: 28;
         readonly "margin-sm": 16;
         readonly gutter: 16;
         readonly "gutter-md": 12;

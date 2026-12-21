@@ -8,9 +8,10 @@ const json = path => JSON.parse(readFileSync(new URL("../" + path, import.meta.u
 const typography = json("tokens/typography.json");
 const card = json("tokens/card.json");
 const brand = json("tokens/brand.json");
-const aliases = new Map([...card.variables, ...brand.variables].map(v => [v.id, v]));
+const workspace = json("tokens/workspace.json");
+const aliases = new Map([...card.variables, ...brand.variables, ...workspace.variables].map(v => [v.id, v]));
 function paint(v, mode) {
-  const value = v.valuesByMode[mode];
+  const value = v.valuesByMode[mode] ?? v.valuesByMode[workspace.collection.defaultModeId];
   if (value.type !== "VARIABLE_ALIAS") return value;
   const target = aliases.get(value.id);
   const targetMode = mode === card.collection.modes[1].modeId ? 1 : 0;
@@ -44,6 +45,9 @@ test("all text ranges use the correct language binding and local paints resolve 
           check("Marketing");
           const face = typography.variables.find(v => v.name === "fontStyle/Marketing/" + style.fontName.style);
           assert.equal(style.boundVariables.fontStyle?.id, face.id, layer.id);
+        } else if (style.fontName.family === "Share Tech Mono") {
+          assert.match(text, /^\s*(?:Bencher(?:\s*AI)?|AI)\s*$/i, layer.id);
+          check("Wordmark");
         } else if (style.fontName.family === "Geist Mono") {
           assert.doesNotMatch(text, /[A-Za-z]/, layer.id);
           check("Numeric");

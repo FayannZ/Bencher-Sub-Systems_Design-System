@@ -1347,7 +1347,7 @@
             </frame>
             <text id="164:1347" name="region  /  07" x="495" y="9" width="77" height="18" />
           </frame>
-          <text id="164:1348" name="无公共边线的独立内容区" x="0" y="42" width="154" height="23" />
+          <text id="164:1348" name="无公共边线的内容区。领题中心的提示区、进行中的题、全部题目之间用 region/sections。" x="0" y="42" width="568" height="23" />
         </frame>
         <frame id="164:1349" name="场景变量" x="0" y="79" width="572" height="309">
           <rounded-rectangle id="164:1350" name="分隔" x="0" y="0" width="572" height="1" />
@@ -1385,7 +1385,7 @@
           <rounded-rectangle id="164:1372" name="行线" x="0" y="88" width="572" height="1" />
           <frame id="164:1373" name="region/blocks · 同一任务的独立模块" x="0" y="89" width="572" height="43">
             <frame id="164:1374" name="应用场景" x="0" y="10" width="209" height="23">
-              <text id="164:1375" name="同一任务的独立模块" x="0" y="0" width="126" height="23" />
+              <text id="164:1375" name="同一分区内的独立任务模块" x="0" y="0" width="168" height="23" />
             </frame>
             <frame id="164:1376" name="变量名称" x="225" y="12.5" width="182" height="18">
               <text id="164:1377" name="region/blocks" x="0" y="0" width="86" height="18" />
@@ -1401,7 +1401,7 @@
           <rounded-rectangle id="164:1383" name="行线" x="0" y="132" width="572" height="1" />
           <frame id="164:1384" name="region/sections · 不同任务的大分区" x="0" y="133" width="572" height="43">
             <frame id="164:1385" name="应用场景" x="0" y="10" width="209" height="23">
-              <text id="164:1386" name="不同任务的大分区" x="0" y="0" width="112" height="23" />
+              <text id="164:1386" name="一级分区之间（含独立提示区）" x="0" y="0" width="196" height="23" />
             </frame>
             <frame id="164:1387" name="变量名称" x="225" y="12.5" width="182" height="18">
               <text id="164:1388" name="region/sections" x="0" y="0" width="98" height="18" />
@@ -1534,11 +1534,11 @@
               <text id="164:1475" name="shell/top" x="0" y="0" width="55" height="18" />
             </frame>
             <frame id="164:1476" name="实际距离" x="423" y="15.5" width="67" height="12">
-              <frame id="164:1477" name="shell/top" x="0" y="0" width="25" height="12">
-                <rounded-rectangle id="164:1478" name="内容边界" x="24" y="0" width="1" height="12" />
+              <frame id="164:1477" name="shell/top" x="0" y="0" width="29" height="12">
+                <rounded-rectangle id="164:1478" name="内容边界" x="28" y="0" width="1" height="12" />
               </frame>
             </frame>
-            <text id="164:1479" name="24 px" x="506" y="10.5" width="66" height="22" />
+            <text id="164:1479" name="28 px" x="506" y="10.5" width="66" height="22" />
           </frame>
           <rounded-rectangle id="164:1480" name="行线" x="0" y="176" width="572" height="1" />
           <frame id="164:1481" name="shell/bottom · 页面内容收尾留白" x="0" y="177" width="572" height="43">
@@ -2117,7 +2117,7 @@
       </frame>
     </frame>
   </frame>
-  <frame id="165:760" name="04 · 布局示例 Layout" x="4544" y="128" width="1344" height="1782">
+  <frame id="165:760" name="04 · 布局示例 Layout" x="4544" y="128" width="1344" height="1786">
     <frame id="165:761" name="规范说明" x="72" y="56" width="1200" height="142">
       <frame id="165:762" name="Bencher Design" x="0" y="0" width="1200" height="18">
         <frame id="165:763" name="Foundations" x="0" y="0" width="252" height="18">
@@ -2135,42 +2135,42 @@
       </frame>
       <rounded-rectangle id="165:771" name="分隔线" x="0" y="141" width="1200" height="1" />
     </frame>
-    <frame id="165:772" name="桌面工作台 · 示例" x="72" y="238" width="1200" height="365">
+    <frame id="165:772" name="桌面工作台 · 示例" x="72" y="238" width="1200" height="369">
       <frame id="165:773" name="任务概览" x="0" y="0" width="1200" height="36">
         <text id="165:774" name="任务概览" x="0" y="0" width="104" height="36" />
         <text id="165:775" name="桌面工作区局部    /    保留 Bencher Button 原生图文间距" x="849" y="6.5" width="351" height="23" />
       </frame>
-      <frame id="165:776" name="工作台与标注" x="0" y="56" width="1200" height="309">
-        <frame id="165:777" name="流式布局 · 页头至主体" x="0" y="0" width="768" height="309">
-          <frame id="165:778" name="页头" x="24" y="24" width="720" height="63">
+      <frame id="165:776" name="工作台与标注" x="0" y="56" width="1200" height="313">
+        <frame id="165:777" name="流式布局 · 页头至主体" x="0" y="0" width="768" height="313">
+          <frame id="165:778" name="页头" x="28" y="28" width="712" height="63">
             <frame id="165:779" name="标题组" x="0" y="0" width="140" height="63">
               <text id="165:780" name="团队任务" x="0" y="0" width="104" height="36" />
               <text id="165:781" name="设计组本周的任务进度" x="0" y="40" width="140" height="23" />
             </frame>
-            <instance id="165:782" name="新建任务 · Bencher Button" x="610" y="15.5" width="110" height="32" />
+            <instance id="165:782" name="新建任务 · Bencher Button" x="602" y="15.5" width="110" height="32" />
           </frame>
-          <frame id="165:829" name="主体至页尾" x="24" y="111" width="720" height="166">
-            <frame id="165:830" name="并列任务卡片" x="0" y="0" width="720" height="119">
-              <frame id="165:831" name="待处理" x="0" y="0" width="229.3333282470703" height="119">
+          <frame id="165:829" name="主体至页尾" x="28" y="115" width="712" height="166">
+            <frame id="165:830" name="并列任务卡片" x="0" y="0" width="712" height="119">
+              <frame id="165:831" name="待处理" x="0" y="0" width="226.6666717529297" height="119">
                 <text id="165:832" name="待处理" x="24" y="24" width="42" height="23" />
                 <text id="165:833" name="12" x="24" y="51" width="44" height="44" />
               </frame>
-              <frame id="165:834" name="进行中" x="245.3333282470703" y="0" width="229.33334350585938" height="119">
+              <frame id="165:834" name="进行中" x="242.6666717529297" y="0" width="226.66665649414062" height="119">
                 <text id="165:835" name="进行中" x="24" y="24" width="42" height="23" />
                 <text id="165:836" name="4" x="24" y="51" width="22" height="44" />
               </frame>
-              <frame id="165:837" name="已完成" x="490.66668701171875" y="0" width="229.33334350585938" height="119">
+              <frame id="165:837" name="已完成" x="485.33331298828125" y="0" width="226.66665649414062" height="119">
                 <text id="165:838" name="已完成" x="24" y="24" width="42" height="23" />
                 <text id="165:839" name="32" x="24" y="51" width="44" height="44" />
               </frame>
             </frame>
-            <frame id="165:840" name="页尾操作" x="0" y="143" width="720" height="23">
+            <frame id="165:840" name="页尾操作" x="0" y="143" width="712" height="23">
               <text id="165:841" name="共 48 项任务" x="0" y="0" width="80" height="23" />
-              <text id="165:842" name="查看全部任务" x="636" y="0" width="84" height="23" />
+              <text id="165:842" name="查看全部任务" x="628" y="0" width="84" height="23" />
             </frame>
           </frame>
         </frame>
-        <frame id="165:843" name="逐层标注" x="800" y="16.5" width="400" height="276">
+        <frame id="165:843" name="逐层标注" x="800" y="18.5" width="400" height="276">
           <frame id="165:844" name="标题 → 副标题" x="0" y="0" width="400" height="45">
             <text id="165:845" name="标题 → 副标题" x="0" y="11" width="142" height="23" />
             <text id="165:846" name="content/title-subtitle" x="154" y="13.5" width="174" height="18" />
@@ -2210,7 +2210,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="165:874" name="结构选择" x="72" y="643" width="1200" height="340">
+    <frame id="165:874" name="结构选择" x="72" y="647" width="1200" height="340">
       <frame id="165:875" name="页头、主体与页脚" x="0" y="0" width="1200" height="36">
         <text id="165:876" name="页头、主体与页脚" x="0" y="0" width="208" height="36" />
         <text id="165:877" name="蓝色显示额外间距    /    三个区域之间只选一种连接方式" x="861" y="6.5" width="339" height="23" />
@@ -2264,7 +2264,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="165:911" name="13 · 栅格与页面 Grid" x="72" y="1023" width="1200" height="413">
+    <frame id="165:911" name="13 · 栅格与页面 Grid" x="72" y="1027" width="1200" height="413">
       <frame id="165:912" name="响应式栅格" x="0" y="0" width="1200" height="36">
         <text id="165:913" name="响应式栅格" x="0" y="0" width="130" height="36" />
         <text id="165:914" name="13   /   Grid     ·     延用 Bencher 的 4 组断点，仅压缩示意列宽，边距与栏距为原值" x="684" y="6.5" width="516" height="23" />
@@ -2285,7 +2285,7 @@
           </frame>
           <text id="165:927" name="24" x="186" y="28" width="54" height="22" />
           <frame id="165:928" name="grid/margin" x="260" y="17" width="146" height="44">
-            <text id="165:929" name="24 px" x="0" y="0" width="37" height="22" />
+            <text id="165:929" name="28 px" x="0" y="0" width="41" height="22" />
             <text id="165:930" name="grid/margin" x="0" y="26" width="73" height="18" />
           </frame>
           <frame id="165:931" name="grid/gutter" x="426" y="17" width="146" height="44">
@@ -2293,30 +2293,30 @@
             <text id="165:933" name="grid/gutter" x="0" y="26" width="68" height="18" />
           </frame>
           <frame id="165:934" name="桌面 · 24 列" x="592" y="19" width="608" height="40">
-            <rounded-rectangle id="165:935" name="列 1" x="24" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:936" name="列 2" x="48" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:937" name="列 3" x="72" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:938" name="列 4" x="96" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:939" name="列 5" x="120" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:940" name="列 6" x="144" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:941" name="列 7" x="168" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:942" name="列 8" x="192" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:943" name="列 9" x="216" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:944" name="列 10" x="240" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:945" name="列 11" x="264" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:946" name="列 12" x="288" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:947" name="列 13" x="312" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:948" name="列 14" x="336" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:949" name="列 15" x="360" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:950" name="列 16" x="384" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:951" name="列 17" x="408" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:952" name="列 18" x="432" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:953" name="列 19" x="456" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:954" name="列 20" x="480" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:955" name="列 21" x="504" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:956" name="列 22" x="528" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:957" name="列 23" x="552" y="0" width="8" height="40" />
-            <rounded-rectangle id="165:958" name="列 24" x="576" y="0" width="8" height="40" />
+            <rounded-rectangle id="165:935" name="列 1" x="28" y="0" width="7.666666507720947" height="40" />
+            <rounded-rectangle id="165:936" name="列 2" x="51.666664123535156" y="0" width="7.666666507720947" height="40" />
+            <rounded-rectangle id="165:937" name="列 3" x="75.33332824707031" y="0" width="7.666666030883789" height="40" />
+            <rounded-rectangle id="165:938" name="列 4" x="98.99999237060547" y="0" width="7.666666030883789" height="40" />
+            <rounded-rectangle id="165:939" name="列 5" x="122.66665649414062" y="0" width="7.666665554046631" height="40" />
+            <rounded-rectangle id="165:940" name="列 6" x="146.3333282470703" y="0" width="7.666665554046631" height="40" />
+            <rounded-rectangle id="165:941" name="列 7" x="170" y="0" width="7.666665077209473" height="40" />
+            <rounded-rectangle id="165:942" name="列 8" x="193.66665649414062" y="0" width="7.6666646003723145" height="40" />
+            <rounded-rectangle id="165:943" name="列 9" x="217.33331298828125" y="0" width="7.6666646003723145" height="40" />
+            <rounded-rectangle id="165:944" name="列 10" x="240.99996948242188" y="0" width="7.6666646003723145" height="40" />
+            <rounded-rectangle id="165:945" name="列 11" x="264.6666259765625" y="0" width="7.6666646003723145" height="40" />
+            <rounded-rectangle id="165:946" name="列 12" x="288.3332824707031" y="0" width="7.6666646003723145" height="40" />
+            <rounded-rectangle id="165:947" name="列 13" x="311.99993896484375" y="0" width="7.6666646003723145" height="40" />
+            <rounded-rectangle id="165:948" name="列 14" x="335.6665954589844" y="0" width="7.6666646003723145" height="40" />
+            <rounded-rectangle id="165:949" name="列 15" x="359.333251953125" y="0" width="7.666665077209473" height="40" />
+            <rounded-rectangle id="165:950" name="列 16" x="382.9999084472656" y="0" width="7.666665077209473" height="40" />
+            <rounded-rectangle id="165:951" name="列 17" x="406.66656494140625" y="0" width="7.666665077209473" height="40" />
+            <rounded-rectangle id="165:952" name="列 18" x="430.3332214355469" y="0" width="7.666665077209473" height="40" />
+            <rounded-rectangle id="165:953" name="列 19" x="453.9998779296875" y="0" width="7.666665554046631" height="40" />
+            <rounded-rectangle id="165:954" name="列 20" x="477.6665344238281" y="0" width="7.666665554046631" height="40" />
+            <rounded-rectangle id="165:955" name="列 21" x="501.33319091796875" y="0" width="7.666665554046631" height="40" />
+            <rounded-rectangle id="165:956" name="列 22" x="524.9998779296875" y="0" width="7.666665554046631" height="40" />
+            <rounded-rectangle id="165:957" name="列 23" x="548.6665649414062" y="0" width="7.666665077209473" height="40" />
+            <rounded-rectangle id="165:958" name="列 24" x="572.333251953125" y="0" width="7.666665077209473" height="40" />
           </frame>
         </frame>
         <rounded-rectangle id="165:959" name="分隔" x="0" y="119" width="1200" height="1" />
@@ -2327,7 +2327,7 @@
           </frame>
           <text id="165:964" name="12" x="186" y="28" width="54" height="22" />
           <frame id="165:965" name="grid/margin" x="260" y="17" width="146" height="44">
-            <text id="165:966" name="24 px" x="0" y="0" width="37" height="22" />
+            <text id="165:966" name="28 px" x="0" y="0" width="41" height="22" />
             <text id="165:967" name="grid/margin" x="0" y="26" width="73" height="18" />
           </frame>
           <frame id="165:968" name="grid/gutter" x="426" y="17" width="146" height="44">
@@ -2335,18 +2335,18 @@
             <text id="165:970" name="grid/gutter" x="0" y="26" width="68" height="18" />
           </frame>
           <frame id="165:971" name="小桌面 · 12 列" x="592" y="19" width="608" height="40">
-            <rounded-rectangle id="165:972" name="列 1" x="24" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:973" name="列 2" x="72" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:974" name="列 3" x="120" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:975" name="列 4" x="168" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:976" name="列 5" x="216" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:977" name="列 6" x="264" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:978" name="列 7" x="312" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:979" name="列 8" x="360" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:980" name="列 9" x="408" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:981" name="列 10" x="456" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:982" name="列 11" x="504" y="0" width="32" height="40" />
-            <rounded-rectangle id="165:983" name="列 12" x="552" y="0" width="32" height="40" />
+            <rounded-rectangle id="165:972" name="列 1" x="28" y="0" width="31.33333396911621" height="40" />
+            <rounded-rectangle id="165:973" name="列 2" x="75.33333587646484" y="0" width="31.333332061767578" height="40" />
+            <rounded-rectangle id="165:974" name="列 3" x="122.66667175292969" y="0" width="31.333332061767578" height="40" />
+            <rounded-rectangle id="165:975" name="列 4" x="170" y="0" width="31.333330154418945" height="40" />
+            <rounded-rectangle id="165:976" name="列 5" x="217.3333282470703" y="0" width="31.333330154418945" height="40" />
+            <rounded-rectangle id="165:977" name="列 6" x="264.6666564941406" y="0" width="31.333330154418945" height="40" />
+            <rounded-rectangle id="165:978" name="列 7" x="312" y="0" width="31.333330154418945" height="40" />
+            <rounded-rectangle id="165:979" name="列 8" x="359.33331298828125" y="0" width="31.333332061767578" height="40" />
+            <rounded-rectangle id="165:980" name="列 9" x="406.6666564941406" y="0" width="31.333332061767578" height="40" />
+            <rounded-rectangle id="165:981" name="列 10" x="454" y="0" width="31.33333396911621" height="40" />
+            <rounded-rectangle id="165:982" name="列 11" x="501.3333435058594" y="0" width="31.333332061767578" height="40" />
+            <rounded-rectangle id="165:983" name="列 12" x="548.6666870117188" y="0" width="31.333332061767578" height="40" />
           </frame>
         </frame>
         <rounded-rectangle id="165:984" name="分隔" x="0" y="198" width="1200" height="1" />
@@ -2406,7 +2406,7 @@
         <rounded-rectangle id="165:1028" name="分隔" x="0" y="356" width="1200" height="1" />
       </frame>
     </frame>
-    <frame id="165:1029" name="应用步骤" x="72" y="1476" width="1200" height="178">
+    <frame id="165:1029" name="应用步骤" x="72" y="1480" width="1200" height="178">
       <frame id="165:1030" name="落地检查" x="0" y="0" width="1200" height="36">
         <text id="165:1031" name="落地检查" x="0" y="0" width="104" height="36" />
       </frame>
@@ -2434,7 +2434,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="165:1048" name="参考与索引" x="72" y="1694" width="1200" height="40">
+    <frame id="165:1048" name="参考与索引" x="72" y="1698" width="1200" height="40">
       <rounded-rectangle id="165:1049" name="分隔线" x="0" y="0" width="1200" height="1" />
       <frame id="165:1050" name="参考" x="0" y="17" width="1200" height="23">
         <text id="165:1051" name="本页为布局规范示例。已有组件保留内部尺寸，场景变量用于组合与新增布局。" x="0" y="0" width="490" height="23" />

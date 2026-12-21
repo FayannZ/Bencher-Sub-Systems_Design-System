@@ -41,4 +41,2194 @@
       <symbol id="2:47767" name=".Collapse button" x="373" y="80" width="32" height="32" />
     </frame>
   </section>
+  <section id="446:117061" name="WS · 工作台布局  /  WorkSpace" x="5724" y="0" width="3200" height="6457">
+    <frame id="446:117062" name="WorkSpace  /  项目必修 · 响应式布局" x="80" y="80" width="3040" height="6297">
+      <frame id="446:117063" name="标题" x="96" y="88" width="2848" height="194">
+        <frame id="446:117064" name="工作台标识" x="0" y="0" width="2848" height="36">
+          <text id="446:117065" name="BENCHER  /  WORKSPACE           " x="0" y="1" width="640" height="34" />
+          <text id="446:117066" name="出题专家    /    项目必修    /    浅色模式" x="2520" y="2" width="328" height="32" />
+        </frame>
+        <text id="446:117067" name="工作台布局" x="0" y="54" width="320" height="84" />
+        <text id="446:117068" name="页面栅格跟随视口宽度。课程目录是否收起，取决于主框内的可用宽度。" x="0" y="156" width="832" height="38" />
+      </frame>
+      <frame id="446:117069" name="01 · 桌面布局" x="96" y="354" width="2848" height="1128">
+        <rounded-rectangle id="446:117070" name="分割线" x="0" y="0" width="2848" height="2" />
+        <frame id="446:117071" name="桌面布局" x="0" y="30" width="2848" height="52">
+          <text id="446:117072" name="01" x="0" y="7" width="33" height="38" />
+          <text id="446:117073" name="桌面布局" x="57" y="2" width="136" height="48" />
+          <text id="446:117074" name="左侧导航与主框各自滚动，右下角的文档入口固定在视口内。" x="217" y="9" width="594" height="34" />
+        </frame>
+        <frame id="446:117075" name="对照画板" x="0" y="110" width="2848" height="1018">
+          <frame id="446:117076" name="1692 × 910    /    项目必修" x="0" y="0" width="1692" height="992">
+            <frame id="446:117077" name="尺寸及说明" x="0" y="0" width="1692" height="66">
+              <text id="446:117078" name="1692 × 910    /    项目必修" x="0" y="0" width="283" height="34" />
+              <text id="446:117079" name="侧栏 224 px    ·    主框 1456 × 890 " x="0" y="38" width="1692" height="28" />
+            </frame>
+            <frame id="446:125968" name="WS · 1692 × 910 / 展开 / 三栏" x="0" y="82" width="1692" height="910">
+              <vector id="446:125969" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1692" height="910" />
+              <symbol id="446:125970" name="WS / 侧栏 / 224" x="0" y="8" width="224" height="890" />
+              <frame id="446:126019" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="1456" height="890">
+                <frame id="446:126020" name="wt-page / 上 28 · 左右 28 · 下 32" x="1" y="1" width="1454" height="1097.140625">
+                  <frame id="446:126021" name="页面标题" x="28" y="28" width="1398" height="66">
+                    <text id="446:126022" name="把你的工作，变成模型做不出的题" x="0" y="0" width="1398" height="40" />
+                    <text id="446:126023" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="1398" height="22" />
+                  </frame>
+                  <frame id="446:126024" name="课程栅格 · 24 列 / 16 px / C 1398" x="28" y="118" width="1398" height="947.140625">
+                    <symbol id="446:126025" name="WS / 课程目录 / 展开" x="0" y="0" width="278.5833435058594" height="468" />
+                    <frame id="446:126102" name="课程 · 认识任务" x="294.5833435058594" y="0" width="749.9166259765625" height="947.140625">
+                      <frame id="446:126103" name="章节与内容切换" x="25" y="25" width="704.25" height="32">
+                        <instance id="446:126104" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                        <frame id="446:126117" name="课程切换" x="494.25" y="0" width="210" height="32">
+                          <frame id="446:126118" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                            <text id="446:126119" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                          </frame>
+                          <frame id="446:126120" name="② 本章测验" x="112" y="2" width="96" height="28">
+                            <text id="446:126121" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <text id="446:126122" name="认识任务" x="25" y="73" width="104" height="36" />
+                      <frame id="446:126123" name="播放器" x="25" y="125" width="704.25" height="454.140625">
+                        <frame id="446:126124" name="视频 · 16∶9" x="0" y="0" width="704.25" height="396.140625">
+                          <symbol id="446:126125" name="WS / 课程封面 · 认识任务" x="0" y="0" width="704.25" height="396.140625" />
+                          <frame id="446:126143" name="播放" x="336.125" y="182.0703125" width="32" height="32">
+                            <instance id="446:126144" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                        <frame id="446:126147" name="播放控件" x="0" y="396.140625" width="704.25" height="58">
+                          <frame id="446:126148" name="进度" x="0" y="13" width="704.25" height="32">
+                            <frame id="446:126149" name="播放" x="0" y="0" width="32" height="32">
+                              <instance id="446:126150" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                            <text id="446:126153" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                            <frame id="446:126154" name="定位" x="139" y="9" width="398.25" height="14">
+                              <rounded-rectangle id="446:126155" name="轨道" x="5" y="5" width="388.25" height="4" />
+                              <rounded-rectangle id="446:126156" name="拖动点" x="0" y="0" width="14" height="14" />
+                            </frame>
+                            <frame id="446:126157" name="播放速度" x="545.25" y="4" width="119" height="24">
+                              <frame id="446:126158" name="1x" x="2" y="2" width="27" height="20">
+                                <text id="446:126159" name="1x" x="6" y="0" width="15" height="20" />
+                              </frame>
+                              <frame id="446:126160" name="1.25x" x="29" y="2" width="48" height="20">
+                                <text id="446:126161" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                              </frame>
+                              <frame id="446:126162" name="1.5x" x="77" y="2" width="40" height="20">
+                                <text id="446:126163" name="1.5x" x="7" y="0" width="26" height="20" />
+                              </frame>
+                            </frame>
+                            <frame id="446:126164" name="全屏" x="672.25" y="0" width="32" height="32">
+                              <instance id="446:126165" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:126170" name="播放提示" x="25" y="595.140625" width="704.25" height="23">
+                        <instance id="446:126171" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                        <instance id="446:126184" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                        <instance id="446:126197" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                        <frame id="446:126210" name="循环回放" x="305" y="0" width="104" height="23">
+                          <instance id="446:126211" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                          <text id="446:126213" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:126214" name="正文" x="25" y="634.140625" width="704.25" height="200">
+                        <text id="446:126215" name="你在做什么" x="0" y="0" width="100" height="28" />
+                        <text id="446:126216" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="704.25" height="22" />
+                        <frame id="446:126217" name="好题目" x="0" y="82" width="704.25" height="36">
+                          <text id="446:126218" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                        </frame>
+                        <frame id="446:126219" name="要点" x="0" y="134" width="704.25" height="66">
+                          <text id="446:126220" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="674.25" height="22" />
+                          <text id="446:126221" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="674.25" height="22" />
+                          <text id="446:126222" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="674.25" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:126223" name="原文出处" x="25" y="850.140625" width="704.25" height="24">
+                        <text id="446:126224" name="原文出处" x="0" y="0" width="56" height="24" />
+                        <text id="446:126225" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                        <instance id="446:126226" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                      </frame>
+                      <frame id="446:126230" name="翻页" x="25" y="890.140625" width="704.25" height="32">
+                        <frame id="446:126231" name="上一页" x="0" y="0" width="98" height="32">
+                          <instance id="446:126232" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                          <text id="446:126234" name="上一页" x="40" y="5" width="42" height="22" />
+                        </frame>
+                        <frame id="446:126235" name="查看本章测验" x="564.25" y="0" width="140" height="32">
+                          <text id="446:126236" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                          <instance id="446:126237" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="446:126239" name="参考文档" x="1060.5" y="0" width="337.5" height="947.140625">
+                      <frame id="446:126240" name="文档栏" x="0" y="0" width="337.5" height="56">
+                        <instance id="446:126241" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                        <text id="446:126247" name="参考文档" x="53" y="16" width="215.5" height="24" />
+                        <instance id="446:126248" name="3 份" x="276.5" y="17" width="36" height="22" />
+                      </frame>
+                      <rounded-rectangle id="446:126261" name="分割线" x="0" y="56" width="337.5" height="1" />
+                      <frame id="446:126262" name="文档列表" x="0" y="57" width="337.5" height="243">
+                        <frame id="446:126263" name="专家工作台使用指南" x="25" y="23" width="287.5" height="50">
+                          <frame id="446:126264" name="标题与说明" x="16" y="1" width="231.5" height="48">
+                            <frame id="446:126265" name="文档名" x="0" y="0" width="233.5" height="22">
+                              <text id="446:126266" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                              <instance id="446:126267" name="本章相关" x="134" y="0" width="81" height="22" />
+                            </frame>
+                            <text id="446:126283" name="从领题到结算的完整出题 SOP" x="0" y="26" width="233.5" height="22" />
+                          </frame>
+                          <instance id="446:126284" name="Lucide/outlined/log-out" x="255.5" y="17" width="16" height="16" />
+                        </frame>
+                        <frame id="446:126288" name="红线与清退规范" x="25" y="85" width="287.5" height="72">
+                          <frame id="446:126289" name="标题与说明" x="16" y="1" width="231.5" height="70">
+                            <frame id="446:126290" name="文档名" x="0" y="0" width="233.5" height="22">
+                              <text id="446:126291" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                            </frame>
+                            <text id="446:126292" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="233.5" height="44" />
+                          </frame>
+                          <instance id="446:126293" name="Lucide/outlined/log-out" x="255.5" y="28" width="16" height="16" />
+                        </frame>
+                        <frame id="446:126297" name="媒体方向出题标准" x="25" y="169" width="287.5" height="50">
+                          <frame id="446:126298" name="标题与说明" x="16" y="1" width="231.5" height="48">
+                            <frame id="446:126299" name="文档名" x="0" y="0" width="233.5" height="22">
+                              <text id="446:126300" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                            </frame>
+                            <text id="446:126301" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="233.5" height="22" />
+                          </frame>
+                          <instance id="446:126302" name="Lucide/outlined/log-out" x="255.5" y="17" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <symbol id="446:126306" name="WS / 文档入口" x="1628" y="846" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:117080" name="外框与主框" x="1772" y="0" width="1076" height="1018">
+            <text id="446:117081" name="外框与主框" x="36" y="36" width="140" height="40" />
+            <rounded-rectangle id="446:117082" name="分隔线" x="36" y="106" width="1004" height="1" />
+            <frame id="446:117083" name="颜色和网格" x="36" y="137" width="1004" height="148">
+              <frame id="446:117084" name="外框底色" x="0" y="0" width="181.60000610351562" height="148">
+                <frame id="446:117085" name="外框底色" x="0" y="0" width="181.60000610351562" height="80" />
+                <text id="446:117086" name="外框底色" x="0" y="88" width="72" height="26" />
+                <text id="446:117087" name="#F1F3F7" x="0" y="122" width="66" height="22" />
+              </frame>
+              <frame id="446:117093" name="主框底色" x="205.60000610351562" y="0" width="181.60000610351562" height="148">
+                <frame id="446:117094" name="主框底色" x="0" y="0" width="181.60000610351562" height="80" />
+                <text id="446:117095" name="主框底色" x="0" y="88" width="72" height="26" />
+                <text id="446:117096" name="#FAFBFC" x="0" y="122" width="70" height="22" />
+              </frame>
+              <frame id="454:98405" name="卡片底色" x="411.20001220703125" y="0" width="181.6000213623047" height="148">
+                <frame id="454:98406" name="卡片底色" x="0" y="0" width="181.6000213623047" height="80" />
+                <text id="454:98407" name="卡片底色" x="0" y="88" width="72" height="26" />
+                <text id="454:98408" name="#FFFFFF" x="0" y="122" width="67" height="22" />
+              </frame>
+              <frame id="446:117088" name="装饰线" x="616.800048828125" y="0" width="181.60000610351562" height="148">
+                <frame id="446:117089" name="装饰线" x="0" y="0" width="181.60000610351562" height="80">
+                  <vector id="446:117090" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="233" height="80" />
+                </frame>
+                <text id="446:117091" name="装饰线" x="0" y="88" width="54" height="26" />
+                <text id="446:117092" name="#DDE3EB" x="0" y="122" width="73" height="22" />
+              </frame>
+              <frame id="446:117097" name="主框描边" x="822.4000244140625" y="0" width="181.60000610351562" height="148">
+                <frame id="446:117098" name="主框描边" x="0" y="0" width="181.60000610351562" height="80" />
+                <text id="446:117099" name="主框描边" x="0" y="88" width="72" height="26" />
+                <text id="446:117100" name="#F0F0F0" x="0" y="122" width="69" height="22" />
+              </frame>
+            </frame>
+            <frame id="446:117101" name="装饰网格" x="36" y="315" width="1004" height="106">
+              <text id="446:117102" name="装饰网格" x="0" y="0" width="92" height="34" />
+              <text id="446:117103" name="底色由 6% 藏蓝 #153A78 与白色混合，网格线再混入 9" x="0" y="44" width="1004" height="62" />
+            </frame>
+            <frame id="446:117104" name="主框位置" x="36" y="451" width="1004" height="106">
+              <text id="446:117105" name="主框位置" x="0" y="0" width="92" height="34" />
+              <text id="446:117106" name="外框直角，无描边和外边距。主框紧贴侧栏，上方留 8 px，右侧和" x="0" y="44" width="1004" height="62" />
+            </frame>
+            <frame id="446:117107" name="圆角、描边与左侧投影" x="36" y="587" width="1004" height="75">
+              <text id="446:117108" name="圆角、描边与左侧投影" x="0" y="0" width="230" height="34" />
+              <text id="446:117109" name="主框圆角 16 px，内描边 1 px。阴影采用 Shadow/" x="0" y="44" width="1004" height="31" />
+            </frame>
+            <frame id="446:117110" name="双层左投影 / px" x="36" y="692" width="1004" height="154">
+              <frame id="446:117111" name="投影 0" x="24" y="14" width="956" height="42">
+                <text id="446:117112" name="阴影" x="0" y="7" width="150" height="28" />
+                <text id="446:117113" name="X 偏移" x="158" y="7" width="150" height="28" />
+                <text id="446:117114" name="Y 偏移" x="316" y="7" width="150" height="28" />
+                <text id="446:117115" name="模糊" x="474" y="7" width="150" height="28" />
+                <text id="446:117116" name="扩展" x="632" y="7" width="150" height="28" />
+                <text id="446:117117" name="不透明度" x="790" y="7" width="150" height="28" />
+              </frame>
+              <frame id="446:117118" name="投影 1" x="24" y="56" width="956" height="42">
+                <text id="446:117119" name="第一层" x="0" y="7" width="150" height="28" />
+                <text id="446:117120" name="−2" x="158" y="7" width="150" height="28" />
+                <text id="446:117121" name="0" x="316" y="7" width="150" height="28" />
+                <text id="446:117122" name="4" x="474" y="7" width="150" height="28" />
+                <text id="446:117123" name="−2" x="632" y="7" width="150" height="28" />
+                <text id="446:117124" name="6%" x="790" y="7" width="150" height="28" />
+              </frame>
+              <frame id="446:117125" name="投影 2" x="24" y="98" width="956" height="42">
+                <text id="446:117126" name="第二层" x="0" y="7" width="150" height="28" />
+                <text id="446:117127" name="−4" x="158" y="7" width="150" height="28" />
+                <text id="446:117128" name="0" x="316" y="7" width="150" height="28" />
+                <text id="446:117129" name="8" x="474" y="7" width="150" height="28" />
+                <text id="446:117130" name="−2" x="632" y="7" width="150" height="28" />
+                <text id="446:117131" name="10%" x="790" y="7" width="150" height="28" />
+              </frame>
+            </frame>
+            <frame id="446:117132" name="主框内边距" x="36" y="876" width="1004" height="106">
+              <text id="446:117133" name="主框内边距" x="0" y="0" width="115" height="34" />
+              <text id="446:117134" name="从 1 px 描边内侧起算，上 24、下 32、左右 24 px" x="0" y="44" width="1004" height="62" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="446:130468" name="01 · 间距标注" x="96" y="1554" width="2848" height="554">
+        <frame id="446:130469" name="尺寸说明" x="0" y="0" width="2848" height="44">
+          <text id="446:130470" name="主框间距" x="0" y="1" width="112" height="42" />
+          <text id="446:130471" name="色带按 1∶1 显示，数字单位为 px。上下内边距从主框描边内侧" x="132" y="6" width="620" height="32" />
+        </frame>
+        <frame id="446:130472" name="测量图" x="0" y="68" width="2848" height="486">
+          <frame id="446:130473" name="1440 px    /    24 列" x="0" y="0" width="1440" height="486">
+            <frame id="446:130474" name="尺寸及说明" x="0" y="0" width="1440" height="66">
+              <text id="446:130475" name="1440 px    /    24 列" x="0" y="0" width="203" height="34" />
+              <text id="446:130476" name="主框宽 1204 px    ·    可用内容宽 1154 p" x="0" y="38" width="1440" height="28" />
+            </frame>
+            <frame id="446:130477" name="标注 / 1440" x="0" y="82" width="1440" height="404">
+              <vector id="446:130478" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1440" height="404" />
+              <frame id="446:130479" name="主框 / 16 px" x="224" y="8" width="1204" height="384">
+                <frame id="446:130485" name="左内距" x="1" y="29" width="28" height="322">
+                  <text id="446:130486" name="24" x="6" y="149" width="16" height="24" />
+                </frame>
+                <frame id="446:130487" name="右内距" x="1175" y="29" width="28" height="322">
+                  <text id="446:130488" name="24" x="6" y="149" width="16" height="24" />
+                </frame>
+                <frame id="446:130489" name="上内距" x="1" y="1" width="1202" height="28">
+                  <text id="446:130490" name="24" x="592.5" y="2" width="17" height="24" />
+                </frame>
+                <frame id="446:130491" name="下内距" x="1" y="351" width="1202" height="32">
+                  <text id="446:130492" name="32" x="592.5" y="4" width="17" height="24" />
+                </frame>
+                <frame id="446:130493" name="页面标题" x="29" y="29" width="1146" height="40">
+                  <text id="446:130494" name="页面标题   /   40" x="514" y="8" width="118" height="24" />
+                </frame>
+                <frame id="446:130495" name="副标题间距" x="29" y="69" width="1146" height="4" />
+                <frame id="446:130496" name="副标题" x="29" y="73" width="1146" height="22">
+                  <text id="446:130497" name="说明   /   22" x="538" y="0" width="70" height="22" />
+                </frame>
+                <frame id="446:130498" name="标题组到主体" x="29" y="95" width="1146" height="24">
+                  <text id="446:130499" name="24" x="564.5" y="0" width="17" height="24" />
+                </frame>
+                <frame id="446:130500" name="内容区域" x="29" y="119" width="226.0833282470703" height="174">
+                  <text id="446:130501" name="5 列" x="95.54166412353516" y="75" width="35" height="24" />
+                </frame>
+                <frame id="446:130502" name="横向列距" x="255.0833282470703" y="119" width="16" height="174">
+                  <text id="446:130503" name="16" x="1" y="75" width="14" height="24" />
+                </frame>
+                <frame id="446:130504" name="内容区域" x="271.0833435058594" y="119" width="613.4166870117188" height="174">
+                  <text id="446:130505" name="13 列" x="283.2083435058594" y="75" width="47" height="24" />
+                </frame>
+                <frame id="446:130506" name="横向列距" x="884.5" y="119" width="16" height="174">
+                  <text id="446:130507" name="16" x="1" y="75" width="14" height="24" />
+                </frame>
+                <frame id="446:130508" name="内容区域" x="900.5" y="119" width="274.5" height="174">
+                  <text id="446:130509" name="6 列" x="119.75" y="75" width="35" height="24" />
+                </frame>
+                <frame id="446:130510" name="同级卡片行距" x="29" y="293" width="1146" height="16">
+                  <text id="446:130511" name="16" x="565.5" y="0" width="15" height="16" />
+                </frame>
+                <frame id="446:130512" name="下一行" x="29" y="309" width="1146" height="42">
+                  <text id="446:130513" name="下一行内容" x="533" y="9" width="80" height="24" />
+                </frame>
+              </frame>
+              <frame id="446:130480" name="侧栏宽度" x="0" y="177" width="224" height="34">
+                <text id="446:130481" name="侧栏  224" x="73.5" y="5" width="77" height="24" />
+              </frame>
+              <rounded-rectangle id="446:130482" name="标尺" x="0" y="215" width="224" height="1" />
+              <rounded-rectangle id="446:130483" name="刻度" x="0" y="210" width="1" height="11" />
+              <rounded-rectangle id="446:130484" name="刻度" x="223" y="210" width="1" height="11" />
+            </frame>
+          </frame>
+          <frame id="446:130514" name="991 px    /    12 列" x="1488" y="0" width="991" height="486">
+            <frame id="446:130515" name="尺寸及说明" x="0" y="0" width="991" height="66">
+              <text id="446:130516" name="991 px    /    12 列" x="0" y="0" width="189" height="34" />
+              <text id="446:130517" name="主框宽 839 px    ·    可用内容宽 805 px " x="0" y="38" width="991" height="28" />
+            </frame>
+            <frame id="446:130518" name="标注 / 991" x="0" y="82" width="991" height="404">
+              <vector id="446:130519" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="991" height="404" />
+              <frame id="446:130520" name="主框 / 16 px" x="224" y="8" width="755" height="384">
+                <frame id="446:130526" name="左内距" x="1" y="29" width="16" height="322">
+                  <text id="446:130527" name="16" x="2" y="149" width="12" height="24" />
+                </frame>
+                <frame id="446:130528" name="右内距" x="738" y="29" width="16" height="322">
+                  <text id="446:130529" name="16" x="2" y="149" width="12" height="24" />
+                </frame>
+                <frame id="446:130530" name="上内距" x="1" y="1" width="753" height="28">
+                  <text id="446:130531" name="24" x="368" y="2" width="17" height="24" />
+                </frame>
+                <frame id="446:130532" name="下内距" x="1" y="351" width="753" height="32">
+                  <text id="446:130533" name="32" x="368" y="4" width="17" height="24" />
+                </frame>
+                <frame id="446:130534" name="页面标题" x="17" y="29" width="721" height="40">
+                  <text id="446:130535" name="页面标题   /   40" x="301.5" y="8" width="118" height="24" />
+                </frame>
+                <frame id="446:130536" name="副标题间距" x="17" y="69" width="721" height="4" />
+                <frame id="446:130537" name="副标题" x="17" y="73" width="721" height="22">
+                  <text id="446:130538" name="说明   /   22" x="325.5" y="0" width="70" height="22" />
+                </frame>
+                <frame id="446:130539" name="标题组到主体" x="17" y="95" width="721" height="24">
+                  <text id="446:130540" name="24" x="352" y="0" width="17" height="24" />
+                </frame>
+                <frame id="446:130541" name="内容区域" x="17" y="119" width="721" height="174">
+                  <text id="446:130542" name="目录收起，单列铺满 12 列" x="249.5" y="75" width="222" height="24" />
+                </frame>
+                <frame id="446:130543" name="同级卡片行距" x="17" y="293" width="721" height="16">
+                  <text id="446:130544" name="16" x="353" y="0" width="15" height="16" />
+                </frame>
+                <frame id="446:130545" name="下一行" x="17" y="309" width="721" height="42">
+                  <text id="446:130546" name="下一行内容" x="320.5" y="9" width="80" height="24" />
+                </frame>
+              </frame>
+              <frame id="446:130521" name="侧栏宽度" x="0" y="177" width="224" height="34">
+                <text id="446:130522" name="侧栏  140" x="73.5" y="5" width="77" height="24" />
+              </frame>
+              <rounded-rectangle id="446:130523" name="标尺" x="0" y="215" width="224" height="1" />
+              <rounded-rectangle id="446:130524" name="刻度" x="0" y="210" width="1" height="11" />
+              <rounded-rectangle id="446:130525" name="刻度" x="223" y="210" width="1" height="11" />
+            </frame>
+          </frame>
+          <frame id="446:130547" name="标注图例" x="2527" y="0" width="321" height="486">
+            <text id="446:130548" name="留白与间隔" x="0" y="16" width="120" height="34" />
+            <frame id="446:130549" name="框外网格" x="0" y="72" width="321" height="83">
+              <rounded-rectangle id="446:130550" name="图例" x="0" y="0" width="22" height="22" />
+              <frame id="446:130551" name="框外网格" x="38" y="0" width="276" height="83">
+                <text id="446:130552" name="框外网格" x="0" y="0" width="76" height="26" />
+                <text id="446:130553" name="上 8，右、下 12
+宽度 ≤ 540 时右、下 8" x="0" y="31" width="175" height="52" />
+              </frame>
+            </frame>
+            <frame id="446:130554" name="主框内边距" x="0" y="177" width="321" height="83">
+              <rounded-rectangle id="446:130555" name="图例" x="0" y="0" width="22" height="22" />
+              <frame id="446:130556" name="主框内边距" x="38" y="0" width="276" height="83">
+                <text id="446:130557" name="主框内边距" x="0" y="0" width="95" height="26" />
+                <text id="446:130558" name="上 24，下 32
+左右随栅格取 24 或 16" x="0" y="31" width="172" height="52" />
+              </frame>
+            </frame>
+            <frame id="446:130559" name="内容间距" x="0" y="282" width="321" height="109">
+              <rounded-rectangle id="446:130560" name="图例" x="0" y="0" width="22" height="22" />
+              <frame id="446:130561" name="内容间距" x="38" y="0" width="276" height="109">
+                <text id="446:130562" name="内容间距" x="0" y="0" width="76" height="26" />
+                <text id="446:130563" name="标题与说明 4
+标题组到主体 24
+卡片行距 16，列距随栅格" x="0" y="31" width="195" height="78" />
+              </frame>
+            </frame>
+            <frame id="446:130564" name="内容区" x="0" y="413" width="321" height="57">
+              <rounded-rectangle id="446:130565" name="图例" x="0" y="0" width="22" height="22" />
+              <frame id="446:130566" name="内容区" x="38" y="0" width="276" height="57">
+                <text id="446:130567" name="内容区" x="0" y="0" width="57" height="26" />
+                <text id="446:130568" name="可用宽度扣除描边和内距" x="0" y="31" width="187" height="26" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="446:126310" name="02 · 内容宽度的临界点" x="96" y="2180" width="2848" height="992">
+        <rounded-rectangle id="446:126311" name="分割线" x="0" y="0" width="2848" height="2" />
+        <frame id="446:126312" name="内容宽度的临界点" x="0" y="30" width="2848" height="52">
+          <text id="446:126313" name="02" x="0" y="7" width="33" height="38" />
+          <text id="446:126314" name="内容宽度的临界点" x="57" y="2" width="272" height="48" />
+          <text id="446:126315" name="侧栏均展开。视口只差 1 px，课程目录从左侧移到上方，参考文档" x="353" y="9" width="795" height="34" />
+        </frame>
+        <frame id="446:126316" name="对照画板" x="0" y="110" width="2848" height="882">
+          <frame id="446:126317" name="1145 × 800    /    两栏" x="0" y="0" width="1145" height="882">
+            <frame id="446:126318" name="尺寸及说明" x="0" y="0" width="1137" height="66">
+              <text id="446:126319" name="1137 × 800    /    两栏" x="0" y="0" width="237" height="34" />
+              <text id="446:126320" name="内容宽 851 px   ·   12 列，目录占 3 列，课程" x="0" y="38" width="1137" height="28" />
+            </frame>
+            <frame id="446:126321" name="WS · 1145 × 800 / 展开 / 两栏" x="0" y="82" width="1145" height="800">
+              <vector id="446:126322" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1137" height="800" />
+              <instance id="446:126323" name="侧栏 / 224" x="0" y="8" width="224" height="780" />
+              <frame id="446:126356" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="909" height="780">
+                <frame id="446:126357" name="wt-page / 上 28 · 左右 28 · 下 32" x="1" y="1" width="907" height="1323.640625">
+                  <frame id="446:126358" name="页面标题" x="28" y="28" width="851" height="66">
+                    <text id="446:126359" name="把你的工作，变成模型做不出的题" x="0" y="0" width="851" height="40" />
+                    <text id="446:126360" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="851" height="22" />
+                  </frame>
+                  <frame id="446:126361" name="课程栅格 · 12 列 / 16 px / C 851" x="28" y="118" width="851" height="1173.640625">
+                    <instance id="446:126362" name="课程目录 · 展开" x="0" y="0" width="200.75" height="468" />
+                    <frame id="446:126423" name="课程与课后文档" x="216.75" y="0" width="634.25" height="1173.640625">
+                      <frame id="446:126424" name="课程 · 认识任务" x="0" y="0" width="634.25" height="879.640625">
+                        <frame id="446:126425" name="章节与内容切换" x="25" y="25" width="584.25" height="32">
+                          <instance id="446:126426" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                          <frame id="446:126439" name="课程切换" x="374.25" y="0" width="210" height="32">
+                            <frame id="446:126440" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                              <text id="446:126441" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                            </frame>
+                            <frame id="446:126442" name="② 本章测验" x="112" y="2" width="96" height="28">
+                              <text id="446:126443" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                            </frame>
+                          </frame>
+                        </frame>
+                        <text id="446:126444" name="认识任务" x="25" y="73" width="104" height="36" />
+                        <frame id="446:126445" name="播放器" x="25" y="125" width="584.25" height="386.640625">
+                          <frame id="446:126446" name="视频 · 16∶9" x="0" y="0" width="584.25" height="328.640625">
+                            <instance id="446:126447" name="课程封面" x="0" y="0" width="584.25" height="328.640625" />
+                            <frame id="446:126465" name="播放" x="276.125" y="148.3203125" width="32" height="32">
+                              <instance id="446:126466" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                          <frame id="446:126469" name="播放控件" x="0" y="328.640625" width="584.25" height="58">
+                            <frame id="446:126470" name="进度" x="0" y="13" width="584.25" height="32">
+                              <frame id="446:126471" name="播放" x="0" y="0" width="32" height="32">
+                                <instance id="446:126472" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                              </frame>
+                              <text id="446:126475" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                              <frame id="446:126476" name="定位" x="139" y="9" width="278.25" height="14">
+                                <rounded-rectangle id="446:126477" name="轨道" x="5" y="5" width="268.25" height="4" />
+                                <rounded-rectangle id="446:126478" name="拖动点" x="0" y="0" width="14" height="14" />
+                              </frame>
+                              <frame id="446:126479" name="播放速度" x="425.25" y="4" width="119" height="24">
+                                <frame id="446:126480" name="1x" x="2" y="2" width="27" height="20">
+                                  <text id="446:126481" name="1x" x="6" y="0" width="15" height="20" />
+                                </frame>
+                                <frame id="446:126482" name="1.25x" x="29" y="2" width="48" height="20">
+                                  <text id="446:126483" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                                </frame>
+                                <frame id="446:126484" name="1.5x" x="77" y="2" width="40" height="20">
+                                  <text id="446:126485" name="1.5x" x="7" y="0" width="26" height="20" />
+                                </frame>
+                              </frame>
+                              <frame id="446:126486" name="全屏" x="552.25" y="0" width="32" height="32">
+                                <instance id="446:126487" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                              </frame>
+                            </frame>
+                          </frame>
+                        </frame>
+                        <frame id="446:126492" name="播放提示" x="25" y="527.640625" width="584.25" height="23">
+                          <instance id="446:126493" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                          <instance id="446:126506" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                          <instance id="446:126519" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                          <frame id="446:126532" name="循环回放" x="305" y="0" width="104" height="23">
+                            <instance id="446:126533" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                            <text id="446:126535" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                          </frame>
+                        </frame>
+                        <frame id="446:126536" name="正文" x="25" y="566.640625" width="584.25" height="200">
+                          <text id="446:126537" name="你在做什么" x="0" y="0" width="100" height="28" />
+                          <text id="446:126538" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="584.25" height="22" />
+                          <frame id="446:126539" name="好题目" x="0" y="82" width="584.25" height="36">
+                            <text id="446:126540" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                          </frame>
+                          <frame id="446:126541" name="要点" x="0" y="134" width="584.25" height="66">
+                            <text id="446:126542" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="554.25" height="22" />
+                            <text id="446:126543" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="554.25" height="22" />
+                            <text id="446:126544" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="554.25" height="22" />
+                          </frame>
+                        </frame>
+                        <frame id="446:126545" name="原文出处" x="25" y="782.640625" width="584.25" height="24">
+                          <text id="446:126546" name="原文出处" x="0" y="0" width="56" height="24" />
+                          <text id="446:126547" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                          <instance id="446:126548" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                        </frame>
+                        <frame id="446:126552" name="翻页" x="25" y="822.640625" width="584.25" height="32">
+                          <frame id="446:126553" name="上一页" x="0" y="0" width="98" height="32">
+                            <instance id="446:126554" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                            <text id="446:126556" name="上一页" x="40" y="5" width="42" height="22" />
+                          </frame>
+                          <frame id="446:126557" name="查看本章测验" x="444.25" y="0" width="140" height="32">
+                            <text id="446:126558" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                            <instance id="446:126559" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:126561" name="参考文档" x="0" y="895.640625" width="634.25" height="278">
+                        <frame id="446:126562" name="文档栏" x="0" y="0" width="634.25" height="56">
+                          <instance id="446:126563" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                          <text id="446:126569" name="参考文档" x="53" y="16" width="512.25" height="24" />
+                          <instance id="446:126570" name="3 份" x="573.25" y="17" width="36" height="22" />
+                        </frame>
+                        <rounded-rectangle id="446:126583" name="分割线" x="0" y="56" width="634.25" height="1" />
+                        <frame id="446:126584" name="文档列表" x="0" y="57" width="634.25" height="221">
+                          <frame id="446:126585" name="专家工作台使用指南" x="25" y="23" width="584.25" height="50">
+                            <frame id="446:126586" name="标题与说明" x="16" y="1" width="528.25" height="48">
+                              <frame id="446:126587" name="文档名" x="0" y="0" width="528.25" height="22">
+                                <text id="446:126588" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                                <instance id="446:126589" name="本章相关" x="134" y="0" width="81" height="22" />
+                              </frame>
+                              <text id="446:126599" name="从领题到结算的完整出题 SOP" x="0" y="26" width="528.25" height="22" />
+                            </frame>
+                            <instance id="446:126600" name="Lucide/outlined/log-out" x="552.25" y="17" width="16" height="16" />
+                          </frame>
+                          <frame id="446:126604" name="红线与清退规范" x="25" y="85" width="584.25" height="50">
+                            <frame id="446:126605" name="标题与说明" x="16" y="1" width="528.25" height="48">
+                              <frame id="446:126606" name="文档名" x="0" y="0" width="528.25" height="22">
+                                <text id="446:126607" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                              </frame>
+                              <text id="446:126608" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="528.25" height="22" />
+                            </frame>
+                            <instance id="446:126609" name="Lucide/outlined/log-out" x="552.25" y="17" width="16" height="16" />
+                          </frame>
+                          <frame id="446:126613" name="媒体方向出题标准" x="25" y="147" width="584.25" height="50">
+                            <frame id="446:126614" name="标题与说明" x="16" y="1" width="528.25" height="48">
+                              <frame id="446:126615" name="文档名" x="0" y="0" width="528.25" height="22">
+                                <text id="446:126616" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                              </frame>
+                              <text id="446:126617" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="528.25" height="22" />
+                            </frame>
+                            <instance id="446:126618" name="Lucide/outlined/log-out" x="552.25" y="17" width="16" height="16" />
+                          </frame>
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:126622" name="文档入口" x="1081" y="736" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:126626" name="1144 × 800    /    单列" x="1185" y="0" width="1144" height="882">
+            <frame id="446:126627" name="尺寸及说明" x="0" y="0" width="1136" height="66">
+              <text id="446:126628" name="1136 × 800    /    单列" x="0" y="0" width="237" height="34" />
+              <text id="446:126629" name="内容宽 850 px   ·   目录默认收起，展开后向下推移课" x="0" y="38" width="1136" height="28" />
+            </frame>
+            <frame id="446:126630" name="WS · 1144 × 800 / 展开 / 单列" x="0" y="82" width="1144" height="800">
+              <vector id="446:126631" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1136" height="800" />
+              <instance id="446:126632" name="侧栏 / 224" x="0" y="8" width="224" height="780" />
+              <frame id="446:126665" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="908" height="780">
+                <frame id="446:126666" name="wt-page / 上 28 · 左右 28 · 下 32" x="1" y="1" width="906" height="1510">
+                  <frame id="446:126667" name="页面标题" x="28" y="28" width="850" height="66">
+                    <text id="446:126668" name="把你的工作，变成模型做不出的题" x="0" y="0" width="850" height="40" />
+                    <text id="446:126669" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="850" height="22" />
+                  </frame>
+                  <frame id="446:126670" name="课程栅格 · 12 列 / 16 px / C 850" x="28" y="118" width="850" height="1360">
+                    <symbol id="446:126671" name="WS / 课程目录 / 收起" x="0" y="0" width="850" height="49" />
+                    <frame id="446:126689" name="课程 · 认识任务" x="0" y="65" width="850" height="1001">
+                      <frame id="446:126690" name="章节与内容切换" x="25" y="25" width="800" height="32">
+                        <instance id="446:126691" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                        <frame id="446:126704" name="课程切换" x="590" y="0" width="210" height="32">
+                          <frame id="446:126705" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                            <text id="446:126706" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                          </frame>
+                          <frame id="446:126707" name="② 本章测验" x="112" y="2" width="96" height="28">
+                            <text id="446:126708" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <text id="446:126709" name="认识任务" x="25" y="73" width="104" height="36" />
+                      <frame id="446:126710" name="播放器" x="25" y="125" width="800" height="508">
+                        <frame id="446:126711" name="视频 · 16∶9" x="0" y="0" width="800" height="450">
+                          <instance id="446:126712" name="课程封面" x="0" y="0" width="800" height="450" />
+                          <frame id="446:126730" name="播放" x="384" y="209" width="32" height="32">
+                            <instance id="446:126731" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                        <frame id="446:126734" name="播放控件" x="0" y="450" width="800" height="58">
+                          <frame id="446:126735" name="进度" x="0" y="13" width="800" height="32">
+                            <frame id="446:126736" name="播放" x="0" y="0" width="32" height="32">
+                              <instance id="446:126737" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                            <text id="446:126740" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                            <frame id="446:126741" name="定位" x="139" y="9" width="494" height="14">
+                              <rounded-rectangle id="446:126742" name="轨道" x="5" y="5" width="484" height="4" />
+                              <rounded-rectangle id="446:126743" name="拖动点" x="0" y="0" width="14" height="14" />
+                            </frame>
+                            <frame id="446:126744" name="播放速度" x="641" y="4" width="119" height="24">
+                              <frame id="446:126745" name="1x" x="2" y="2" width="27" height="20">
+                                <text id="446:126746" name="1x" x="6" y="0" width="15" height="20" />
+                              </frame>
+                              <frame id="446:126747" name="1.25x" x="29" y="2" width="48" height="20">
+                                <text id="446:126748" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                              </frame>
+                              <frame id="446:126749" name="1.5x" x="77" y="2" width="40" height="20">
+                                <text id="446:126750" name="1.5x" x="7" y="0" width="26" height="20" />
+                              </frame>
+                            </frame>
+                            <frame id="446:126751" name="全屏" x="768" y="0" width="32" height="32">
+                              <instance id="446:126752" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:126757" name="播放提示" x="25" y="649" width="800" height="23">
+                        <instance id="446:126758" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                        <instance id="446:126771" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                        <instance id="446:126784" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                        <frame id="446:126797" name="循环回放" x="305" y="0" width="104" height="23">
+                          <instance id="446:126798" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                          <text id="446:126800" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:126801" name="正文" x="25" y="688" width="800" height="200">
+                        <text id="446:126802" name="你在做什么" x="0" y="0" width="100" height="28" />
+                        <text id="446:126803" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="800" height="22" />
+                        <frame id="446:126804" name="好题目" x="0" y="82" width="800" height="36">
+                          <text id="446:126805" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                        </frame>
+                        <frame id="446:126806" name="要点" x="0" y="134" width="800" height="66">
+                          <text id="446:126807" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="770" height="22" />
+                          <text id="446:126808" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="770" height="22" />
+                          <text id="446:126809" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="770" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:126810" name="原文出处" x="25" y="904" width="800" height="24">
+                        <text id="446:126811" name="原文出处" x="0" y="0" width="56" height="24" />
+                        <text id="446:126812" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                        <instance id="446:126813" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                      </frame>
+                      <frame id="446:126817" name="翻页" x="25" y="944" width="800" height="32">
+                        <frame id="446:126818" name="上一页" x="0" y="0" width="98" height="32">
+                          <instance id="446:126819" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                          <text id="446:126821" name="上一页" x="40" y="5" width="42" height="22" />
+                        </frame>
+                        <frame id="446:126822" name="查看本章测验" x="660" y="0" width="140" height="32">
+                          <text id="446:126823" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                          <instance id="446:126824" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="446:126826" name="参考文档" x="0" y="1082" width="850" height="278">
+                      <frame id="446:126827" name="文档栏" x="0" y="0" width="850" height="56">
+                        <instance id="446:126828" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                        <text id="446:126834" name="参考文档" x="53" y="16" width="728" height="24" />
+                        <instance id="446:126835" name="3 份" x="789" y="17" width="36" height="22" />
+                      </frame>
+                      <rounded-rectangle id="446:126848" name="分割线" x="0" y="56" width="850" height="1" />
+                      <frame id="446:126849" name="文档列表" x="0" y="57" width="850" height="221">
+                        <frame id="446:126850" name="专家工作台使用指南" x="25" y="23" width="800" height="50">
+                          <frame id="446:126851" name="标题与说明" x="16" y="1" width="744" height="48">
+                            <frame id="446:126852" name="文档名" x="0" y="0" width="744" height="22">
+                              <text id="446:126853" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                              <instance id="446:126854" name="本章相关" x="134" y="0" width="81" height="22" />
+                            </frame>
+                            <text id="446:126864" name="从领题到结算的完整出题 SOP" x="0" y="26" width="744" height="22" />
+                          </frame>
+                          <instance id="446:126865" name="Lucide/outlined/log-out" x="768" y="17" width="16" height="16" />
+                        </frame>
+                        <frame id="446:126869" name="红线与清退规范" x="25" y="85" width="800" height="50">
+                          <frame id="446:126870" name="标题与说明" x="16" y="1" width="744" height="48">
+                            <frame id="446:126871" name="文档名" x="0" y="0" width="744" height="22">
+                              <text id="446:126872" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                            </frame>
+                            <text id="446:126873" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="744" height="22" />
+                          </frame>
+                          <instance id="446:126874" name="Lucide/outlined/log-out" x="768" y="17" width="16" height="16" />
+                        </frame>
+                        <frame id="446:126878" name="媒体方向出题标准" x="25" y="147" width="800" height="50">
+                          <frame id="446:126879" name="标题与说明" x="16" y="1" width="744" height="48">
+                            <frame id="446:126880" name="文档名" x="0" y="0" width="744" height="22">
+                              <text id="446:126881" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                            </frame>
+                            <text id="446:126882" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="744" height="22" />
+                          </frame>
+                          <instance id="446:126883" name="Lucide/outlined/log-out" x="768" y="17" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:126887" name="文档入口" x="1080" y="736" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:126891" name="如何判断是否换行" x="2369" y="0" width="479" height="764">
+            <text id="446:126892" name="如何判断是否换行" x="36" y="36" width="224" height="40" />
+            <rounded-rectangle id="446:126893" name="分隔线" x="36" y="104" width="407" height="1" />
+            <frame id="446:126894" name="先算主框宽度" x="36" y="133" width="407" height="75">
+              <text id="446:126895" name="先算主框宽度" x="0" y="0" width="138" height="34" />
+              <text id="446:126896" name="视口宽度 − 侧栏宽度 − 右侧留白" x="0" y="44" width="407" height="31" />
+            </frame>
+            <frame id="446:126897" name="再算内容宽度 C" x="36" y="236" width="407" height="75">
+              <text id="446:126898" name="再算内容宽度 C" x="0" y="0" width="161" height="34" />
+              <text id="446:126899" name="主框宽度 − 两侧描边 − 左右内边距" x="0" y="44" width="407" height="31" />
+            </frame>
+            <frame id="446:126900" name="实测" x="36" y="339" width="407" height="120">
+              <text id="446:126901" name="1136 − 224 − 12 = 900" x="20" y="20" width="278" height="34" />
+              <text id="446:126902" name="900 − 2 − 48 = 850" x="20" y="66" width="238" height="34" />
+            </frame>
+            <frame id="446:126903" name="C ≤ 850 px" x="36" y="487" width="407" height="106">
+              <text id="446:126904" name="C ≤ 850 px" x="0" y="0" width="123" height="34" />
+              <text id="446:126905" name="目录、课程、参考文档依次铺满一行。这个阈值只控制「项目必修」的内" x="0" y="44" width="407" height="62" />
+            </frame>
+            <frame id="446:126906" name="C &gt; 850 px" x="36" y="621" width="407" height="107">
+              <text id="446:126907" name="C &gt; 850 px" x="0" y="0" width="123" height="34" />
+              <text id="446:126908" name="保留左侧目录，按视口栅格分栏。视口达到 1200 px 时，参考" x="0" y="44" width="407" height="63" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="446:126909" name="03 · 收起侧栏" x="96" y="3244" width="2848" height="960">
+        <rounded-rectangle id="446:126910" name="分割线" x="0" y="0" width="2848" height="2" />
+        <frame id="446:126911" name="收起侧栏" x="0" y="30" width="2848" height="52">
+          <text id="446:126912" name="03" x="0" y="7" width="33" height="38" />
+          <text id="446:126913" name="收起侧栏" x="57" y="2" width="136" height="48" />
+          <text id="446:126914" name="同为 1024 px 宽，侧栏收起后让出 164 px。栅格档位" x="217" y="9" width="843" height="34" />
+        </frame>
+        <frame id="446:126915" name="对照画板" x="0" y="110" width="2848" height="850">
+          <frame id="446:126916" name="1024 × 768    /    侧栏展开" x="0" y="0" width="1024" height="850">
+            <frame id="446:126917" name="尺寸及说明" x="0" y="0" width="1024" height="66">
+              <text id="446:126918" name="1024 × 768    /    侧栏展开" x="0" y="0" width="283" height="34" />
+              <text id="446:126919" name="侧栏宽 224 px   ·   内容宽 738 px   · " x="0" y="38" width="1024" height="28" />
+            </frame>
+            <frame id="446:126920" name="WS · 1024 × 768 / 展开 / 单列" x="0" y="82" width="1024" height="768">
+              <vector id="446:126921" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1024" height="768" />
+              <instance id="446:126922" name="侧栏 / 224" x="0" y="8" width="224" height="748" />
+              <frame id="446:126955" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="788" height="748">
+                <frame id="446:126956" name="wt-page / 上 28 · 左右 28 · 下 32" x="1" y="1" width="786" height="1447">
+                  <frame id="446:126957" name="页面标题" x="28" y="28" width="730" height="66">
+                    <text id="446:126958" name="把你的工作，变成模型做不出的题" x="0" y="0" width="730" height="40" />
+                    <text id="446:126959" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="730" height="22" />
+                  </frame>
+                  <frame id="446:126960" name="课程栅格 · 12 列 / 16 px / C 730" x="28" y="118" width="730" height="1297">
+                    <instance id="446:126961" name="课程目录 · 收起" x="0" y="0" width="730" height="49" />
+                    <frame id="446:126970" name="课程 · 认识任务" x="0" y="65" width="730" height="938">
+                      <frame id="446:126971" name="章节与内容切换" x="25" y="25" width="688" height="32">
+                        <instance id="446:126972" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                        <frame id="446:126985" name="课程切换" x="478" y="0" width="210" height="32">
+                          <frame id="446:126986" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                            <text id="446:126987" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                          </frame>
+                          <frame id="446:126988" name="② 本章测验" x="112" y="2" width="96" height="28">
+                            <text id="446:126989" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <text id="446:126990" name="认识任务" x="25" y="73" width="104" height="36" />
+                      <frame id="446:126991" name="播放器" x="25" y="125" width="688" height="445">
+                        <frame id="446:126992" name="视频 · 16∶9" x="0" y="0" width="688" height="387">
+                          <instance id="446:126993" name="课程封面" x="0" y="0" width="688" height="387" />
+                          <frame id="446:127011" name="播放" x="328" y="177.5" width="32" height="32">
+                            <instance id="446:127012" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                        <frame id="446:127015" name="播放控件" x="0" y="387" width="688" height="58">
+                          <frame id="446:127016" name="进度" x="0" y="13" width="688" height="32">
+                            <frame id="446:127017" name="播放" x="0" y="0" width="32" height="32">
+                              <instance id="446:127018" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                            <text id="446:127021" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                            <frame id="446:127022" name="定位" x="139" y="9" width="382" height="14">
+                              <rounded-rectangle id="446:127023" name="轨道" x="5" y="5" width="372" height="4" />
+                              <rounded-rectangle id="446:127024" name="拖动点" x="0" y="0" width="14" height="14" />
+                            </frame>
+                            <frame id="446:127025" name="播放速度" x="529" y="4" width="119" height="24">
+                              <frame id="446:127026" name="1x" x="2" y="2" width="27" height="20">
+                                <text id="446:127027" name="1x" x="6" y="0" width="15" height="20" />
+                              </frame>
+                              <frame id="446:127028" name="1.25x" x="29" y="2" width="48" height="20">
+                                <text id="446:127029" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                              </frame>
+                              <frame id="446:127030" name="1.5x" x="77" y="2" width="40" height="20">
+                                <text id="446:127031" name="1.5x" x="7" y="0" width="26" height="20" />
+                              </frame>
+                            </frame>
+                            <frame id="446:127032" name="全屏" x="656" y="0" width="32" height="32">
+                              <instance id="446:127033" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:127038" name="播放提示" x="25" y="586" width="688" height="23">
+                        <instance id="446:127039" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                        <instance id="446:127052" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                        <instance id="446:127065" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                        <frame id="446:127078" name="循环回放" x="305" y="0" width="104" height="23">
+                          <instance id="446:127079" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                          <text id="446:127081" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:127082" name="正文" x="25" y="625" width="688" height="200">
+                        <text id="446:127083" name="你在做什么" x="0" y="0" width="100" height="28" />
+                        <text id="446:127084" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="688" height="22" />
+                        <frame id="446:127085" name="好题目" x="0" y="82" width="688" height="36">
+                          <text id="446:127086" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                        </frame>
+                        <frame id="446:127087" name="要点" x="0" y="134" width="688" height="66">
+                          <text id="446:127088" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="658" height="22" />
+                          <text id="446:127089" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="658" height="22" />
+                          <text id="446:127090" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="658" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:127091" name="原文出处" x="25" y="841" width="688" height="24">
+                        <text id="446:127092" name="原文出处" x="0" y="0" width="56" height="24" />
+                        <text id="446:127093" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                        <instance id="446:127094" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                      </frame>
+                      <frame id="446:127098" name="翻页" x="25" y="881" width="688" height="32">
+                        <frame id="446:127099" name="上一页" x="0" y="0" width="98" height="32">
+                          <instance id="446:127100" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                          <text id="446:127102" name="上一页" x="40" y="5" width="42" height="22" />
+                        </frame>
+                        <frame id="446:127103" name="查看本章测验" x="548" y="0" width="140" height="32">
+                          <text id="446:127104" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                          <instance id="446:127105" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="446:127107" name="参考文档" x="0" y="1019" width="730" height="278">
+                      <frame id="446:127108" name="文档栏" x="0" y="0" width="730" height="56">
+                        <instance id="446:127109" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                        <text id="446:127115" name="参考文档" x="53" y="16" width="608" height="24" />
+                        <instance id="446:127116" name="3 份" x="669" y="17" width="36" height="22" />
+                      </frame>
+                      <rounded-rectangle id="446:127129" name="分割线" x="0" y="56" width="730" height="1" />
+                      <frame id="446:127130" name="文档列表" x="0" y="57" width="730" height="221">
+                        <frame id="446:127131" name="专家工作台使用指南" x="25" y="23" width="680" height="50">
+                          <frame id="446:127132" name="标题与说明" x="16" y="1" width="624" height="48">
+                            <frame id="446:127133" name="文档名" x="0" y="0" width="632" height="22">
+                              <text id="446:127134" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                              <instance id="446:127135" name="本章相关" x="134" y="0" width="81" height="22" />
+                            </frame>
+                            <text id="446:127145" name="从领题到结算的完整出题 SOP" x="0" y="26" width="632" height="22" />
+                          </frame>
+                          <instance id="446:127146" name="Lucide/outlined/log-out" x="648" y="17" width="16" height="16" />
+                        </frame>
+                        <frame id="446:127150" name="红线与清退规范" x="25" y="85" width="680" height="50">
+                          <frame id="446:127151" name="标题与说明" x="16" y="1" width="624" height="48">
+                            <frame id="446:127152" name="文档名" x="0" y="0" width="632" height="22">
+                              <text id="446:127153" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                            </frame>
+                            <text id="446:127154" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="632" height="22" />
+                          </frame>
+                          <instance id="446:127155" name="Lucide/outlined/log-out" x="648" y="17" width="16" height="16" />
+                        </frame>
+                        <frame id="446:127159" name="媒体方向出题标准" x="25" y="147" width="680" height="50">
+                          <frame id="446:127160" name="标题与说明" x="16" y="1" width="624" height="48">
+                            <frame id="446:127161" name="文档名" x="0" y="0" width="632" height="22">
+                              <text id="446:127162" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                            </frame>
+                            <text id="446:127163" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="632" height="22" />
+                          </frame>
+                          <instance id="446:127164" name="Lucide/outlined/log-out" x="648" y="17" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:127168" name="文档入口" x="960" y="704" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:127172" name="1024 × 768    /    侧栏收起" x="1072" y="0" width="1024" height="850">
+            <frame id="446:127173" name="尺寸及说明" x="0" y="0" width="1024" height="66">
+              <text id="446:127174" name="1024 × 768    /    侧栏收起" x="0" y="0" width="283" height="34" />
+              <text id="446:127175" name="侧栏宽 60 px   ·   内容宽 902 px   ·  " x="0" y="38" width="1024" height="28" />
+            </frame>
+            <frame id="446:127176" name="WS · 1024 × 768 / 收起 / 两栏" x="0" y="82" width="1024" height="768">
+              <vector id="446:127177" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1024" height="768" />
+              <symbol id="446:127178" name="WS / 侧栏 / 60" x="0" y="8" width="60" height="748" />
+              <frame id="446:127202" name="主框 · R16 / Shadow · medium-left" x="60" y="8" width="952" height="748">
+                <frame id="446:127203" name="wt-page / 上 28 · 左右 28 · 下 32" x="1" y="1" width="950" height="1345.15625">
+                  <frame id="446:127204" name="页面标题" x="28" y="28" width="894" height="66">
+                    <text id="446:127205" name="把你的工作，变成模型做不出的题" x="0" y="0" width="894" height="40" />
+                    <text id="446:127206" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="894" height="22" />
+                  </frame>
+                  <frame id="446:127207" name="课程栅格 · 12 列 / 16 px / C 894" x="28" y="118" width="894" height="1195.15625">
+                    <instance id="446:127208" name="课程目录 · 展开" x="0" y="0" width="211.5" height="468" />
+                    <frame id="446:127269" name="课程与课后文档" x="227.5" y="0" width="666.5" height="1195.15625">
+                      <frame id="446:127270" name="课程 · 认识任务" x="0" y="0" width="666.5" height="901.15625">
+                        <frame id="446:127271" name="章节与内容切换" x="25" y="25" width="622.5" height="32">
+                          <instance id="446:127272" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                          <frame id="446:127285" name="课程切换" x="412.5" y="0" width="210" height="32">
+                            <frame id="446:127286" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                              <text id="446:127287" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                            </frame>
+                            <frame id="446:127288" name="② 本章测验" x="112" y="2" width="96" height="28">
+                              <text id="446:127289" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                            </frame>
+                          </frame>
+                        </frame>
+                        <text id="446:127290" name="认识任务" x="25" y="73" width="104" height="36" />
+                        <frame id="446:127291" name="播放器" x="25" y="125" width="622.5" height="408.15625">
+                          <frame id="446:127292" name="视频 · 16∶9" x="0" y="0" width="622.5" height="350.15625">
+                            <instance id="446:127293" name="课程封面" x="0" y="0" width="622.5" height="350.15625" />
+                            <frame id="446:127311" name="播放" x="295.25" y="159.078125" width="32" height="32">
+                              <instance id="446:127312" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                          <frame id="446:127315" name="播放控件" x="0" y="350.15625" width="622.5" height="58">
+                            <frame id="446:127316" name="进度" x="0" y="13" width="622.5" height="32">
+                              <frame id="446:127317" name="播放" x="0" y="0" width="32" height="32">
+                                <instance id="446:127318" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                              </frame>
+                              <text id="446:127321" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                              <frame id="446:127322" name="定位" x="139" y="9" width="316.5" height="14">
+                                <rounded-rectangle id="446:127323" name="轨道" x="5" y="5" width="306.5" height="4" />
+                                <rounded-rectangle id="446:127324" name="拖动点" x="0" y="0" width="14" height="14" />
+                              </frame>
+                              <frame id="446:127325" name="播放速度" x="463.5" y="4" width="119" height="24">
+                                <frame id="446:127326" name="1x" x="2" y="2" width="27" height="20">
+                                  <text id="446:127327" name="1x" x="6" y="0" width="15" height="20" />
+                                </frame>
+                                <frame id="446:127328" name="1.25x" x="29" y="2" width="48" height="20">
+                                  <text id="446:127329" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                                </frame>
+                                <frame id="446:127330" name="1.5x" x="77" y="2" width="40" height="20">
+                                  <text id="446:127331" name="1.5x" x="7" y="0" width="26" height="20" />
+                                </frame>
+                              </frame>
+                              <frame id="446:127332" name="全屏" x="590.5" y="0" width="32" height="32">
+                                <instance id="446:127333" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                              </frame>
+                            </frame>
+                          </frame>
+                        </frame>
+                        <frame id="446:127338" name="播放提示" x="25" y="549.15625" width="622.5" height="23">
+                          <instance id="446:127339" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                          <instance id="446:127352" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                          <instance id="446:127365" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                          <frame id="446:127378" name="循环回放" x="305" y="0" width="104" height="23">
+                            <instance id="446:127379" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                            <text id="446:127381" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                          </frame>
+                        </frame>
+                        <frame id="446:127382" name="正文" x="25" y="588.15625" width="622.5" height="200">
+                          <text id="446:127383" name="你在做什么" x="0" y="0" width="100" height="28" />
+                          <text id="446:127384" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="622.5" height="22" />
+                          <frame id="446:127385" name="好题目" x="0" y="82" width="622.5" height="36">
+                            <text id="446:127386" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                          </frame>
+                          <frame id="446:127387" name="要点" x="0" y="134" width="622.5" height="66">
+                            <text id="446:127388" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="592.5" height="22" />
+                            <text id="446:127389" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="592.5" height="22" />
+                            <text id="446:127390" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="592.5" height="22" />
+                          </frame>
+                        </frame>
+                        <frame id="446:127391" name="原文出处" x="25" y="804.15625" width="622.5" height="24">
+                          <text id="446:127392" name="原文出处" x="0" y="0" width="56" height="24" />
+                          <text id="446:127393" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                          <instance id="446:127394" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                        </frame>
+                        <frame id="446:127398" name="翻页" x="25" y="844.15625" width="622.5" height="32">
+                          <frame id="446:127399" name="上一页" x="0" y="0" width="98" height="32">
+                            <instance id="446:127400" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                            <text id="446:127402" name="上一页" x="40" y="5" width="42" height="22" />
+                          </frame>
+                          <frame id="446:127403" name="查看本章测验" x="482.5" y="0" width="140" height="32">
+                            <text id="446:127404" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                            <instance id="446:127405" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:127407" name="参考文档" x="0" y="917.15625" width="666.5" height="278">
+                        <frame id="446:127408" name="文档栏" x="0" y="0" width="666.5" height="56">
+                          <instance id="446:127409" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                          <text id="446:127415" name="参考文档" x="53" y="16" width="544.5" height="24" />
+                          <instance id="446:127416" name="3 份" x="605.5" y="17" width="36" height="22" />
+                        </frame>
+                        <rounded-rectangle id="446:127429" name="分割线" x="0" y="56" width="666.5" height="1" />
+                        <frame id="446:127430" name="文档列表" x="0" y="57" width="666.5" height="221">
+                          <frame id="446:127431" name="专家工作台使用指南" x="25" y="23" width="616.5" height="50">
+                            <frame id="446:127432" name="标题与说明" x="16" y="1" width="560.5" height="48">
+                              <frame id="446:127433" name="文档名" x="0" y="0" width="566.5" height="22">
+                                <text id="446:127434" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                                <instance id="446:127435" name="本章相关" x="134" y="0" width="81" height="22" />
+                              </frame>
+                              <text id="446:127445" name="从领题到结算的完整出题 SOP" x="0" y="26" width="566.5" height="22" />
+                            </frame>
+                            <instance id="446:127446" name="Lucide/outlined/log-out" x="584.5" y="17" width="16" height="16" />
+                          </frame>
+                          <frame id="446:127450" name="红线与清退规范" x="25" y="85" width="616.5" height="50">
+                            <frame id="446:127451" name="标题与说明" x="16" y="1" width="560.5" height="48">
+                              <frame id="446:127452" name="文档名" x="0" y="0" width="566.5" height="22">
+                                <text id="446:127453" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                              </frame>
+                              <text id="446:127454" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="566.5" height="22" />
+                            </frame>
+                            <instance id="446:127455" name="Lucide/outlined/log-out" x="584.5" y="17" width="16" height="16" />
+                          </frame>
+                          <frame id="446:127459" name="媒体方向出题标准" x="25" y="147" width="616.5" height="50">
+                            <frame id="446:127460" name="标题与说明" x="16" y="1" width="560.5" height="48">
+                              <frame id="446:127461" name="文档名" x="0" y="0" width="566.5" height="22">
+                                <text id="446:127462" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                              </frame>
+                              <text id="446:127463" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="566.5" height="22" />
+                            </frame>
+                            <instance id="446:127464" name="Lucide/outlined/log-out" x="584.5" y="17" width="16" height="16" />
+                          </frame>
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:127468" name="文档入口" x="960" y="704" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:127472" name="视口栅格" x="2144" y="0" width="704" height="817">
+            <text id="446:127473" name="视口栅格" x="36" y="36" width="112" height="40" />
+            <rounded-rectangle id="446:127474" name="分隔线" x="36" y="104" width="632" height="1" />
+            <frame id="446:127475" name="栅格档位" x="36" y="133" width="632" height="380">
+              <frame id="446:127476" name="档位 0" x="0" y="0" width="632" height="44">
+                <text id="446:127477" name="视口宽度" x="0" y="8" width="228" height="28" />
+                <text id="446:127478" name="列数" x="232" y="8" width="110" height="28" />
+                <text id="446:127479" name="列距" x="346" y="8" width="110" height="28" />
+                <text id="446:127480" name="左右内距" x="460" y="8" width="152" height="28" />
+              </frame>
+              <frame id="446:127481" name="档位 1" x="0" y="52" width="632" height="44">
+                <text id="446:127482" name="≥ 1200" x="0" y="8" width="228" height="28" />
+                <text id="446:127483" name="24" x="232" y="8" width="110" height="28" />
+                <text id="446:127484" name="16" x="346" y="8" width="110" height="28" />
+                <text id="446:127485" name="24" x="460" y="8" width="152" height="28" />
+              </frame>
+              <frame id="446:127486" name="列数示意 · 24" x="0" y="104" width="632" height="24">
+                <rounded-rectangle id="446:127487" name="列 1" x="0" y="0" width="18.66666603088379" height="24" />
+                <rounded-rectangle id="446:127488" name="列 2" x="26.66666603088379" y="0" width="18.666667938232422" height="24" />
+                <rounded-rectangle id="446:127489" name="列 3" x="53.333335876464844" y="0" width="18.666667938232422" height="24" />
+                <rounded-rectangle id="446:127490" name="列 4" x="80" y="0" width="18.666667938232422" height="24" />
+                <rounded-rectangle id="446:127491" name="列 5" x="106.66667175292969" y="0" width="18.666667938232422" height="24" />
+                <rounded-rectangle id="446:127492" name="列 6" x="133.33334350585938" y="0" width="18.666669845581055" height="24" />
+                <rounded-rectangle id="446:127493" name="列 7" x="160.00001525878906" y="0" width="18.666669845581055" height="24" />
+                <rounded-rectangle id="446:127494" name="列 8" x="186.66668701171875" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127495" name="列 9" x="213.33335876464844" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127496" name="列 10" x="240.00003051757812" y="0" width="18.666669845581055" height="24" />
+                <rounded-rectangle id="446:127497" name="列 11" x="266.66668701171875" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127498" name="列 12" x="293.3333740234375" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127499" name="列 13" x="320.00006103515625" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127500" name="列 14" x="346.666748046875" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127501" name="列 15" x="373.33343505859375" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127502" name="列 16" x="400.0001220703125" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127503" name="列 17" x="426.66680908203125" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127504" name="列 18" x="453.33349609375" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127505" name="列 19" x="480.00018310546875" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127506" name="列 20" x="506.6668701171875" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127507" name="列 21" x="533.3335571289062" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127508" name="列 22" x="560.000244140625" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127509" name="列 23" x="586.6669311523438" y="0" width="18.666671752929688" height="24" />
+                <rounded-rectangle id="446:127510" name="列 24" x="613.3336181640625" y="0" width="18.666671752929688" height="24" />
+              </frame>
+              <frame id="446:127511" name="档位 2" x="0" y="136" width="632" height="44">
+                <text id="446:127512" name="992 – 1199" x="0" y="8" width="228" height="28" />
+                <text id="446:127513" name="12" x="232" y="8" width="110" height="28" />
+                <text id="446:127514" name="16" x="346" y="8" width="110" height="28" />
+                <text id="446:127515" name="24" x="460" y="8" width="152" height="28" />
+              </frame>
+              <frame id="446:127516" name="列数示意 · 12" x="0" y="188" width="632" height="24">
+                <rounded-rectangle id="446:127517" name="列 1" x="0" y="0" width="45.33333206176758" height="24" />
+                <rounded-rectangle id="446:127518" name="列 2" x="53.33333206176758" y="0" width="45.33333206176758" height="24" />
+                <rounded-rectangle id="446:127519" name="列 3" x="106.66666412353516" y="0" width="45.33333206176758" height="24" />
+                <rounded-rectangle id="446:127520" name="列 4" x="160" y="0" width="45.33332824707031" height="24" />
+                <rounded-rectangle id="446:127521" name="列 5" x="213.3333282470703" y="0" width="45.33332824707031" height="24" />
+                <rounded-rectangle id="446:127522" name="列 6" x="266.6666564941406" y="0" width="45.33333206176758" height="24" />
+                <rounded-rectangle id="446:127523" name="列 7" x="320" y="0" width="45.33332824707031" height="24" />
+                <rounded-rectangle id="446:127524" name="列 8" x="373.33331298828125" y="0" width="45.33332824707031" height="24" />
+                <rounded-rectangle id="446:127525" name="列 9" x="426.6666259765625" y="0" width="45.33332824707031" height="24" />
+                <rounded-rectangle id="446:127526" name="列 10" x="479.99993896484375" y="0" width="45.33332824707031" height="24" />
+                <rounded-rectangle id="446:127527" name="列 11" x="533.333251953125" y="0" width="45.33332824707031" height="24" />
+                <rounded-rectangle id="446:127528" name="列 12" x="586.6665649414062" y="0" width="45.33332824707031" height="24" />
+              </frame>
+              <frame id="446:127529" name="档位 3" x="0" y="220" width="632" height="44">
+                <text id="446:127530" name="768 – 991" x="0" y="8" width="228" height="28" />
+                <text id="446:127531" name="12" x="232" y="8" width="110" height="28" />
+                <text id="446:127532" name="12" x="346" y="8" width="110" height="28" />
+                <text id="446:127533" name="16" x="460" y="8" width="152" height="28" />
+              </frame>
+              <frame id="446:127534" name="列数示意 · 12" x="0" y="272" width="632" height="24">
+                <rounded-rectangle id="446:127535" name="列 1" x="0" y="0" width="47.16666793823242" height="24" />
+                <rounded-rectangle id="446:127536" name="列 2" x="53.16666793823242" y="0" width="47.166664123535156" height="24" />
+                <rounded-rectangle id="446:127537" name="列 3" x="106.33332824707031" y="0" width="47.166664123535156" height="24" />
+                <rounded-rectangle id="446:127538" name="列 4" x="159.5" y="0" width="47.16666793823242" height="24" />
+                <rounded-rectangle id="446:127539" name="列 5" x="212.6666717529297" y="0" width="47.16666793823242" height="24" />
+                <rounded-rectangle id="446:127540" name="列 6" x="265.8333435058594" y="0" width="47.16666793823242" height="24" />
+                <rounded-rectangle id="446:127541" name="列 7" x="319" y="0" width="47.16667175292969" height="24" />
+                <rounded-rectangle id="446:127542" name="列 8" x="372.16668701171875" y="0" width="47.16667175292969" height="24" />
+                <rounded-rectangle id="446:127543" name="列 9" x="425.3333740234375" y="0" width="47.16667175292969" height="24" />
+                <rounded-rectangle id="446:127544" name="列 10" x="478.50006103515625" y="0" width="47.16667175292969" height="24" />
+                <rounded-rectangle id="446:127545" name="列 11" x="531.666748046875" y="0" width="47.16667175292969" height="24" />
+                <rounded-rectangle id="446:127546" name="列 12" x="584.8334350585938" y="0" width="47.16667175292969" height="24" />
+              </frame>
+              <frame id="446:127547" name="档位 4" x="0" y="304" width="632" height="44">
+                <text id="446:127548" name="&lt; 768" x="0" y="8" width="228" height="28" />
+                <text id="446:127549" name="6" x="232" y="8" width="110" height="28" />
+                <text id="446:127550" name="8" x="346" y="8" width="110" height="28" />
+                <text id="446:127551" name="16" x="460" y="8" width="152" height="28" />
+              </frame>
+              <frame id="446:127552" name="列数示意 · 6" x="0" y="356" width="632" height="24">
+                <rounded-rectangle id="446:127553" name="列 1" x="0" y="0" width="102" height="24" />
+                <rounded-rectangle id="446:127554" name="列 2" x="106" y="0" width="102" height="24" />
+                <rounded-rectangle id="446:127555" name="列 3" x="212" y="0" width="102" height="24" />
+                <rounded-rectangle id="446:127556" name="列 4" x="318" y="0" width="102" height="24" />
+                <rounded-rectangle id="446:127557" name="列 5" x="424" y="0" width="102" height="24" />
+                <rounded-rectangle id="446:127558" name="列 6" x="530" y="0" width="102" height="24" />
+              </frame>
+            </frame>
+            <frame id="446:127559" name="侧栏宽度" x="36" y="541" width="632" height="106">
+              <text id="446:127560" name="侧栏宽度" x="0" y="0" width="92" height="34" />
+              <text id="446:127561" name="视口宽度 &gt; 930 px 时展开为 224 px，≤ 930 " x="0" y="44" width="632" height="62" />
+            </frame>
+            <frame id="446:127562" name="固定文档入口" x="36" y="675" width="632" height="106">
+              <text id="446:127563" name="固定文档入口" x="0" y="0" width="138" height="34" />
+              <text id="446:127564" name="按钮 40 × 40 px。距视口右侧和底部各 24 px，视口" x="0" y="44" width="632" height="62" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="446:127565" name="04 · 平板和窄屏" x="96" y="4276" width="2848" height="1036">
+        <rounded-rectangle id="446:127566" name="分割线" x="0" y="0" width="2848" height="2" />
+        <frame id="446:127567" name="平板和窄屏" x="0" y="30" width="2848" height="52">
+          <text id="446:127568" name="04" x="0" y="7" width="33" height="38" />
+          <text id="446:127569" name="平板和窄屏" x="57" y="2" width="170" height="48" />
+          <text id="446:127570" name="窄屏仍可展开侧栏。标题、账号信息和播放控件根据剩余空间换行。" x="251" y="9" width="660" height="34" />
+        </frame>
+        <frame id="446:127571" name="对照画板" x="0" y="110" width="2848" height="926">
+          <frame id="446:127572" name="991 × 768    /    平板 · 收起" x="0" y="0" width="991" height="850">
+            <frame id="446:127573" name="尺寸及说明" x="0" y="0" width="991" height="66">
+              <text id="446:127574" name="991 × 768    /    平板 · 收起" x="0" y="0" width="304" height="34" />
+              <text id="446:127575" name="内容宽 885 px   ·   目录占 4 列，课程占 8 列" x="0" y="38" width="991" height="28" />
+            </frame>
+            <frame id="446:127576" name="WS · 991 × 768 / 收起 / 两栏" x="0" y="82" width="991" height="768">
+              <vector id="446:127577" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="991" height="768" />
+              <instance id="446:127578" name="侧栏 / 60" x="0" y="8" width="60" height="748" />
+              <frame id="446:127602" name="主框 · R16 / Shadow · medium-left" x="60" y="8" width="919" height="748">
+                <frame id="446:127603" name="wt-page / 上 28 · 左右 16 · 下 32" x="1" y="1" width="917" height="1318.5">
+                  <frame id="446:127604" name="页面标题" x="16" y="28" width="885" height="66">
+                    <text id="446:127605" name="把你的工作，变成模型做不出的题" x="0" y="0" width="885" height="40" />
+                    <text id="446:127606" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="885" height="22" />
+                  </frame>
+                  <frame id="446:127607" name="课程栅格 · 12 列 / 12 px / C 885" x="16" y="118" width="885" height="1168.5">
+                    <instance id="446:127608" name="课程目录 · 展开" x="0" y="0" width="287" height="468" />
+                    <frame id="446:127669" name="课程与课后文档" x="299" y="0" width="586" height="1168.5">
+                      <frame id="446:127670" name="课程 · 认识任务" x="0" y="0" width="586" height="874.5">
+                        <frame id="446:127671" name="章节与内容切换" x="25" y="25" width="536" height="32">
+                          <instance id="446:127672" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                          <frame id="446:127685" name="课程切换" x="326" y="0" width="210" height="32">
+                            <frame id="446:127686" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                              <text id="446:127687" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                            </frame>
+                            <frame id="446:127688" name="② 本章测验" x="112" y="2" width="96" height="28">
+                              <text id="446:127689" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                            </frame>
+                          </frame>
+                        </frame>
+                        <text id="446:127690" name="认识任务" x="25" y="73" width="104" height="36" />
+                        <frame id="446:127691" name="播放器" x="25" y="125" width="536" height="359.5">
+                          <frame id="446:127692" name="视频 · 16∶9" x="0" y="0" width="536" height="301.5">
+                            <instance id="446:127693" name="课程封面" x="0" y="0" width="536" height="301.5" />
+                            <frame id="446:127711" name="播放" x="252" y="134.75" width="32" height="32">
+                              <instance id="446:127712" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                          <frame id="446:127715" name="播放控件" x="0" y="301.5" width="536" height="58">
+                            <frame id="446:127716" name="进度" x="0" y="13" width="536" height="32">
+                              <frame id="446:127717" name="播放" x="0" y="0" width="32" height="32">
+                                <instance id="446:127718" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                              </frame>
+                              <text id="446:127721" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                              <frame id="446:127722" name="定位" x="139" y="9" width="230" height="14">
+                                <rounded-rectangle id="446:127723" name="轨道" x="5" y="5" width="220" height="4" />
+                                <rounded-rectangle id="446:127724" name="拖动点" x="0" y="0" width="14" height="14" />
+                              </frame>
+                              <frame id="446:127725" name="播放速度" x="377" y="4" width="119" height="24">
+                                <frame id="446:127726" name="1x" x="2" y="2" width="27" height="20">
+                                  <text id="446:127727" name="1x" x="6" y="0" width="15" height="20" />
+                                </frame>
+                                <frame id="446:127728" name="1.25x" x="29" y="2" width="48" height="20">
+                                  <text id="446:127729" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                                </frame>
+                                <frame id="446:127730" name="1.5x" x="77" y="2" width="40" height="20">
+                                  <text id="446:127731" name="1.5x" x="7" y="0" width="26" height="20" />
+                                </frame>
+                              </frame>
+                              <frame id="446:127732" name="全屏" x="504" y="0" width="32" height="32">
+                                <instance id="446:127733" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                              </frame>
+                            </frame>
+                          </frame>
+                        </frame>
+                        <frame id="446:127738" name="播放提示" x="25" y="500.5" width="536" height="23">
+                          <instance id="446:127739" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                          <instance id="446:127752" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                          <instance id="446:127765" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                          <frame id="446:127778" name="循环回放" x="305" y="0" width="104" height="23">
+                            <instance id="446:127779" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                            <text id="446:127781" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                          </frame>
+                        </frame>
+                        <frame id="446:127782" name="正文" x="25" y="539.5" width="536" height="222">
+                          <text id="446:127783" name="你在做什么" x="0" y="0" width="100" height="28" />
+                          <text id="446:127784" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="536" height="22" />
+                          <frame id="446:127785" name="好题目" x="0" y="82" width="536" height="36">
+                            <text id="446:127786" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                          </frame>
+                          <frame id="446:127787" name="要点" x="0" y="134" width="536" height="88">
+                            <text id="446:127788" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="506" height="22" />
+                            <text id="446:127789" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="506" height="22" />
+                            <text id="446:127790" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="506" height="44" />
+                          </frame>
+                        </frame>
+                        <frame id="446:127791" name="原文出处" x="25" y="777.5" width="536" height="24">
+                          <text id="446:127792" name="原文出处" x="0" y="0" width="56" height="24" />
+                          <text id="446:127793" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                          <instance id="446:127794" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                        </frame>
+                        <frame id="446:127798" name="翻页" x="25" y="817.5" width="536" height="32">
+                          <frame id="446:127799" name="上一页" x="0" y="0" width="98" height="32">
+                            <instance id="446:127800" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                            <text id="446:127802" name="上一页" x="40" y="5" width="42" height="22" />
+                          </frame>
+                          <frame id="446:127803" name="查看本章测验" x="396" y="0" width="140" height="32">
+                            <text id="446:127804" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                            <instance id="446:127805" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:127807" name="参考文档" x="0" y="890.5" width="586" height="278">
+                        <frame id="446:127808" name="文档栏" x="0" y="0" width="586" height="56">
+                          <instance id="446:127809" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                          <text id="446:127815" name="参考文档" x="53" y="16" width="464" height="24" />
+                          <instance id="446:127816" name="3 份" x="525" y="17" width="36" height="22" />
+                        </frame>
+                        <rounded-rectangle id="446:127829" name="分割线" x="0" y="56" width="586" height="1" />
+                        <frame id="446:127830" name="文档列表" x="0" y="57" width="586" height="221">
+                          <frame id="446:127831" name="专家工作台使用指南" x="25" y="23" width="536" height="50">
+                            <frame id="446:127832" name="标题与说明" x="16" y="1" width="480" height="48">
+                              <frame id="446:127833" name="文档名" x="0" y="0" width="480" height="22">
+                                <text id="446:127834" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                                <instance id="446:127835" name="本章相关" x="134" y="0" width="81" height="22" />
+                              </frame>
+                              <text id="446:127845" name="从领题到结算的完整出题 SOP" x="0" y="26" width="480" height="22" />
+                            </frame>
+                            <instance id="446:127846" name="Lucide/outlined/log-out" x="504" y="17" width="16" height="16" />
+                          </frame>
+                          <frame id="446:127850" name="红线与清退规范" x="25" y="85" width="536" height="50">
+                            <frame id="446:127851" name="标题与说明" x="16" y="1" width="480" height="48">
+                              <frame id="446:127852" name="文档名" x="0" y="0" width="480" height="22">
+                                <text id="446:127853" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                              </frame>
+                              <text id="446:127854" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="480" height="22" />
+                            </frame>
+                            <instance id="446:127855" name="Lucide/outlined/log-out" x="504" y="17" width="16" height="16" />
+                          </frame>
+                          <frame id="446:127859" name="媒体方向出题标准" x="25" y="147" width="536" height="50">
+                            <frame id="446:127860" name="标题与说明" x="16" y="1" width="480" height="48">
+                              <frame id="446:127861" name="文档名" x="0" y="0" width="480" height="22">
+                                <text id="446:127862" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                              </frame>
+                              <text id="446:127863" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="480" height="22" />
+                            </frame>
+                            <instance id="446:127864" name="Lucide/outlined/log-out" x="504" y="17" width="16" height="16" />
+                          </frame>
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:127868" name="文档入口" x="935" y="712" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:127872" name="930 × 768    /    平板 · 展开" x="1039" y="0" width="930" height="850">
+            <frame id="446:127873" name="尺寸及说明" x="0" y="0" width="930" height="66">
+              <text id="446:127874" name="930 × 768    /    平板 · 展开" x="0" y="0" width="304" height="34" />
+              <text id="446:127875" name="侧栏缩至 140 px   ·   内容宽 744 px   ·" x="0" y="38" width="930" height="28" />
+            </frame>
+            <frame id="446:127876" name="WS · 930 × 768 / 展开 / 单列" x="0" y="82" width="930" height="768">
+              <vector id="446:127877" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="930" height="768" />
+              <symbol id="446:127878" name="WS / 侧栏 / 140" x="0" y="8" width="140" height="748" />
+              <frame id="446:127920" name="主框 · R16 / Shadow · medium-left" x="140" y="8" width="778" height="748">
+                <frame id="446:127921" name="wt-page / 上 28 · 左右 16 · 下 32" x="1" y="1" width="776" height="1450.375">
+                  <frame id="446:127922" name="页面标题" x="16" y="28" width="744" height="66">
+                    <text id="446:127923" name="把你的工作，变成模型做不出的题" x="0" y="0" width="744" height="40" />
+                    <text id="446:127924" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="744" height="22" />
+                  </frame>
+                  <frame id="446:127925" name="课程栅格 · 12 列 / 12 px / C 744" x="16" y="118" width="744" height="1300.375">
+                    <instance id="446:127926" name="课程目录 · 收起" x="0" y="0" width="744" height="49" />
+                    <frame id="446:127935" name="课程 · 认识任务" x="0" y="65" width="744" height="941.375">
+                      <frame id="446:127936" name="章节与内容切换" x="25" y="25" width="694" height="32">
+                        <instance id="446:127937" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                        <frame id="446:127950" name="课程切换" x="484" y="0" width="210" height="32">
+                          <frame id="446:127951" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                            <text id="446:127952" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                          </frame>
+                          <frame id="446:127953" name="② 本章测验" x="112" y="2" width="96" height="28">
+                            <text id="446:127954" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <text id="446:127955" name="认识任务" x="25" y="73" width="104" height="36" />
+                      <frame id="446:127956" name="播放器" x="25" y="125" width="694" height="448.375">
+                        <frame id="446:127957" name="视频 · 16∶9" x="0" y="0" width="694" height="390.375">
+                          <instance id="446:127958" name="课程封面" x="0" y="0" width="694" height="390.375" />
+                          <frame id="446:127976" name="播放" x="331" y="179.1875" width="32" height="32">
+                            <instance id="446:127977" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                        <frame id="446:127980" name="播放控件" x="0" y="390.375" width="694" height="58">
+                          <frame id="446:127981" name="进度" x="0" y="13" width="694" height="32">
+                            <frame id="446:127982" name="播放" x="0" y="0" width="32" height="32">
+                              <instance id="446:127983" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                            <text id="446:127986" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                            <frame id="446:127987" name="定位" x="139" y="9" width="388" height="14">
+                              <rounded-rectangle id="446:127988" name="轨道" x="5" y="5" width="378" height="4" />
+                              <rounded-rectangle id="446:127989" name="拖动点" x="0" y="0" width="14" height="14" />
+                            </frame>
+                            <frame id="446:127990" name="播放速度" x="535" y="4" width="119" height="24">
+                              <frame id="446:127991" name="1x" x="2" y="2" width="27" height="20">
+                                <text id="446:127992" name="1x" x="6" y="0" width="15" height="20" />
+                              </frame>
+                              <frame id="446:127993" name="1.25x" x="29" y="2" width="48" height="20">
+                                <text id="446:127994" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                              </frame>
+                              <frame id="446:127995" name="1.5x" x="77" y="2" width="40" height="20">
+                                <text id="446:127996" name="1.5x" x="7" y="0" width="26" height="20" />
+                              </frame>
+                            </frame>
+                            <frame id="446:127997" name="全屏" x="662" y="0" width="32" height="32">
+                              <instance id="446:127998" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:128003" name="播放提示" x="25" y="589.375" width="694" height="23">
+                        <instance id="446:128004" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                        <instance id="446:128017" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                        <instance id="446:128030" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                        <frame id="446:128043" name="循环回放" x="305" y="0" width="104" height="23">
+                          <instance id="446:128044" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                          <text id="446:128046" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:128047" name="正文" x="25" y="628.375" width="694" height="200">
+                        <text id="446:128048" name="你在做什么" x="0" y="0" width="100" height="28" />
+                        <text id="446:128049" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="694" height="22" />
+                        <frame id="446:128050" name="好题目" x="0" y="82" width="694" height="36">
+                          <text id="446:128051" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                        </frame>
+                        <frame id="446:128052" name="要点" x="0" y="134" width="694" height="66">
+                          <text id="446:128053" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="664" height="22" />
+                          <text id="446:128054" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="664" height="22" />
+                          <text id="446:128055" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="664" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:128056" name="原文出处" x="25" y="844.375" width="694" height="24">
+                        <text id="446:128057" name="原文出处" x="0" y="0" width="56" height="24" />
+                        <text id="446:128058" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                        <instance id="446:128059" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                      </frame>
+                      <frame id="446:128063" name="翻页" x="25" y="884.375" width="694" height="32">
+                        <frame id="446:128064" name="上一页" x="0" y="0" width="98" height="32">
+                          <instance id="446:128065" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                          <text id="446:128067" name="上一页" x="40" y="5" width="42" height="22" />
+                        </frame>
+                        <frame id="446:128068" name="查看本章测验" x="554" y="0" width="140" height="32">
+                          <text id="446:128069" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                          <instance id="446:128070" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="446:128072" name="参考文档" x="0" y="1022.375" width="744" height="278">
+                      <frame id="446:128073" name="文档栏" x="0" y="0" width="744" height="56">
+                        <instance id="446:128074" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                        <text id="446:128080" name="参考文档" x="53" y="16" width="622" height="24" />
+                        <instance id="446:128081" name="3 份" x="683" y="17" width="36" height="22" />
+                      </frame>
+                      <rounded-rectangle id="446:128094" name="分割线" x="0" y="56" width="744" height="1" />
+                      <frame id="446:128095" name="文档列表" x="0" y="57" width="744" height="221">
+                        <frame id="446:128096" name="专家工作台使用指南" x="25" y="23" width="694" height="50">
+                          <frame id="446:128097" name="标题与说明" x="16" y="1" width="638" height="48">
+                            <frame id="446:128098" name="文档名" x="0" y="0" width="638" height="22">
+                              <text id="446:128099" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                              <instance id="446:128100" name="本章相关" x="134" y="0" width="81" height="22" />
+                            </frame>
+                            <text id="446:128110" name="从领题到结算的完整出题 SOP" x="0" y="26" width="638" height="22" />
+                          </frame>
+                          <instance id="446:128111" name="Lucide/outlined/log-out" x="662" y="17" width="16" height="16" />
+                        </frame>
+                        <frame id="446:128115" name="红线与清退规范" x="25" y="85" width="694" height="50">
+                          <frame id="446:128116" name="标题与说明" x="16" y="1" width="638" height="48">
+                            <frame id="446:128117" name="文档名" x="0" y="0" width="638" height="22">
+                              <text id="446:128118" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                            </frame>
+                            <text id="446:128119" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="638" height="22" />
+                          </frame>
+                          <instance id="446:128120" name="Lucide/outlined/log-out" x="662" y="17" width="16" height="16" />
+                        </frame>
+                        <frame id="446:128124" name="媒体方向出题标准" x="25" y="147" width="694" height="50">
+                          <frame id="446:128125" name="标题与说明" x="16" y="1" width="638" height="48">
+                            <frame id="446:128126" name="文档名" x="0" y="0" width="638" height="22">
+                              <text id="446:128127" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                            </frame>
+                            <text id="446:128128" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="638" height="22" />
+                          </frame>
+                          <instance id="446:128129" name="Lucide/outlined/log-out" x="662" y="17" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:128133" name="文档入口" x="874" y="712" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:128137" name="390 × 844    /    展开" x="2017" y="0" width="390" height="926">
+            <frame id="446:128138" name="尺寸及说明" x="0" y="0" width="390" height="66">
+              <text id="446:128139" name="390 × 844    /    展开" x="0" y="0" width="221" height="34" />
+              <text id="446:128140" name="侧栏 140 px   ·   内容宽 208 px" x="0" y="38" width="390" height="28" />
+            </frame>
+            <frame id="446:128141" name="WS · 390 × 844 / 展开 / 单列" x="0" y="82" width="390" height="844">
+              <vector id="446:128142" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="390" height="844" />
+              <instance id="446:128143" name="侧栏 / 140" x="0" y="8" width="140" height="828" />
+              <frame id="446:128176" name="主框 · R16 / Shadow · medium-left" x="140" y="8" width="242" height="828">
+                <frame id="446:128177" name="wt-page / 上 28 · 左右 16 · 下 32" x="1" y="1" width="240" height="1922.875">
+                  <frame id="446:128178" name="页面标题" x="16" y="28" width="208" height="168">
+                    <text id="446:128179" name="把你的工作，变成模型做不出的题" x="0" y="0" width="208" height="120" />
+                    <text id="446:128180" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="124" width="208" height="44" />
+                  </frame>
+                  <frame id="446:128181" name="课程栅格 · 6 列 / 8 px / C 208" x="16" y="220" width="208" height="1670.875">
+                    <instance id="446:128182" name="课程目录 · 收起" x="0" y="0" width="208" height="49" />
+                    <frame id="446:128191" name="课程 · 认识任务" x="0" y="65" width="208" height="1170.875">
+                      <frame id="446:128192" name="章节与内容切换" x="17" y="25" width="174" height="90">
+                        <instance id="446:128193" name="第 1 章 / 共 5 章" x="0" y="0" width="97" height="22" />
+                        <frame id="446:128206" name="课程切换" x="0" y="30" width="174" height="60">
+                          <frame id="446:128207" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                            <text id="446:128208" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                          </frame>
+                          <frame id="446:128209" name="② 本章测验" x="2" y="30" width="96" height="28">
+                            <text id="446:128210" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <text id="446:128211" name="认识任务" x="17" y="131" width="104" height="36" />
+                      <frame id="446:128212" name="播放器" x="17" y="183" width="174" height="235.875">
+                        <frame id="446:128213" name="视频 · 16∶9" x="0" y="0" width="174" height="97.875">
+                          <instance id="446:128214" name="课程封面" x="0" y="0" width="174" height="97.875" />
+                          <frame id="446:128232" name="播放" x="71" y="32.9375" width="32" height="32">
+                            <instance id="446:128233" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                        <frame id="446:128236" name="播放控件" x="0" y="97.875" width="174" height="138">
+                          <frame id="446:128237" name="进度" x="0" y="13" width="174" height="32">
+                            <frame id="446:128238" name="播放" x="0" y="0" width="32" height="32">
+                              <instance id="446:128239" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                            <text id="446:128242" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                          </frame>
+                          <frame id="446:128243" name="进度条" x="0" y="53" width="174" height="32">
+                            <frame id="446:128244" name="定位" x="0" y="9" width="174" height="14">
+                              <rounded-rectangle id="446:128245" name="轨道" x="5" y="5" width="164" height="4" />
+                              <rounded-rectangle id="446:128246" name="拖动点" x="0" y="0" width="14" height="14" />
+                            </frame>
+                          </frame>
+                          <frame id="446:128247" name="倍速和全屏" x="0" y="93" width="174" height="32">
+                            <frame id="446:128248" name="播放速度" x="0" y="4" width="119" height="24">
+                              <frame id="446:128249" name="1x" x="2" y="2" width="27" height="20">
+                                <text id="446:128250" name="1x" x="6" y="0" width="15" height="20" />
+                              </frame>
+                              <frame id="446:128251" name="1.25x" x="29" y="2" width="48" height="20">
+                                <text id="446:128252" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                              </frame>
+                              <frame id="446:128253" name="1.5x" x="77" y="2" width="40" height="20">
+                                <text id="446:128254" name="1.5x" x="7" y="0" width="26" height="20" />
+                              </frame>
+                            </frame>
+                            <frame id="446:128255" name="全屏" x="127" y="0" width="32" height="32">
+                              <instance id="446:128256" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:128261" name="播放提示" x="17" y="434.875" width="174" height="101">
+                        <instance id="446:128262" name="可拖动播放进度" x="0" y="0" width="98" height="22" />
+                        <instance id="446:128275" name="切换页面自动暂停" x="0" y="26" width="110" height="22" />
+                        <instance id="446:128288" name="最高 1.5 倍速" x="0" y="52" width="85" height="22" />
+                        <frame id="446:128301" name="循环回放" x="0" y="78" width="104" height="23">
+                          <instance id="446:128302" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                          <text id="446:128304" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:128305" name="正文" x="17" y="551.875" width="174" height="442">
+                        <text id="446:128306" name="你在做什么" x="0" y="0" width="100" height="28" />
+                        <text id="446:128307" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="174" height="88" />
+                        <frame id="446:128308" name="好题目" x="0" y="148" width="174" height="36">
+                          <text id="446:128309" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                        </frame>
+                        <frame id="446:128310" name="要点" x="0" y="200" width="174" height="242">
+                          <text id="446:128311" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="144" height="88" />
+                          <text id="446:128312" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="88" width="144" height="66" />
+                          <text id="446:128313" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="154" width="144" height="88" />
+                        </frame>
+                      </frame>
+                      <frame id="446:128314" name="原文出处" x="17" y="1009.875" width="174" height="48">
+                        <text id="446:128315" name="原文出处" x="0" y="0" width="56" height="24" />
+                        <text id="446:128316" name="专家工作台使用指南" x="0" y="24" width="126" height="24" />
+                        <instance id="446:128317" name="Lucide/outlined/log-out" x="134" y="24" width="14.000000953674316" height="14.000000953674316" />
+                      </frame>
+                      <frame id="446:128321" name="翻页" x="17" y="1073.875" width="174" height="72">
+                        <frame id="446:128322" name="上一页" x="0" y="0" width="98" height="32">
+                          <instance id="446:128323" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                          <text id="446:128325" name="上一页" x="40" y="5" width="42" height="22" />
+                        </frame>
+                        <frame id="446:128326" name="查看本章测验" x="0" y="40" width="140" height="32">
+                          <text id="446:128327" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                          <instance id="446:128328" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="446:128330" name="参考文档" x="0" y="1251.875" width="208" height="419">
+                      <frame id="446:128331" name="文档栏" x="0" y="0" width="208" height="56">
+                        <instance id="446:128332" name="Lucide/outlined/file-text" x="17" y="18" width="20" height="20" />
+                        <text id="446:128338" name="参考文档" x="45" y="16" width="102" height="24" />
+                        <instance id="446:128339" name="3 份" x="155" y="17" width="36" height="22" />
+                      </frame>
+                      <rounded-rectangle id="446:128352" name="分割线" x="0" y="56" width="208" height="1" />
+                      <frame id="446:128353" name="文档列表" x="0" y="57" width="208" height="362">
+                        <frame id="446:128354" name="专家工作台使用指南" x="17" y="23" width="174" height="125">
+                          <frame id="446:128355" name="标题与说明" x="16" y="1" width="118" height="123">
+                            <frame id="446:128356" name="文档名" x="0" y="0" width="118" height="74">
+                              <text id="446:128357" name="专家工作台使用指南" x="0" y="0" width="118" height="44" />
+                              <instance id="446:128358" name="本章相关" x="0" y="52" width="81" height="22" />
+                            </frame>
+                            <text id="446:128368" name="从领题到结算的完整出题 SOP" x="0" y="78" width="118" height="45" />
+                          </frame>
+                          <instance id="446:128369" name="Lucide/outlined/log-out" x="142" y="54.5" width="16" height="16" />
+                        </frame>
+                        <frame id="446:128373" name="红线与清退规范" x="17" y="160" width="174" height="94">
+                          <frame id="446:128374" name="标题与说明" x="16" y="1" width="118" height="92">
+                            <frame id="446:128375" name="文档名" x="0" y="0" width="118" height="22">
+                              <text id="446:128376" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                            </frame>
+                            <text id="446:128377" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="118" height="66" />
+                          </frame>
+                          <instance id="446:128378" name="Lucide/outlined/log-out" x="142" y="39" width="16" height="16" />
+                        </frame>
+                        <frame id="446:128382" name="媒体方向出题标准" x="17" y="266" width="174" height="72">
+                          <frame id="446:128383" name="标题与说明" x="16" y="1" width="118" height="70">
+                            <frame id="446:128384" name="文档名" x="0" y="0" width="118" height="22">
+                              <text id="446:128385" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                            </frame>
+                            <text id="446:128386" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="118" height="44" />
+                          </frame>
+                          <instance id="446:128387" name="Lucide/outlined/log-out" x="142" y="28" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:128391" name="文档入口" x="334" y="788" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:128395" name="390 × 844    /    收起" x="2455" y="0" width="390" height="926">
+            <frame id="446:128396" name="尺寸及说明" x="0" y="0" width="390" height="66">
+              <text id="446:128397" name="390 × 844    /    收起" x="0" y="0" width="221" height="34" />
+              <text id="446:128398" name="侧栏 52 px   ·   内容宽 296 px" x="0" y="38" width="390" height="28" />
+            </frame>
+            <frame id="446:128399" name="WS · 390 × 844 / 收起 / 单列" x="0" y="82" width="390" height="844">
+              <vector id="446:128400" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="390" height="844" />
+              <symbol id="446:128401" name="WS / 侧栏 / 52" x="0" y="8" width="52" height="828" />
+              <frame id="446:128425" name="主框 · R16 / Shadow · medium-left" x="52" y="8" width="330" height="828">
+                <frame id="446:128426" name="wt-page / 上 28 · 左右 16 · 下 32" x="1" y="1" width="328" height="1624.375">
+                  <frame id="446:128427" name="页面标题" x="16" y="28" width="296" height="128">
+                    <text id="446:128428" name="把你的工作，变成模型做不出的题" x="0" y="0" width="296" height="80" />
+                    <text id="446:128429" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="84" width="296" height="44" />
+                  </frame>
+                  <frame id="446:128430" name="课程栅格 · 6 列 / 8 px / C 296" x="16" y="180" width="296" height="1412.375">
+                    <instance id="446:128431" name="课程目录 · 收起" x="0" y="0" width="296" height="49" />
+                    <frame id="446:128440" name="课程 · 认识任务" x="0" y="65" width="296" height="979.375">
+                      <frame id="446:128441" name="章节与内容切换" x="25" y="25" width="246" height="62">
+                        <instance id="446:128442" name="第 1 章 / 共 5 章" x="0" y="0" width="97" height="22" />
+                        <frame id="446:128455" name="课程切换" x="0" y="30" width="210" height="32">
+                          <frame id="446:128456" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                            <text id="446:128457" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                          </frame>
+                          <frame id="446:128458" name="② 本章测验" x="112" y="2" width="96" height="28">
+                            <text id="446:128459" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <text id="446:128460" name="认识任务" x="25" y="103" width="104" height="36" />
+                      <frame id="446:128461" name="播放器" x="25" y="155" width="246" height="236.375">
+                        <frame id="446:128462" name="视频 · 16∶9" x="0" y="0" width="246" height="138.375">
+                          <instance id="446:128463" name="课程封面" x="0" y="0" width="246" height="138.375" />
+                          <frame id="446:128481" name="播放" x="107" y="53.1875" width="32" height="32">
+                            <instance id="446:128482" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                        <frame id="446:128485" name="播放控件" x="0" y="138.375" width="246" height="98">
+                          <frame id="446:128486" name="进度" x="0" y="13" width="246" height="32">
+                            <frame id="446:128487" name="播放" x="0" y="0" width="32" height="32">
+                              <instance id="446:128488" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                            <text id="446:128491" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                            <frame id="446:128492" name="定位" x="139" y="9" width="107" height="14">
+                              <rounded-rectangle id="446:128493" name="轨道" x="5" y="5" width="97" height="4" />
+                              <rounded-rectangle id="446:128494" name="拖动点" x="0" y="0" width="14" height="14" />
+                            </frame>
+                          </frame>
+                          <frame id="446:128495" name="倍速和全屏" x="0" y="53" width="246" height="32">
+                            <frame id="446:128496" name="播放速度" x="0" y="4" width="119" height="24">
+                              <frame id="446:128497" name="1x" x="2" y="2" width="27" height="20">
+                                <text id="446:128498" name="1x" x="6" y="0" width="15" height="20" />
+                              </frame>
+                              <frame id="446:128499" name="1.25x" x="29" y="2" width="48" height="20">
+                                <text id="446:128500" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                              </frame>
+                              <frame id="446:128501" name="1.5x" x="77" y="2" width="40" height="20">
+                                <text id="446:128502" name="1.5x" x="7" y="0" width="26" height="20" />
+                              </frame>
+                            </frame>
+                            <frame id="446:128503" name="全屏" x="127" y="0" width="32" height="32">
+                              <instance id="446:128504" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:128509" name="播放提示" x="25" y="407.375" width="246" height="49">
+                        <instance id="446:128510" name="可拖动播放进度" x="0" y="0" width="98" height="22" />
+                        <instance id="446:128523" name="切换页面自动暂停" x="102" y="0" width="110" height="22" />
+                        <instance id="446:128536" name="最高 1.5 倍速" x="0" y="26.5" width="85" height="22" />
+                        <frame id="446:128549" name="循环回放" x="89" y="26" width="104" height="23">
+                          <instance id="446:128550" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                          <text id="446:128552" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:128553" name="正文" x="25" y="472.375" width="246" height="354">
+                        <text id="446:128554" name="你在做什么" x="0" y="0" width="100" height="28" />
+                        <text id="446:128555" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="246" height="66" />
+                        <frame id="446:128556" name="好题目" x="0" y="126" width="246" height="36">
+                          <text id="446:128557" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                        </frame>
+                        <frame id="446:128558" name="要点" x="0" y="178" width="246" height="176">
+                          <text id="446:128559" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="216" height="66" />
+                          <text id="446:128560" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="66" width="216" height="44" />
+                          <text id="446:128561" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="110" width="216" height="66" />
+                        </frame>
+                      </frame>
+                      <frame id="446:128562" name="原文出处" x="25" y="842.375" width="246" height="24">
+                        <text id="446:128563" name="原文出处" x="0" y="0" width="56" height="24" />
+                        <text id="446:128564" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                        <instance id="446:128565" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                      </frame>
+                      <frame id="446:128569" name="翻页" x="25" y="882.375" width="246" height="72">
+                        <frame id="446:128570" name="上一页" x="0" y="0" width="98" height="32">
+                          <instance id="446:128571" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                          <text id="446:128573" name="上一页" x="40" y="5" width="42" height="22" />
+                        </frame>
+                        <frame id="446:128574" name="查看本章测验" x="0" y="40" width="140" height="32">
+                          <text id="446:128575" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                          <instance id="446:128576" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="446:128578" name="参考文档" x="0" y="1060.375" width="296" height="352">
+                      <frame id="446:128579" name="文档栏" x="0" y="0" width="296" height="56">
+                        <instance id="446:128580" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                        <text id="446:128586" name="参考文档" x="53" y="16" width="174" height="24" />
+                        <instance id="446:128587" name="3 份" x="235" y="17" width="36" height="22" />
+                      </frame>
+                      <rounded-rectangle id="446:128600" name="分割线" x="0" y="56" width="296" height="1" />
+                      <frame id="446:128601" name="文档列表" x="0" y="57" width="296" height="295">
+                        <frame id="446:128602" name="专家工作台使用指南" x="25" y="23" width="246" height="80">
+                          <frame id="446:128603" name="标题与说明" x="16" y="1" width="190" height="78">
+                            <frame id="446:128604" name="文档名" x="0" y="0" width="190" height="52">
+                              <text id="446:128605" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                              <instance id="446:128606" name="本章相关" x="0" y="30" width="81" height="22" />
+                            </frame>
+                            <text id="446:128616" name="从领题到结算的完整出题 SOP" x="0" y="56" width="190" height="22" />
+                          </frame>
+                          <instance id="446:128617" name="Lucide/outlined/log-out" x="214" y="32" width="16" height="16" />
+                        </frame>
+                        <frame id="446:128621" name="红线与清退规范" x="25" y="115" width="246" height="72">
+                          <frame id="446:128622" name="标题与说明" x="16" y="1" width="190" height="70">
+                            <frame id="446:128623" name="文档名" x="0" y="0" width="190" height="22">
+                              <text id="446:128624" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                            </frame>
+                            <text id="446:128625" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="190" height="44" />
+                          </frame>
+                          <instance id="446:128626" name="Lucide/outlined/log-out" x="214" y="28" width="16" height="16" />
+                        </frame>
+                        <frame id="446:128630" name="媒体方向出题标准" x="25" y="199" width="246" height="72">
+                          <frame id="446:128631" name="标题与说明" x="16" y="1" width="190" height="70">
+                            <frame id="446:128632" name="文档名" x="0" y="0" width="190" height="22">
+                              <text id="446:128633" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                            </frame>
+                            <text id="446:128634" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="190" height="44" />
+                          </frame>
+                          <instance id="446:128635" name="Lucide/outlined/log-out" x="214" y="28" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:128639" name="文档入口" x="334" y="788" width="40" height="40" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="446:128643" name="05 · 高度临界点" x="96" y="5384" width="2848" height="673">
+        <rounded-rectangle id="446:128644" name="分割线" x="0" y="0" width="2848" height="2" />
+        <frame id="446:128645" name="高度临界点" x="0" y="30" width="2848" height="52">
+          <text id="446:128646" name="05" x="0" y="7" width="33" height="38" />
+          <text id="446:128647" name="高度临界点" x="57" y="2" width="170" height="48" />
+          <text id="446:128648" name="视口高度 ≤ 480 px 时，侧栏上下内距、字标下间距、账号区" x="251" y="9" width="1013" height="34" />
+        </frame>
+        <frame id="446:128649" name="对照画板" x="0" y="110" width="2848" height="563">
+          <frame id="446:128650" name="1280 × 481    /    常规高度" x="88" y="0" width="1280" height="563">
+            <frame id="446:128651" name="尺寸及说明" x="0" y="0" width="1280" height="66">
+              <text id="446:128652" name="1280 × 481    /    常规高度" x="0" y="0" width="283" height="34" />
+              <text id="446:128653" name="导航从 y = 88 px 开始   ·   侧栏上下各 12 " x="0" y="38" width="1280" height="28" />
+            </frame>
+            <frame id="446:128654" name="WS · 1280 × 481 / 展开 / 三栏" x="0" y="82" width="1280" height="481">
+              <vector id="446:128655" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1280" height="481" />
+              <instance id="446:128656" name="侧栏 / 224" x="0" y="8" width="224" height="461" />
+              <frame id="446:128689" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="1044" height="461">
+                <frame id="446:128690" name="wt-page / 上 28 · 左右 28 · 下 32" x="1" y="1" width="1042" height="1015.609375">
+                  <frame id="446:128691" name="页面标题" x="28" y="28" width="986" height="66">
+                    <text id="446:128692" name="把你的工作，变成模型做不出的题" x="0" y="0" width="986" height="40" />
+                    <text id="446:128693" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="986" height="22" />
+                  </frame>
+                  <frame id="446:128694" name="课程栅格 · 24 列 / 16 px / C 986" x="28" y="118" width="986" height="865.609375">
+                    <instance id="446:128695" name="课程目录 · 展开" x="0" y="0" width="192.75" height="468" />
+                    <frame id="446:128756" name="课程 · 认识任务" x="208.75" y="0" width="526.75" height="865.609375">
+                      <frame id="446:128757" name="章节与内容切换" x="25" y="25" width="481.0833435058594" height="32">
+                        <instance id="446:128758" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                        <frame id="446:128771" name="课程切换" x="271.0833435058594" y="0" width="210" height="32">
+                          <frame id="446:128772" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                            <text id="446:128773" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                          </frame>
+                          <frame id="446:128774" name="② 本章测验" x="112" y="2" width="96" height="28">
+                            <text id="446:128775" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <text id="446:128776" name="认识任务" x="25" y="73" width="104" height="36" />
+                      <frame id="446:128777" name="播放器" x="25" y="125" width="481.0833435058594" height="328.609375">
+                        <frame id="446:128778" name="视频 · 16∶9" x="0" y="0" width="481.0833435058594" height="270.609375">
+                          <instance id="446:128779" name="课程封面" x="0" y="0" width="481.08331298828125" height="270.609375" />
+                          <frame id="446:128797" name="播放" x="224.5416717529297" y="119.3046875" width="32" height="32">
+                            <instance id="446:128798" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                        <frame id="446:128801" name="播放控件" x="0" y="270.609375" width="481.0833435058594" height="58">
+                          <frame id="446:128802" name="进度" x="0" y="13" width="481.0833435058594" height="32">
+                            <frame id="446:128803" name="播放" x="0" y="0" width="32" height="32">
+                              <instance id="446:128804" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                            <text id="446:128807" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                            <frame id="446:128808" name="定位" x="139" y="9" width="175.08334350585938" height="14">
+                              <rounded-rectangle id="446:128809" name="轨道" x="5" y="5" width="165.08334350585938" height="4" />
+                              <rounded-rectangle id="446:128810" name="拖动点" x="0" y="0" width="14" height="14" />
+                            </frame>
+                            <frame id="446:128811" name="播放速度" x="322.0833435058594" y="4" width="119" height="24">
+                              <frame id="446:128812" name="1x" x="2" y="2" width="27" height="20">
+                                <text id="446:128813" name="1x" x="6" y="0" width="15" height="20" />
+                              </frame>
+                              <frame id="446:128814" name="1.25x" x="29" y="2" width="48" height="20">
+                                <text id="446:128815" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                              </frame>
+                              <frame id="446:128816" name="1.5x" x="77" y="2" width="40" height="20">
+                                <text id="446:128817" name="1.5x" x="7" y="0" width="26" height="20" />
+                              </frame>
+                            </frame>
+                            <frame id="446:128818" name="全屏" x="449.0833435058594" y="0" width="32" height="32">
+                              <instance id="446:128819" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:128824" name="播放提示" x="25" y="469.609375" width="481.0833435058594" height="23">
+                        <instance id="446:128825" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                        <instance id="446:128838" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                        <instance id="446:128851" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                        <frame id="446:128864" name="循环回放" x="305" y="0" width="104" height="23">
+                          <instance id="446:128865" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                          <text id="446:128867" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:128868" name="正文" x="25" y="508.609375" width="481.0833435058594" height="244">
+                        <text id="446:128869" name="你在做什么" x="0" y="0" width="100" height="28" />
+                        <text id="446:128870" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="481.0833435058594" height="44" />
+                        <frame id="446:128871" name="好题目" x="0" y="104" width="481.0833435058594" height="36">
+                          <text id="446:128872" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                        </frame>
+                        <frame id="446:128873" name="要点" x="0" y="156" width="481.0833435058594" height="88">
+                          <text id="446:128874" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="451.0833435058594" height="22" />
+                          <text id="446:128875" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="451.0833435058594" height="22" />
+                          <text id="446:128876" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="451.0833435058594" height="44" />
+                        </frame>
+                      </frame>
+                      <frame id="446:128877" name="原文出处" x="25" y="768.609375" width="481.0833435058594" height="24">
+                        <text id="446:128878" name="原文出处" x="0" y="0" width="56" height="24" />
+                        <text id="446:128879" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                        <instance id="446:128880" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                      </frame>
+                      <frame id="446:128884" name="翻页" x="25" y="808.609375" width="481.0833435058594" height="32">
+                        <frame id="446:128885" name="上一页" x="0" y="0" width="98" height="32">
+                          <instance id="446:128886" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                          <text id="446:128888" name="上一页" x="40" y="5" width="42" height="22" />
+                        </frame>
+                        <frame id="446:128889" name="查看本章测验" x="341.0833435058594" y="0" width="140" height="32">
+                          <text id="446:128890" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                          <instance id="446:128891" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="446:128893" name="参考文档" x="751.5" y="0" width="234.5" height="865.609375">
+                      <frame id="446:128894" name="文档栏" x="0" y="0" width="234.5" height="56">
+                        <instance id="446:128895" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                        <text id="446:128901" name="参考文档" x="53" y="16" width="112.5" height="24" />
+                        <instance id="446:128902" name="3 份" x="173.5" y="17" width="36" height="22" />
+                      </frame>
+                      <rounded-rectangle id="446:128915" name="分割线" x="0" y="56" width="234.5" height="1" />
+                      <frame id="446:128916" name="文档列表" x="0" y="57" width="234.5" height="318">
+                        <frame id="446:128917" name="专家工作台使用指南" x="25" y="23" width="184.5" height="103">
+                          <frame id="446:128918" name="标题与说明" x="16" y="1" width="128.5" height="101">
+                            <frame id="446:128919" name="文档名" x="0" y="0" width="130.5" height="52">
+                              <text id="446:128920" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                              <instance id="446:128921" name="本章相关" x="0" y="30" width="81" height="22" />
+                            </frame>
+                            <text id="446:128931" name="从领题到结算的完整出题 SOP" x="0" y="56" width="130.5" height="45" />
+                          </frame>
+                          <instance id="446:128932" name="Lucide/outlined/log-out" x="152.5" y="43.5" width="16" height="16" />
+                        </frame>
+                        <frame id="446:128936" name="红线与清退规范" x="25" y="138" width="184.5" height="72">
+                          <frame id="446:128937" name="标题与说明" x="16" y="1" width="128.5" height="70">
+                            <frame id="446:128938" name="文档名" x="0" y="0" width="130.5" height="22">
+                              <text id="446:128939" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                            </frame>
+                            <text id="446:128940" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="130.5" height="44" />
+                          </frame>
+                          <instance id="446:128941" name="Lucide/outlined/log-out" x="152.5" y="28" width="16" height="16" />
+                        </frame>
+                        <frame id="446:128945" name="媒体方向出题标准" x="25" y="222" width="184.5" height="72">
+                          <frame id="446:128946" name="标题与说明" x="16" y="1" width="128.5" height="70">
+                            <frame id="446:128947" name="文档名" x="0" y="0" width="130.5" height="22">
+                              <text id="446:128948" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                            </frame>
+                            <text id="446:128949" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="130.5" height="44" />
+                          </frame>
+                          <instance id="446:128950" name="Lucide/outlined/log-out" x="152.5" y="28" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:128954" name="文档入口" x="1216" y="417" width="40" height="40" />
+            </frame>
+          </frame>
+          <frame id="446:128958" name="1280 × 480    /    紧凑高度" x="1480" y="0" width="1280" height="562">
+            <frame id="446:128959" name="尺寸及说明" x="0" y="0" width="1280" height="66">
+              <text id="446:128960" name="1280 × 480    /    紧凑高度" x="0" y="0" width="283" height="34" />
+              <text id="446:128961" name="导航从 y = 68 px 开始   ·   主框高度仍为视口高" x="0" y="38" width="1280" height="28" />
+            </frame>
+            <frame id="446:128962" name="WS · 1280 × 480 / 展开 / 三栏" x="0" y="82" width="1280" height="480">
+              <vector id="446:128963" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1280" height="480" />
+              <symbol id="446:128964" name="WS / 侧栏 / 224 · 矮屏" x="0" y="8" width="224" height="460" />
+              <frame id="446:129006" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="1044" height="460">
+                <frame id="446:129007" name="wt-page / 上 28 · 左右 28 · 下 32" x="1" y="1" width="1042" height="1015.609375">
+                  <frame id="446:129008" name="页面标题" x="28" y="28" width="986" height="66">
+                    <text id="446:129009" name="把你的工作，变成模型做不出的题" x="0" y="0" width="986" height="40" />
+                    <text id="446:129010" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="986" height="22" />
+                  </frame>
+                  <frame id="446:129011" name="课程栅格 · 24 列 / 16 px / C 986" x="28" y="118" width="986" height="865.609375">
+                    <instance id="446:129012" name="课程目录 · 展开" x="0" y="0" width="192.75" height="468" />
+                    <frame id="446:129073" name="课程 · 认识任务" x="208.75" y="0" width="526.75" height="865.609375">
+                      <frame id="446:129074" name="章节与内容切换" x="25" y="25" width="481.0833435058594" height="32">
+                        <instance id="446:129075" name="第 1 章 / 共 5 章" x="0" y="5" width="97" height="22" />
+                        <frame id="446:129088" name="课程切换" x="271.0833435058594" y="0" width="210" height="32">
+                          <frame id="446:129089" name="① 视频与内容" x="2" y="2" width="110" height="28">
+                            <text id="446:129090" name="① 视频与内容" x="11" y="4" width="88" height="20" />
+                          </frame>
+                          <frame id="446:129091" name="② 本章测验" x="112" y="2" width="96" height="28">
+                            <text id="446:129092" name="② 本章测验" x="11" y="4" width="74" height="20" />
+                          </frame>
+                        </frame>
+                      </frame>
+                      <text id="446:129093" name="认识任务" x="25" y="73" width="104" height="36" />
+                      <frame id="446:129094" name="播放器" x="25" y="125" width="481.0833435058594" height="328.609375">
+                        <frame id="446:129095" name="视频 · 16∶9" x="0" y="0" width="481.0833435058594" height="270.609375">
+                          <instance id="446:129096" name="课程封面" x="0" y="0" width="481.08331298828125" height="270.609375" />
+                          <frame id="446:129114" name="播放" x="224.5416717529297" y="119.3046875" width="32" height="32">
+                            <instance id="446:129115" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                          </frame>
+                        </frame>
+                        <frame id="446:129118" name="播放控件" x="0" y="270.609375" width="481.0833435058594" height="58">
+                          <frame id="446:129119" name="进度" x="0" y="13" width="481.0833435058594" height="32">
+                            <frame id="446:129120" name="播放" x="0" y="0" width="32" height="32">
+                              <instance id="446:129121" name="Lucide/outlined/circle-play" x="8" y="8" width="16" height="16" />
+                            </frame>
+                            <text id="446:129124" name="00:00 / 00:50" x="40" y="5" width="91" height="22" />
+                            <frame id="446:129125" name="定位" x="139" y="9" width="175.08334350585938" height="14">
+                              <rounded-rectangle id="446:129126" name="轨道" x="5" y="5" width="165.08334350585938" height="4" />
+                              <rounded-rectangle id="446:129127" name="拖动点" x="0" y="0" width="14" height="14" />
+                            </frame>
+                            <frame id="446:129128" name="播放速度" x="322.0833435058594" y="4" width="119" height="24">
+                              <frame id="446:129129" name="1x" x="2" y="2" width="27" height="20">
+                                <text id="446:129130" name="1x" x="6" y="0" width="15" height="20" />
+                              </frame>
+                              <frame id="446:129131" name="1.25x" x="29" y="2" width="48" height="20">
+                                <text id="446:129132" name="1.25x" x="6.5" y="0" width="35" height="20" />
+                              </frame>
+                              <frame id="446:129133" name="1.5x" x="77" y="2" width="40" height="20">
+                                <text id="446:129134" name="1.5x" x="7" y="0" width="26" height="20" />
+                              </frame>
+                            </frame>
+                            <frame id="446:129135" name="全屏" x="449.0833435058594" y="0" width="32" height="32">
+                              <instance id="446:129136" name="Lucide/outlined/maximize" x="8" y="8" width="16" height="16" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="446:129141" name="播放提示" x="25" y="469.609375" width="481.0833435058594" height="23">
+                        <instance id="446:129142" name="可拖动播放进度" x="0" y="0.5" width="98" height="22" />
+                        <instance id="446:129155" name="切换页面自动暂停" x="102" y="0.5" width="110" height="22" />
+                        <instance id="446:129168" name="最高 1.5 倍速" x="216" y="0.5" width="85" height="22" />
+                        <frame id="446:129181" name="循环回放" x="305" y="0" width="104" height="23">
+                          <instance id="446:129182" name="Switch · 关闭" x="0" y="0.5" width="44" height="22" />
+                          <text id="446:129184" name="循环回放" x="48" y="0.5" width="56" height="22" />
+                        </frame>
+                      </frame>
+                      <frame id="446:129185" name="正文" x="25" y="508.609375" width="481.0833435058594" height="244">
+                        <text id="446:129186" name="你在做什么" x="0" y="0" width="100" height="28" />
+                        <text id="446:129187" name="将本职工作里真实、有价值、有门槛的任务，设计成一道需要交付完整文" x="0" y="44" width="481.0833435058594" height="44" />
+                        <frame id="446:129188" name="好题目" x="0" y="104" width="481.0833435058594" height="36">
+                          <text id="446:129189" name="什么是好题目" x="0" y="8" width="120" height="28" />
+                        </frame>
+                        <frame id="446:129190" name="要点" x="0" y="156" width="481.0833435058594" height="88">
+                          <text id="446:129191" name="•  真实：同事会在工作中接到这个任务，交付物有明确的使用场景。" x="30" y="0" width="451.0833435058594" height="22" />
+                          <text id="446:129192" name="•  高价值：完成任务需要行业经验与专业判断。" x="30" y="22" width="451.0833435058594" height="22" />
+                          <text id="446:129193" name="•  有难度：结合专业判断、精确计算和跨文件整合，设计模型难以独" x="30" y="44" width="451.0833435058594" height="44" />
+                        </frame>
+                      </frame>
+                      <frame id="446:129194" name="原文出处" x="25" y="768.609375" width="481.0833435058594" height="24">
+                        <text id="446:129195" name="原文出处" x="0" y="0" width="56" height="24" />
+                        <text id="446:129196" name="专家工作台使用指南" x="64" y="0" width="126" height="24" />
+                        <instance id="446:129197" name="Lucide/outlined/log-out" x="198" y="0" width="14.000000953674316" height="14.000000953674316" />
+                      </frame>
+                      <frame id="446:129201" name="翻页" x="25" y="808.609375" width="481.0833435058594" height="32">
+                        <frame id="446:129202" name="上一页" x="0" y="0" width="98" height="32">
+                          <instance id="446:129203" name="Lucide/outlined/chevron-right" x="32" y="24" width="16" height="16" />
+                          <text id="446:129205" name="上一页" x="40" y="5" width="42" height="22" />
+                        </frame>
+                        <frame id="446:129206" name="查看本章测验" x="341.0833435058594" y="0" width="140" height="32">
+                          <text id="446:129207" name="查看本章测验" x="16" y="5" width="84" height="22" />
+                          <instance id="446:129208" name="Lucide/outlined/chevron-right" x="108" y="8" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="446:129210" name="参考文档" x="751.5" y="0" width="234.5" height="865.609375">
+                      <frame id="446:129211" name="文档栏" x="0" y="0" width="234.5" height="56">
+                        <instance id="446:129212" name="Lucide/outlined/file-text" x="25" y="18" width="20" height="20" />
+                        <text id="446:129218" name="参考文档" x="53" y="16" width="112.5" height="24" />
+                        <instance id="446:129219" name="3 份" x="173.5" y="17" width="36" height="22" />
+                      </frame>
+                      <rounded-rectangle id="446:129232" name="分割线" x="0" y="56" width="234.5" height="1" />
+                      <frame id="446:129233" name="文档列表" x="0" y="57" width="234.5" height="318">
+                        <frame id="446:129234" name="专家工作台使用指南" x="25" y="23" width="184.5" height="103">
+                          <frame id="446:129235" name="标题与说明" x="16" y="1" width="128.5" height="101">
+                            <frame id="446:129236" name="文档名" x="0" y="0" width="130.5" height="52">
+                              <text id="446:129237" name="专家工作台使用指南" x="0" y="0" width="126" height="22" />
+                              <instance id="446:129238" name="本章相关" x="0" y="30" width="81" height="22" />
+                            </frame>
+                            <text id="446:129248" name="从领题到结算的完整出题 SOP" x="0" y="56" width="130.5" height="45" />
+                          </frame>
+                          <instance id="446:129249" name="Lucide/outlined/log-out" x="152.5" y="43.5" width="16" height="16" />
+                        </frame>
+                        <frame id="446:129253" name="红线与清退规范" x="25" y="138" width="184.5" height="72">
+                          <frame id="446:129254" name="标题与说明" x="16" y="1" width="128.5" height="70">
+                            <frame id="446:129255" name="文档名" x="0" y="0" width="130.5" height="22">
+                              <text id="446:129256" name="红线与清退规范" x="0" y="0" width="98" height="22" />
+                            </frame>
+                            <text id="446:129257" name="哪些情况会废弃题目、如何计数和清退" x="0" y="26" width="130.5" height="44" />
+                          </frame>
+                          <instance id="446:129258" name="Lucide/outlined/log-out" x="152.5" y="28" width="16" height="16" />
+                        </frame>
+                        <frame id="446:129262" name="媒体方向出题标准" x="25" y="222" width="184.5" height="72">
+                          <frame id="446:129263" name="标题与说明" x="16" y="1" width="128.5" height="70">
+                            <frame id="446:129264" name="文档名" x="0" y="0" width="130.5" height="22">
+                              <text id="446:129265" name="媒体方向出题标准" x="0" y="0" width="112" height="22" />
+                            </frame>
+                            <text id="446:129266" name="媒体领域的题面、附件和评分要求" x="0" y="26" width="130.5" height="44" />
+                          </frame>
+                          <instance id="446:129267" name="Lucide/outlined/log-out" x="152.5" y="28" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <instance id="446:129271" name="文档入口" x="1216" y="416" width="40" height="40" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="446:129275" name="适用范围" x="96" y="6129" width="2848" height="64">
+        <rounded-rectangle id="446:129276" name="分隔线" x="0" y="0" width="2848" height="2" />
+        <frame id="446:129277" name="版本信息" x="0" y="22" width="2848" height="42">
+          <text id="446:129278" name="适用于进入工作台后的页面。选择工作台时仅保留连续网格，隐藏侧栏与主框。" x="0" y="6" width="700" height="30" />
+          <text id="446:129279" name="WORKSPACE   /   #workspace/onboa" x="2320" y="7" width="528" height="28" />
+        </frame>
+      </frame>
+    </frame>
+  </section>
+  <section id="449:172555" name="WS · 布局组件  /  Layout" x="9124" y="0" width="3328" height="8922">
+    <frame id="449:174412" name="WS / Layout" x="80" y="2430" width="3168" height="6412">
+      <symbol id="449:174396" name="视口=≥1200, 侧栏=展开" x="56" y="56" width="1440" height="800" />
+      <symbol id="449:174397" name="视口=≥1200, 侧栏=收起" x="1600" y="56" width="1440" height="800" />
+      <symbol id="449:174398" name="视口=1145–1199, 侧栏=展开" x="56" y="944" width="1160" height="660" />
+      <symbol id="449:174399" name="视口=1145–1199, 侧栏=收起" x="1600" y="944" width="1160" height="660" />
+      <symbol id="449:174400" name="视口=992–1144, 侧栏=展开" x="56" y="1692" width="1024" height="680" />
+      <symbol id="449:174401" name="视口=992–1144, 侧栏=收起" x="1600" y="1692" width="1024" height="680" />
+      <symbol id="449:174402" name="视口=957–991, 侧栏=展开" x="56" y="2460" width="976" height="660" />
+      <symbol id="449:174403" name="视口=957–991, 侧栏=收起" x="1600" y="2460" width="976" height="660" />
+      <symbol id="449:174404" name="视口=931–956, 侧栏=展开" x="56" y="3208" width="944" height="660" />
+      <symbol id="449:174405" name="视口=931–956, 侧栏=收起" x="1600" y="3208" width="944" height="660" />
+      <symbol id="449:174406" name="视口=768–930, 侧栏=展开" x="56" y="3956" width="844" height="660" />
+      <symbol id="449:174407" name="视口=768–930, 侧栏=收起" x="1600" y="3956" width="844" height="660" />
+      <symbol id="449:174408" name="视口=541–767, 侧栏=展开" x="56" y="4704" width="690" height="720" />
+      <symbol id="449:174409" name="视口=541–767, 侧栏=收起" x="1600" y="4704" width="690" height="720" />
+      <symbol id="449:174410" name="视口=≤540, 侧栏=展开" x="56" y="5512" width="390" height="844" />
+      <symbol id="449:174411" name="视口=≤540, 侧栏=收起" x="1600" y="5512" width="390" height="844" />
+    </frame>
+    <frame id="449:182746" name="WS Layout · 实例与用法" x="80" y="80" width="3168" height="2114">
+      <frame id="449:182747" name="用法" x="72" y="64" width="3024" height="220">
+        <frame id="449:182748" name="标题" x="0" y="0" width="3024" height="76">
+          <text id="449:182749" name="WS / Layout" x="0" y="2" width="305" height="72" />
+          <text id="449:182750" name="BENCHER    /    09    LAYOUT    " x="2349" y="22" width="675" height="32" />
+        </frame>
+        <frame id="449:182751" name="操作说明" x="0" y="92" width="3024" height="128">
+          <frame id="449:182752" name="01    选视口" x="32" y="28" width="962.6666870117188" height="72">
+            <text id="449:182753" name="01    选视口" x="0" y="0" width="123" height="34" />
+            <text id="449:182754" name="按实例宽度选择「视口」。同一档内可直接拉伸，跨档后手动切换。" x="0" y="42" width="932" height="30" />
+          </frame>
+          <frame id="449:182755" name="02    切侧栏" x="1030.666748046875" y="28" width="962.6666259765625" height="72">
+            <text id="449:182756" name="02    切侧栏" x="0" y="0" width="123" height="34" />
+            <text id="449:182757" name="「侧栏」控制展开与收起。高度 ≤ 480 px 时将嵌套侧栏设为" x="0" y="42" width="932" height="30" />
+          </frame>
+          <frame id="449:182758" name="03    换内容" x="2029.3333740234375" y="28" width="962.6666259765625" height="72">
+            <text id="449:182759" name="03    换内容" x="0" y="0" width="123" height="34" />
+            <text id="449:182760" name="「业务内容」可替换组件。选「自由内容」后，可拖入普通 Frame" x="0" y="42" width="932" height="30" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="449:182761" name="01 / 侧栏对照" x="72" y="328" width="3024" height="822">
+        <frame id="449:182762" name="展开   /   侧栏 224 px" x="0" y="0" width="1464" height="822">
+          <text id="449:182763" name="展开   /   侧栏 224 px" x="0" y="0" width="211" height="34" />
+          <instance id="449:182764" name="WS / Layout" x="0" y="50" width="1464" height="772" />
+        </frame>
+        <frame id="449:183088" name="收起   /   侧栏 60 px" x="1560" y="0" width="1464" height="822">
+          <text id="449:183089" name="收起   /   侧栏 60 px" x="0" y="0" width="198" height="34" />
+          <instance id="449:183090" name="WS / Layout" x="0" y="50" width="1464" height="772" />
+        </frame>
+      </frame>
+      <frame id="449:183396" name="02 / 自适应与替换" x="72" y="1194" width="3024" height="760">
+        <frame id="449:183397" name="1024 × 710    /    目录折叠" x="0" y="0" width="1024" height="760">
+          <text id="449:183398" name="1024 × 710    /    目录折叠" x="0" y="0" width="271" height="34" />
+          <instance id="449:183399" name="WS / Layout" x="0" y="50" width="1024" height="710" />
+        </frame>
+        <frame id="449:183723" name="1024 × 710    /    目录展开" x="1089.3333740234375" y="0" width="1024" height="760">
+          <text id="449:183724" name="1024 × 710    /    目录展开" x="0" y="0" width="271" height="34" />
+          <instance id="449:183725" name="WS / Layout" x="0" y="50" width="1024" height="710" />
+        </frame>
+        <frame id="449:184031" name="390 × 710    /    展开" x="2178.666748046875" y="0" width="390" height="760">
+          <text id="449:184032" name="390 × 710    /    展开" x="0" y="0" width="212" height="34" />
+          <instance id="449:184033" name="WS / Layout" x="0" y="50" width="390" height="710" />
+        </frame>
+        <frame id="449:184357" name="390 × 710    /    自由内容" x="2634" y="0" width="390" height="760">
+          <text id="449:184358" name="390 × 710    /    自由内容" x="0" y="0" width="258" height="34" />
+          <instance id="449:184359" name="WS / Layout" x="0" y="50" width="390" height="710" />
+        </frame>
+      </frame>
+      <frame id="449:184727" name="组件说明" x="72" y="1998" width="3024" height="44">
+        <text id="449:184728" name="选中实例即可调整属性。业务内容不需要再加主框内边距。" x="0" y="6" width="546" height="32" />
+        <text id="449:184729" name="主组件在下方    ↓      侧栏、业务模板和网格单元在右侧" x="2475" y="6" width="549" height="32" />
+      </frame>
+    </frame>
+    <frame id="449:184730" name="WS / Layout    ·    主组件" x="80" y="2274" width="3168" height="100">
+      <text id="449:184731" name="WS / Layout    ·    主组件" x="32" y="28" width="342" height="44" />
+      <text id="449:184732" name="左列展开，右列收起。视口从上到下依次变窄，成对的变体保持相同画板" x="406" y="33" width="735" height="34" />
+    </frame>
+  </section>
+  <section id="449:172556" name="WS · 构成与插槽  /  Parts" x="12652" y="0" width="3328" height="6086.546875">
+    <frame id="449:172557" name="01    侧栏" x="80" y="80" width="3168" height="100">
+      <text id="449:172558" name="01    侧栏" x="32" y="28" width="127" height="44" />
+      <text id="449:172559" name="高度 ≤ 480 px 时选紧凑。菜单可滚动，品牌和账号保持在上" x="191" y="33" width="646" height="34" />
+    </frame>
+    <frame id="449:172788" name="WS / Sidebar" x="80" y="224" width="828" height="1160">
+      <symbol id="449:172560" name="宽度=224, 高度=常规" x="48" y="48" width="224" height="620" />
+      <symbol id="449:172593" name="宽度=224, 高度=紧凑" x="48" y="716" width="224" height="390" />
+      <symbol id="449:172626" name="宽度=60, 高度=常规" x="332" y="48" width="60" height="620" />
+      <symbol id="449:172650" name="宽度=60, 高度=紧凑" x="332" y="716" width="60" height="390" />
+      <symbol id="449:172674" name="宽度=140, 高度=常规" x="452" y="48" width="140" height="620" />
+      <symbol id="449:172707" name="宽度=140, 高度=紧凑" x="452" y="716" width="140" height="390" />
+      <symbol id="449:172740" name="宽度=52, 高度=常规" x="652" y="48" width="52" height="620" />
+      <symbol id="449:172764" name="宽度=52, 高度=紧凑" x="652" y="716" width="52" height="390" />
+    </frame>
+    <symbol id="449:172789" name="WS / 网格单元 · 28 × 28" x="990" y="292" width="28" height="28" />
+    <symbol id="449:172792" name="WS / 装饰网格" x="984" y="396" width="290" height="164" />
+    <text id="449:172794" name="28 px  /  1 px" x="1052" y="290" width="120" height="30" />
+    <frame id="449:172795" name="02    业务内容" x="80" y="1480" width="3168" height="100">
+      <text id="449:172796" name="02    业务内容" x="32" y="28" width="189" height="44" />
+      <text id="449:172797" name="内容组件不含外边距。标题、文档和课程随容器伸缩，主框统一管理留白" x="253" y="33" width="693" height="34" />
+    </frame>
+    <frame id="449:173967" name="WS / 项目必修" x="80" y="1632" width="3168" height="3334.1875">
+      <symbol id="449:172798" name="版式=三栏 · 5+13+6" x="40" y="36" width="1154" height="960.359375" />
+      <symbol id="449:173018" name="版式=两栏 · 3+9" x="1260" y="36" width="900" height="1284.3125" />
+      <symbol id="449:173239" name="版式=两栏 · 4+8" x="2220" y="36" width="885" height="1258.5" />
+      <symbol id="449:173460" name="版式=单列" x="40" y="1412.3125" width="744" height="1390.375" />
+      <symbol id="449:173628" name="版式=单列 · 小屏" x="852" y="1412.3125" width="296" height="1564.375" />
+      <symbol id="449:173797" name="版式=单列 · 极窄" x="1216" y="1412.3125" width="208" height="1862.875" />
+    </frame>
+    <symbol id="449:173968" name="WS / 自由内容" x="1390" y="360" width="860" height="278" />
+    <text id="449:174022" name="自由内容   /   原生 Slot" x="1390" y="260" width="238" height="36" />
+    <text id="449:174023" name="可把普通 Frame 拖入此区域。替换或删除示例文档即可开始排版" x="1390" y="302" width="531" height="30" />
+    <frame id="449:174024" name="样例 · 主框内距由 Layout 接管" x="1390" y="840" width="860" height="74">
+      <text id="449:174025" name="替换内容时无需复制主框。" x="0" y="0" width="264" height="32" />
+      <text id="449:174026" name="业务组件使用横向填满、纵向适应内容，外层保留滚动和圆角裁切。" x="0" y="44" width="540" height="30" />
+    </frame>
+    <symbol id="452:18959" name="WS / 课程页" x="80" y="5038.1875" width="1154" height="960.359375" />
+  </section>
+  <section id="454:119317" name="WS · 主框筛选行  /  Filter row" x="16180" y="0" width="1600" height="952">
+    <frame id="454:137669" name="主框筛选行 · 等宽布局" x="80" y="80" width="1440" height="800">
+      <frame id="454:137670" name="适用条件" x="56" y="56" width="1328" height="76">
+        <frame id="454:137671" name="主框筛选行" x="0" y="0" width="1328" height="40">
+          <text id="454:137672" name="主框筛选行" x="0" y="0" width="140" height="40" />
+          <text id="454:137673" name="Filter row" x="156" y="4" width="108" height="32" />
+        </frame>
+        <text id="454:137674" name="同一行有四个或更多输入框、搜索框或选择器时，所有控件等宽铺满可用区域。三项及以内保留原宽。" x="0" y="48" width="900" height="28" />
+      </frame>
+      <frame id="454:137675" name="宽视口主框" x="56" y="164" width="1328" height="150">
+        <text id="454:137676" name="题目列表" x="29" y="29" width="96" height="32" />
+        <instance id="454:137677" name="WS / Filter Row" x="29" y="85" width="1270" height="32" />
+      </frame>
+      <frame id="454:137782" name="计算方法" x="56" y="346" width="1328" height="60">
+        <text id="454:137783" name="单项宽度 ＝（主框内宽 − 左右内边距之和 − 所有控件间距之和）÷ 可见控件数" x="0" y="0" width="691" height="28" />
+        <text id="454:137784" name="主框内宽从描边内侧量起。五个控件之间有四处间距。搜索框和自带的搜索按钮合计一项，隐藏项不占宽度或间距。" x="0" y="36" width="816" height="24" />
+      </frame>
+      <frame id="454:137785" name="四项示例与使用说明" x="56" y="438" width="1328" height="150">
+        <frame id="454:137786" name="窄视口主框" x="0" y="0" width="870" height="150">
+          <text id="454:137787" name="作业列表" x="17" y="29" width="96" height="32" />
+          <frame id="454:137788" name="筛选行 · 可增减控件" x="17" y="85" width="836" height="32">
+            <frame id="454:178432" name="等宽列 · 输入作业编号" x="0" y="0" width="200" height="32">
+              <instance id="454:137789" name="输入作业编号" x="0" y="0" width="200" height="32" />
+            </frame>
+            <frame id="454:178433" name="等宽列 · 全部状态" x="212" y="0" width="200" height="32">
+              <instance id="454:137816" name="全部状态" x="0" y="0" width="200" height="32" />
+            </frame>
+            <frame id="454:178434" name="等宽列 · 全部分类" x="424" y="0" width="200" height="32">
+              <instance id="454:137830" name="全部分类" x="0" y="0" width="200" height="32" />
+            </frame>
+            <frame id="454:178435" name="等宽列 · 全部负责人" x="636" y="0" width="200" height="32">
+              <instance id="454:137844" name="全部负责人" x="0" y="0" width="200" height="32" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="454:137858" name="复用提示" x="902" y="13" width="426" height="124">
+          <text id="454:137859" name="如何调整控件数量" x="0" y="0" width="160" height="28" />
+          <text id="454:137860" name="在下方组件的实例中开关第五项和第六项。" x="0" y="36" width="304" height="24" />
+          <text id="454:137861" name="更多控件可复制左侧示例中的任一控件，" x="0" y="68" width="288" height="24" />
+          <text id="454:137862" name="并将新增控件的宽度设为「填充容器」。" x="0" y="100" width="272" height="24" />
+        </frame>
+      </frame>
+      <frame id="454:137863" name="筛选行主组件" x="56" y="620" width="1328" height="124">
+        <frame id="454:137864" name="复用方式" x="24" y="24" width="1280" height="28">
+          <text id="454:137865" name="可复用组件" x="0" y="0" width="100" height="28" />
+          <text id="454:137866" name="WS / Filter Row" x="116" y="2" width="116" height="24" />
+          <text id="454:137867" name="放入主框后，整行和每个控件的宽度均设为「填充容器」。行内不再添加左右内边距。" x="248" y="2" width="608" height="24" />
+        </frame>
+        <symbol id="454:119318" name="WS / Filter Row" x="24" y="68" width="1280" height="32" />
+      </frame>
+    </frame>
+  </section>
 </canvas>

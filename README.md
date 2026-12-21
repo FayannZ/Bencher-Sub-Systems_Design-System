@@ -1,11 +1,11 @@
 # Bencher-Sub-Systems_Design-System
 
-Bencher 子系统设计规范。图层、组件和图标资源的基线为 2026-12-18。本次增量更新了 H1、H2、H4 和 Alert 标题。[打开 Figma 原稿](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System)
+Bencher 子系统设计规范。本轮更新了工作台布局、导航、筛选行、表头主题、间距、圆角和投影。[打开 Figma 原稿](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System)
 
 ## 在项目中使用
 
 - WorkSpace 使用 React 组件、Ant Design 6 主题和公共 CSS 的方式见下节。
-- 引入 [公共样式](styles/styles.css) 即可使用 97 个品牌变量、74 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
+- 引入 [公共样式](styles/styles.css) 即可使用 104 个品牌变量、74 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
 - 从 [图标索引](assets/icons/index.json) 查找 5,241 个 Lucide 原稿变体（2,133 outlined、1,658 solid、1,450 duotone）及旧名称使用的兼容图形。品牌标志和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
 - 查阅 [Ant v6 规范表](tokens/ant-v6/) 中的 Seed、Map、Alias、Components、Colors、Responsive 和 Text Styles。JSON 保留原表中的明暗值、响应式列和别名，颜色透明度独立记录。
 
@@ -22,7 +22,7 @@ Bencher 子系统设计规范。图层、组件和图标资源的基线为 2026-
 
 ### 数据、营销标题与字形样张
 
-[42 个本地字阶变量](tokens/typography.json) 定义字体、字号、行高和字重。数字和营销字体随包提供 Vercel Geist v1.10.0 的 WOFF2 文件及[许可](styles/fonts/geist/OFL.txt)。应用无需连接字体服务。
+[43 个本地字阶变量](tokens/typography.json) 定义字体、字号、行高和字重。数字和营销字体随包提供 Vercel Geist v1.10.0 的 WOFF2 文件及[许可](styles/fonts/geist/OFL.txt)。应用无需连接字体服务。
 
 ```tsx
 import { NumericText, MarketingText, GlyphInspector } from "@bencher/design-system";
@@ -74,6 +74,46 @@ export function Tasks({ rows, onCreate }: { rows: Task[]; onCreate: () => void }
 
 `Button` 和 `DataTable` 沿用 AntD Button 和 Table 的交互与类型，保留尺寸、状态、ref、表格行类型以及排序、分页和选择事件。`PageLayout` 用 AntD Layout 组合可选的 `header`、`sidebar`、`footer` 和主内容，默认使用浅色布局变体。通过 `headerProps` 和 `siderProps` 可配置页头和侧栏。在已有页面外壳中可单独导入按钮和表格。
 
+### 工作台布局与导航
+
+`WorkspaceLayout` 对应 [WS / Layout](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=449-174412)。主区的上边距为 28 px。容器宽度大于 930 px 时展开侧栏为 224 px，其余为 140 px。收起时为 60 px，宽度不超过 540 px 时为 52 px。高度不超过 480 px 时缩小上下留白。通用 `PageLayout` 的侧栏默认值仍为 256 px。
+
+```tsx
+import {
+  WorkspaceLayout, WorkspaceDocumentButton, FilterRow, Input, Select,
+} from "@bencher/design-system";
+import { PencilSolidIcon } from "@bencher/design-system/icons";
+import "@bencher/design-system/styles.css";
+
+export function Workbench({ openDocs }: { openDocs: () => void }) {
+  return (
+    <WorkspaceLayout
+      navigation={{
+        items: [
+          { key: "course", label: "项目必修" },
+          { key: "tasks", label: "领题中心", icon: <PencilSolidIcon size={20} /> },
+        ],
+        defaultSelectedKey: "course",
+      }}
+      documentButton={<WorkspaceDocumentButton onClick={openDocs} />}
+    >
+      <FilterRow>
+        <Input.Search placeholder="搜索题号、分类或专家" />
+        <Select placeholder="全部状态" />
+        <Select placeholder="全部二级分类" />
+        <Select placeholder="全部专家" />
+      </FilterRow>
+    </WorkspaceLayout>
+  );
+}
+```
+
+- `Navbar`（也导出为 `WorkspaceSidebar`）和 `NavbarItem` 可单独使用。用 `brand`、`account` 和 `icon` 自定义内容。品牌字标专用 [Share Tech Mono Regular](styles/fonts/share-tech-mono/OFL.txt) 随包提供，正文仍使用 Inter 和 Noto Sans SC。
+- `WorkspaceGrid` 是背景装饰网格，传入 `grid={false}` 可关闭。`WorkspaceCourse` 通过 `heading`、`outline`、`children` 和 `references` 放入页头、目录、正文和参考资料。主区可用宽度不超过 850 px 时，目录变为可展开的单列。`WorkspaceCourseOutline` 的 `expanded` 和 `onExpandedChange` 可以控制展开状态。`WorkspaceCourseCover` 提供 16∶9 封面，通过 `chapter`、`heading`、`series`、`points`、`caption` 填入章节、标题、系列名、要点和字幕。
+- `FilterRow` 在 4 个或更多可见控件时等分宽度。搜索框与附带按钮计为一个控件。条件渲染、`hidden` 和内联 `display: none` 可从计数中排除。
+- 纵向 `Menu` 默认图标为 20 px，悬停、按下、危险和禁用变体为 14 px。工作台 `Navbar` 的默认图标在各状态下保持 20 px。传入显式尺寸可覆盖默认值。
+- 表头使用 [Bencher · Table](tokens/table.json) 的浅深模式值。保留原始 Ant v6 说明表，产品使用 `bencherTheme.components.Table` 或 `bencherDarkTheme.components.Table`。例如 `--ant-Table-headerBg` 引用 `--ws-table-header-bg`，浅色默认值为 `#e9edf3`。
+
 ### 间距与响应式栅格
 
 [Spacing 画板](boards/spacing.png) 为 13 类场景定义了 90 条间距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。
@@ -110,8 +150,8 @@ AntD 的 `Row` 和 `Col` 始终按 24 个逻辑单位划分。[Grid 预设](toke
 | --- | ---: | ---: | ---: |
 | < 768 px | 6 | 8 px | 16 px |
 | 768–991 px | 12 | 12 px | 16 px |
-| 992–1199 px | 12 | 16 px | 24 px |
-| ≥ 1200 px | 24 | 16 px | 24 px |
+| 992–1199 px | 12 | 16 px | 28 px |
+| ≥ 1200 px | 24 | 16 px | 28 px |
 
 ### 主题与公共变量
 
@@ -133,7 +173,7 @@ AntD 的 `Row` 和 `Col` 始终按 24 个逻辑单位划分。[Grid 预设](toke
 
 ### 阴影与背景模糊
 
-[Shadow 与 Blur 画板](boards/shadow.png) 提供浅色和深色两组效果。每组有 7 档阴影（`xsmall`、`small`、`medium`、`large`、`xlarge`、`xxlarge`、`xxxlarge`）和 5 档模糊。新增效果供页面按需引用，AntD 的浮层和按钮继续使用原有组件规范。
+[Shadow 与 Blur 画板](boards/shadow.png) 提供浅色和深色两组效果。每组有 8 种阴影（`xsmall`、`small`、`medium`、`medium-left`、`large`、`xlarge`、`xxlarge`、`xxxlarge`）和 5 档模糊。新增效果供页面按需引用，AntD 的浮层和按钮继续使用原有组件规范。
 
 ```css
 .panel {
@@ -166,6 +206,7 @@ TypeScript 可从包根入口或 `@bencher/design-system/theme` 导入 `bencherE
 
 | 设计页 | 产品代码 |
 | --- | --- |
+| 工作台 | `WorkspaceLayout`、`Navbar`、`WorkspaceSidebar`、`NavbarItem`、`WorkspaceCourse`、`WorkspaceCourseOutline`、`WorkspaceCourseCover`、`WorkspaceGrid`、`WorkspaceDocumentButton`、`FilterRow` |
 | Layout、Grid | `PageLayout`、`Layout.Header / Sider / Content / Footer`、`Row`、`Col` |
 | Button、Icon | `Button`、`Icon`；`startIcon` 和 `endIcon` 可分别显示，也可同时显示 |
 | Input、Form | `Input`、`Input.Password / TextArea / Search`、`Form`、`Form.Item / List / useForm` |
@@ -292,9 +333,9 @@ export function ClosedJob() {
 
 ## 设计资源索引
 
-共 29 页，记录 229,987 个节点，其中 21,320 个节点自身隐藏，另有 116,534 个节点因祖先隐藏而不可见。124 个组件集含 2,769 个变体，另有 5,344 个独立组件，共 8,113 个变体或独立组件。已将中英文字阶演示合并到第 03 页，新增第 06 页圆角。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件 JSON 提供节点 ID、组件键、属性、尺寸、默认图层树和原型交互。每个变体的 `style` 指向同一文件 `styles` 数组中的布局、填充、描边和变量绑定。页面和组件可通过节点 ID 回到原稿。[页面清单](figma/pages.json) · [Figma 图层目录](figma/layers/) · [原始品牌变量与模式](tokens/brand.json)
+共 29 页，记录 245,733 个节点，其中 22,370 个节点自身隐藏，另有 121,156 个节点因祖先隐藏而不可见。129 个组件集含 2,817 个变体，另有 5,358 个独立组件，共 8,175 个变体或独立组件。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
 
-本轮以 `e845b03` 为基线，比对并回验 395 个分段。新增 661 个节点，移除 0 个，43,082 个同 ID 节点的字段或图层顺序发生变化。变化覆盖文字分段与变量绑定、实例覆盖、位置与尺寸、布局间距和圆角。35,160 个文字层中，11,361 个包含 Geist Mono 片段。23 张画板有可见变更，其他 6 页仅更新绑定。
+本轮以 `1b906ad` 为基线，比对并回验 421 个分段。新增 16,568 个节点，移除 822 个，26,267 个同 ID 节点的字段或图层顺序发生变化。共 38,347 个文字层，其中 11,472 个包含 Geist Mono 片段。本次更新了 13 页图层和 12 张画板。
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 

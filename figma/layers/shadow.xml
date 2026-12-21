@@ -1,5 +1,5 @@
 <canvas id="148:774" name="04 · 阴影 Shadow" x="0" y="0" width="0" height="0">
-  <frame id="148:775" name="Bencher · 阴影 Shadow" x="128" y="128" width="1344" height="1659">
+  <frame id="148:775" name="Bencher · 阴影 Shadow" x="128" y="128" width="1344" height="1730">
     <frame id="148:776" name="阴影规范" x="72" y="56" width="1200" height="142">
       <frame id="148:777" name="Bencher Design" x="0" y="0" width="1200" height="18">
         <frame id="148:778" name="Foundations" x="0" y="0" width="252" height="18">
@@ -103,12 +103,12 @@
         </frame>
       </frame>
     </frame>
-    <frame id="148:849" name="投影参数 · Light &amp; Dark" x="72" y="974" width="1200" height="564">
+    <frame id="148:849" name="投影参数 · Light &amp; Dark" x="72" y="974" width="1200" height="635">
       <frame id="148:850" name="读表说明" x="0" y="0" width="1200" height="67">
         <text id="148:851" name="投影参数" x="0" y="0" width="104" height="36" />
         <text id="148:852" name="浅色与深色样式仅阴影色不同。双层投影按 Figma 效果面板中的顺序列出，使用时保留两层。" x="0" y="44" width="580" height="23" />
       </frame>
-      <frame id="148:853" name="7 个等级 · 11 层投影参数" x="0" y="87" width="1200" height="477">
+      <frame id="148:853" name="7 个等级与 1 种方向变体 · 13 层投影参数" x="0" y="87" width="1200" height="548">
         <frame id="148:854" name="参数名" x="0" y="0" width="1200" height="46">
           <text id="148:855" name="等级" x="24" y="12" width="236" height="22" />
           <text id="148:856" name="图层" x="260" y="12" width="132" height="22" />
@@ -148,7 +148,17 @@
           <text id="148:887" name="不透明度" x="1000" y="13" width="176" height="44" />
         </frame>
         <rounded-rectangle id="148:888" name="行分隔线" x="0" y="236" width="1200" height="1" />
-        <frame id="148:889" name="shadow-large" x="0" y="237" width="1200" height="70">
+        <frame id="442:5729" name="shadow-medium-left" x="0" y="237" width="1200" height="70">
+          <text id="442:5730" name="等级" x="24" y="24" width="236" height="22" />
+          <text id="442:5731" name="图层" x="260" y="13" width="132" height="44" />
+          <text id="442:5732" name="X 偏移 (px)" x="392" y="13" width="134" height="44" />
+          <text id="442:5733" name="Y 偏移 (px)" x="526" y="13" width="134" height="44" />
+          <text id="442:5734" name="模糊 (px)" x="660" y="13" width="170" height="44" />
+          <text id="442:5735" name="扩展 (px)" x="830" y="13" width="170" height="44" />
+          <text id="442:5736" name="不透明度" x="1000" y="13" width="176" height="44" />
+        </frame>
+        <rounded-rectangle id="442:5737" name="行分隔线" x="0" y="307" width="1200" height="1" />
+        <frame id="148:889" name="shadow-large" x="0" y="308" width="1200" height="70">
           <text id="148:890" name="等级" x="24" y="24" width="236" height="22" />
           <text id="148:891" name="图层" x="260" y="13" width="132" height="44" />
           <text id="148:892" name="X 偏移 (px)" x="392" y="13" width="134" height="44" />
@@ -157,8 +167,8 @@
           <text id="148:895" name="扩展 (px)" x="830" y="13" width="170" height="44" />
           <text id="148:896" name="不透明度" x="1000" y="13" width="176" height="44" />
         </frame>
-        <rounded-rectangle id="148:897" name="行分隔线" x="0" y="307" width="1200" height="1" />
-        <frame id="148:898" name="shadow-xlarge" x="0" y="308" width="1200" height="70">
+        <rounded-rectangle id="148:897" name="行分隔线" x="0" y="378" width="1200" height="1" />
+        <frame id="148:898" name="shadow-xlarge" x="0" y="379" width="1200" height="70">
           <text id="148:899" name="等级" x="24" y="24" width="236" height="22" />
           <text id="148:900" name="图层" x="260" y="13" width="132" height="44" />
           <text id="148:901" name="X 偏移 (px)" x="392" y="13" width="134" height="44" />
@@ -167,8 +177,8 @@
           <text id="148:904" name="扩展 (px)" x="830" y="13" width="170" height="44" />
           <text id="148:905" name="不透明度" x="1000" y="13" width="176" height="44" />
         </frame>
-        <rounded-rectangle id="148:906" name="行分隔线" x="0" y="378" width="1200" height="1" />
-        <frame id="148:907" name="shadow-xxlarge" x="0" y="379" width="1200" height="48">
+        <rounded-rectangle id="148:906" name="行分隔线" x="0" y="449" width="1200" height="1" />
+        <frame id="148:907" name="shadow-xxlarge" x="0" y="450" width="1200" height="48">
           <text id="148:908" name="等级" x="24" y="13" width="236" height="22" />
           <text id="148:909" name="图层" x="260" y="13" width="132" height="22" />
           <text id="148:910" name="X 偏移 (px)" x="392" y="13" width="134" height="22" />
@@ -177,8 +187,8 @@
           <text id="148:913" name="扩展 (px)" x="830" y="13" width="170" height="22" />
           <text id="148:914" name="不透明度" x="1000" y="13" width="176" height="22" />
         </frame>
-        <rounded-rectangle id="148:915" name="行分隔线" x="0" y="427" width="1200" height="1" />
-        <frame id="148:916" name="shadow-xxxlarge" x="0" y="428" width="1200" height="48">
+        <rounded-rectangle id="148:915" name="行分隔线" x="0" y="498" width="1200" height="1" />
+        <frame id="148:916" name="shadow-xxxlarge" x="0" y="499" width="1200" height="48">
           <text id="148:917" name="等级" x="24" y="13" width="236" height="22" />
           <text id="148:918" name="图层" x="260" y="13" width="132" height="22" />
           <text id="148:919" name="X 偏移 (px)" x="392" y="13" width="134" height="22" />
@@ -187,10 +197,10 @@
           <text id="148:922" name="扩展 (px)" x="830" y="13" width="170" height="22" />
           <text id="148:923" name="不透明度" x="1000" y="13" width="176" height="22" />
         </frame>
-        <rounded-rectangle id="148:924" name="行分隔线" x="0" y="476" width="1200" height="1" />
+        <rounded-rectangle id="148:924" name="行分隔线" x="0" y="547" width="1200" height="1" />
       </frame>
     </frame>
-    <frame id="148:925" name="来源与署名" x="72" y="1586" width="1200" height="23">
+    <frame id="148:925" name="来源与署名" x="72" y="1657" width="1200" height="23">
       <frame id="148:926" name="社区文件" x="0" y="0.5" width="338" height="22">
         <text id="148:927" name="原始社区文件" x="0" y="0" width="111" height="22" />
         <text id="148:928" name="by Shawn Mahbub" x="127" y="0" width="123" height="22" />
@@ -512,5 +522,63 @@
       </frame>
     </frame>
     <text id="252:8011" name="每列透明度依次对应近处阴影和弥散阴影。描边开关不改变投影，悬停态仅用于可点击的卡片。" x="48" y="1486" width="1248" height="24" />
+  </frame>
+  <frame id="442:5738" name="Bencher · 分栏左投影 shadow-medium-left" x="1600" y="1891" width="1344" height="472">
+    <frame id="442:5739" name="分栏使用说明" x="72" y="52" width="1200" height="72">
+      <frame id="442:5740" name="方向性阴影" x="0" y="0" width="1200" height="36">
+        <text id="442:5741" name="分栏左投影" x="0" y="0" width="140" height="36" />
+        <text id="442:5742" name="shadow-medium-left" x="158" y="5" width="182" height="26" />
+      </frame>
+      <frame id="442:5743" name="适用场景" x="0" y="48" width="1200" height="24">
+        <text id="442:5744" name="WorkSpace / TapFlow" x="0" y="0" width="156" height="24" />
+        <text id="442:5745" name="左右分栏时，将阴影直接绑定在右侧主框上。主框与左栏顶部对齐，阴影向左落在列表上。" x="161" y="0" width="600" height="24" />
+      </frame>
+    </frame>
+    <frame id="442:5746" name="浅色与深色分栏" x="72" y="156" width="1200" height="264">
+      <frame id="442:5747" name="Light" x="0" y="0" width="584" height="264">
+        <frame id="442:5748" name="样式名称" x="0" y="0" width="584" height="26">
+          <text id="442:5749" name="浅色表面" x="0" y="0" width="68" height="26" />
+          <text id="442:5750" name="Shadow/Light/medium-left" x="80" y="2" width="177" height="22" />
+        </frame>
+        <frame id="442:5751" name="shadow-medium-left · Light" x="0" y="40" width="584" height="224">
+          <frame id="442:5752" name="左侧列表" x="0" y="0" width="186" height="224">
+            <text id="442:5753" name="任务列表" x="24" y="24" width="60" height="24" />
+            <rounded-rectangle id="442:5754" name="内容示意" x="24" y="70" width="108" height="8" />
+            <rounded-rectangle id="442:5755" name="内容示意" x="24" y="100" width="134" height="8" />
+            <rounded-rectangle id="442:5756" name="内容示意" x="24" y="130" width="85" height="8" />
+            <rounded-rectangle id="442:5757" name="内容示意" x="24" y="160" width="116" height="8" />
+          </frame>
+          <frame id="442:5758" name="Shadow/Light/medium-left" x="186" y="0" width="398" height="224">
+            <text id="442:5759" name="作业详情" x="28" y="28" width="72" height="28" />
+            <rounded-rectangle id="442:5760" name="内容示意" x="28" y="73" width="315" height="8" />
+            <rounded-rectangle id="442:5761" name="内容示意" x="28" y="98" width="270" height="8" />
+            <rounded-rectangle id="442:5762" name="内容示意" x="28" y="123" width="310" height="8" />
+            <rounded-rectangle id="442:5763" name="内容示意" x="28" y="148" width="192" height="8" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="442:5764" name="Dark" x="616" y="0" width="584" height="264">
+        <frame id="442:5765" name="样式名称" x="0" y="0" width="584" height="26">
+          <text id="442:5766" name="深色表面" x="0" y="0" width="68" height="26" />
+          <text id="442:5767" name="Shadow/Dark/medium-left" x="80" y="2" width="175" height="22" />
+        </frame>
+        <frame id="442:5768" name="shadow-medium-left · Dark" x="0" y="40" width="584" height="224">
+          <frame id="442:5769" name="左侧列表" x="0" y="0" width="186" height="224">
+            <text id="442:5770" name="任务列表" x="24" y="24" width="60" height="24" />
+            <rounded-rectangle id="442:5771" name="内容示意" x="24" y="70" width="108" height="8" />
+            <rounded-rectangle id="442:5772" name="内容示意" x="24" y="100" width="134" height="8" />
+            <rounded-rectangle id="442:5773" name="内容示意" x="24" y="130" width="85" height="8" />
+            <rounded-rectangle id="442:5774" name="内容示意" x="24" y="160" width="116" height="8" />
+          </frame>
+          <frame id="442:5775" name="Shadow/Dark/medium-left" x="186" y="0" width="398" height="224">
+            <text id="442:5776" name="作业详情" x="28" y="28" width="72" height="28" />
+            <rounded-rectangle id="442:5777" name="内容示意" x="28" y="73" width="315" height="8" />
+            <rounded-rectangle id="442:5778" name="内容示意" x="28" y="98" width="270" height="8" />
+            <rounded-rectangle id="442:5779" name="内容示意" x="28" y="123" width="310" height="8" />
+            <rounded-rectangle id="442:5780" name="内容示意" x="28" y="148" width="192" height="8" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
   </frame>
 </canvas>

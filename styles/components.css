@@ -42,6 +42,19 @@
   --bencher-slot-icon-size: 1em;
 }
 
+/* Vertical Menu items have different leading glyphs in the Figma interaction states.
+   Explicit icon sizes and the dedicated WS Navbar continue to own their dimensions. */
+:is([class*="-menu-vertical"], [class*="-menu-inline"]) [data-bencher-icon][class*="-menu-item-icon"] {
+  min-width: 0;
+  --bencher-slot-icon-size: var(--ws-menu-icon-size);
+}
+:where([class*="-menu-vertical"], [class*="-menu-inline"])
+  :is([class*="-menu-item-disabled"], [class*="-menu-item-danger"], [class*="-menu-item"]:hover,
+    [class*="-menu-item"]:active, [class*="-menu-submenu-title"]:hover)
+  > [data-bencher-icon][class*="-menu-item-icon"] {
+  --bencher-slot-icon-size: var(--ws-menu-alternate-icon-size);
+}
+
 /* Segmented wraps the icon and its caption in separate spans. Center the
    glyph itself instead of aligning its inline-block baseline to the caption. */
 [class*="-segmented-item-label"]:has(> [class*="-segmented-item-icon"] > [data-bencher-icon]) {

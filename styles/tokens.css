@@ -4,6 +4,8 @@
   --ws-button-only-icon-size-sm: 14px;
   --ws-button-only-icon-size: 16px;
   --ws-button-only-icon-size-lg: 18px;
+  --ws-menu-icon-size: 20px;
+  --ws-menu-alternate-icon-size: 14px;
   --ws-alert-icon-size: 16px;
   --ws-alert-stroke-width: 1px;
   --ws-popconfirm-icon-size: 18px;
@@ -63,9 +65,14 @@
   --ws-shadow-button: 0 2px 0 rgba(0,0,0,0.02);
   --ws-shadow-button-primary: 0 2px 0 rgba(5,145,255,0.1);
   --ws-shadow-button-danger: 0 2px 0 rgba(255,38,5,0.06);
+  --ws-table-header-bg: #e9edf3;
+  --ws-table-header-sort-hover-bg: #dfe6ef;
+  --ws-table-header-sort-active-bg: #d3dfee;
+  --ws-table-header-split-color: #c8d1de;
   --ws-shadow-xsmall: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
   --ws-shadow-small: 0px 1px 2px 0px rgba(16, 24, 40, 0.06), 0px 1px 3px 0px rgba(16, 24, 40, 0.1);
   --ws-shadow-medium: 0px 2px 4px -2px rgba(16, 24, 40, 0.06), 0px 4px 8px -2px rgba(16, 24, 40, 0.1);
+  --ws-shadow-medium-left: -4px 0px 12px -5px rgba(16, 24, 40, 0.03), -14px 0px 32px -10px rgba(16, 24, 40, 0.08);
   --ws-shadow-large: 0px 4px 6px -2px rgba(16, 24, 40, 0.03), 0px 12px 16px -4px rgba(16, 24, 40, 0.08);
   --ws-shadow-xlarge: 0px 8px 8px -4px rgba(16, 24, 40, 0.03), 0px 20px 24px -6px rgba(16, 24, 40, 0.08);
   --ws-shadow-xxlarge: 0px 24px 48px -12px rgba(16, 24, 40, 0.18);
@@ -80,6 +87,10 @@
   --ws-blur-large-fill: rgba(255, 255, 255, 0.2);
   --ws-blur-xlarge: blur(20px);
   --ws-blur-xlarge-fill: rgba(255, 255, 255, 0.2);
+  --ant-Table-headerBg: var(--ws-table-header-bg);
+  --ant-Table-headerSortHoverBg: var(--ws-table-header-sort-hover-bg);
+  --ant-Table-headerSortActiveBg: var(--ws-table-header-sort-active-bg);
+  --ant-Table-headerSplitColor: var(--ws-table-header-split-color);
 }
 
 [data-bencher-theme="dark"] {
@@ -99,9 +110,14 @@
   --ws-color-bg-elevated: #1f1f1f;
   --ws-color-border: #2e3137;
   --ws-color-border-secondary: #282b31;
+  --ws-table-header-bg: #0d0d0d;
+  --ws-table-header-sort-hover-bg: #1c1c1c;
+  --ws-table-header-sort-active-bg: #1c1c1c;
+  --ws-table-header-split-color: #282b31;
   --ws-shadow-xsmall: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
   --ws-shadow-small: 0px 1px 2px 0px rgba(0, 0, 0, 0.06), 0px 1px 3px 0px rgba(0, 0, 0, 0.1);
   --ws-shadow-medium: 0px 2px 4px -2px rgba(0, 0, 0, 0.06), 0px 4px 8px -2px rgba(0, 0, 0, 0.1);
+  --ws-shadow-medium-left: -4px 0px 12px -5px rgba(0, 0, 0, 0.03), -14px 0px 32px -10px rgba(0, 0, 0, 0.08);
   --ws-shadow-large: 0px 4px 6px -2px rgba(0, 0, 0, 0.03), 0px 12px 16px -4px rgba(0, 0, 0, 0.08);
   --ws-shadow-xlarge: 0px 8px 8px -4px rgba(0, 0, 0, 0.03), 0px 20px 24px -6px rgba(0, 0, 0, 0.08);
   --ws-shadow-xxlarge: 0px 24px 48px -12px rgba(0, 0, 0, 0.18);
@@ -110,6 +126,10 @@
   --ws-blur-medium-fill: rgba(52, 64, 84, 0.2);
   --ws-blur-large-fill: rgba(52, 64, 84, 0.2);
   --ws-blur-xlarge-fill: rgba(52, 64, 84, 0.2);
+  --ant-Table-headerBg: var(--ws-table-header-bg);
+  --ant-Table-headerSortHoverBg: var(--ws-table-header-sort-hover-bg);
+  --ant-Table-headerSortActiveBg: var(--ws-table-header-sort-active-bg);
+  --ant-Table-headerSplitColor: var(--ws-table-header-split-color);
 }
 
 /* Figma spacing scale and semantic aliases. */
@@ -209,7 +229,7 @@
   --ws-spacing-shell-seam: var(--ws-spacing-scale-0);
   --ws-spacing-shell-header-body: var(--ws-spacing-scale-24);
   --ws-spacing-shell-body-footer: var(--ws-spacing-scale-24);
-  --ws-spacing-shell-top: var(--ws-spacing-scale-24);
+  --ws-spacing-shell-top: var(--ws-spacing-scale-28);
   --ws-spacing-shell-bottom: var(--ws-spacing-scale-32);
   --ws-spacing-shell-feature: var(--ws-spacing-scale-48);
   --ws-spacing-shell-split: var(--ws-spacing-scale-16);
@@ -241,7 +261,7 @@
   --ws-spacing-offset-screen: var(--ws-spacing-scale-24);
   --ws-spacing-offset-compact: var(--ws-spacing-scale-16);
   --ws-spacing-offset-collision: var(--ws-spacing-scale-8);
-  --ws-spacing-grid-margin: var(--ws-spacing-scale-24);
+  --ws-spacing-grid-margin: var(--ws-spacing-scale-28);
   --ws-spacing-grid-margin-sm: var(--ws-spacing-scale-16);
   --ws-spacing-grid-gutter: var(--ws-spacing-scale-16);
   --ws-spacing-grid-gutter-md: var(--ws-spacing-scale-12);

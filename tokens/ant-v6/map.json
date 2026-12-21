@@ -861,6 +861,16 @@
           }
         },
         {
+          "id": "442:53569",
+          "name": "borderRadiusMD",
+          "label": "borderRadiusMD",
+          "description": "Vertical and inline menu items use this radius across all states.",
+          "values": {
+            "Light": "12",
+            "Dark": "12"
+          }
+        },
+        {
           "id": "2:29238",
           "name": "borderRadiusLG",
           "label": "borderRadiusLG",

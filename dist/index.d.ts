@@ -20,3 +20,5 @@ export { MarketingText, NumericText } from "./Typography.js";
 export type { MarketingTextProps, NumericTextProps } from "./Typography.js";
 export { GlyphInspector } from "./GlyphInspector.js";
 export type { GlyphInspectorProps, PixelFace, GlyphView } from "./GlyphInspector.js";
+export * from "./Workspace.js";
+export { workspaceMetrics } from "./generated/workspace.js";

@@ -1,0 +1,67 @@
+import { type ComponentPropsWithoutRef, type ReactNode } from "react";
+import { workspaceMetrics } from "./generated/workspace.js";
+type DivProps = ComponentPropsWithoutRef<"div">;
+type ButtonProps = ComponentPropsWithoutRef<"button">;
+export interface NavbarItemProps extends Omit<ButtonProps, "children"> {
+    label: string;
+    icon?: ReactNode;
+    selected?: boolean;
+    collapsed?: boolean;
+}
+export declare function NavbarItem({ label, icon, selected, collapsed, className, ...props }: NavbarItemProps): import("react").JSX.Element;
+export interface NavbarEntry {
+    key: string;
+    label: string;
+    icon?: ReactNode;
+    disabled?: boolean;
+}
+export interface NavbarProps extends Omit<DivProps, "onSelect"> {
+    items: readonly NavbarEntry[];
+    selectedKey?: string;
+    defaultSelectedKey?: string;
+    onSelect?: (key: string) => void;
+    brand?: ReactNode;
+    account?: ReactNode;
+    collapsed?: boolean;
+    onCollapsedChange?: (value: boolean) => void;
+    width?: typeof workspaceMetrics.rail[keyof typeof workspaceMetrics.rail];
+    compactHeight?: boolean;
+}
+export declare function Navbar({ items, brand, account, selectedKey, defaultSelectedKey, onSelect, collapsed, onCollapsedChange, width, compactHeight, style, className, children, ...props }: NavbarProps): import("react").JSX.Element;
+export { Navbar as WorkspaceSidebar };
+export type WorkspaceSidebarProps = NavbarProps;
+export declare function WorkspaceGrid({ className, ...props }: DivProps): import("react").JSX.Element;
+export declare function WorkspaceDocumentButton({ children, className, ...props }: ButtonProps): import("react").JSX.Element;
+export interface WorkspaceLayoutProps extends DivProps {
+    navigation: Omit<NavbarProps, "width" | "collapsed" | "onCollapsedChange">;
+    collapsed?: boolean;
+    defaultCollapsed?: boolean;
+    onCollapsedChange?: (value: boolean) => void;
+    documentButton?: ReactNode;
+    grid?: boolean;
+}
+export declare function WorkspaceLayout({ navigation, collapsed, defaultCollapsed, onCollapsedChange, documentButton, grid, className, children, ...props }: WorkspaceLayoutProps): import("react").JSX.Element;
+export declare function FilterRow({ children, className, ...props }: DivProps): import("react").JSX.Element;
+export interface WorkspaceCourseCoverProps extends DivProps {
+    chapter?: ReactNode;
+    heading: ReactNode;
+    series?: ReactNode;
+    points?: readonly ReactNode[];
+    caption?: ReactNode;
+}
+export declare function WorkspaceCourseCover({ chapter, heading, series, points, caption, children, className, ...props }: WorkspaceCourseCoverProps): import("react").JSX.Element;
+export interface WorkspaceCourseOutlineProps extends DivProps {
+    label?: ReactNode;
+    progress?: ReactNode;
+    expanded?: boolean;
+    onExpandedChange?: (expanded: boolean) => void;
+}
+export declare function WorkspaceCourseOutline({ label, progress, expanded, onExpandedChange, children, className, ...props }: WorkspaceCourseOutlineProps): import("react").JSX.Element;
+export interface WorkspaceCourseProps extends DivProps {
+    heading?: ReactNode;
+    outline: ReactNode;
+    outlineLabel?: string;
+    progress?: ReactNode;
+    references?: ReactNode;
+}
+export declare function WorkspaceCourse({ heading, outline, outlineLabel, progress, references, children, className, ...props }: WorkspaceCourseProps): import("react").JSX.Element;

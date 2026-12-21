@@ -1,0 +1,8 @@
+/* Google Fonts, Share Tech Mono Regular. See OFL.txt in this directory. */
+@font-face {
+  font-family: "Share Tech Mono";
+  src: url("./ShareTechMono-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}

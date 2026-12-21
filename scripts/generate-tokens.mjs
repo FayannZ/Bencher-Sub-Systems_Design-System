@@ -1,10 +1,10 @@
 // Emit both public surfaces from the checked-in Figma export. No Figma access is needed to build.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
-import { metrics, designPage, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
+import { metrics, menuAlternateIcon, designPage, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
 import { bencherEffects } from "./surface-effects.mjs";
 import { bencherSpacing, gridLength, spacingCss } from "./spacing.mjs";
-import { buttonRadius, libraryCss, fontStack, brandValue, cardValue } from "./library.mjs";
+import { buttonRadius, libraryCss, fontStack, brandValue, cardValue, workspaceValue } from "./library.mjs";
 
 const root = new URL("../", import.meta.url);
 function readRows(table) {
@@ -104,6 +104,27 @@ function resolve(name, mode, path = []) {
   return raw;
 }
 
+// The local Table collection overrides the generic Ant v6 reference table.
+// Its dark separator aliases the external library's colorBorderSecondary.
+const table = JSON.parse(readFileSync(new URL("tokens/table.json", root), "utf8"));
+const tableProperty = field => "table-" + field.replace(/[A-Z]/g, c => "-" + c.toLowerCase());
+function tableValues(mode) {
+  const { modeId } = table.collection.modes.find(m => m.name === mode);
+  return Object.fromEntries(table.variables.map(v => {
+    const color = v.valuesByMode[modeId];
+    let value;
+    if (color.type === "VARIABLE_ALIAS") {
+      if (color.id !== "VariableID:1164357290dc66856ca88c6234b7cb93c19949e0/1614:8")
+        throw Error("Unknown Table alias " + color.id);
+      value = resolve("colorBorderSecondary", mode);
+    } else {
+      if (color.a !== 1) throw Error("Unexpected Table transparency");
+      value = "#" + [color.r, color.g, color.b].map(c => Math.round(255 * c).toString(16).padStart(2, "0")).join("");
+    }
+    return [v.name.split("/")[1], value];
+  }));
+}
+
 function makeTheme(mode) {
   const token = Object.fromEntries(globalKeys.map(name => [name, resolve(name, mode)]));
   // The map variable colorBorderDisabled uses the same light and dark swatches as colorBorder.
@@ -132,6 +153,7 @@ function makeTheme(mode) {
     colorText: cardValue("text/body", mode),
     colorTextHeading: cardValue("text/title", mode),
   });
+  Object.assign(components.Table, tableValues(mode));
   return { token, components };
 }
 
@@ -140,6 +162,8 @@ function cssVariables(mode) {
     "button-only-icon-size-sm": metrics.Button.onlyIconSizeSM + "px",
     "button-only-icon-size": metrics.Button.onlyIconSize + "px",
     "button-only-icon-size-lg": metrics.Button.onlyIconSizeLG + "px",
+    "menu-icon-size": metrics.Menu.iconSize + "px",
+    "menu-alternate-icon-size": menuAlternateIcon + "px",
     "alert-icon-size": alertIconSize + "px",
     "alert-stroke-width": alertStrokeWidth + "px",
     "popconfirm-icon-size": popconfirmIconSize + "px",
@@ -150,6 +174,9 @@ function cssVariables(mode) {
     variables[property] = `${length}px`;
   }
   for (const [property, key] of Object.entries(values)) variables[property] = resolve(key, mode);
+  for (const [field, value] of Object.entries(tableValues(mode))) {
+    variables[tableProperty(field)] = value;
+  }
   const surface = bencherEffects[mode.toLowerCase()];
   for (const [level, shadow] of Object.entries(surface.shadow)) variables["shadow-" + level] = shadow;
   for (const [level, blur] of Object.entries(surface.blur)) {
@@ -164,6 +191,13 @@ const light = cssVariables("Light");
 const dark = cssVariables("Dark");
 function cssBlock(selector, entries) {
   const lines = entries.map(([key, value]) => `  --ws-${key}: ${value};`);
+  for (const variable of table.variables) {
+    const property = tableProperty(variable.name.split("/")[1]);
+    if (!entries.some(([key]) => key === property)) continue;
+    const alias = variable.codeSyntax.WEB.match(/^var\((--[\w-]+)\)$/)?.[1];
+    if (!alias) throw Error("Invalid Table CSS name for " + variable.name);
+    lines.push(`  ${alias}: var(--ws-${property});`);
+  }
   return `${selector} {\n${lines.join("\n")}\n}`;
 }
 
@@ -219,6 +253,10 @@ writeFileSync(new URL("src/generated/closed-job.ts", root),
   "// Generated from Figma Empty Image / Closed Job variants.\n" +
   "export const closedJobImageSizes = " + JSON.stringify(closedJobSizes, null, 2) + " as const;\n" +
   "export const defaultClosedJobSize = " + JSON.stringify(closedJobDefault) + ";\n");
+const rail = Object.fromEntries(["expanded", "compact", "folded", "mobile"].map(k => [k, workspaceValue("rail/" + k)]));
+writeFileSync(new URL("src/generated/workspace.ts", root),
+  "// Generated from tokens/workspace.json\nexport const workspaceMetrics = " +
+  JSON.stringify({ rail, filterMinCount: workspaceValue("filterRow/minCount") }, null, 2) + " as const;\n");
 writeFileSync(new URL("src/generated/spacing.ts", root),
   "// Generated from tokens/spacing.json. Numeric lengths in CSS pixels.\n" +
   "export const bencherSpacing = " + JSON.stringify(bencherSpacing, null, 2) + " as const;\n" +

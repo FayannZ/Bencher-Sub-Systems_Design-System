@@ -111,7 +111,14 @@
       "VariableID:324:855",
       "VariableID:324:856",
       "VariableID:324:857",
-      "VariableID:324:858"
+      "VariableID:324:858",
+      "VariableID:466:2442",
+      "VariableID:466:2443",
+      "VariableID:466:2444",
+      "VariableID:466:2445",
+      "VariableID:466:2446",
+      "VariableID:466:2447",
+      "VariableID:466:2448"
     ]
   },
   "variables": [
@@ -2567,6 +2574,212 @@
         "324:1": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:324:820"
+        }
+      }
+    },
+    {
+      "id": "VariableID:466:2442",
+      "key": "dbc7aee206461bb465c580b4862e6d26d514154a",
+      "name": "Menu/verticalItemColor",
+      "type": "COLOR",
+      "description": "全包围式布局的纵向导航 · 默认图标与文字。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-menu-vertical-item-color)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.12156862765550613,
+          "g": 0.12156862765550613,
+          "b": 0.12156862765550613,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.9411764740943909,
+          "g": 0.9490196108818054,
+          "b": 0.9607843160629272,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:466:2443",
+      "key": "28d65c5499205c6dbe0d759313bc3eb1d2af230b",
+      "name": "Menu/verticalItemSelectedBg",
+      "type": "COLOR",
+      "description": "全包围式布局的纵向导航 · 当前页面的选中底色。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-menu-vertical-selected-bg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.14901961386203766,
+          "g": 0.14901961386203766,
+          "b": 0.14901961386203766,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.9607843160629272,
+          "g": 0.9607843160629272,
+          "b": 0.9607843160629272,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:466:2444",
+      "key": "ccca8a944ca274422dfc625391d057d0b8ec5a8e",
+      "name": "Menu/verticalItemSelectedColor",
+      "type": "COLOR",
+      "description": "全包围式布局的纵向导航 · 选中项图标与文字。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-menu-vertical-selected-color)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:324:811"
+        },
+        "324:1": {
+          "r": 0.12156862765550613,
+          "g": 0.12156862765550613,
+          "b": 0.12156862765550613,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:466:2445",
+      "key": "bea829bf0483136b5c989a8cf5aa2ac19bee15a9",
+      "name": "Menu/verticalItemHoverBg",
+      "type": "COLOR",
+      "description": "全包围式布局的纵向导航 · 鼠标悬停底色。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-menu-vertical-hover-bg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.05882352963089943
+        },
+        "324:1": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 0.0941176488995552
+        }
+      }
+    },
+    {
+      "id": "VariableID:466:2446",
+      "key": "ee3157db272f6cf67b68d756a788c012e6cee093",
+      "name": "Menu/verticalItemActiveBg",
+      "type": "COLOR",
+      "description": "全包围式布局的纵向导航 · 鼠标按下底色。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-menu-vertical-active-bg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.10196078568696976
+        },
+        "324:1": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 0.14901961386203766
+        }
+      }
+    },
+    {
+      "id": "VariableID:466:2447",
+      "key": "67df1f9990b4ee8dd4610bcd78a433d66c2bf3b8",
+      "name": "Menu/verticalItemDisabledColor",
+      "type": "COLOR",
+      "description": "全包围式布局的纵向导航 · 禁用图标与文字。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-menu-vertical-disabled-color)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.3333333432674408
+        },
+        "324:1": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 0.4000000059604645
+        }
+      }
+    },
+    {
+      "id": "VariableID:466:2448",
+      "key": "d18f1ed7898a39e1f435f45b51208703c4ee0253",
+      "name": "Menu/verticalBg",
+      "type": "COLOR",
+      "description": "全包围式布局的纵向导航 · 侧栏背景，浅色随工作台外框。",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-menu-vertical-bg)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:449:172548"
+        },
+        "324:1": {
+          "r": 0.08235294371843338,
+          "g": 0.10980392247438431,
+          "b": 0.15294118225574493,
+          "a": 1
         }
       }
     }

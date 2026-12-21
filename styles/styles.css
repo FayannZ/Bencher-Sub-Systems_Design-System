@@ -1,8 +1,10 @@
 @import "./fonts/inter/index.css";
 @import "./fonts/noto-sans-sc/index.css";
 @import "./fonts/geist/index.css";
+@import "./fonts/share-tech-mono/index.css";
 @import "./bencher.css";
 @import "./tokens.css";
 @import "./components.css";
 @import "./button-states.css";
 @import "./native-icons.css";
+@import "./workspace.css";

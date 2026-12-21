@@ -63,7 +63,7 @@
           "gutterSize": 16,
           "alignment": "STRETCH",
           "count": 24,
-          "offset": 24,
+          "offset": 28,
           "boundVariables": {
             "offset": {
               "type": "VARIABLE_ALIAS",
@@ -95,7 +95,7 @@
           "gutterSize": 16,
           "alignment": "STRETCH",
           "count": 12,
-          "offset": 24,
+          "offset": 28,
           "boundVariables": {
             "offset": {
               "type": "VARIABLE_ALIAS",

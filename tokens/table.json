@@ -1,0 +1,140 @@
+{
+  "collection": {
+    "id": "VariableCollectionId:485:178710",
+    "key": "2b46c1f3214bf53c2411541640d5fce956609caf",
+    "name": "Bencher · Table",
+    "modes": [
+      {
+        "name": "Light",
+        "modeId": "485:0"
+      },
+      {
+        "name": "Dark",
+        "modeId": "485:1"
+      }
+    ],
+    "defaultModeId": "485:0",
+    "variableIds": [
+      "VariableID:485:178711",
+      "VariableID:485:178712",
+      "VariableID:485:178713",
+      "VariableID:485:178714"
+    ]
+  },
+  "variables": [
+    {
+      "id": "VariableID:485:178711",
+      "key": "472304c612ee3358b815a15af353370b749107d3",
+      "name": "Table/headerBg",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:485:178710",
+      "description": "表头默认底色",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ant-Table-headerBg)"
+      },
+      "valuesByMode": {
+        "485:0": {
+          "r": 0.9137254953384399,
+          "g": 0.929411768913269,
+          "b": 0.9529411792755127,
+          "a": 1
+        },
+        "485:1": {
+          "r": 0.05008638650178909,
+          "g": 0.05008638650178909,
+          "b": 0.05008638650178909,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:485:178712",
+      "key": "4776db65850e5643b1fc8ad209c7a404bc313038",
+      "name": "Table/headerSortHoverBg",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:485:178710",
+      "description": "可排序表头悬停底色",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ant-Table-headerSortHoverBg)"
+      },
+      "valuesByMode": {
+        "485:0": {
+          "r": 0.8745098114013672,
+          "g": 0.9019607901573181,
+          "b": 0.9372549057006836,
+          "a": 1
+        },
+        "485:1": {
+          "r": 0.1083984375,
+          "g": 0.1083984375,
+          "b": 0.1083984375,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:485:178713",
+      "key": "d2373234ee4bb7359d67da49ee6217159acc32c8",
+      "name": "Table/headerSortActiveBg",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:485:178710",
+      "description": "当前排序列表头底色",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ant-Table-headerSortActiveBg)"
+      },
+      "valuesByMode": {
+        "485:0": {
+          "r": 0.8274509906768799,
+          "g": 0.8745098114013672,
+          "b": 0.9333333373069763,
+          "a": 1
+        },
+        "485:1": {
+          "r": 0.1083984375,
+          "g": 0.1083984375,
+          "b": 0.1083984375,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:485:178714",
+      "key": "665460d1d1448144df2a2e920fd2d2e46af26b3c",
+      "name": "Table/headerSplitColor",
+      "type": "COLOR",
+      "collection": "VariableCollectionId:485:178710",
+      "description": "表头列间分隔线",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ant-Table-headerSplitColor)"
+      },
+      "valuesByMode": {
+        "485:0": {
+          "r": 0.7843137383460999,
+          "g": 0.8196078538894653,
+          "b": 0.8705882430076599,
+          "a": 1
+        },
+        "485:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:1164357290dc66856ca88c6234b7cb93c19949e0/1614:8"
+        }
+      }
+    }
+  ]
+}
