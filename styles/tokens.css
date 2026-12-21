@@ -222,7 +222,7 @@
   --ws-spacing-region-cards: var(--ws-spacing-scale-16);
   --ws-spacing-region-stack: var(--ws-spacing-scale-8);
   --ws-spacing-region-blocks: var(--ws-spacing-scale-24);
-  --ws-spacing-region-sections: var(--ws-spacing-scale-32);
+  --ws-spacing-region-sections: var(--ws-spacing-scale-48);
   --ws-spacing-region-divider: var(--ws-spacing-scale-16);
   --ws-spacing-region-tabs-body: var(--ws-spacing-scale-16);
   --ws-spacing-region-empty-art: var(--ws-spacing-scale-24);

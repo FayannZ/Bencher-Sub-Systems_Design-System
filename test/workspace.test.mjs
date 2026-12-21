@@ -13,11 +13,15 @@ const read = file => readFileSync(new URL("../" + file, import.meta.url), "utf8"
 
 test("WorkSpace public slots and navigation render in the server response", () => {
   assert.equal(WorkspaceSidebar, Navbar);
+  const custom = render(h(Navbar, { items: [], brand: "Custom" }));
+  assert.match(custom, /Custom/);
+  assert.doesNotMatch(custom, /bn-logo|bn-wordmark/);
   const items = [{ key: "learn", label: "课程" }, { key: "work", label: "工作台", disabled: true }];
   const html = render(h(WorkspaceLayout, {
     navigation: { items, defaultSelectedKey: "learn" },
     defaultCollapsed: true, documentButton: h(WorkspaceDocumentButton),
   }, h(WorkspaceCourse, { outline: "目录", references: "资料" }, "内容")));
+  assert.match(html, /<img [^>]*class="bn-logo"[^>]*alt=""[^>]*><span class="bn-wordmark">/);
   for (const text of ['aria-current="page"', 'aria-expanded="false"', 'aria-label="文档入口"',
     'data-folded="true"', "Bencher AI", "目录", "资料", "内容", "disabled", "bencher-ws-grid"]) {
     assert.ok(html.replace(/\s+/g, " ").includes(text), text);
@@ -29,6 +33,34 @@ test("WorkSpace public slots and navigation render in the server response", () =
   assert.match(render(h(WorkspaceGrid)), /aria-hidden="true"/);
   assert.match(render(h(NavbarItem, { label: "Work", icon: "Custom" })), /Custom/);
   assert.deepEqual(workspaceMetrics.rail, { expanded: 224, compact: 140, folded: 60, mobile: 52 });
+});
+
+test("Layout and Menu keep the official arrow to the left of every default wordmark", () => {
+  const sizes = new Map([[200, 28], [132, 24], [52, 12], [44, 12]]);
+  for (const page of ["ant-layout", "ant-menu"]) {
+    const { layers } = JSON.parse(read("figma/nodes/" + page + ".json"));
+    const children = new Map();
+    for (const layer of layers) {
+      if (!children.has(layer.parent)) children.set(layer.parent, []);
+      children.get(layer.parent).push(layer);
+    }
+    const found = new Set();
+    for (const area of layers.filter(n => n.name === "品牌区")) {
+      const pair = children.get(area.id);
+      assert.equal(pair.length, 2, area.id);
+      const [icon, text] = pair;
+      assert.equal(icon.source?.id, "2:74508", area.id);
+      assert.ok(icon.visible && text.visible && icon.width === icon.height, area.id);
+      assert.equal(icon.width, sizes.get(area.width), area.id);
+      assert.equal(text.text.replace(/\s+/g, " "), "Bencher AI", area.id);
+      const x = n => n.transform[0][2];
+      const center = n => n.transform[1][2] + n.height / 2;
+      assert.ok(x(icon) >= 0 && x(icon) + icon.width < x(text), area.id);
+      assert.ok(x(text) + text.width <= area.width && center(icon) === center(text), area.id);
+      found.add(area.width);
+    }
+    assert.deepEqual(found, new Set(sizes.keys()), page);
+  }
 });
 
 test("FilterRow counts visible controls, including fragments, with a threshold of four", () => {

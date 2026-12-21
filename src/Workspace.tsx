@@ -1,5 +1,6 @@
 import { Children, Fragment, isValidElement, useState, type ComponentPropsWithoutRef, type ReactNode } from "react";
 import { BookOpenIcon, ChevronDownIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
+import { PixelArrow } from "./Brand.js";
 import { workspaceMetrics } from "./generated/workspace.js";
 
 type DivProps = ComponentPropsWithoutRef<"div">;
@@ -31,6 +32,7 @@ export interface NavbarProps extends Omit<DivProps, "onSelect"> {
   selectedKey?: string;
   defaultSelectedKey?: string;
   onSelect?: (key: string) => void;
+  /** Replaces the complete PixelArrow and Bencher AI lockup. */
   brand?: ReactNode;
   account?: ReactNode;
   collapsed?: boolean;
@@ -46,7 +48,12 @@ export function Navbar({ items, brand, account, selectedKey, defaultSelectedKey,
   const toggleLabel = folded ? "展开侧栏" : "收起侧栏";
   return <div {...props} className={cx("bencher-navbar", className)} data-short={compactHeight || undefined}
     style={{ width, ...style }}>
-    <div className="bn-brand">{brand ?? <span className="bn-wordmark">{"Bencher\nAI"}</span>}</div>
+    <div className="bn-brand" data-default-brand={brand == null || undefined}>
+      {brand ?? <>
+        <PixelArrow className="bn-logo" width={28} height={28} aria-hidden="true" />
+        <span className="bn-wordmark">{"Bencher\nAI"}</span>
+      </>}
+    </div>
     <nav>{items.map(({key, ...item}) => (
       <NavbarItem key={key} {...item} selected={(selectedKey ?? current) === key} collapsed={folded}
         onClick={() => { if (selectedKey === undefined) setCurrent(key); onSelect?.(key); }} />

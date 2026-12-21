@@ -103,7 +103,7 @@ export const bencherSpacing = {
         "cards": 16,
         "stack": 8,
         "blocks": 24,
-        "sections": 32,
+        "sections": 48,
         "divider": 16,
         "tabs-body": 16,
         "empty-art": 24

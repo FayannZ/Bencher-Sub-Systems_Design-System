@@ -1,6 +1,7 @@
-import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { jsx as _jsx, jsxs as _jsxs, Fragment as _Fragment } from "react/jsx-runtime";
 import { Children, Fragment, isValidElement, useState } from "react";
 import { BookOpenIcon, ChevronDownIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
+import { PixelArrow } from "./Brand.js";
 import { workspaceMetrics } from "./generated/workspace.js";
 const cx = (name, other) => other ? name + " " + other : name;
 export function NavbarItem({ label, icon = _jsx(BookOpenSolidIcon, { size: 20 }), selected, collapsed, className, ...props }) {
@@ -10,7 +11,7 @@ export function Navbar({ items, brand, account, selectedKey, defaultSelectedKey,
     const [current, setCurrent] = useState(defaultSelectedKey);
     const folded = collapsed ?? (width === workspaceMetrics.rail.folded || width === workspaceMetrics.rail.mobile);
     const toggleLabel = folded ? "展开侧栏" : "收起侧栏";
-    return _jsxs("div", { ...props, className: cx("bencher-navbar", className), "data-short": compactHeight || undefined, style: { width, ...style }, children: [_jsx("div", { className: "bn-brand", children: brand ?? _jsx("span", { className: "bn-wordmark", children: "Bencher\nAI" }) }), _jsxs("nav", { children: [items.map(({ key, ...item }) => (_jsx(NavbarItem, { ...item, selected: (selectedKey ?? current) === key, collapsed: folded, onClick: () => { if (selectedKey === undefined)
+    return _jsxs("div", { ...props, className: cx("bencher-navbar", className), "data-short": compactHeight || undefined, style: { width, ...style }, children: [_jsx("div", { className: "bn-brand", "data-default-brand": brand == null || undefined, children: brand ?? _jsxs(_Fragment, { children: [_jsx(PixelArrow, { className: "bn-logo", width: 28, height: 28, "aria-hidden": "true" }), _jsx("span", { className: "bn-wordmark", children: "Bencher\nAI" })] }) }), _jsxs("nav", { children: [items.map(({ key, ...item }) => (_jsx(NavbarItem, { ...item, selected: (selectedKey ?? current) === key, collapsed: folded, onClick: () => { if (selectedKey === undefined)
                             setCurrent(key); onSelect?.(key); } }, key))), children] }), (account != null || onCollapsedChange) && _jsxs("div", { className: "bn-footer", children: [_jsx("div", { children: account }), onCollapsedChange && _jsx("button", { type: "button", "aria-label": toggleLabel, title: toggleLabel, "aria-expanded": !folded, onClick: () => onCollapsedChange(!folded), children: folded ? _jsx(PanelLeftOpenIcon, { size: 14 }) : _jsx(PanelLeftCloseIcon, { size: 14 }) })] })] });
 }
 export { Navbar as WorkspaceSidebar };

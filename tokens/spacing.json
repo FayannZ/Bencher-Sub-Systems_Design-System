@@ -1700,7 +1700,7 @@
       "name": "region/sections",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "不同任务的大分区 · 32 px。同一页内独立的分析、配置、记录等一级区块。",
+      "description": "不同任务的大分区 · 48 px。同一页内独立的分析、配置、记录等一级区块。",
       "scopes": [
         "GAP"
       ],
@@ -1710,7 +1710,7 @@
       "valuesByMode": {
         "162:1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:162:776"
+          "id": "VariableID:162:780"
         }
       }
     },

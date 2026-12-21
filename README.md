@@ -1,6 +1,6 @@
 # Bencher-Sub-Systems_Design-System
 
-Bencher 子系统设计规范。本轮更新了工作台布局、导航、筛选行、表头主题、间距、圆角和投影。[打开 Figma 原稿](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System)
+Bencher 子系统设计规范。本轮将一级分区间距更新为 48 px，并在工作台导航字标左侧加入官方像素箭头。[打开 Figma 原稿](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System)
 
 ## 在项目中使用
 
@@ -108,7 +108,7 @@ export function Workbench({ openDocs }: { openDocs: () => void }) {
 }
 ```
 
-- `Navbar`（也导出为 `WorkspaceSidebar`）和 `NavbarItem` 可单独使用。用 `brand`、`account` 和 `icon` 自定义内容。品牌字标专用 [Share Tech Mono Regular](styles/fonts/share-tech-mono/OFL.txt) 随包提供，正文仍使用 Inter 和 Noto Sans SC。
+- `Navbar`（也导出为 `WorkspaceSidebar`）和 `NavbarItem` 可单独使用。默认品牌区在 Bencher AI 字标左侧显示官方 `PixelArrow`。侧栏宽度为 224、140、60、52 px 时，标志依次为 28、24、12、12 px。传入 `brand` 可整体替换标志和字标。用 `account` 和 `icon` 自定义账户和菜单项图标。品牌字标专用 [Share Tech Mono Regular](styles/fonts/share-tech-mono/OFL.txt) 随包提供，正文仍使用 Inter 和 Noto Sans SC。
 - `WorkspaceGrid` 是背景装饰网格，传入 `grid={false}` 可关闭。`WorkspaceCourse` 通过 `heading`、`outline`、`children` 和 `references` 放入页头、目录、正文和参考资料。主区可用宽度不超过 850 px 时，目录变为可展开的单列。`WorkspaceCourseOutline` 的 `expanded` 和 `onExpandedChange` 可以控制展开状态。`WorkspaceCourseCover` 提供 16∶9 封面，通过 `chapter`、`heading`、`series`、`points`、`caption` 填入章节、标题、系列名、要点和字幕。
 - `FilterRow` 在 4 个或更多可见控件时等分宽度。搜索框与附带按钮计为一个控件。条件渲染、`hidden` 和内联 `display: none` 可从计数中排除。
 - 纵向 `Menu` 默认图标为 20 px，悬停、按下、危险和禁用变体为 14 px。工作台 `Navbar` 的默认图标在各状态下保持 20 px。传入显式尺寸可覆盖默认值。
@@ -124,6 +124,7 @@ export function Workbench({ openDocs }: { openDocs: () => void }) {
 | H0 标题与副标题（无副标题时不预留） | `--ws-spacing-content-title-subtitle-h0` | `bencherSpacing.content["title-subtitle-h0"]` | 12 px |
 | 功能图标与文字 | `--ws-spacing-inline-icon-text` | `bencherSpacing.inline["icon-text"]` | 8 px |
 | 同级卡片换行 | `--ws-spacing-region-cards` | `bencherSpacing.region.cards` | 16 px |
+| 一级分区之间（含独立提示区） | `--ws-spacing-region-sections` | `bencherSpacing.region.sections` | 48 px |
 | 流式页头与主体 | `--ws-spacing-shell-header-body` | `bencherSpacing.shell["header-body"]` | 24 px |
 
 在栅格内，主区和辅区的横向距离由栏距承担，卡片不再叠加横向间距。手机上两块面板换行，纵向仍留 16 px。外层页面用 Page 页边距，内层 Stretch 使用 0 px 边距。
@@ -391,9 +392,9 @@ gzip 数值按 Node.js 默认压缩设置测得，实际传输体积取决于服
 
 ## 设计资源索引
 
-共 29 页，记录 245,733 个节点，其中 22,370 个节点自身隐藏，另有 121,156 个节点因祖先隐藏而不可见。129 个组件集含 2,817 个变体，另有 5,358 个独立组件，共 8,175 个变体或独立组件。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
+共 29 页，记录 246,210 个节点，其中 22,370 个节点自身隐藏，另有 121,156 个节点因祖先隐藏而不可见。129 个组件集含 2,817 个变体，另有 5,358 个独立组件，共 8,175 个变体或独立组件。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
 
-本轮以 `1b906ad` 为基线，比对并回验 421 个分段。新增 16,568 个节点，移除 822 个，26,267 个同 ID 节点的字段或图层顺序发生变化。共 38,347 个文字层，其中 11,472 个包含 Geist Mono 片段。本次更新了 13 页图层和 12 张画板。
+本轮以 `4c5bb7e` 为基线，对本次提交范围内的 421 个快照分段进行回验。新增 477 个节点，移除 0 个，12,852 个同 ID 节点的字段或图层顺序发生变化。共 38,347 个文字层，其中 11,472 个包含 Geist Mono 片段。本次更新了 5 页图层和 5 张画板。
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 

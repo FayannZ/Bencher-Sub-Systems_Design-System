@@ -20,6 +20,7 @@ export interface NavbarProps extends Omit<DivProps, "onSelect"> {
     selectedKey?: string;
     defaultSelectedKey?: string;
     onSelect?: (key: string) => void;
+    /** Replaces the complete PixelArrow and Bencher AI lockup. */
     brand?: ReactNode;
     account?: ReactNode;
     collapsed?: boolean;

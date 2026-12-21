@@ -26,6 +26,27 @@ test("all spacing values and aliases reach the public CSS and both TS entry poin
   }
 });
 
+test("every section spacing binding resolves to 48 px, including hidden instances", () => {
+  const sections = variables.find(v => v.name === "region/sections");
+  assert.equal(byId.get(value(sections).id).name, "scale/48");
+  assert.equal(bencherSpacing.region.sections, 48);
+  const consumers = new Set();
+  for (const page of read("figma/pages.json").pages) {
+    const { layers, styles } = read(page.nodeSnapshot);
+    for (const layer of layers) {
+      const style = styles[layer.style];
+      for (const [field, ref] of Object.entries(style.boundVariables ?? {})) {
+        if (ref.id !== sections.id) continue;
+        assert.equal(style[field], bencherSpacing.region.sections, page.name + " " + layer.id + " " + field);
+        consumers.add(layer.id);
+      }
+    }
+  }
+  for (const id of ["164:1390", "2:74444", "2:74455", "2:74466", "209:768", "209:779", "209:790", "179:1232"]) {
+    assert.ok(consumers.has(id), "Missing region/sections binding on " + id);
+  }
+});
+
 test("spacing rulers and mobile grid panels use their actual Figma bindings", () => {
   const sample = read("figma/nodes/spacing.json");
   const bound = new Set();

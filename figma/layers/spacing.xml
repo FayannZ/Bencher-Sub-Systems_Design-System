@@ -1407,12 +1407,12 @@
               <text id="164:1388" name="region/sections" x="0" y="0" width="98" height="18" />
             </frame>
             <frame id="164:1389" name="实际距离" x="423" y="15.5" width="67" height="12">
-              <frame id="164:1390" name="region/sections" x="0" y="0" width="34" height="12">
+              <frame id="164:1390" name="region/sections" x="0" y="0" width="50" height="12">
                 <rounded-rectangle id="164:1391" name="起点" x="0" y="0" width="1" height="12" />
-                <rounded-rectangle id="164:1392" name="终点" x="33" y="0" width="1" height="12" />
+                <rounded-rectangle id="164:1392" name="终点" x="49" y="0" width="1" height="12" />
               </frame>
             </frame>
-            <text id="164:1393" name="32 px" x="506" y="10.5" width="66" height="22" />
+            <text id="164:1393" name="48 px" x="506" y="10.5" width="66" height="22" />
           </frame>
           <rounded-rectangle id="164:1394" name="行线" x="0" y="176" width="572" height="1" />
           <frame id="164:1395" name="region/divider · 独立分隔线每一侧" x="0" y="177" width="572" height="43">

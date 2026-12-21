@@ -1012,13 +1012,28 @@
             "y": 12,
             "width": 200,
             "height": 48,
-            "style": 24,
+            "style": 165,
             "children": [
+              {
+                "id": "520:23927",
+                "name": "Bencher / Pixel arrow",
+                "type": "INSTANCE",
+                "x": 16,
+                "y": 10,
+                "width": 28,
+                "height": 28,
+                "style": 166,
+                "source": {
+                  "id": "2:74508",
+                  "key": "92ecba5c3326fa8346d239b6fc7d9d9700c86faf",
+                  "name": "Bencher / Pixel arrow"
+                }
+              },
               {
                 "id": "446:125972",
                 "name": "Bencher AI",
                 "type": "TEXT",
-                "x": 16,
+                "x": 52,
                 "y": 10,
                 "width": 138,
                 "height": 28,
@@ -4178,13 +4193,28 @@
             "y": 4,
             "width": 52,
             "height": 80,
-            "style": 77,
+            "style": 167,
             "children": [
+              {
+                "id": "520:23936",
+                "name": "Bencher / Pixel arrow",
+                "type": "INSTANCE",
+                "x": 0,
+                "y": 12.5,
+                "width": 12,
+                "height": 12,
+                "style": 168,
+                "source": {
+                  "id": "2:74508",
+                  "key": "92ecba5c3326fa8346d239b6fc7d9d9700c86faf",
+                  "name": "Bencher / Pixel arrow"
+                }
+              },
               {
                 "id": "446:127180",
                 "name": "Bencher\nAI",
                 "type": "TEXT",
-                "x": 16,
+                "x": 13,
                 "y": 5,
                 "width": 39,
                 "height": 27,
@@ -4497,13 +4527,28 @@
             "y": 4,
             "width": 132,
             "height": 84,
-            "style": 81,
+            "style": 169,
             "children": [
+              {
+                "id": "520:23945",
+                "name": "Bencher / Pixel arrow",
+                "type": "INSTANCE",
+                "x": 2,
+                "y": 16,
+                "width": 24,
+                "height": 24,
+                "style": 170,
+                "source": {
+                  "id": "2:74508",
+                  "key": "92ecba5c3326fa8346d239b6fc7d9d9700c86faf",
+                  "name": "Bencher / Pixel arrow"
+                }
+              },
               {
                 "id": "446:127880",
                 "name": "Bencher\nAI",
                 "type": "TEXT",
-                "x": 16,
+                "x": 32,
                 "y": 0,
                 "width": 97,
                 "height": 56,
@@ -5131,13 +5176,28 @@
             "y": 4,
             "width": 44,
             "height": 80,
-            "style": 81,
+            "style": 171,
             "children": [
+              {
+                "id": "520:23954",
+                "name": "Bencher / Pixel arrow",
+                "type": "INSTANCE",
+                "x": 0,
+                "y": 5,
+                "width": 12,
+                "height": 12,
+                "style": 168,
+                "source": {
+                  "id": "2:74508",
+                  "key": "92ecba5c3326fa8346d239b6fc7d9d9700c86faf",
+                  "name": "Bencher / Pixel arrow"
+                }
+              },
               {
                 "id": "446:128403",
                 "name": "Bencher\nAI",
                 "type": "TEXT",
-                "x": 16,
+                "x": 13,
                 "y": 0,
                 "width": 31,
                 "height": 22,
@@ -5450,13 +5510,28 @@
             "y": 4,
             "width": 200,
             "height": 48,
-            "style": 24,
+            "style": 165,
             "children": [
+              {
+                "id": "520:23963",
+                "name": "Bencher / Pixel arrow",
+                "type": "INSTANCE",
+                "x": 16,
+                "y": 10,
+                "width": 28,
+                "height": 28,
+                "style": 166,
+                "source": {
+                  "id": "2:74508",
+                  "key": "92ecba5c3326fa8346d239b6fc7d9d9700c86faf",
+                  "name": "Bencher / Pixel arrow"
+                }
+              },
               {
                 "id": "446:128966",
                 "name": "Bencher AI",
                 "type": "TEXT",
-                "x": 16,
+                "x": 52,
                 "y": 10,
                 "width": 138,
                 "height": 28,
@@ -6556,13 +6631,28 @@
             "y": 12,
             "width": 200,
             "height": 48,
-            "style": 24,
+            "style": 165,
             "children": [
+              {
+                "id": "520:23972",
+                "name": "Bencher / Pixel arrow",
+                "type": "INSTANCE",
+                "x": 16,
+                "y": 10,
+                "width": 28,
+                "height": 28,
+                "style": 166,
+                "source": {
+                  "id": "2:74508",
+                  "key": "92ecba5c3326fa8346d239b6fc7d9d9700c86faf",
+                  "name": "Bencher / Pixel arrow"
+                }
+              },
               {
                 "id": "449:172562",
                 "name": "Bencher AI",
                 "type": "TEXT",
-                "x": 16,
+                "x": 52,
                 "y": 10,
                 "width": 138,
                 "height": 28,
@@ -21714,6 +21804,394 @@
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0,
       "visible": false
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 16,
+      "paddingRight": 0,
+      "itemSpacing": 8,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:767"
+        },
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        }
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 0.3499999940395355,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 0.3499999940395355,
+      "strokeRightWeight": 0.3499999940395355,
+      "strokeBottomWeight": 0.3499999940395355,
+      "strokeLeftWeight": 0.3499999940395355,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 5,
+      "paddingBottom": 48,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 1,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:763"
+        },
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:780"
+        }
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 0.15000000596046448,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 0.15000000596046448,
+      "strokeRightWeight": 0.15000000596046448,
+      "strokeBottomWeight": 0.15000000596046448,
+      "strokeLeftWeight": 0.15000000596046448,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 28,
+      "paddingLeft": 2,
+      "paddingRight": 0,
+      "itemSpacing": 6,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:766"
+        },
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:764"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:775"
+        }
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 0.30000001192092896,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 0.30000001192092896,
+      "strokeRightWeight": 0.30000001192092896,
+      "strokeBottomWeight": 0.30000001192092896,
+      "strokeLeftWeight": 0.30000001192092896,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 58,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 1,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:763"
+        },
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:762"
+        }
+      },
+      "visible": true
     }
   ]
 }

@@ -102,7 +102,7 @@ export declare const bencherSpacing: {
         readonly cards: 16;
         readonly stack: 8;
         readonly blocks: 24;
-        readonly sections: 32;
+        readonly sections: 48;
         readonly divider: 16;
         readonly "tabs-body": 16;
         readonly "empty-art": 24;

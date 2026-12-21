@@ -412,10 +412,19 @@ try {
         };
         const node = selector => document.querySelector(selector);
         const mark = node(".bn-wordmark");
+        const logo = node(".bn-logo");
+        const brand = node(".bn-brand");
+        const localRect = el => {
+          const [x, y, width, height] = rect(el), [left, top] = rect(brand);
+          return [x - left, y - top, width, height];
+        };
         const filters = [...node(".bencher-filter-row").children].map(e => rect(e)[2]);
         const cover = rect(node(".bencher-course-cover"));
         return {
           shell: [".bencher-navbar", ".bn-main", ".bencher-ws-doc"].map(s => rect(node(s))),
+          brand: [localRect(logo), localRect(mark)],
+          loaded: logo.complete && logo.naturalWidth > 0 && getComputedStyle(logo).visibility === "visible",
+          sectionGap: getComputedStyle(brand).getPropertyValue("--ws-spacing-region-sections").trim(),
           lines: Math.round(rect(mark)[3] / parseFloat(getComputedStyle(mark).lineHeight)),
           mark: getComputedStyle(mark).fontFamily, filters, cover,
           header: getComputedStyle(node("th")).backgroundColor,
@@ -423,6 +432,19 @@ try {
         };
       });
       assert.deepEqual(actual.shell, spec.map(n => [n.transform[0][2], n.transform[1][2], n.width, n.height]), id);
+      const brand = source.find(n => n.parent === spec[0].id && n.name === "品牌区");
+      const children = source.filter(n => n.parent === brand.id);
+      assert.deepEqual(children.map(c => c.type), ["INSTANCE", "TEXT"], id);
+      assert.ok(actual.loaded, id);
+      assert.equal(actual.sectionGap, "48px");
+      for (const [index, child] of children.entries()) {
+        const expected = [child.transform[0][2], child.transform[1][2], child.width, child.height];
+        const box = actual.brand[index];
+        assert.ok(box.every((v, k) => Math.abs(v - expected[k]) < 1),
+          id + " brand " + index + " " + JSON.stringify({ box, expected }));
+        assert.ok(box[0] >= 0 && box[0] + box[2] <= brand.width + 0.5, id);
+      }
+      assert.ok(actual.brand[0][0] + actual.brand[0][2] < actual.brand[1][0], id);
       assert.equal(actual.lines, actual.shell[0][2] === 224 ? 1 : 2, id);
       assert.match(actual.mark, /Share Tech Mono/);
       assert.equal(actual.filters.length, 4);
