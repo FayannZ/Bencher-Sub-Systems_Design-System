@@ -1,3 +1,22 @@
+export declare const Navigation2OffIcon: string;
+export declare const Navigation2Icon: string;
+export declare const NavigationOffIcon: string;
+export declare const NavigationIcon: string;
+export declare const NepaliRupeeIcon: string;
+export declare const NetworkIcon: string;
+export declare const NewspaperIcon: string;
+export declare const NfcIcon: string;
+export declare const NonBinaryIcon: string;
+export declare const NotebookDotIcon: string;
+export declare const NotebookPenIcon: string;
+export declare const NotebookTabsIcon: string;
+export declare const NotebookTextIcon: string;
+export declare const NotebookIcon: string;
+export declare const NotepadTextDashedIcon: string;
+export declare const NotepadTextIcon: string;
+export declare const NutOffIcon: string;
+export declare const NutIcon: string;
+export declare const NumbersIcon: string;
 export declare const icons: {
     "lucide/outlined/navigation-2-off": string;
     "lucide/outlined/navigation-2": string;

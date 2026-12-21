@@ -1,9 +1,17 @@
 import { createRef } from "react";
+import { PlusIcon, HeartDuotoneIcon, HeartSolidIcon, type NamedIconProps } from "@bencher/design-system/icons";
 import { ConfigProvider, Empty, EmptyImage, ClosedJobImage, closedJobImageSizes, emptyImages, Form, Input, Modal,
   DatePicker, Icon, type ThemeConfig, type ClosedJobImageSize, type EmptyImageType } from "@bencher/design-system";
 import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme, bencherSpacing, type BencherSpacing } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
+
+const plusProps: NamedIconProps = { label: "Add", size: 14 };
+export const named = <Button startIcon={<PlusIcon ref={createRef<HTMLSpanElement>()} {...plusProps} />}
+  endIcon={<HeartDuotoneIcon onClick={() => {}} />}>Add</Button>;
+export const solid = <HeartSolidIcon />;
+// @ts-expect-error A named icon fixes the asset.
+export const invalid = <PlusIcon name="outlined/delete" />;
 
 type Task = { id: number; title: string };
 const rows: Task[] = [{ id: 1, title: "任务" }];

@@ -1,3 +1,21 @@
+export declare const IceCreamBowlSolidIcon: string;
+export declare const IceCreamConeSolidIcon: string;
+export declare const IceSkateSolidIcon: string;
+export declare const IdCardLanyardSolidIcon: string;
+export declare const IdCardSolidIcon: string;
+export declare const ImageDownSolidIcon: string;
+export declare const ImageMinusSolidIcon: string;
+export declare const ImageOffSolidIcon: string;
+export declare const ImagePlaySolidIcon: string;
+export declare const ImagePlusSolidIcon: string;
+export declare const ImageSparklesSolidIcon: string;
+export declare const ImageUpSolidIcon: string;
+export declare const ImageUpscaleSolidIcon: string;
+export declare const ImagesSolidIcon: string;
+export declare const ImportSolidIcon: string;
+export declare const InboxSolidIcon: string;
+export declare const InspectionPanelSolidIcon: string;
+export declare const IvBagSolidIcon: string;
 export declare const icons: {
     "lucide/solid/ice-cream-bowl": string;
     "lucide/solid/ice-cream-cone": string;
@@ -12,11 +30,9 @@ export declare const icons: {
     "lucide/solid/image-sparkles": string;
     "lucide/solid/image-up": string;
     "lucide/solid/image-upscale": string;
-    "lucide/solid/image": string;
     "lucide/solid/images": string;
     "lucide/solid/import": string;
     "lucide/solid/inbox": string;
-    "lucide/solid/info": string;
     "lucide/solid/inspection-panel": string;
     "lucide/solid/iv-bag": string;
 };

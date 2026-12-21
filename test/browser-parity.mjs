@@ -76,8 +76,11 @@ try {
     await page.addInitScript(data => { window.variants = data; }, variants);
     await page.goto(pathToFileURL(join(dir, "index.html")).href + "#" + mode);
     await page.locator("[data-id]").last().waitFor({ state: "attached" });
+    await page.waitForFunction(() => !document.querySelector("[data-bencher-loading]"));
     const primary = page.locator("#brand-primary");
     const input = primary.locator("input.ant-input");
+    // The open Modal example also requests focus on mount.
+    await page.waitForFunction(() => document.documentElement.dataset.modalReady === "true");
     await input.focus();
     const swatches = JSON.parse(readFileSync("tokens/brand.json"));
     const modeId = swatches.collection.modes.find(m => m.name.toLowerCase() === mode).modeId;
@@ -265,6 +268,7 @@ try {
     const start = "lucide/outlined/plus";
     const end = "lucide/outlined/x";
     for (const glyphs of [[], [start], [end], [start, end], ["lucide/duotone/heart"], []]) {
+      await page.waitForFunction(() => !document.querySelector("#slot-cycle [data-bencher-loading]"));
       const icons = cycle.locator("[data-bencher-glyph]");
       await icons.evaluateAll(items => Promise.all(items.map(async el => {
         const image = new Image();

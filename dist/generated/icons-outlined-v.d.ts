@@ -1,3 +1,28 @@
+export declare const VanIcon: string;
+export declare const VariableIcon: string;
+export declare const VaultIcon: string;
+export declare const VectorPolygonIcon: string;
+export declare const VectorSquareIcon: string;
+export declare const VeganIcon: string;
+export declare const VenetianMaskIcon: string;
+export declare const VenusAndMarsIcon: string;
+export declare const VenusIcon: string;
+export declare const VibrateOffIcon: string;
+export declare const VibrateIcon: string;
+export declare const VideoOffIcon: string;
+export declare const VideoIcon: string;
+export declare const VideotapeIcon: string;
+export declare const ViewIcon: string;
+export declare const VirusOffIcon: string;
+export declare const VirusIcon: string;
+export declare const VoicemailIcon: string;
+export declare const VolleyballIcon: string;
+export declare const Volume1Icon: string;
+export declare const Volume2Icon: string;
+export declare const VolumeOffIcon: string;
+export declare const VolumeXIcon: string;
+export declare const VolumeIcon: string;
+export declare const VoteIcon: string;
 export declare const icons: {
     "lucide/outlined/van": string;
     "lucide/outlined/variable": string;

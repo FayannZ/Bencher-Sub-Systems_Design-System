@@ -1,3 +1,26 @@
+export declare const EarOffSolidIcon: string;
+export declare const EarSolidIcon: string;
+export declare const EarbudsOffSolidIcon: string;
+export declare const EarbudsSolidIcon: string;
+export declare const EarthLockSolidIcon: string;
+export declare const EarthSolidIcon: string;
+export declare const EclipseSolidIcon: string;
+export declare const EggFriedSolidIcon: string;
+export declare const EggOffSolidIcon: string;
+export declare const EggSolidIcon: string;
+export declare const EighthNoteSolidIcon: string;
+export declare const EighthNotesSolidIcon: string;
+export declare const EjectSolidIcon: string;
+export declare const ElevatorSolidIcon: string;
+export declare const EllipseSolidIcon: string;
+export declare const EngineSolidIcon: string;
+export declare const EraserSolidIcon: string;
+export declare const EthernetPortSolidIcon: string;
+export declare const EvChargerSolidIcon: string;
+export declare const ExternalLinkSolidIcon: string;
+export declare const EyeDashedSolidIcon: string;
+export declare const EyeOffSolidIcon: string;
+export declare const EyeSolidIcon: string;
 export declare const icons: {
     "lucide/solid/ear-off": string;
     "lucide/solid/ear": string;

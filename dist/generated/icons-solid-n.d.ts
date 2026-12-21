@@ -1,3 +1,17 @@
+export declare const NavigationVerticalOffSolidIcon: string;
+export declare const NavigationVerticalSolidIcon: string;
+export declare const NavigationOffSolidIcon: string;
+export declare const NavigationSolidIcon: string;
+export declare const NetworkSolidIcon: string;
+export declare const NewspaperSolidIcon: string;
+export declare const NotebookDotSolidIcon: string;
+export declare const NotebookPenSolidIcon: string;
+export declare const NotebookTabsSolidIcon: string;
+export declare const NotebookTextSolidIcon: string;
+export declare const NotebookSolidIcon: string;
+export declare const NotepadTextSolidIcon: string;
+export declare const NutOffSolidIcon: string;
+export declare const NutSolidIcon: string;
 export declare const icons: {
     "lucide/solid/navigation-vertical-off": string;
     "lucide/solid/navigation-vertical": string;

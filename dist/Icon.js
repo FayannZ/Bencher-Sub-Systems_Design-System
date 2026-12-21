@@ -1,18 +1,21 @@
 import { jsx as _jsx } from "react/jsx-runtime";
-import { forwardRef } from "react";
-import { icons } from "./generated/icons.js";
+import { forwardRef, Suspense } from "react";
+import { getIcon } from "#bencher-icons";
 import { iconAliases } from "./generated/icon-aliases.js";
 function resolveIcon(name) {
     if (Object.hasOwn(iconAliases, name))
         return iconAliases[name];
-    if (Object.hasOwn(icons, name))
+    if (name.startsWith("lucide/") || name.startsWith("brand/") || name.startsWith("compat/"))
         return name;
     return ("lucide/" + name);
 }
-export const Icon = forwardRef(function Icon({ name, size = "var(--bencher-icon-size, var(--bencher-slot-icon-size, 20px))", label, style, ...props }, ref) {
+export const Icon = /* @__PURE__ */ forwardRef(function Icon({ name, ...props }, ref) {
     const asset = resolveIcon(name);
-    const accessible = Boolean(label || props["aria-label"] || props["aria-labelledby"]);
-    // The alpha mask preserves Lucide's secondary layer and inherits the control's state color.
-    const mask = `url("${icons[asset]}") center / contain no-repeat`;
-    return _jsx("span", { ref: ref, "data-bencher-icon": "", "data-bencher-glyph": asset, role: accessible ? "img" : undefined, "aria-label": label, "aria-hidden": accessible ? undefined : true, ...props, style: { display: "inline-block", flex: "none", width: size, height: size, backgroundColor: "currentColor", mask, WebkitMask: mask, ...style } });
+    const Glyph = getIcon(asset);
+    // Reserve both axes while a browser fetches a previously unseen icon group.
+    const size = props.size ?? "var(--bencher-icon-size, var(--bencher-slot-icon-size, 20px))";
+    const placeholder = _jsx("span", { "data-bencher-icon": "", "data-bencher-loading": asset, "aria-hidden": "true", style: {
+            display: "inline-block", flex: "none", width: size, height: size, ...props.style, visibility: "hidden",
+        } });
+    return _jsx(Suspense, { fallback: placeholder, children: _jsx(Glyph, { ...props, ref: ref }) }, asset);
 });

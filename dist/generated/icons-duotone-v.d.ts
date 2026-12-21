@@ -1,3 +1,21 @@
+export declare const VanDuotoneIcon: string;
+export declare const VaultDuotoneIcon: string;
+export declare const VectorPolygonDuotoneIcon: string;
+export declare const VectorSquareDuotoneIcon: string;
+export declare const VeganDuotoneIcon: string;
+export declare const VenetianMaskDuotoneIcon: string;
+export declare const VibrateDuotoneIcon: string;
+export declare const VideoDuotoneIcon: string;
+export declare const VideotapeDuotoneIcon: string;
+export declare const ViewDuotoneIcon: string;
+export declare const VirusDuotoneIcon: string;
+export declare const VoicemailDuotoneIcon: string;
+export declare const VolleyballDuotoneIcon: string;
+export declare const Volume1DuotoneIcon: string;
+export declare const Volume2DuotoneIcon: string;
+export declare const VolumeXDuotoneIcon: string;
+export declare const VolumeDuotoneIcon: string;
+export declare const VoteDuotoneIcon: string;
 export declare const icons: {
     "lucide/duotone/van": string;
     "lucide/duotone/vault": string;

@@ -207,6 +207,27 @@ DS 图标继承文字色，双色图形保留原稿的透明度层级。Alert �
 
 [语义映射](assets/icons/roles.json) · [825 个旧名称的取值](assets/icons/aliases.json) · [图标来源](assets/icons/SOURCES.md)
 
+#### 固定图标和动态名称
+
+已知图形时，优先从 `@bencher/design-system/icons` 具名导入。线框、实心和双色版本示例分别为 `PlusIcon`、`HeartSolidIcon` 和 `HeartDuotoneIcon`。编辑器可提示已有名称，属性类型为 `NamedIconProps`。避免对整个命名空间做动态索引。
+
+```tsx
+import { Button } from "@bencher/design-system";
+import { PlusIcon } from "@bencher/design-system/icons";
+
+export const AddButton = () => <Button size="small" startIcon={<PlusIcon />}>新增</Button>;
+```
+
+已有 `<Icon name="…" />` 用法可直接保留。浏览器生产构建开启 ESM 代码分割时，语义用途对应的图形随动态入口同步加载。其余图标首次访问时按风格和首字符或来源分组加载，等待期间保留原尺寸。必须在首帧显示的固定图形请用具名导入。Node 服务端直接渲染完整图标。禁用分割的单文件构建会包含动态入口的整个图标库。公共样式中的 Ant 图标兼容规则仍独立生效。
+
+`MarketingText` 仅渲染营销文字。展示五款 Pixel 的 Solid 和 Anchors 字形示例时再从包根导入 `GlyphInspector`。
+
+#### 交付验收
+
+- `npm test` 校验全部图标、别名、示例资源、图层和打包体积。单独测量可运行 `npm run test:budget`。[预算测试](test/bundle-budget.mjs) 从真实的 npm 包测量按钮、单图标、双图标、动态分包、单文件兼容、营销文字和字形样例，分开记录入口、gzip 和延迟资源。
+- `npm run test:browser` 在浅深主题测量实际组件，并检查图标画板的 Inter 加载、标签位置、宽度和换行。可用 `CHROMIUM_EXECUTABLE_PATH` 指定 Chrome。
+- 保留画板内的 Inter 字体和可编辑图标标签。若重新导出了转曲画板，运行 `node scripts/icon-board.mjs <同版可编辑文字导出.svg>`。参考文件须含 `data-figma-id` 和逐行 `tspan`。脚本按 Figma 标签框和原始断行恢复文字，找不到唯一对应关系会报错。无参数时只检查。画板限制 10 MiB，npm 压缩包限制 9 MiB。
+
 ### 圆角与卡片
 
 [圆角变量](tokens/radius.json) 的八档刻度为 0、4、6、10、16、20、24 和 9999 px，依次对应 `--ws-radius-zero`、`-xs`、`-sm`、`--ws-radius`、`-lg`、`-xl`、`-xxl`、`-pill`。菜单、表格和代码标签等各自引用语义圆角。

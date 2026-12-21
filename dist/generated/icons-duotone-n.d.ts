@@ -1,3 +1,14 @@
+export declare const Navigation2DuotoneIcon: string;
+export declare const NavigationDuotoneIcon: string;
+export declare const NetworkDuotoneIcon: string;
+export declare const NewspaperDuotoneIcon: string;
+export declare const NotebookDotDuotoneIcon: string;
+export declare const NotebookPenDuotoneIcon: string;
+export declare const NotebookTabsDuotoneIcon: string;
+export declare const NotebookTextDuotoneIcon: string;
+export declare const NotebookDuotoneIcon: string;
+export declare const NotepadTextDuotoneIcon: string;
+export declare const NutDuotoneIcon: string;
 export declare const icons: {
     "lucide/duotone/navigation-2": string;
     "lucide/duotone/navigation": string;

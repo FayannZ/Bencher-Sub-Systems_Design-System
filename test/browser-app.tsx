@@ -71,7 +71,8 @@ function Examples() {
     <Menu items={[{ key: "one", icon: icon(), label: "Menu" }]} />
     <Alert title="Alert" showIcon /><Alert title="Alert" description="Description" showIcon />
     <Alert title="Alert" showIcon icon={icon()} action={<Button size="small">UNDO</Button>} />
-    <Modal open title="Modal" getContainer={false} mask={false}><span>Content</span></Modal>
+    <Modal open title="Modal" getContainer={false} mask={false}
+      afterOpenChange={open => { document.documentElement.dataset.modalReady = String(open); }}><span>Content</span></Modal>
     <Popconfirm open title="Confirm" getPopupContainer={node => node.parentElement!}><button>Open</button></Popconfirm>
     <ConfigProvider prefixCls="wt" componentSize="small" theme={{ components: { Button: { onlyIconSizeSM: 19 } } }}>
       <Button id="override" icon={icon()} />

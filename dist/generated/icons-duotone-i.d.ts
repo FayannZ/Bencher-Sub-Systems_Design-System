@@ -1,3 +1,20 @@
+export declare const IceCreamBowlDuotoneIcon: string;
+export declare const IceCreamConeDuotoneIcon: string;
+export declare const IdCardLanyardDuotoneIcon: string;
+export declare const IdCardDuotoneIcon: string;
+export declare const ImageDownDuotoneIcon: string;
+export declare const ImageMinusDuotoneIcon: string;
+export declare const ImagePlayDuotoneIcon: string;
+export declare const ImagePlusDuotoneIcon: string;
+export declare const ImageSparklesDuotoneIcon: string;
+export declare const ImageUpDuotoneIcon: string;
+export declare const ImageUpscaleDuotoneIcon: string;
+export declare const ImageDuotoneIcon: string;
+export declare const ImagesDuotoneIcon: string;
+export declare const InboxDuotoneIcon: string;
+export declare const InspectionPanelDuotoneIcon: string;
+export declare const IvBagDuotoneIcon: string;
+export declare const IceSkateDuotoneIcon: string;
 export declare const icons: {
     "lucide/duotone/ice-cream-bowl": string;
     "lucide/duotone/ice-cream-cone": string;
@@ -13,7 +30,6 @@ export declare const icons: {
     "lucide/duotone/image": string;
     "lucide/duotone/images": string;
     "lucide/duotone/inbox": string;
-    "lucide/duotone/info": string;
     "lucide/duotone/inspection-panel": string;
     "lucide/duotone/iv-bag": string;
     "lucide/duotone/ice-skate": string;

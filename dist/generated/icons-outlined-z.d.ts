@@ -1,3 +1,20 @@
+export declare const ZapOffIcon: string;
+export declare const ZapIcon: string;
+export declare const ZodiacAquariusIcon: string;
+export declare const ZodiacAriesIcon: string;
+export declare const ZodiacCancerIcon: string;
+export declare const ZodiacCapricornIcon: string;
+export declare const ZodiacGeminiIcon: string;
+export declare const ZodiacLeoIcon: string;
+export declare const ZodiacLibraIcon: string;
+export declare const ZodiacOphiuchusIcon: string;
+export declare const ZodiacPiscesIcon: string;
+export declare const ZodiacSagittariusIcon: string;
+export declare const ZodiacScorpioIcon: string;
+export declare const ZodiacTaurusIcon: string;
+export declare const ZodiacVirgoIcon: string;
+export declare const ZoomInIcon: string;
+export declare const ZoomOutIcon: string;
 export declare const icons: {
     "lucide/outlined/zap-off": string;
     "lucide/outlined/zap": string;

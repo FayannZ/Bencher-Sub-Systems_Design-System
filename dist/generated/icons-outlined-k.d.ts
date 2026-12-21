@@ -1,3 +1,12 @@
+export declare const KanbanIcon: string;
+export declare const KayakIcon: string;
+export declare const KazakhTengeIcon: string;
+export declare const KeyRoundIcon: string;
+export declare const KeySquareIcon: string;
+export declare const KeyIcon: string;
+export declare const KeyboardMusicIcon: string;
+export declare const KeyboardOffIcon: string;
+export declare const KeyboardIcon: string;
 export declare const icons: {
     "lucide/outlined/kanban": string;
     "lucide/outlined/kayak": string;

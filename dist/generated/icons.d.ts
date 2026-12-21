@@ -405,7 +405,6 @@ export declare const icons: {
     "lucide/solid/square-user-round": string;
     "lucide/solid/square-user": string;
     "lucide/solid/square-x": string;
-    "lucide/solid/square": string;
     "lucide/solid/squares-intersect": string;
     "lucide/solid/squares-subtract": string;
     "lucide/solid/squares-unite": string;
@@ -418,7 +417,6 @@ export declare const icons: {
     "lucide/solid/star-off": string;
     "lucide/solid/star-plus": string;
     "lucide/solid/star-x": string;
-    "lucide/solid/star": string;
     "lucide/solid/steering-wheel": string;
     "lucide/solid/step-back": string;
     "lucide/solid/step-forward": string;
@@ -841,11 +839,9 @@ export declare const icons: {
     "lucide/solid/image-sparkles": string;
     "lucide/solid/image-up": string;
     "lucide/solid/image-upscale": string;
-    "lucide/solid/image": string;
     "lucide/solid/images": string;
     "lucide/solid/import": string;
     "lucide/solid/inbox": string;
-    "lucide/solid/info": string;
     "lucide/solid/inspection-panel": string;
     "lucide/solid/iv-bag": string;
     "lucide/solid/half-note": string;
@@ -1105,7 +1101,6 @@ export declare const icons: {
     "lucide/solid/fullscreen": string;
     "lucide/solid/funnel-plus": string;
     "lucide/solid/funnel-x": string;
-    "lucide/solid/funnel": string;
     "lucide/solid/ear-off": string;
     "lucide/solid/ear": string;
     "lucide/solid/earbuds-off": string;
@@ -1279,7 +1274,6 @@ export declare const icons: {
     "lucide/solid/circle-arrow-up": string;
     "lucide/solid/circle-bounce": string;
     "lucide/solid/circle-check-big": string;
-    "lucide/solid/circle-check": string;
     "lucide/solid/circle-chevron-down": string;
     "lucide/solid/circle-chevron-left": string;
     "lucide/solid/circle-chevron-right": string;
@@ -1294,7 +1288,6 @@ export declare const icons: {
     "lucide/solid/circle-ellipsis": string;
     "lucide/solid/circle-equal": string;
     "lucide/solid/circle-euro": string;
-    "lucide/solid/circle-exclamation-point": string;
     "lucide/solid/circle-fading-play": string;
     "lucide/solid/circle-gauge": string;
     "lucide/solid/circle-letter-a": string;
@@ -1344,7 +1337,6 @@ export declare const icons: {
     "lucide/solid/circle-stop": string;
     "lucide/solid/circle-user-round": string;
     "lucide/solid/circle-user": string;
-    "lucide/solid/circle-x": string;
     "lucide/solid/circle": string;
     "lucide/solid/circuit-board": string;
     "lucide/solid/citrus": string;
@@ -1657,6 +1649,74 @@ export declare const icons: {
     "lucide/solid/avocado": string;
     "lucide/solid/award": string;
     "lucide/solid/axe": string;
+    "lucide/outlined/arrow-down": string;
+    "lucide/outlined/arrow-right": string;
+    "lucide/outlined/arrow-up": string;
+    "lucide/outlined/bell": string;
+    "lucide/outlined/book-open": string;
+    "lucide/outlined/calendar-check": string;
+    "lucide/outlined/calendar": string;
+    "lucide/outlined/chart-line": string;
+    "lucide/outlined/check": string;
+    "lucide/outlined/chevron-down": string;
+    "lucide/outlined/chevron-left": string;
+    "lucide/outlined/chevron-right": string;
+    "lucide/outlined/chevron-up": string;
+    "lucide/outlined/chevrons-left": string;
+    "lucide/outlined/chevrons-right": string;
+    "lucide/outlined/circle-alert": string;
+    "lucide/outlined/circle-check": string;
+    "lucide/outlined/circle-x": string;
+    "lucide/outlined/clock": string;
+    "lucide/outlined/code": string;
+    "lucide/outlined/copy": string;
+    "lucide/outlined/ellipsis": string;
+    "lucide/outlined/eye-off": string;
+    "lucide/outlined/eye": string;
+    "lucide/outlined/gauge": string;
+    "lucide/outlined/grip-vertical": string;
+    "lucide/outlined/headset": string;
+    "lucide/outlined/house": string;
+    "lucide/outlined/image": string;
+    "lucide/outlined/info": string;
+    "lucide/outlined/layout-grid": string;
+    "lucide/outlined/loader-circle": string;
+    "lucide/outlined/mail": string;
+    "lucide/outlined/message-square": string;
+    "lucide/outlined/mic": string;
+    "lucide/outlined/minus": string;
+    "lucide/outlined/monitor": string;
+    "lucide/outlined/moon": string;
+    "lucide/outlined/paint-roller": string;
+    "lucide/outlined/palette": string;
+    "lucide/outlined/panel-left-close": string;
+    "lucide/outlined/pencil": string;
+    "lucide/outlined/plus": string;
+    "lucide/outlined/refresh-cw": string;
+    "lucide/outlined/search": string;
+    "lucide/outlined/settings": string;
+    "lucide/outlined/square-dashed": string;
+    "lucide/outlined/star": string;
+    "lucide/outlined/sun": string;
+    "lucide/outlined/thumbs-up": string;
+    "lucide/outlined/trash": string;
+    "lucide/outlined/trending-up": string;
+    "lucide/outlined/type": string;
+    "lucide/outlined/upload": string;
+    "lucide/outlined/user": string;
+    "lucide/outlined/x": string;
+    "lucide/solid/circle-check": string;
+    "lucide/solid/circle-exclamation-point": string;
+    "lucide/solid/circle-x": string;
+    "lucide/solid/funnel": string;
+    "lucide/solid/image": string;
+    "lucide/solid/info": string;
+    "lucide/solid/square": string;
+    "lucide/solid/star": string;
+    "lucide/duotone/circle-check": string;
+    "lucide/duotone/circle-exclamation-point": string;
+    "lucide/duotone/circle-x": string;
+    "lucide/duotone/info": string;
     "lucide/outlined/zap-off": string;
     "lucide/outlined/zap": string;
     "lucide/outlined/zodiac-aquarius": string;
@@ -1675,7 +1735,6 @@ export declare const icons: {
     "lucide/outlined/zoom-in": string;
     "lucide/outlined/zoom-out": string;
     "lucide/outlined/x-line-top": string;
-    "lucide/outlined/x": string;
     "lucide/outlined/wallet-cards": string;
     "lucide/outlined/wallet-minimal": string;
     "lucide/outlined/wallet": string;
@@ -1757,7 +1816,6 @@ export declare const icons: {
     "lucide/outlined/unlink-2": string;
     "lucide/outlined/unlink": string;
     "lucide/outlined/unplug": string;
-    "lucide/outlined/upload": string;
     "lucide/outlined/usb-c-port": string;
     "lucide/outlined/usb": string;
     "lucide/outlined/user-check": string;
@@ -1784,7 +1842,6 @@ export declare const icons: {
     "lucide/outlined/user-shield": string;
     "lucide/outlined/user-star": string;
     "lucide/outlined/user-x": string;
-    "lucide/outlined/user": string;
     "lucide/outlined/users-collaboration": string;
     "lucide/outlined/users-round-collaboration": string;
     "lucide/outlined/users-round": string;
@@ -1843,7 +1900,6 @@ export declare const icons: {
     "lucide/outlined/thermometer-sun": string;
     "lucide/outlined/thermometer": string;
     "lucide/outlined/thumbs-down": string;
-    "lucide/outlined/thumbs-up": string;
     "lucide/outlined/tic-tac-toe": string;
     "lucide/outlined/ticket-check": string;
     "lucide/outlined/ticket-minus": string;
@@ -1882,14 +1938,12 @@ export declare const icons: {
     "lucide/outlined/tram-front": string;
     "lucide/outlined/transgender": string;
     "lucide/outlined/trash-off": string;
-    "lucide/outlined/trash": string;
     "lucide/outlined/tree-deciduous": string;
     "lucide/outlined/tree-palm": string;
     "lucide/outlined/tree-pine": string;
     "lucide/outlined/trees": string;
     "lucide/outlined/trending-down": string;
     "lucide/outlined/trending-up-down": string;
-    "lucide/outlined/trending-up": string;
     "lucide/outlined/triangle-alert": string;
     "lucide/outlined/triangle-dashed": string;
     "lucide/outlined/triangle-right": string;
@@ -1907,7 +1961,6 @@ export declare const icons: {
     "lucide/outlined/tv-minimal": string;
     "lucide/outlined/tv": string;
     "lucide/outlined/type-outline": string;
-    "lucide/outlined/type": string;
     "lucide/outlined/text-pen": string;
     "lucide/outlined/train-high-speed": string;
     "lucide/outlined/trash-leaf": string;
@@ -1954,7 +2007,6 @@ export declare const icons: {
     "lucide/outlined/search-code": string;
     "lucide/outlined/search-slash": string;
     "lucide/outlined/search-x": string;
-    "lucide/outlined/search": string;
     "lucide/outlined/section": string;
     "lucide/outlined/send-horizontal": string;
     "lucide/outlined/send-to-back": string;
@@ -1968,7 +2020,6 @@ export declare const icons: {
     "lucide/outlined/server-plus": string;
     "lucide/outlined/server": string;
     "lucide/outlined/settings-2": string;
-    "lucide/outlined/settings": string;
     "lucide/outlined/shapes": string;
     "lucide/outlined/share-2": string;
     "lucide/outlined/share": string;
@@ -2090,7 +2141,6 @@ export declare const icons: {
     "lucide/outlined/square-dashed-top-solid": string;
     "lucide/outlined/square-dashed-x-corner": string;
     "lucide/outlined/square-dashed-x": string;
-    "lucide/outlined/square-dashed": string;
     "lucide/outlined/square-dimensions": string;
     "lucide/outlined/square-divide": string;
     "lucide/outlined/square-dot": string;
@@ -2146,7 +2196,6 @@ export declare const icons: {
     "lucide/outlined/star-off": string;
     "lucide/outlined/star-plus": string;
     "lucide/outlined/star-x": string;
-    "lucide/outlined/star": string;
     "lucide/outlined/step-back": string;
     "lucide/outlined/step-forward": string;
     "lucide/outlined/stethoscope": string;
@@ -2169,7 +2218,6 @@ export declare const icons: {
     "lucide/outlined/sun-medium": string;
     "lucide/outlined/sun-moon": string;
     "lucide/outlined/sun-snow": string;
-    "lucide/outlined/sun": string;
     "lucide/outlined/sunrise": string;
     "lucide/outlined/sunset": string;
     "lucide/outlined/superscript": string;
@@ -2284,7 +2332,6 @@ export declare const icons: {
     "lucide/outlined/refresh-ccw-dot": string;
     "lucide/outlined/refresh-ccw": string;
     "lucide/outlined/refresh-cw-off": string;
-    "lucide/outlined/refresh-cw": string;
     "lucide/outlined/refrigerator": string;
     "lucide/outlined/regex": string;
     "lucide/outlined/remove-formatting": string;
@@ -2341,16 +2388,13 @@ export declare const icons: {
     "lucide/outlined/package-x": string;
     "lucide/outlined/package": string;
     "lucide/outlined/paint-bucket": string;
-    "lucide/outlined/paint-roller": string;
     "lucide/outlined/paintbrush-vertical": string;
     "lucide/outlined/paintbrush": string;
-    "lucide/outlined/palette": string;
     "lucide/outlined/panda": string;
     "lucide/outlined/panel-bottom-close": string;
     "lucide/outlined/panel-bottom-dashed": string;
     "lucide/outlined/panel-bottom-open": string;
     "lucide/outlined/panel-bottom": string;
-    "lucide/outlined/panel-left-close": string;
     "lucide/outlined/panel-left-dashed": string;
     "lucide/outlined/panel-left-open": string;
     "lucide/outlined/panel-left-right-dashed": string;
@@ -2385,7 +2429,6 @@ export declare const icons: {
     "lucide/outlined/pencil-off": string;
     "lucide/outlined/pencil-ruler": string;
     "lucide/outlined/pencil-sparkles": string;
-    "lucide/outlined/pencil": string;
     "lucide/outlined/pentagon": string;
     "lucide/outlined/percent": string;
     "lucide/outlined/perfume-bottle": string;
@@ -2427,7 +2470,6 @@ export declare const icons: {
     "lucide/outlined/plug-2": string;
     "lucide/outlined/plug-zap": string;
     "lucide/outlined/plug": string;
-    "lucide/outlined/plus": string;
     "lucide/outlined/pocket-knife": string;
     "lucide/outlined/podium": string;
     "lucide/outlined/pointer-off": string;
@@ -2503,7 +2545,6 @@ export declare const icons: {
     "lucide/outlined/mail-search": string;
     "lucide/outlined/mail-warning": string;
     "lucide/outlined/mail-x": string;
-    "lucide/outlined/mail": string;
     "lucide/outlined/mailbox": string;
     "lucide/outlined/mails": string;
     "lucide/outlined/map-minus": string;
@@ -2564,7 +2605,6 @@ export declare const icons: {
     "lucide/outlined/message-square-text": string;
     "lucide/outlined/message-square-warning": string;
     "lucide/outlined/message-square-x": string;
-    "lucide/outlined/message-square": string;
     "lucide/outlined/messages-circle": string;
     "lucide/outlined/messages-square": string;
     "lucide/outlined/metronome": string;
@@ -2572,7 +2612,6 @@ export declare const icons: {
     "lucide/outlined/mic-off": string;
     "lucide/outlined/mic-signal": string;
     "lucide/outlined/mic-vocal": string;
-    "lucide/outlined/mic": string;
     "lucide/outlined/microchip": string;
     "lucide/outlined/microscope": string;
     "lucide/outlined/microwave": string;
@@ -2582,7 +2621,6 @@ export declare const icons: {
     "lucide/outlined/milk": string;
     "lucide/outlined/minimize-2": string;
     "lucide/outlined/minimize": string;
-    "lucide/outlined/minus": string;
     "lucide/outlined/mirror-rectangular": string;
     "lucide/outlined/mirror-round": string;
     "lucide/outlined/monitor-check": string;
@@ -2599,9 +2637,7 @@ export declare const icons: {
     "lucide/outlined/monitor-stop": string;
     "lucide/outlined/monitor-up": string;
     "lucide/outlined/monitor-x": string;
-    "lucide/outlined/monitor": string;
     "lucide/outlined/moon-star": string;
-    "lucide/outlined/moon": string;
     "lucide/outlined/mop-sparkles": string;
     "lucide/outlined/mop": string;
     "lucide/outlined/mosque": string;
@@ -2673,7 +2709,6 @@ export declare const icons: {
     "lucide/outlined/layout-dashboard": string;
     "lucide/outlined/layout-freeform": string;
     "lucide/outlined/layout-grid-circles": string;
-    "lucide/outlined/layout-grid": string;
     "lucide/outlined/layout-list": string;
     "lucide/outlined/layout-panel-left": string;
     "lucide/outlined/layout-panel-top": string;
@@ -2727,7 +2762,6 @@ export declare const icons: {
     "lucide/outlined/list-video": string;
     "lucide/outlined/list-x": string;
     "lucide/outlined/list": string;
-    "lucide/outlined/loader-circle": string;
     "lucide/outlined/loader-pinwheel": string;
     "lucide/outlined/loader": string;
     "lucide/outlined/locate-fixed": string;
@@ -2793,13 +2827,11 @@ export declare const icons: {
     "lucide/outlined/image-plus": string;
     "lucide/outlined/image-up": string;
     "lucide/outlined/image-upscale": string;
-    "lucide/outlined/image": string;
     "lucide/outlined/images": string;
     "lucide/outlined/import": string;
     "lucide/outlined/inbox": string;
     "lucide/outlined/indian-rupee": string;
     "lucide/outlined/infinity": string;
-    "lucide/outlined/info": string;
     "lucide/outlined/inspection-panel": string;
     "lucide/outlined/italic": string;
     "lucide/outlined/iteration-ccw": string;
@@ -2840,7 +2872,6 @@ export declare const icons: {
     "lucide/outlined/heading": string;
     "lucide/outlined/headphone-off": string;
     "lucide/outlined/headphones": string;
-    "lucide/outlined/headset": string;
     "lucide/outlined/heart-crack": string;
     "lucide/outlined/heart-handshake": string;
     "lucide/outlined/heart-minus": string;
@@ -2865,7 +2896,6 @@ export declare const icons: {
     "lucide/outlined/house-plug": string;
     "lucide/outlined/house-plus": string;
     "lucide/outlined/house-wifi": string;
-    "lucide/outlined/house": string;
     "lucide/outlined/houses": string;
     "lucide/outlined/hockey-stick": string;
     "lucide/outlined/hot-air-balloon": string;
@@ -2883,7 +2913,6 @@ export declare const icons: {
     "lucide/outlined/gamepad": string;
     "lucide/outlined/gap-horizontal": string;
     "lucide/outlined/gap-vertical": string;
-    "lucide/outlined/gauge": string;
     "lucide/outlined/gavel": string;
     "lucide/outlined/gem": string;
     "lucide/outlined/georgian-lari": string;
@@ -2929,7 +2958,6 @@ export declare const icons: {
     "lucide/outlined/grid-3x2": string;
     "lucide/outlined/grid-3x3": string;
     "lucide/outlined/grip-horizontal": string;
-    "lucide/outlined/grip-vertical": string;
     "lucide/outlined/grip": string;
     "lucide/outlined/groceries": string;
     "lucide/outlined/group": string;
@@ -3100,7 +3128,6 @@ export declare const icons: {
     "lucide/outlined/eject": string;
     "lucide/outlined/ellipse": string;
     "lucide/outlined/ellipsis-vertical": string;
-    "lucide/outlined/ellipsis": string;
     "lucide/outlined/engine": string;
     "lucide/outlined/equal-approximately-not": string;
     "lucide/outlined/equal-approximately": string;
@@ -3114,8 +3141,6 @@ export declare const icons: {
     "lucide/outlined/external-link": string;
     "lucide/outlined/eye-closed": string;
     "lucide/outlined/eye-dashed": string;
-    "lucide/outlined/eye-off": string;
-    "lucide/outlined/eye": string;
     "lucide/outlined/earbuds-off": string;
     "lucide/outlined/earbuds": string;
     "lucide/outlined/emirati-dirham": string;
@@ -3191,7 +3216,6 @@ export declare const icons: {
     "lucide/outlined/calendar-arrow-down": string;
     "lucide/outlined/calendar-arrow-up": string;
     "lucide/outlined/calendar-check-2": string;
-    "lucide/outlined/calendar-check": string;
     "lucide/outlined/calendar-chevrons-left": string;
     "lucide/outlined/calendar-chevrons-right": string;
     "lucide/outlined/calendar-clock": string;
@@ -3209,7 +3233,6 @@ export declare const icons: {
     "lucide/outlined/calendar-sync": string;
     "lucide/outlined/calendar-x-2": string;
     "lucide/outlined/calendar-x": string;
-    "lucide/outlined/calendar": string;
     "lucide/outlined/calendars": string;
     "lucide/outlined/camera-off": string;
     "lucide/outlined/camera": string;
@@ -3254,7 +3277,6 @@ export declare const icons: {
     "lucide/outlined/chart-column-stacked": string;
     "lucide/outlined/chart-column": string;
     "lucide/outlined/chart-gantt": string;
-    "lucide/outlined/chart-line": string;
     "lucide/outlined/chart-network": string;
     "lucide/outlined/chart-no-axes-column-decreasing": string;
     "lucide/outlined/chart-no-axes-column-increasing": string;
@@ -3266,7 +3288,6 @@ export declare const icons: {
     "lucide/outlined/chart-spline": string;
     "lucide/outlined/check-check": string;
     "lucide/outlined/check-line": string;
-    "lucide/outlined/check": string;
     "lucide/outlined/chef-hat": string;
     "lucide/outlined/cherry": string;
     "lucide/outlined/chess-bishop": string;
@@ -3275,25 +3296,18 @@ export declare const icons: {
     "lucide/outlined/chess-pawn": string;
     "lucide/outlined/chess-queen": string;
     "lucide/outlined/chess-rook": string;
-    "lucide/outlined/chevron-down": string;
     "lucide/outlined/chevron-first": string;
     "lucide/outlined/chevron-last": string;
-    "lucide/outlined/chevron-left": string;
-    "lucide/outlined/chevron-right": string;
-    "lucide/outlined/chevron-up": string;
     "lucide/outlined/chevrons-down-up": string;
     "lucide/outlined/chevrons-down": string;
     "lucide/outlined/chevrons-left-right-ellipsis": string;
     "lucide/outlined/chevrons-left-right": string;
-    "lucide/outlined/chevrons-left": string;
     "lucide/outlined/chevrons-right-left": string;
-    "lucide/outlined/chevrons-right": string;
     "lucide/outlined/chevrons-up-down": string;
     "lucide/outlined/chevrons-up": string;
     "lucide/outlined/church": string;
     "lucide/outlined/cigarette-off": string;
     "lucide/outlined/cigarette": string;
-    "lucide/outlined/circle-alert": string;
     "lucide/outlined/circle-arrow-down": string;
     "lucide/outlined/circle-arrow-left": string;
     "lucide/outlined/circle-arrow-out-down-left": string;
@@ -3303,7 +3317,6 @@ export declare const icons: {
     "lucide/outlined/circle-arrow-right": string;
     "lucide/outlined/circle-arrow-up": string;
     "lucide/outlined/circle-check-big": string;
-    "lucide/outlined/circle-check": string;
     "lucide/outlined/circle-chevron-down": string;
     "lucide/outlined/circle-chevron-left": string;
     "lucide/outlined/circle-chevron-right": string;
@@ -3344,7 +3357,6 @@ export declare const icons: {
     "lucide/outlined/circle-stop": string;
     "lucide/outlined/circle-user-round": string;
     "lucide/outlined/circle-user": string;
-    "lucide/outlined/circle-x": string;
     "lucide/outlined/circle": string;
     "lucide/outlined/circuit-board": string;
     "lucide/outlined/citrus": string;
@@ -3384,7 +3396,6 @@ export declare const icons: {
     "lucide/outlined/clock-check": string;
     "lucide/outlined/clock-fading": string;
     "lucide/outlined/clock-plus": string;
-    "lucide/outlined/clock": string;
     "lucide/outlined/closed-caption": string;
     "lucide/outlined/cloud-alert": string;
     "lucide/outlined/cloud-backup": string;
@@ -3410,7 +3421,6 @@ export declare const icons: {
     "lucide/outlined/clover": string;
     "lucide/outlined/club": string;
     "lucide/outlined/code-xml": string;
-    "lucide/outlined/code": string;
     "lucide/outlined/coffee": string;
     "lucide/outlined/cog": string;
     "lucide/outlined/coins": string;
@@ -3437,7 +3447,6 @@ export declare const icons: {
     "lucide/outlined/copy-plus": string;
     "lucide/outlined/copy-slash": string;
     "lucide/outlined/copy-x": string;
-    "lucide/outlined/copy": string;
     "lucide/outlined/copyleft": string;
     "lucide/outlined/copyright": string;
     "lucide/outlined/corner-down-left": string;
@@ -3566,7 +3575,6 @@ export declare const icons: {
     "lucide/outlined/bell-off": string;
     "lucide/outlined/bell-plus": string;
     "lucide/outlined/bell-ring": string;
-    "lucide/outlined/bell": string;
     "lucide/outlined/between-horizontal-end": string;
     "lucide/outlined/between-horizontal-start": string;
     "lucide/outlined/between-vertical-end": string;
@@ -3608,7 +3616,6 @@ export declare const icons: {
     "lucide/outlined/book-minus": string;
     "lucide/outlined/book-open-check": string;
     "lucide/outlined/book-open-text": string;
-    "lucide/outlined/book-open": string;
     "lucide/outlined/book-plus": string;
     "lucide/outlined/book-search": string;
     "lucide/outlined/book-text": string;
@@ -3747,7 +3754,6 @@ export declare const icons: {
     "lucide/outlined/arrow-down-up": string;
     "lucide/outlined/arrow-down-wide-narrow": string;
     "lucide/outlined/arrow-down-z-a": string;
-    "lucide/outlined/arrow-down": string;
     "lucide/outlined/arrow-left-from-line": string;
     "lucide/outlined/arrow-left-right": string;
     "lucide/outlined/arrow-left-to-line": string;
@@ -3755,7 +3761,6 @@ export declare const icons: {
     "lucide/outlined/arrow-right-from-line": string;
     "lucide/outlined/arrow-right-left": string;
     "lucide/outlined/arrow-right-to-line": string;
-    "lucide/outlined/arrow-right": string;
     "lucide/outlined/arrow-up-0-1": string;
     "lucide/outlined/arrow-up-1-0": string;
     "lucide/outlined/arrow-up-a-z": string;
@@ -3768,7 +3773,6 @@ export declare const icons: {
     "lucide/outlined/arrow-up-to-line": string;
     "lucide/outlined/arrow-up-wide-narrow": string;
     "lucide/outlined/arrow-up-z-a": string;
-    "lucide/outlined/arrow-up": string;
     "lucide/outlined/arrows-up-from-line": string;
     "lucide/outlined/asterisk": string;
     "lucide/outlined/astroid": string;
@@ -4528,7 +4532,6 @@ export declare const icons: {
     "lucide/duotone/image": string;
     "lucide/duotone/images": string;
     "lucide/duotone/inbox": string;
-    "lucide/duotone/info": string;
     "lucide/duotone/inspection-panel": string;
     "lucide/duotone/iv-bag": string;
     "lucide/duotone/ice-skate": string;
@@ -4914,7 +4917,6 @@ export declare const icons: {
     "lucide/duotone/circle-arrow-right": string;
     "lucide/duotone/circle-arrow-up": string;
     "lucide/duotone/circle-bounce": string;
-    "lucide/duotone/circle-check": string;
     "lucide/duotone/circle-chevron-down": string;
     "lucide/duotone/circle-chevron-left": string;
     "lucide/duotone/circle-chevron-right": string;
@@ -4929,7 +4931,6 @@ export declare const icons: {
     "lucide/duotone/circle-ellipsis": string;
     "lucide/duotone/circle-equal": string;
     "lucide/duotone/circle-euro": string;
-    "lucide/duotone/circle-exclamation-point": string;
     "lucide/duotone/circle-fading-play": string;
     "lucide/duotone/circle-gauge": string;
     "lucide/duotone/circle-letter-a": string;
@@ -4976,7 +4977,6 @@ export declare const icons: {
     "lucide/duotone/circle-stop": string;
     "lucide/duotone/circle-user-round": string;
     "lucide/duotone/circle-user": string;
-    "lucide/duotone/circle-x": string;
     "lucide/duotone/circle": string;
     "lucide/duotone/circuit-board": string;
     "lucide/duotone/citrus": string;
@@ -5375,3 +5375,4 @@ export declare const icons: {
     "brand/whats-app": string;
     "brand/zhihu": string;
 };
+export type Asset = keyof typeof icons;

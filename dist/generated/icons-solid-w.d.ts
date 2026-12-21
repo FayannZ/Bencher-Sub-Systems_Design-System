@@ -1,3 +1,25 @@
+export declare const WalletCardsSolidIcon: string;
+export declare const WalletMinimalSolidIcon: string;
+export declare const WalletSolidIcon: string;
+export declare const WallpaperSolidIcon: string;
+export declare const WandSparklesSolidIcon: string;
+export declare const WarehouseSolidIcon: string;
+export declare const WashingMachineSolidIcon: string;
+export declare const WatchSolidIcon: string;
+export declare const WaypointsSolidIcon: string;
+export declare const WebcamOffSolidIcon: string;
+export declare const WebcamSolidIcon: string;
+export declare const WeightTildeSolidIcon: string;
+export declare const WeightSolidIcon: string;
+export declare const WhistleSolidIcon: string;
+export declare const WifiLockSolidIcon: string;
+export declare const WifiPenSolidIcon: string;
+export declare const WineOffSolidIcon: string;
+export declare const WineSolidIcon: string;
+export declare const WorkflowSolidIcon: string;
+export declare const WormSolidIcon: string;
+export declare const WrenchOffSolidIcon: string;
+export declare const WrenchSolidIcon: string;
 export declare const icons: {
     "lucide/solid/wallet-cards": string;
     "lucide/solid/wallet-minimal": string;

@@ -1,11 +1,5 @@
 import { jsx as _jsx } from "react/jsx-runtime";
 import { forwardRef } from "react";
-import { glyphs } from "./generated/glyphs.js";
-/** Original Figma specimen A with its four guides. Use MarketingText for editable copy. */
-export const GlyphInspector = forwardRef(function GlyphInspector({ face = "Square", view = "Solid", alt = "Geist Pixel " + face + " · A · " + view, ...props }, ref) {
-    const key = `${face}-${view}`;
-    return _jsx("img", { ref: ref, width: 480, height: 232, ...props, alt: alt, src: glyphs[key] });
-});
 export const MarketingText = forwardRef(function MarketingText({ face = "Square", level = "H1", className, ...props }, ref) {
     const cls = "bencher-marketing-pixel-" + face.toLowerCase() + "-" + level.toLowerCase();
     return _jsx("span", { ref: ref, ...props, className: ["bencher-marketing", cls, className].filter(Boolean).join(" ") });

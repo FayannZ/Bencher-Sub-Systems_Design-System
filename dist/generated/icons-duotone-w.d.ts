@@ -1,3 +1,22 @@
+export declare const WalletCardsDuotoneIcon: string;
+export declare const WalletDuotoneIcon: string;
+export declare const WallpaperDuotoneIcon: string;
+export declare const WandSparklesDuotoneIcon: string;
+export declare const WarehouseDuotoneIcon: string;
+export declare const WashingMachineDuotoneIcon: string;
+export declare const WatchDuotoneIcon: string;
+export declare const WaypointsDuotoneIcon: string;
+export declare const WebcamDuotoneIcon: string;
+export declare const WeightTildeDuotoneIcon: string;
+export declare const WeightDuotoneIcon: string;
+export declare const WheatDuotoneIcon: string;
+export declare const WhistleDuotoneIcon: string;
+export declare const WifiLockDuotoneIcon: string;
+export declare const WifiPenDuotoneIcon: string;
+export declare const WineDuotoneIcon: string;
+export declare const WorkflowDuotoneIcon: string;
+export declare const WormDuotoneIcon: string;
+export declare const WrenchDuotoneIcon: string;
 export declare const icons: {
     "lucide/duotone/wallet-cards": string;
     "lucide/duotone/wallet": string;

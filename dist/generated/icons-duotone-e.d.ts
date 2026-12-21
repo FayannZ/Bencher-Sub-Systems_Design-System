@@ -1,3 +1,20 @@
+export declare const EarbudsDuotoneIcon: string;
+export declare const EarthLockDuotoneIcon: string;
+export declare const EarthDuotoneIcon: string;
+export declare const EclipseDuotoneIcon: string;
+export declare const EggFriedDuotoneIcon: string;
+export declare const EggDuotoneIcon: string;
+export declare const EighthNoteDuotoneIcon: string;
+export declare const EighthNotesDuotoneIcon: string;
+export declare const EjectDuotoneIcon: string;
+export declare const ElevatorDuotoneIcon: string;
+export declare const EllipseDuotoneIcon: string;
+export declare const EngineDuotoneIcon: string;
+export declare const EraserDuotoneIcon: string;
+export declare const EthernetPortDuotoneIcon: string;
+export declare const EvChargerDuotoneIcon: string;
+export declare const EyeDashedDuotoneIcon: string;
+export declare const EyeDuotoneIcon: string;
 export declare const icons: {
     "lucide/duotone/earbuds": string;
     "lucide/duotone/earth-lock": string;

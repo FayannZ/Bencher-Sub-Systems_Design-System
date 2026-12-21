@@ -1,3 +1,13 @@
+export declare const OctagonAlertIcon: string;
+export declare const OctagonMinusIcon: string;
+export declare const OctagonPauseIcon: string;
+export declare const OctagonXIcon: string;
+export declare const OctagonIcon: string;
+export declare const OmegaIcon: string;
+export declare const OptionIcon: string;
+export declare const OrbitIcon: string;
+export declare const OrigamiIcon: string;
+export declare const OpacityIcon: string;
 export declare const icons: {
     "lucide/outlined/octagon-alert": string;
     "lucide/outlined/octagon-minus": string;

@@ -1,3 +1,25 @@
+export declare const VanSolidIcon: string;
+export declare const VaultSolidIcon: string;
+export declare const VectorPolygonSolidIcon: string;
+export declare const VectorSquareSolidIcon: string;
+export declare const VeganSolidIcon: string;
+export declare const VenetianMaskSolidIcon: string;
+export declare const VibrateOffSolidIcon: string;
+export declare const VibrateSolidIcon: string;
+export declare const VideoOffSolidIcon: string;
+export declare const VideoSolidIcon: string;
+export declare const VideotapeSolidIcon: string;
+export declare const ViewSolidIcon: string;
+export declare const VirusOffSolidIcon: string;
+export declare const VirusSolidIcon: string;
+export declare const VoicemailSolidIcon: string;
+export declare const VolleyballSolidIcon: string;
+export declare const Volume1SolidIcon: string;
+export declare const Volume2SolidIcon: string;
+export declare const VolumeOffSolidIcon: string;
+export declare const VolumeXSolidIcon: string;
+export declare const VolumeSolidIcon: string;
+export declare const VoteSolidIcon: string;
 export declare const icons: {
     "lucide/solid/van": string;
     "lucide/solid/vault": string;

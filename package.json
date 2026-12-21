@@ -9,6 +9,10 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
+    "./icons": {
+      "types": "./dist/generated/named-icons.d.ts",
+      "import": "./dist/generated/named-icons.js"
+    },
     "./theme": {
       "types": "./dist/theme.d.ts",
       "import": "./dist/theme.js"
@@ -16,6 +20,13 @@
     "./styles.css": {
       "types": "./styles/styles.d.ts",
       "default": "./styles/styles.css"
+    }
+  },
+  "imports": {
+    "#bencher-icons": {
+      "types": "./dist/IconSource.d.ts",
+      "browser": "./dist/IconSource.browser.js",
+      "default": "./dist/IconSource.js"
     }
   },
   "files": [
@@ -27,8 +38,9 @@
   ],
   "scripts": {
     "build": "node scripts/generate-tokens.mjs && node scripts/generate-artwork.mjs && tsc -p tsconfig.json",
-    "test": "npm run build && tsc -p test/tsconfig.json && node --test test/*.test.mjs && node scripts/verify-layers.mjs",
-    "test:browser": "npm run build && node test/browser-parity.mjs"
+    "test": "npm run build && tsc -p test/tsconfig.json && node --test test/*.test.mjs && node scripts/verify-layers.mjs && node test/bundle-budget.mjs",
+    "test:budget": "npm run build && node test/bundle-budget.mjs",
+    "test:browser": "npm run build && node test/browser-parity.mjs && node test/icon-board-browser.mjs"
   },
   "peerDependencies": {
     "antd": "^6.0.0",
