@@ -35,8 +35,8 @@ test("WorkSpace public slots and navigation render in the server response", () =
   assert.deepEqual(workspaceMetrics.rail, { expanded: 224, compact: 140, folded: 60, mobile: 52 });
 });
 
-test("Layout and Menu keep the official arrow to the left of every default wordmark", () => {
-  const sizes = new Map([[200, 28], [132, 24], [52, 12], [44, 12]]);
+test("Layout and Menu use a single-line wordmark when expanded and a centered mark when folded", () => {
+  const sizes = new Map([[200, 28], [132, 24], [52, 32], [44, 32]]);
   for (const page of ["ant-layout", "ant-menu"]) {
     const { layers, styles } = JSON.parse(read("figma/nodes/" + page + ".json"));
     const children = new Map();
@@ -50,9 +50,11 @@ test("Layout and Menu keep the official arrow to the left of every default wordm
       assert.equal(pair.length, 2, area.id);
       const [icon, text] = pair;
       assert.equal(icon.source?.id, "2:74508", area.id);
-      assert.ok(icon.visible && text.visible && icon.width === icon.height, area.id);
-      assert.equal(icon.width, sizes.get(area.width), area.id);
-      assert.equal(text.text.replace(/\s+/g, " "), "Bencher AI", area.id);
+      assert.ok(icon.visible && icon.width === icon.height, area.id);
+      const expanded = area.width >= 132;
+      assert.equal(text.visible, expanded, area.id);
+      // Resizing Figma vector instances can leave a float32 rounding error.
+      assert.ok(Math.abs(icon.width - sizes.get(area.width)) < 0.0001, area.id);
       const run = styles[text.runs[0].style];
       const stroke = styles[text.style];
       assert.equal(run.fontName.family, "Share Tech Mono", text.id);
@@ -62,8 +64,28 @@ test("Layout and Menu keep the official arrow to the left of every default wordm
       assert.ok(Math.abs(stroke.strokeWeight - run.fontSize * 0.04) < 0.00001, text.id);
       const x = n => n.transform[0][2];
       const center = n => n.transform[1][2] + n.height / 2;
-      assert.ok(x(icon) >= 0 && x(icon) + icon.width < x(text), area.id);
-      assert.ok(x(text) + text.width <= area.width && center(icon) === center(text), area.id);
+      if (expanded) {
+        assert.equal(text.text, "Bencher AI", area.id);
+        assert.equal(text.height, 28, area.id);
+        assert.equal(run.fontSize, area.width === 132 ? 20 : 28, area.id);
+        assert.ok(x(icon) >= 0 && x(icon) + icon.width < x(text), area.id);
+        assert.ok(x(text) + text.width <= area.width && center(icon) === center(text), area.id);
+      } else {
+        assert.ok(Math.abs(x(icon) + icon.width / 2 - area.width / 2) < 0.0001, area.id);
+        assert.ok(Math.abs(center(icon) - area.height / 2) < 0.0001, area.id);
+      }
+      if (area.width === 132) {
+        const footer = children.get(area.parent).find(n => n.name === "账号 · 底部固定");
+        const [identity, toggle] = children.get(footer.id);
+        const [avatar, details] = children.get(identity.id);
+        assert.equal(run.boundVariables.fontSize.id, "VariableID:369:771", area.id);
+        assert.equal(run.boundVariables.lineHeight.id, "VariableID:369:772", area.id);
+        assert.equal(styles[footer.style].boundVariables.paddingLeft.id, "VariableID:162:770", area.id);
+        assert.equal(identity.height, 32, area.id);
+        assert.equal(x(footer) + x(identity) + x(avatar) + avatar.width / 2, 30, area.id);
+        assert.equal(x(identity) + x(avatar), x(toggle), area.id);
+        assert.equal(details.visible, false, area.id);
+      }
       found.add(area.width);
     }
     assert.deepEqual(found, new Set(sizes.keys()), page);

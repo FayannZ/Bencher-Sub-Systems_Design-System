@@ -398,7 +398,7 @@ try {
     const { layers: source, styles: sourceStyles } = JSON.parse(readFileSync("figma/nodes/ant-layout.json"));
     assert.equal(layout.variants.length, 16);
     await page.goto(pathToFileURL(join(dir, "index.html")).href + "?workspace#" + mode);
-    const toggle = page.locator(".bn-footer button");
+    const toggle = page.locator(".bn-footer > button");
     await toggle.waitFor();
     await page.evaluate(() => document.fonts.ready);
     for (const { id, width, height, values } of layout.variants) {
@@ -425,6 +425,14 @@ try {
         return {
           shell: [".bencher-navbar", ".bn-main", ".bencher-ws-doc"].map(s => rect(node(s))),
           brand: [localRect(logo), localRect(mark)],
+          markVisible: mark.getClientRects().length > 0,
+          markFits: mark.scrollWidth <= mark.clientWidth && mark.textContent === "Bencher AI",
+          fontSize: parseFloat(getComputedStyle(mark).fontSize),
+          details: node(".bn-account-details").getClientRects().length > 0,
+          avatar: rect(node(".bn-identity > button")),
+          menuIcon: rect(node(".bencher-nav-item > span")),
+          toggle: rect(node(".bn-footer > button")),
+          footerHeight: rect(node(".bn-footer"))[3],
           loaded: logo.complete && logo.naturalWidth > 0 && getComputedStyle(logo).visibility === "visible",
           sectionGap: getComputedStyle(brand).getPropertyValue("--ws-spacing-region-sections").trim(),
           lines: Math.round(rect(mark)[3] / parseFloat(getComputedStyle(mark).lineHeight)),
@@ -442,18 +450,34 @@ try {
       assert.ok(actual.loaded, id);
       assert.equal(actual.sectionGap, "48px");
       for (const [index, child] of children.entries()) {
+        if (!child.visible) continue;
         const expected = [child.transform[0][2], child.transform[1][2], child.width, child.height];
         const box = actual.brand[index];
         assert.ok(box.every((v, k) => Math.abs(v - expected[k]) < 1),
           id + " brand " + index + " " + JSON.stringify({ box, expected }));
         assert.ok(box[0] >= 0 && box[0] + box[2] <= brand.width + 0.5, id);
       }
-      assert.ok(actual.brand[0][0] + actual.brand[0][2] < actual.brand[1][0], id);
-      assert.equal(actual.lines, actual.shell[0][2] === 224 ? 1 : 2, id);
-      assert.match(actual.mark, /Share Tech Mono/);
+      const rail = actual.shell[0][2];
+      assert.equal(actual.markVisible, !folded, id);
+      assert.equal(actual.details, rail === 224, id);
+      assert.deepEqual(actual.avatar.slice(2), [24, 24], id);
+      if (!folded) {
+        assert.ok(actual.brand[0][0] + actual.brand[0][2] < actual.brand[1][0], id);
+        assert.ok(actual.markFits, id);
+        assert.equal(actual.fontSize, rail === 140 ? 20 : 28, id);
+        assert.ok(Math.abs(actual.stroke - sourceStyles[children[1].style].strokeWeight) < 0.001, id);
+        assert.match(actual.mark, /Share Tech Mono/);
+      }
       assert.equal(actual.weight, "700", id);
       assert.equal(actual.synthesis, "none", id);
-      assert.ok(Math.abs(actual.stroke - sourceStyles[children[1].style].strokeWeight) < 0.001, id);
+      assert.equal(actual.lines, folded ? 0 : 1, id);
+      if (rail !== 224) {
+        const center = box => box[0] + box[2] / 2;
+        assert.equal(center(actual.avatar), center(actual.menuIcon), id);
+        assert.equal(center(actual.avatar), center(actual.toggle), id);
+        assert.equal(center(actual.avatar), folded ? rail / 2 : 30, id);
+        assert.equal(actual.footerHeight, height <= 480 ? 63 : 69, id);
+      }
       assert.equal(actual.filters.length, 4);
       assert.ok(Math.max(...actual.filters) - Math.min(...actual.filters) < 0.1);
       assert.ok(Math.abs(actual.cover[2] * 9 / 16 - actual.cover[3]) < 0.1);

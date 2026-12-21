@@ -22,13 +22,16 @@ export interface NavbarProps extends Omit<DivProps, "onSelect"> {
     onSelect?: (key: string) => void;
     /** Replaces the complete PixelArrow and Bencher AI lockup. */
     brand?: ReactNode;
+    /** Account control, typically a 24px avatar button. Visible at all rail widths. */
     account?: ReactNode;
+    /** Name and role tag alongside the account control on the 224px rail only. */
+    accountDetails?: ReactNode;
     collapsed?: boolean;
     onCollapsedChange?: (value: boolean) => void;
     width?: typeof workspaceMetrics.rail[keyof typeof workspaceMetrics.rail];
     compactHeight?: boolean;
 }
-export declare function Navbar({ items, brand, account, selectedKey, defaultSelectedKey, onSelect, collapsed, onCollapsedChange, width, compactHeight, style, className, children, ...props }: NavbarProps): import("react").JSX.Element;
+export declare function Navbar({ items, brand, account, accountDetails, selectedKey, defaultSelectedKey, onSelect, collapsed, onCollapsedChange, width, compactHeight, style, className, children, ...props }: NavbarProps): import("react").JSX.Element;
 export { Navbar as WorkspaceSidebar };
 export type WorkspaceSidebarProps = NavbarProps;
 export declare function WorkspaceGrid({ className, ...props }: DivProps): import("react").JSX.Element;

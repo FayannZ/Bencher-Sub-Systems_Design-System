@@ -131,7 +131,11 @@
   flex: none; padding-top: 8px; margin-bottom: 12px;
   border-top: 1px solid var(--ds-border-subtle);
 }
-.bn-footer > div { min-width: 0; min-height: 32px; max-width: 100%; overflow-wrap: anywhere; }
+.bn-identity {
+  display: flex; align-items: center; gap: var(--ws-spacing-scale-8);
+  min-width: 0; min-height: var(--ws-spacing-scale-32); max-width: 100%; overflow-wrap: anywhere;
+}
+.bn-account-details { display: flex; align-items: center; gap: var(--ws-spacing-scale-8); min-width: 0; }
 .bn-footer button { display: grid; place-items: center; padding: 0; width: 24px; height: 24px; border: none; border-radius: 4px; background: none; color: inherit; cursor: pointer; }
 .bn-footer button:hover { background: var(--ws-menu-vertical-hover-bg); }
 @container ws-nav (width <= 140px) {
@@ -140,22 +144,22 @@
   .bn-brand { margin-top: 4px; height: 84px; padding-block: 0; }
   .bn-brand[data-default-brand] { padding: 0 0 28px var(--ws-spacing-scale-2); gap: var(--ws-spacing-scale-6); }
   .bn-logo { width: 24px; height: 24px; }
-  .bn-wordmark { white-space: pre; width: 97px; }
-  .bn-footer { flex-direction: column; gap: 4px; align-items: start; margin-bottom: 4px; }
-  .bn-footer > div { min-height: 60px; }
+  .bn-wordmark { width: 99px; font-size: var(--bencher-fontSize-Huge); line-height: var(--bencher-lineHeight-Huge); }
+  .bn-footer {
+    flex-direction: column; gap: 4px; align-items: start;
+    padding-inline-start: var(--ws-spacing-scale-14); margin-bottom: 4px;
+  }
+  .bn-account-details { display: none; }
 }
 @container ws-nav (width <= 60px) {
   .bn-brand { height: 80px; padding: 5px 0 0 16px; }
-  .bn-brand[data-default-brand] { padding: 5px 0 48px; gap: var(--ws-spacing-scale-1); }
-  .bn-logo { width: 12px; height: 12px; }
-  .bn-wordmark { width: 39px; font-size: 11.2px; line-height: 1.2; }
-  .bn-footer { align-items: center; }
-  .bn-footer > div { min-height: 32px; }
+  .bn-brand[data-default-brand] { padding: 0; justify-content: center; }
+  .bn-logo { width: 32px; height: 32px; }
+  .bn-wordmark { display: none; }
+  .bn-footer { align-items: center; padding-inline-start: 0; }
 }
 @container ws-nav (width <= 52px) {
   .bn-brand { padding-top: 0; }
-  .bn-brand[data-default-brand] { padding: 0 0 58px; }
-  .bn-wordmark { width: 31px; font-size: 8.96px; line-height: 1.2; }
 }
 @container ws (height <= 480px) {
   .bn-shell .bn-brand { margin-top: 4px; }

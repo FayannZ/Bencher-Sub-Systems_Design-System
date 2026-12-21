@@ -34,24 +34,28 @@ export interface NavbarProps extends Omit<DivProps, "onSelect"> {
   onSelect?: (key: string) => void;
   /** Replaces the complete PixelArrow and Bencher AI lockup. */
   brand?: ReactNode;
+  /** Account control, typically a 24px avatar button. Visible at all rail widths. */
   account?: ReactNode;
+  /** Name and role tag alongside the account control on the 224px rail only. */
+  accountDetails?: ReactNode;
   collapsed?: boolean;
   onCollapsedChange?: (value: boolean) => void;
   width?: typeof workspaceMetrics.rail[keyof typeof workspaceMetrics.rail];
   compactHeight?: boolean;
 }
 
-export function Navbar({ items, brand, account, selectedKey, defaultSelectedKey, onSelect, collapsed,
+export function Navbar({ items, brand, account, accountDetails, selectedKey, defaultSelectedKey, onSelect, collapsed,
   onCollapsedChange, width, compactHeight, style, className, children, ...props }: NavbarProps) {
   const [current, setCurrent] = useState(defaultSelectedKey);
   const folded = collapsed ?? (width === workspaceMetrics.rail.folded || width === workspaceMetrics.rail.mobile);
   const toggleLabel = folded ? "展开侧栏" : "收起侧栏";
   return <div {...props} className={cx("bencher-navbar", className)} data-short={compactHeight || undefined}
     style={{ width, ...style }}>
-    <div className="bn-brand" data-default-brand={brand == null || undefined}>
+    <div className="bn-brand" data-default-brand={brand == null || undefined}
+      role={brand == null ? "img" : undefined} aria-label={brand == null ? "Bencher AI" : undefined}>
       {brand ?? <>
         <PixelArrow className="bn-logo" width={28} height={28} aria-hidden="true" />
-        <span className="bn-wordmark">{"Bencher\nAI"}</span>
+        <span className="bn-wordmark">Bencher AI</span>
       </>}
     </div>
     <nav>{items.map(({key, ...item}) => (
@@ -59,7 +63,10 @@ export function Navbar({ items, brand, account, selectedKey, defaultSelectedKey,
         onClick={() => { if (selectedKey === undefined) setCurrent(key); onSelect?.(key); }} />
     ))}{children}</nav>
     {(account != null || onCollapsedChange) && <div className="bn-footer">
-      <div>{account}</div>
+      <div className="bn-identity">
+        {account}
+        {accountDetails != null && <div className="bn-account-details">{accountDetails}</div>}
+      </div>
       {onCollapsedChange && <button type="button" aria-label={toggleLabel} title={toggleLabel} aria-expanded={!folded}
         onClick={() => onCollapsedChange(!folded)}>
         {folded ? <PanelLeftOpenIcon size={14} /> : <PanelLeftCloseIcon size={14} />}

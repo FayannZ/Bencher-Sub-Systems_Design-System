@@ -201,7 +201,7 @@
           </frame>
         </frame>
       </frame>
-      <frame id="474:7424" name="选择规则" x="796" y="0" width="823" height="460">
+      <frame id="474:7424" name="选择规则" x="796" y="0" width="823" height="537">
         <text id="474:7425" name="如何选择侧栏宽度" x="0" y="0" width="184" height="32" />
         <frame id="474:7426" name="宽度断点" x="0" y="53" width="823" height="176">
           <frame id="474:7427" name="视口宽度" x="0" y="0" width="823" height="26">
@@ -227,15 +227,19 @@
           </frame>
           <rounded-rectangle id="474:7444" name="分隔线" x="0" y="175" width="823" height="1" />
         </frame>
-        <frame id="474:7445" name="高度独立判断" x="0" y="250" width="823" height="56">
+        <frame id="553:138530" name="窄屏展开 · 字标与账号" x="0" y="250" width="823" height="56">
+          <text id="553:138531" name="窄屏展开时的品牌与账号" x="0" y="0" width="187" height="26" />
+          <text id="553:138532" name="字标缩至 20 px，保持单行。底部头像靠左，隐藏用户名和角色标签，保留收起按钮。" x="0" y="32" width="823" height="24" />
+        </frame>
+        <frame id="474:7445" name="高度独立判断" x="0" y="327" width="823" height="56">
           <text id="474:7446" name="高度独立判断" x="0" y="0" width="102" height="26" />
           <text id="474:7447" name="视口高度不超过 480 px 时切到紧凑档，压缩品牌区与列表之间的留白，导航项仍高 40 px。" x="0" y="32" width="823" height="24" />
         </frame>
-        <frame id="474:7448" name="收起时保留当前位置" x="0" y="327" width="823" height="56">
+        <frame id="474:7448" name="收起时保留当前位置" x="0" y="404" width="823" height="56">
           <text id="474:7449" name="收起时保留当前位置" x="0" y="0" width="153" height="26" />
           <text id="474:7450" name="隐藏导航标签，图标居中。切换侧栏宽度或高度后，保持同一项选中。展开后恢复标签。" x="0" y="32" width="823" height="24" />
         </frame>
-        <frame id="474:7451" name="在 Figma 中使用" x="0" y="404" width="823" height="56">
+        <frame id="474:7451" name="在 Figma 中使用" x="0" y="481" width="823" height="56">
           <text id="474:7452" name="在 Figma 中使用" x="0" y="0" width="127" height="26" />
           <text id="474:7453" name="插入 Menu / Navbar，按视口选择宽度与高度变体，再将侧栏拉至容器全高。只需单个入口时" x="0" y="32" width="823" height="24" />
         </frame>

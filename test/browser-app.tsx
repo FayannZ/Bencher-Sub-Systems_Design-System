@@ -187,6 +187,8 @@ function App() {
       <WorkspaceLayout documentButton={<WorkspaceDocumentButton />} navigation={{
         items: [{ key: "course", label: "项目必修" }, { key: "work", label: "领题中心" }],
         defaultSelectedKey: "course",
+        account: <button aria-label="账号菜单">张</button>,
+        accountDetails: <><strong>张走查</strong><Tag>出题专家</Tag></>,
       }}>
         <WorkspaceCourse outline="认识任务" references="参考文档">
           <FilterRow>
