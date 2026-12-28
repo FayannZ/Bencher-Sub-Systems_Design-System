@@ -73,7 +73,7 @@ writeFileSync(new URL("icon-loaders.ts", generated), [
   ...loaders, '};', '',
 ].join("\n"));
 writeFileSync(new URL("icon-aliases.ts", generated), "export const iconAliases = " + JSON.stringify(aliases, null, 2) + " as const;\n");
-writeMap("brand.ts", "brand", ["pixel-arrow", "hero-tile-idle", "hero-tile-active"].map(n => [n, svgUrl("assets/brand/" + n + ".svg")]));
+writeMap("brand.ts", "brand", ["pixel-arrow", "pixel-bar", "hero-tile-idle", "hero-tile-active"].map(n => [n, svgUrl("assets/brand/" + n + ".svg")]));
 const emptyVariants = read("components/ant-empty.json").components.find(c => c.name === "Empty Image").variants;
 writeMap("empty-images.ts", "emptyImages", emptyVariants.map(({ values: { Type } }) =>
   [Type, svgUrl("assets/empty/" + Type + ".svg")]));

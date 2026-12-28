@@ -258,6 +258,48 @@
           }
         ]
       }
+    },
+    {
+      "id": "805:766",
+      "name": "Bencher / Pixel bar",
+      "key": "2b3be841505bf7f8b694dd1284aeeee9f300a9bd",
+      "type": "COMPONENT",
+      "description": "一级菜单直达页面的唯一主标题左侧使用。固定 12 × 24 px，与标题首行垂直居中，距文字 8 px。明暗主题同色。仅作装饰，不响应交互。",
+      "properties": {},
+      "width": 12,
+      "height": 24,
+      "defaultLayer": {
+        "id": "805:766",
+        "name": "Bencher / Pixel bar",
+        "type": "COMPONENT",
+        "x": 92,
+        "y": 21,
+        "width": 12,
+        "height": 24,
+        "style": 11,
+        "children": [
+          {
+            "id": "805:768",
+            "name": "Stem / identity/blue",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 24,
+            "style": 12
+          },
+          {
+            "id": "805:769",
+            "name": "Base / identity/navy",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 20,
+            "width": 4,
+            "height": 4,
+            "style": 13
+          }
+        ]
+      }
     }
   ],
   "styles": [
@@ -776,6 +818,160 @@
           }
         ]
       }
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2:74477"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:74477"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 8 0 L 8 16 L 4 16 L 4 20 L 0 20 L 0 0 Z M 4 20 L 8 20 L 8 24 L 4 24 L 4 20 Z M 8 16 L 12 16 L 12 20 L 8 20 L 8 16 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.08235294371843338,
+            "g": 0.22745098173618317,
+            "b": 0.47058823704719543
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2:74478"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:74478"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 4 0 L 4 4 L 0 4 L 0 0 Z"
+        }
+      ],
+      "visible": true
     }
   ]
 }

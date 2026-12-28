@@ -11,7 +11,7 @@ export { ContentEmptyImage, contentEmptyImageSize, contentEmptyImageSizes } from
 export { LoadingImage } from "./LoadingImage.js";
 export { loadingImageSizes } from "./generated/loading-image.js";
 export { Icon } from "./Icon.js";
-export { HeroGridTile, PixelArrow } from "./Brand.js";
+export { HeroGridTile, PixelArrow, PixelBar } from "./Brand.js";
 export { EmptyImage, ClosedJobImage, emptyImages, closedJobImageSizes } from "./EmptyImage.js";
 export { Card, cardSize, cardGroupSize } from "./Card.js";
 export { MarketingText, NumericText } from "./Typography.js";

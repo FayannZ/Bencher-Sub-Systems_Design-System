@@ -50,6 +50,21 @@ test("every icon key renders its own source SVG and brand states keep their artw
   assert.match(html(h(ds.HeroGridTile, { active: true })), /data-active="true"/);
 });
 
+test("PixelBar keeps the original SVG, fixed size and decorative semantics", () => {
+  const source = readFileSync(new URL("../assets/brand/pixel-bar.svg", import.meta.url));
+  const markup = html(h(ds.PixelBar, {
+    className: "title-marker", src: "wrong.svg", width: 48, height: 48, style: { flex: 1 },
+    alt: "Bencher", "aria-hidden": false, tabIndex: 0, role: "button", draggable: true,
+  }));
+  const image = markup.match(/<img [^>]+>/)?.[0];
+  assert.ok(image?.includes('src="data:image/svg+xml;base64,' + source.toString("base64") + '"'));
+  for (const attr of ['class="title-marker"', 'width="12"', 'height="24"', 'alt=""', 'aria-hidden="true"',
+    'draggable="false"', "flex:none", "width:12px", "height:24px", "pointer-events:none"]) {
+    assert.ok(image.includes(attr), attr);
+  }
+  assert.doesNotMatch(image, /tabindex|role=/i);
+});
+
 test("both initially hidden icon slots remain attached to the disabled Button variant", () => {
   const page = JSON.parse(readFileSync(new URL("../figma/nodes/ant-button.json", import.meta.url)));
   const variant = page.layers.find(node => node.id === "2:49714");

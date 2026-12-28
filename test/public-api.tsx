@@ -1,4 +1,5 @@
 import { createRef } from "react";
+import { PixelBar, type PixelBarProps } from "@bencher/design-system";
 import { PlusIcon, HeartDuotoneIcon, HeartSolidIcon, type NamedIconProps } from "@bencher/design-system/icons";
 import { ContentEmptyImage, contentEmptyImageSize, type ContentEmptyImageSize } from "@bencher/design-system";
 import { ConfigProvider, Empty, EmptyImage, ClosedJobImage, closedJobImageSizes, emptyImages, Form, Input, Modal,
@@ -6,6 +7,15 @@ import { ConfigProvider, Empty, EmptyImage, ClosedJobImage, closedJobImageSizes,
 import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme, bencherSpacing, type BencherSpacing } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
+
+const marker: PixelBarProps = { className: "title-marker" };
+export const pageTitle = <h1><PixelBar {...marker} ref={createRef<HTMLImageElement>()} />我的题目</h1>;
+// @ts-expect-error The title marker has a fixed size.
+export const resizedMarker = <PixelBar width={16} />;
+// @ts-expect-error The title marker is decorative.
+export const namedMarker = <PixelBar alt="Bencher" />;
+// @ts-expect-error Page actions must be separate controls.
+export const clickableMarker = <PixelBar onClick={() => {}} />;
 
 const plusProps: NamedIconProps = { label: "Add", size: 14 };
 export const named = <Button startIcon={<PlusIcon ref={createRef<HTMLSpanElement>()} {...plusProps} />}

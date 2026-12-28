@@ -8,6 +8,17 @@ export const PixelArrow = forwardRef<HTMLImageElement, PixelArrowProps>(function
   return <img ref={ref} width={80} height={80} {...props} alt={alt} src={brand["pixel-arrow"]} />;
 });
 
+export type PixelBarProps = Pick<ComponentPropsWithoutRef<"img">, "className">;
+
+/** Decorative marker for the primary page title. The heading owns the gap. */
+export const PixelBar = forwardRef<HTMLImageElement, PixelBarProps>(function PixelBar(
+  { className }, ref,
+) {
+  return <img ref={ref} className={className} src={brand["pixel-bar"]} width={12} height={24}
+    alt="" aria-hidden="true" draggable={false}
+    style={{ display: "block", flex: "none", width: 12, height: 24, maxWidth: "none", pointerEvents: "none" }} />;
+});
+
 export interface HeroGridTileProps extends Omit<ComponentPropsWithoutRef<"span">, "children"> {
   active?: boolean;
 }

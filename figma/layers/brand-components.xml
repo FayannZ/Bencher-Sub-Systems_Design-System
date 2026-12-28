@@ -1,5 +1,5 @@
 <canvas id="2:2" name="02 · 品牌组件 Brand components" x="0" y="0" width="0" height="0">
-  <frame id="2:74498" name="Bencher · Brand components" x="0" y="0" width="1100" height="438">
+  <frame id="2:74498" name="Bencher · Brand components" x="0" y="0" width="1100" height="784">
     <frame id="2:74499" name="01 / 官方像素箭头" x="32" y="170" width="313" height="222">
       <text id="2:74505" name="Label" x="16" y="16" width="116" height="18" />
       <symbol id="2:74508" name="Bencher / Pixel arrow" x="16" y="54" width="80" height="80" />
@@ -33,6 +33,48 @@
     <frame id="394:168645" name="H0 标题与副标题" x="32" y="60" width="338" height="91">
       <text id="2:74503" name="Heading" x="0" y="0" width="192" height="56" />
       <text id="2:74504" name="Intro" x="0" y="68" width="338" height="23" />
+    </frame>
+    <frame id="805:760" name="04 / 像素竖标与全局一级页面标题" x="32" y="408" width="1036" height="330">
+      <frame id="805:761" name="规范标题" x="16" y="16" width="1004" height="28">
+        <text id="805:762" name="Index" x="0" y="5" width="95" height="18" />
+        <text id="805:763" name="标题" x="111" y="0" width="160" height="28" />
+      </frame>
+      <frame id="805:764" name="主组件与应用示例" x="16" y="60" width="1004" height="96">
+        <frame id="805:765" name="主组件 · 原尺寸" x="0" y="0" width="196" height="96">
+          <symbol id="805:766" name="Bencher / Pixel bar" x="92" y="21" width="12" height="24" />
+          <text id="805:770" name="组件尺寸" x="28.5" y="53" width="139" height="22" />
+        </frame>
+        <frame id="805:771" name="浅色示例 · 我的题目" x="208" y="0" width="392" height="96">
+          <instance id="805:772" name="Pixel bar" x="28" y="36" width="12" height="24" />
+          <text id="805:775" name="一级页面主标题" x="48" y="28" width="112" height="40" />
+        </frame>
+        <frame id="805:776" name="深色示例 · 领题中心" x="612" y="0" width="392" height="96">
+          <instance id="805:777" name="Pixel bar" x="28" y="36" width="12" height="24" />
+          <text id="805:780" name="一级页面主标题" x="48" y="28" width="112" height="40" />
+        </frame>
+      </frame>
+      <frame id="805:781" name="一级页面标题使用规范" x="16" y="172" width="1004" height="142">
+        <frame id="805:782" name="适用范围" x="0" y="0" width="1004" height="22">
+          <text id="805:783" name="规则名称" x="0" y="0" width="96" height="22" />
+          <text id="805:784" name="规则说明" x="112" y="0" width="507" height="22" />
+        </frame>
+        <frame id="805:785" name="尺寸与对齐" x="0" y="30" width="1004" height="22">
+          <text id="805:786" name="规则名称" x="0" y="0" width="96" height="22" />
+          <text id="805:787" name="规则说明" x="112" y="0" width="674" height="22" />
+        </frame>
+        <frame id="805:788" name="换行与操作" x="0" y="60" width="1004" height="22">
+          <text id="805:789" name="规则名称" x="0" y="0" width="96" height="22" />
+          <text id="805:790" name="规则说明" x="112" y="0" width="551" height="22" />
+        </frame>
+        <frame id="805:791" name="颜色与交互" x="0" y="90" width="1004" height="22">
+          <text id="805:792" name="规则名称" x="0" y="0" width="96" height="22" />
+          <text id="805:793" name="规则说明" x="112" y="0" width="672" height="22" />
+        </frame>
+        <frame id="805:794" name="不适用场景" x="0" y="120" width="1004" height="22">
+          <text id="805:795" name="规则名称" x="0" y="0" width="96" height="22" />
+          <text id="805:796" name="规则说明" x="112" y="0" width="630" height="22" />
+        </frame>
+      </frame>
     </frame>
   </frame>
 </canvas>
