@@ -49,7 +49,7 @@
       "id": "S:44b7661587500be3d6f22622790bccb1e9ac94f3,",
       "key": "44b7661587500be3d6f22622790bccb1e9ac94f3",
       "name": "Ant v6 Grid/Page/Desktop · 24 col",
-      "description": "Ant Design System v6 Community Figma preset. 1440px reference frame · 24 visual columns · 16px gutter · 24px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "description": "Ant Design System v6 Community Figma preset. 1440px reference frame · 24 visual columns · 16px gutter · 32px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
       "layoutGrids": [
         {
           "pattern": "COLUMNS",
@@ -63,7 +63,7 @@
           "gutterSize": 16,
           "alignment": "STRETCH",
           "count": 24,
-          "offset": 28,
+          "offset": 32,
           "boundVariables": {
             "offset": {
               "type": "VARIABLE_ALIAS",
@@ -81,7 +81,7 @@
       "id": "S:c1fe023a6033ab6399762df6f553b23ee8d806d0,",
       "key": "c1fe023a6033ab6399762df6f553b23ee8d806d0",
       "name": "Ant v6 Grid/Page/Desktop SM · 12 col",
-      "description": "Ant Design System v6 Community Figma preset. 1024px reference frame · 12 visual columns · 16px gutter · 24px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
+      "description": "Ant Design System v6 Community Figma preset. 1024px reference frame · 12 visual columns · 16px gutter · 32px per-side offset. Select a device preset manually. Ant Row / Col still uses 24 logical units.",
       "layoutGrids": [
         {
           "pattern": "COLUMNS",
@@ -95,7 +95,7 @@
           "gutterSize": 16,
           "alignment": "STRETCH",
           "count": 12,
-          "offset": 28,
+          "offset": 32,
           "boundVariables": {
             "offset": {
               "type": "VARIABLE_ALIAS",

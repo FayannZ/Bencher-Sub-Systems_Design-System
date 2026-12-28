@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
+import { Chevron, bencherIconSizes, LoadingImage, type ChevronTextStyle, Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
   FilterRow, GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
@@ -218,6 +218,18 @@ function App() {
     return <ConfigProvider prefixCls="wt" theme={dark ? bencherDarkTheme : bencherTheme}>
       <ConfirmExample />
     </ConfigProvider>;
+  }
+  if (location.search === "?sizing") {
+    document.body.style.margin = "0";
+    return <>
+      <div id="chevrons" style={{ width: 232, height: 696, display: "grid", gridTemplateColumns: "repeat(3,64px)",
+        gridAutoRows: 56, placeContent: "center", placeItems: "center", color: dark ? "#fff" : "#172538" }}>
+        {(Object.keys(bencherIconSizes.chevron) as ChevronTextStyle[]).map(textStyle =>
+          (["down","right","up"] as const).map(direction =>
+            <Chevron key={textStyle + direction} textStyle={textStyle} direction={direction} />))}
+      </div>
+      <LoadingImage /><LoadingImage size="panel" /><LoadingImage size="card" />
+    </>;
   }
   if (location.search === "?workspace") {
     document.body.style.margin = "0";

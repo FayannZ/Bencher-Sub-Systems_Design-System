@@ -266,3 +266,8 @@
 [class*="-badge-count"] {
   font-family: "Bencher Digits", var(--bencher-fontFamily-English), var(--bencher-fontFamily-Chinese), sans-serif;
 }
+
+img[data-bencher-loading] { max-width: 100%; height: auto; }
+@media (width < 768px) {
+  img[data-bencher-loading="page"] { width: 201px; }
+}

@@ -1649,7 +1649,7 @@
         "type": "COMPONENT",
         "x": 0,
         "y": 0,
-        "width": 278.5833435058594,
+        "width": 276.9166564941406,
         "height": 468,
         "style": 40,
         "children": [
@@ -1659,7 +1659,7 @@
             "type": "FRAME",
             "x": 1,
             "y": 1,
-            "width": 276.5833435058594,
+            "width": 274.9166564941406,
             "height": 47,
             "style": 41,
             "children": [
@@ -1684,7 +1684,7 @@
                 "type": "TEXT",
                 "x": 40,
                 "y": 12.5,
-                "width": 147.58334350585938,
+                "width": 145.91665649414062,
                 "height": 22,
                 "style": 43,
                 "runs": [
@@ -1749,7 +1749,7 @@
                 "id": "446:126030",
                 "name": "0 / 5 章",
                 "type": "INSTANCE",
-                "x": 199.58334350585938,
+                "x": 197.91665649414062,
                 "y": 12.5,
                 "width": 53,
                 "height": 22,
@@ -1768,7 +1768,7 @@
             "type": "RECTANGLE",
             "x": 1,
             "y": 48,
-            "width": 276.5833435058594,
+            "width": 274.9166564941406,
             "height": 1,
             "style": 45
           },
@@ -1778,7 +1778,7 @@
             "type": "FRAME",
             "x": 1,
             "y": 49,
-            "width": 276.5833435058594,
+            "width": 274.9166564941406,
             "height": 418,
             "style": 46,
             "children": [
@@ -1788,7 +1788,7 @@
                 "type": "FRAME",
                 "x": 16,
                 "y": 16,
-                "width": 244.58334350585938,
+                "width": 242.91665649414062,
                 "height": 106,
                 "style": 47,
                 "children": [
@@ -2156,7 +2156,7 @@
                 "type": "FRAME",
                 "x": 16,
                 "y": 122,
-                "width": 244.58334350585938,
+                "width": 242.91665649414062,
                 "height": 58,
                 "style": 47,
                 "children": [
@@ -2387,7 +2387,7 @@
                 "type": "FRAME",
                 "x": 16,
                 "y": 180,
-                "width": 244.58334350585938,
+                "width": 242.91665649414062,
                 "height": 58,
                 "style": 47,
                 "children": [
@@ -2618,7 +2618,7 @@
                 "type": "FRAME",
                 "x": 16,
                 "y": 238,
-                "width": 244.58334350585938,
+                "width": 242.91665649414062,
                 "height": 58,
                 "style": 47,
                 "children": [
@@ -2849,7 +2849,7 @@
                 "type": "FRAME",
                 "x": 16,
                 "y": 296,
-                "width": 244.58334350585938,
+                "width": 242.91665649414062,
                 "height": 58,
                 "style": 47,
                 "children": [
@@ -3080,7 +3080,7 @@
                 "type": "FRAME",
                 "x": 16,
                 "y": 354,
-                "width": 244.58334350585938,
+                "width": 242.91665649414062,
                 "height": 48,
                 "style": 47,
                 "children": [
@@ -6179,8 +6179,8 @@
             "768–930",
             "541–767",
             "≤540",
-            "1145–1199",
-            "992–1144"
+            "1153–1199",
+            "992–1152"
           ]
         },
         "侧栏": {
@@ -6222,10 +6222,10 @@
         },
         {
           "id": "449:174398",
-          "name": "视口=1145–1199, 侧栏=展开",
+          "name": "视口=1153–1199, 侧栏=展开",
           "key": "f7c0837da1a6fd28f5ddf77bedfd0c40c0447f02",
           "values": {
-            "视口": "1145–1199",
+            "视口": "1153–1199",
             "侧栏": "展开"
           },
           "width": 1160,
@@ -6235,10 +6235,10 @@
         },
         {
           "id": "449:174399",
-          "name": "视口=1145–1199, 侧栏=收起",
+          "name": "视口=1153–1199, 侧栏=收起",
           "key": "9b0eb5cf42fb3edb069b61dbc27d4578bc3bd6ee",
           "values": {
-            "视口": "1145–1199",
+            "视口": "1153–1199",
             "侧栏": "收起"
           },
           "width": 1160,
@@ -6248,10 +6248,10 @@
         },
         {
           "id": "449:174400",
-          "name": "视口=992–1144, 侧栏=展开",
+          "name": "视口=992–1152, 侧栏=展开",
           "key": "2366b246ce1c86a61fea66c8901a918561762bef",
           "values": {
-            "视口": "992–1144",
+            "视口": "992–1152",
             "侧栏": "展开"
           },
           "width": 1024,
@@ -6261,10 +6261,10 @@
         },
         {
           "id": "449:174401",
-          "name": "视口=992–1144, 侧栏=收起",
+          "name": "视口=992–1152, 侧栏=收起",
           "key": "676d8548e100d545818b57480abe685dbfbe1d4b",
           "values": {
-            "视口": "992–1144",
+            "视口": "992–1152",
             "侧栏": "收起"
           },
           "width": 1024,
@@ -6451,16 +6451,16 @@
             "y": 8,
             "width": 1204,
             "height": 780,
-            "style": 91,
+            "style": 180,
             "children": [
               {
                 "id": "449:174458",
                 "name": "业务内容",
                 "type": "INSTANCE",
-                "x": 29,
-                "y": 29,
-                "width": 1146,
-                "height": 957.921875,
+                "x": 33,
+                "y": 25,
+                "width": 1138,
+                "height": 955.484375,
                 "style": 92,
                 "source": {
                   "id": "452:18959",
@@ -11062,6 +11062,747 @@
                   "key": "2375512e360be4e8d5ba6645061719d0c6e308c5",
                   "name": "Multiple=False, Searchable=False, State=default, Open=False, Wrap=False"
                 }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "560:10916",
+      "name": ".Navbar / 一级列表",
+      "key": "427f9ac507dd28d0906a9dbea07960cc4d41394d",
+      "type": "COMPONENT",
+      "description": "",
+      "properties": {},
+      "width": 706,
+      "height": 412,
+      "defaultLayer": {
+        "id": "560:10916",
+        "name": ".Navbar / 一级列表",
+        "type": "COMPONENT",
+        "x": 80,
+        "y": 1640,
+        "width": 706,
+        "height": 412,
+        "style": 181,
+        "children": [
+          {
+            "id": "560:10917",
+            "name": "标题栏",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 706,
+            "height": 42,
+            "style": 182,
+            "children": [
+              {
+                "id": "560:10918",
+                "name": "我的题目",
+                "type": "TEXT",
+                "x": 0,
+                "y": 1.5,
+                "width": 104,
+                "height": 39,
+                "style": 183,
+                "text": "我的题目"
+              },
+              {
+                "id": "560:10919",
+                "name": "共 4 道题目",
+                "type": "TEXT",
+                "x": 634,
+                "y": 10.5,
+                "width": 72,
+                "height": 21,
+                "style": 184,
+                "text": "共 4 道题目"
+              }
+            ]
+          },
+          {
+            "id": "560:10920",
+            "name": "筛选",
+            "type": "FRAME",
+            "x": 0,
+            "y": 58,
+            "width": 706,
+            "height": 36,
+            "style": 185,
+            "children": [
+              {
+                "id": "560:10921",
+                "name": "题目状态",
+                "type": "TEXT",
+                "x": 0,
+                "y": 7.5,
+                "width": 56,
+                "height": 21,
+                "style": 186,
+                "text": "题目状态"
+              },
+              {
+                "id": "560:10922",
+                "name": "状态",
+                "type": "FRAME",
+                "x": 70,
+                "y": 0,
+                "width": 160,
+                "height": 36,
+                "style": 187,
+                "children": [
+                  {
+                    "id": "560:10923",
+                    "name": "全部状态",
+                    "type": "TEXT",
+                    "x": 11,
+                    "y": 7.5,
+                    "width": 56,
+                    "height": 21,
+                    "style": 183,
+                    "text": "全部状态"
+                  }
+                ]
+              },
+              {
+                "id": "560:10924",
+                "name": "重置",
+                "type": "TEXT",
+                "x": 244,
+                "y": 7.5,
+                "width": 28,
+                "height": 21,
+                "style": 55,
+                "text": "重置"
+              }
+            ]
+          },
+          {
+            "id": "560:10925",
+            "name": "题目列表",
+            "type": "FRAME",
+            "x": 0,
+            "y": 110,
+            "width": 706,
+            "height": 302,
+            "style": 188,
+            "children": [
+              {
+                "id": "560:10926",
+                "name": "题目 0",
+                "type": "FRAME",
+                "x": 1,
+                "y": 1,
+                "width": 704,
+                "height": 46,
+                "style": 189,
+                "children": [
+                  {
+                    "id": "560:10927",
+                    "name": "题号",
+                    "type": "TEXT",
+                    "x": 16,
+                    "y": 11.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 190,
+                    "text": "题号"
+                  },
+                  {
+                    "id": "560:10928",
+                    "name": "分类",
+                    "type": "TEXT",
+                    "x": 124,
+                    "y": 12,
+                    "width": 220,
+                    "height": 21,
+                    "style": 146,
+                    "text": "分类"
+                  },
+                  {
+                    "id": "560:10929",
+                    "name": "状态",
+                    "type": "TEXT",
+                    "x": 352,
+                    "y": 11.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 190,
+                    "text": "状态"
+                  },
+                  {
+                    "id": "560:10930",
+                    "name": "更新时间",
+                    "type": "TEXT",
+                    "x": 460,
+                    "y": 11.5,
+                    "width": 140,
+                    "height": 22,
+                    "style": 190,
+                    "text": "更新时间"
+                  },
+                  {
+                    "id": "560:10931",
+                    "name": "操作",
+                    "type": "TEXT",
+                    "x": 608,
+                    "y": 11.5,
+                    "width": 80,
+                    "height": 22,
+                    "style": 190,
+                    "text": "操作"
+                  }
+                ]
+              },
+              {
+                "id": "560:10932",
+                "name": "题目 1",
+                "type": "FRAME",
+                "x": 1,
+                "y": 47,
+                "width": 704,
+                "height": 64,
+                "style": 191,
+                "children": [
+                  {
+                    "id": "560:10933",
+                    "name": "WS-1024",
+                    "type": "TEXT",
+                    "x": 16,
+                    "y": 20.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 192,
+                    "text": "WS-1024"
+                  },
+                  {
+                    "id": "560:10934",
+                    "name": "营销增长与产业化",
+                    "type": "TEXT",
+                    "x": 124,
+                    "y": 21,
+                    "width": 220,
+                    "height": 21,
+                    "style": 146,
+                    "text": "营销增长与产业化"
+                  },
+                  {
+                    "id": "560:10935",
+                    "name": "出题中",
+                    "type": "TEXT",
+                    "x": 352,
+                    "y": 20.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 190,
+                    "text": "出题中"
+                  },
+                  {
+                    "id": "560:10936",
+                    "name": "12/21  14:56",
+                    "type": "TEXT",
+                    "x": 460,
+                    "y": 20.5,
+                    "width": 140,
+                    "height": 22,
+                    "style": 192,
+                    "text": "12/21  14:56"
+                  },
+                  {
+                    "id": "560:10937",
+                    "name": "查看详情",
+                    "type": "TEXT",
+                    "x": 608,
+                    "y": 20.5,
+                    "width": 80,
+                    "height": 22,
+                    "style": 193,
+                    "text": "查看详情"
+                  }
+                ]
+              },
+              {
+                "id": "560:10938",
+                "name": "题目 2",
+                "type": "FRAME",
+                "x": 1,
+                "y": 111,
+                "width": 704,
+                "height": 64,
+                "style": 191,
+                "children": [
+                  {
+                    "id": "560:10939",
+                    "name": "WS-1023",
+                    "type": "TEXT",
+                    "x": 16,
+                    "y": 20.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 192,
+                    "text": "WS-1023"
+                  },
+                  {
+                    "id": "560:10940",
+                    "name": "项目管理",
+                    "type": "TEXT",
+                    "x": 124,
+                    "y": 21,
+                    "width": 220,
+                    "height": 21,
+                    "style": 146,
+                    "text": "项目管理"
+                  },
+                  {
+                    "id": "560:10941",
+                    "name": "待质检",
+                    "type": "TEXT",
+                    "x": 352,
+                    "y": 20.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 190,
+                    "text": "待质检"
+                  },
+                  {
+                    "id": "560:10942",
+                    "name": "12/20  16:20",
+                    "type": "TEXT",
+                    "x": 460,
+                    "y": 20.5,
+                    "width": 140,
+                    "height": 22,
+                    "style": 192,
+                    "text": "12/20  16:20"
+                  },
+                  {
+                    "id": "560:10943",
+                    "name": "查看详情",
+                    "type": "TEXT",
+                    "x": 608,
+                    "y": 20.5,
+                    "width": 80,
+                    "height": 22,
+                    "style": 193,
+                    "text": "查看详情"
+                  }
+                ]
+              },
+              {
+                "id": "560:10944",
+                "name": "题目 3",
+                "type": "FRAME",
+                "x": 1,
+                "y": 175,
+                "width": 704,
+                "height": 64,
+                "style": 191,
+                "children": [
+                  {
+                    "id": "560:10945",
+                    "name": "WS-1022",
+                    "type": "TEXT",
+                    "x": 16,
+                    "y": 20.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 192,
+                    "text": "WS-1022"
+                  },
+                  {
+                    "id": "560:10946",
+                    "name": "商业分析",
+                    "type": "TEXT",
+                    "x": 124,
+                    "y": 21,
+                    "width": 220,
+                    "height": 21,
+                    "style": 146,
+                    "text": "商业分析"
+                  },
+                  {
+                    "id": "560:10947",
+                    "name": "待返修",
+                    "type": "TEXT",
+                    "x": 352,
+                    "y": 20.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 190,
+                    "text": "待返修"
+                  },
+                  {
+                    "id": "560:10948",
+                    "name": "12/19  11:24",
+                    "type": "TEXT",
+                    "x": 460,
+                    "y": 20.5,
+                    "width": 140,
+                    "height": 22,
+                    "style": 192,
+                    "text": "12/19  11:24"
+                  },
+                  {
+                    "id": "560:10949",
+                    "name": "查看详情",
+                    "type": "TEXT",
+                    "x": 608,
+                    "y": 20.5,
+                    "width": 80,
+                    "height": 22,
+                    "style": 193,
+                    "text": "查看详情"
+                  }
+                ]
+              },
+              {
+                "id": "560:10950",
+                "name": "题目 4",
+                "type": "FRAME",
+                "x": 1,
+                "y": 239,
+                "width": 704,
+                "height": 64,
+                "style": 191,
+                "children": [
+                  {
+                    "id": "560:10951",
+                    "name": "WS-1021",
+                    "type": "TEXT",
+                    "x": 16,
+                    "y": 20.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 192,
+                    "text": "WS-1021"
+                  },
+                  {
+                    "id": "560:10952",
+                    "name": "财务与会计",
+                    "type": "TEXT",
+                    "x": 124,
+                    "y": 21,
+                    "width": 220,
+                    "height": 21,
+                    "style": 146,
+                    "text": "财务与会计"
+                  },
+                  {
+                    "id": "560:10953",
+                    "name": "已提交",
+                    "type": "TEXT",
+                    "x": 352,
+                    "y": 20.5,
+                    "width": 100,
+                    "height": 22,
+                    "style": 190,
+                    "text": "已提交"
+                  },
+                  {
+                    "id": "560:10954",
+                    "name": "12/18  10:15",
+                    "type": "TEXT",
+                    "x": 460,
+                    "y": 20.5,
+                    "width": 140,
+                    "height": 22,
+                    "style": 192,
+                    "text": "12/18  10:15"
+                  },
+                  {
+                    "id": "560:10955",
+                    "name": "查看详情",
+                    "type": "TEXT",
+                    "x": 608,
+                    "y": 20.5,
+                    "width": 80,
+                    "height": 22,
+                    "style": 193,
+                    "text": "查看详情"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "560:10956",
+      "name": ".Navbar / 独立作业",
+      "key": "e2c7b010f07c095c2d85fa5007e8b76d496657fe",
+      "type": "COMPONENT",
+      "description": "",
+      "properties": {},
+      "width": 706,
+      "height": 422,
+      "defaultLayer": {
+        "id": "560:10956",
+        "name": ".Navbar / 独立作业",
+        "type": "COMPONENT",
+        "x": 912,
+        "y": 1640,
+        "width": 706,
+        "height": 422,
+        "style": 181,
+        "children": [
+          {
+            "id": "560:10957",
+            "name": "标题栏",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 706,
+            "height": 42,
+            "style": 182,
+            "children": [
+              {
+                "id": "560:10958",
+                "name": "题目详情",
+                "type": "TEXT",
+                "x": 0,
+                "y": 1.5,
+                "width": 104,
+                "height": 39,
+                "style": 183,
+                "text": "题目详情"
+              },
+              {
+                "id": "560:10959",
+                "name": "返回列表",
+                "type": "TEXT",
+                "x": 650,
+                "y": 10.5,
+                "width": 56,
+                "height": 21,
+                "style": 55,
+                "text": "返回列表"
+              }
+            ]
+          },
+          {
+            "id": "560:10960",
+            "name": "题目标识",
+            "type": "FRAME",
+            "x": 0,
+            "y": 58,
+            "width": 706,
+            "height": 28,
+            "style": 185,
+            "children": [
+              {
+                "id": "560:10961",
+                "name": "WS-1024",
+                "type": "TEXT",
+                "x": 0,
+                "y": 2.5,
+                "width": 70,
+                "height": 23,
+                "style": 194,
+                "text": "WS-1024"
+              },
+              {
+                "id": "560:10962",
+                "name": "营销增长与产业化",
+                "type": "TEXT",
+                "x": 84,
+                "y": 3.5,
+                "width": 112,
+                "height": 21,
+                "style": 186,
+                "text": "营销增长与产业化"
+              },
+              {
+                "id": "560:10963",
+                "name": "出题中",
+                "type": "TEXT",
+                "x": 210,
+                "y": 3.5,
+                "width": 42,
+                "height": 21,
+                "style": 55,
+                "text": "出题中"
+              }
+            ]
+          },
+          {
+            "id": "560:10964",
+            "name": "作业与检查",
+            "type": "FRAME",
+            "x": 0,
+            "y": 102,
+            "width": 706,
+            "height": 320,
+            "style": 185,
+            "children": [
+              {
+                "id": "560:10965",
+                "name": "题面",
+                "type": "FRAME",
+                "x": 0,
+                "y": 0,
+                "width": 488,
+                "height": 320,
+                "style": 195,
+                "children": [
+                  {
+                    "id": "560:10966",
+                    "name": "题面",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 19,
+                    "width": 36,
+                    "height": 27,
+                    "style": 183,
+                    "text": "题面"
+                  },
+                  {
+                    "id": "560:10967",
+                    "name": "任务背景",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 62,
+                    "width": 56,
+                    "height": 21,
+                    "style": 186,
+                    "text": "任务背景"
+                  },
+                  {
+                    "id": "560:10968",
+                    "name": "请根据本季度的销售数据，分析各渠道的增长情况。",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 99,
+                    "width": 322,
+                    "height": 21,
+                    "style": 183,
+                    "text": "请根据本季度的销售数据，分析各渠道的增长情况。"
+                  },
+                  {
+                    "id": "560:10969",
+                    "name": "交付要求",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 136,
+                    "width": 56,
+                    "height": 21,
+                    "style": 186,
+                    "text": "交付要求"
+                  },
+                  {
+                    "id": "560:10970",
+                    "name": "比较渠道转化率，说明预算分配建议。",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 173,
+                    "width": 238,
+                    "height": 21,
+                    "style": 183,
+                    "text": "比较渠道转化率，说明预算分配建议。"
+                  },
+                  {
+                    "id": "560:10971",
+                    "name": "附件",
+                    "type": "FRAME",
+                    "x": 19,
+                    "y": 210,
+                    "width": 450,
+                    "height": 46,
+                    "style": 196,
+                    "children": [
+                      {
+                        "id": "560:10972",
+                        "name": "附件",
+                        "type": "TEXT",
+                        "x": 12,
+                        "y": 12.5,
+                        "width": 28,
+                        "height": 21,
+                        "style": 186,
+                        "text": "附件"
+                      },
+                      {
+                        "id": "560:10973",
+                        "name": "渠道销售数据.xlsx",
+                        "type": "TEXT",
+                        "x": 52,
+                        "y": 12.5,
+                        "width": 114,
+                        "height": 21,
+                        "style": 197,
+                        "text": "渠道销售数据.xlsx"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "560:10974",
+                "name": "检查",
+                "type": "FRAME",
+                "x": 502,
+                "y": 0,
+                "width": 204,
+                "height": 320,
+                "style": 198,
+                "children": [
+                  {
+                    "id": "560:10975",
+                    "name": "作业进度",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 19,
+                    "width": 72,
+                    "height": 27,
+                    "style": 183,
+                    "text": "作业进度"
+                  },
+                  {
+                    "id": "560:10976",
+                    "name": "1   题目分类",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 62,
+                    "width": 75,
+                    "height": 21,
+                    "style": 184,
+                    "text": "1   题目分类"
+                  },
+                  {
+                    "id": "560:10977",
+                    "name": "2   题面与附件",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 99,
+                    "width": 89,
+                    "height": 21,
+                    "style": 197,
+                    "text": "2   题面与附件"
+                  },
+                  {
+                    "id": "560:10978",
+                    "name": "3   评分标准",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 136,
+                    "width": 77,
+                    "height": 21,
+                    "style": 184,
+                    "text": "3   评分标准"
+                  },
+                  {
+                    "id": "560:10979",
+                    "name": "4   提交检查",
+                    "type": "TEXT",
+                    "x": 19,
+                    "y": 173,
+                    "width": 77,
+                    "height": 21,
+                    "style": 184,
+                    "text": "4   提交检查"
+                  }
+                ]
               }
             ]
           }
@@ -22740,6 +23481,1473 @@
       "paragraphIndent": 0,
       "paragraphSpacing": 0,
       "visible": false
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 1,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FILL",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 24,
+      "paddingBottom": 32,
+      "paddingLeft": 32,
+      "paddingRight": 32,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9803921580314636,
+            "g": 0.9843137264251709,
+            "b": 0.9882352948188782
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:454:98404"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9411764740943909,
+            "g": 0.9411764740943909,
+            "b": 0.9411764740943909
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:449:172550"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 16,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 16,
+      "topRightRadius": 16,
+      "bottomLeftRadius": 16,
+      "bottomRightRadius": 16,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 32,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.07999999821186066
+          },
+          "offset": {
+            "x": -14,
+            "y": 0
+          },
+          "spread": -10,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 12,
+          "boundVariables": {},
+          "color": {
+            "r": 0.062745101749897,
+            "g": 0.0941176488995552,
+            "b": 0.1568627506494522,
+            "a": 0.029999999329447746
+          },
+          "offset": {
+            "x": -4,
+            "y": 0
+          },
+          "spread": -5,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ],
+      "effectStyleId": "S:98a69eae7537d17c56f128ca55f6203238f96a76,",
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": false,
+          "color": {
+            "r": 0.10999999940395355,
+            "g": 0.3799999952316284,
+            "b": 0.9100000262260437,
+            "a": 0.07999999821186066
+          },
+          "gutterSize": 16,
+          "alignment": "STRETCH",
+          "count": 24,
+          "offset": 25,
+          "boundVariables": {}
+        }
+      ],
+      "boundVariables": {
+        "paddingLeft": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:889"
+        },
+        "paddingTop": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:857"
+        },
+        "paddingRight": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:889"
+        },
+        "paddingBottom": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:858"
+        },
+        "topLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:766"
+        },
+        "topRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:766"
+        },
+        "bottomLeftRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:766"
+        },
+        "bottomRightRadius": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:228:766"
+        },
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:454:98404"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:449:172550"
+          }
+        ]
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 16,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "SPACE_BETWEEN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.14509804546833038,
+            "b": 0.21960784494876862
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2156"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2156"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124989"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.32156863808631897,
+            "g": 0.3921568691730499,
+            "b": 0.4745098054409027
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2157"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2157"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124989"
+          },
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124990"
+          }
+        ],
+        "textRangeFills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2157"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 14,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.32156863808631897,
+            "g": 0.3921568691730499,
+            "b": 0.4745098054409027
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2157"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2157"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124989"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 10,
+      "paddingBottom": 10,
+      "paddingLeft": 10,
+      "paddingRight": 10,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2152"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.11999999731779099,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.21176470816135406,
+            "g": 0.3450980484485626,
+            "b": 0.49803921580314636
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2154"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 8,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 8,
+      "topRightRadius": 8,
+      "bottomLeftRadius": 8,
+      "bottomRightRadius": 8,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2152"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2154"
+          }
+        ]
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": true,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2152"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.11999999731779099,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.21176470816135406,
+            "g": 0.3450980484485626,
+            "b": 0.49803921580314636
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2154"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 12,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 12,
+      "topRightRadius": 12,
+      "bottomLeftRadius": 12,
+      "bottomRightRadius": 12,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2152"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2154"
+          }
+        ]
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
+      "paddingRight": 16,
+      "itemSpacing": 8,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9137254953384399,
+            "g": 0.929411768913269,
+            "b": 0.9529411792755127
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:485:178711"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.11999999731779099,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.21176470816135406,
+            "g": 0.3450980484485626,
+            "b": 0.49803921580314636
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2154"
+            }
+          }
+        }
+      ],
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 0,
+      "strokeRightWeight": 0,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 0,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:485:178711"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2154"
+          }
+        ]
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.14509804546833038,
+            "b": 0.21960784494876862
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2156"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2156"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124989"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "NONE",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
+      "paddingRight": 16,
+      "itemSpacing": 8,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2152"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.11999999731779099,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.21176470816135406,
+            "g": 0.3450980484485626,
+            "b": 0.49803921580314636
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2154"
+            }
+          }
+        }
+      ],
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 0,
+      "strokeRightWeight": 0,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 0,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2152"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2154"
+          }
+        ]
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.14509804546833038,
+            "b": 0.21960784494876862
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2156"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2156"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124990"
+          }
+        ],
+        "textRangeFills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2156"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "NONE",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124989"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "NONE",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.14509804546833038,
+            "b": 0.21960784494876862
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2156"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2156"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124990"
+          }
+        ],
+        "textRangeFills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2156"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 1,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 18,
+      "paddingBottom": 18,
+      "paddingLeft": 18,
+      "paddingRight": 18,
+      "itemSpacing": 16,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2152"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.11999999731779099,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.21176470816135406,
+            "g": 0.3450980484485626,
+            "b": 0.49803921580314636
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2154"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 16,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 16,
+      "topRightRadius": 16,
+      "bottomLeftRadius": 16,
+      "bottomRightRadius": 16,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2152"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2154"
+          }
+        ]
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 12,
+      "paddingBottom": 12,
+      "paddingLeft": 12,
+      "paddingRight": 12,
+      "itemSpacing": 12,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9803921580314636,
+            "g": 0.9843137264251709,
+            "b": 0.9882352948188782
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:454:98404"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 8,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 8,
+      "topRightRadius": 8,
+      "bottomLeftRadius": 8,
+      "bottomRightRadius": 8,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:454:98404"
+          }
+        ]
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124989"
+          },
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124990"
+          }
+        ],
+        "textRangeFills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 18,
+      "paddingBottom": 18,
+      "paddingLeft": 18,
+      "paddingRight": 18,
+      "itemSpacing": 16,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2152"
+            }
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.11999999731779099,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.21176470816135406,
+            "g": 0.3450980484485626,
+            "b": 0.49803921580314636
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:250:2154"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 16,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 16,
+      "topRightRadius": 16,
+      "bottomLeftRadius": 16,
+      "bottomRightRadius": 16,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2152"
+          }
+        ],
+        "strokes": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:250:2154"
+          }
+        ]
+      },
+      "visible": true
     }
   ]
 }

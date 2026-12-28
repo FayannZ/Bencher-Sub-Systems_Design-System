@@ -1,5 +1,5 @@
 <canvas id="2:75731" name="29 · 空状态 Empty" x="0" y="0" width="0" height="0">
-  <section id="2:86843" name="Empty" x="-566" y="1156" width="1437" height="1722">
+  <section id="2:86843" name="Empty" x="-566" y="1156" width="1437" height="2649">
     <instance id="2:86844" name=".Component Cover" x="20" y="20" width="1400" height="274" />
     <frame id="2:86845" name=" " x="10" y="320" width="1417" height="871">
       <frame id="2:86846" name="Empty" x="80" y="80" width="640" height="555">
@@ -85,6 +85,80 @@
             <text id="179:2006" name="独占主内容区的空页面" x="86.5" y="58" width="140" height="23" />
           </frame>
         </frame>
+      </frame>
+    </frame>
+    <frame id="527:40923" name="全局加载 · 插图尺寸 / Loading · Size" x="10" y="1722" width="1417" height="603">
+      <frame id="527:40926" name="尺寸选择" x="80" y="40" width="1257" height="62">
+        <frame id="527:40927" name="标题" x="0" y="0" width="246" height="62">
+          <text id="527:40928" name="组件名称" x="0" y="0" width="165" height="22" />
+          <text id="527:40929" name="标题" x="0" y="26" width="246" height="36" />
+        </frame>
+        <text id="527:40930" name="选档原则" x="795" y="20" width="462" height="22" />
+      </frame>
+      <frame id="527:40931" name="容器尺寸对照" x="80" y="142" width="1257" height="312">
+        <frame id="527:40932" name="全页 / page" x="0" y="0" width="418" height="312">
+          <frame id="527:40933" name="插图" x="0" y="0" width="418" height="208">
+            <instance id="527:40934" name="Loading Image / Bencher" x="75" y="4" width="268" height="200" />
+          </frame>
+          <frame id="527:41081" name="应用说明" x="0" y="232" width="418" height="80">
+            <frame id="527:41082" name="尺寸名称" x="170" y="0" width="78" height="28">
+              <text id="527:41083" name="适用区域" x="0" y="0" width="36" height="28" />
+              <text id="527:41084" name="Size" x="44" y="3" width="34" height="22" />
+            </frame>
+            <text id="527:41085" name="画布尺寸" x="165" y="32" width="88" height="22" />
+            <text id="527:41086" name="适用场景" x="100.5" y="58" width="217" height="22" />
+          </frame>
+        </frame>
+        <rectangle id="527:41087" name="分隔线" x="418" y="9" width="1" height="294" />
+        <frame id="527:41088" name="面板 / panel" x="419" y="0" width="419" height="312">
+          <frame id="527:41089" name="插图" x="0" y="0" width="419" height="208">
+            <instance id="527:41090" name="Loading Image / Bencher" x="109" y="29" width="201" height="150" />
+          </frame>
+          <frame id="527:41237" name="应用说明" x="0" y="232" width="419" height="80">
+            <frame id="527:41238" name="尺寸名称" x="169" y="0" width="81" height="28">
+              <text id="527:41239" name="适用区域" x="0" y="0" width="36" height="28" />
+              <text id="527:41240" name="Size" x="44" y="3" width="37" height="22" />
+            </frame>
+            <text id="527:41241" name="画布尺寸" x="165.5" y="32" width="88" height="22" />
+            <text id="527:41242" name="适用场景" x="50" y="58" width="319" height="22" />
+          </frame>
+        </frame>
+        <rectangle id="527:41243" name="分隔线" x="838" y="9" width="1" height="294" />
+        <frame id="527:41244" name="卡片 / card" x="839" y="0" width="418" height="312">
+          <frame id="527:41245" name="插图" x="0" y="0" width="418" height="208">
+            <instance id="527:41246" name="Loading Image / Bencher" x="142" y="54" width="134" height="100" />
+          </frame>
+          <frame id="527:41393" name="应用说明" x="0" y="232" width="418" height="80">
+            <frame id="527:41394" name="尺寸名称" x="172" y="0" width="74" height="28">
+              <text id="527:41395" name="适用区域" x="0" y="0" width="36" height="28" />
+              <text id="527:41396" name="Size" x="44" y="3" width="30" height="22" />
+            </frame>
+            <text id="527:41397" name="画布尺寸" x="165" y="32" width="88" height="22" />
+            <text id="527:41398" name="适用场景" x="76" y="58" width="266" height="22" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="527:41399" name="布局与回退" x="80" y="494" width="1257" height="69">
+        <rectangle id="527:41400" name="分隔线" x="0" y="0" width="1257" height="1" />
+        <frame id="527:41401" name="空间不足" x="0" y="13" width="1257" height="22">
+          <frame id="527:41402" name="规则名称" x="0" y="0" width="72" height="22">
+            <text id="527:41403" name="规则名称" x="0" y="0" width="56" height="22" />
+          </frame>
+          <text id="527:41404" name="应用规则" x="96" y="0" width="780" height="22" />
+        </frame>
+        <frame id="527:41405" name="布局与动效" x="0" y="47" width="1257" height="22">
+          <frame id="527:41406" name="规则名称" x="0" y="0" width="72" height="22">
+            <text id="527:41407" name="规则名称" x="0" y="0" width="70" height="22" />
+          </frame>
+          <text id="527:41408" name="应用规则" x="96" y="0" width="719" height="22" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="527:40924" name="全局加载 · 组件 / Loading · Masters" x="10" y="2335" width="1417" height="304">
+      <frame id="527:40925" name="Loading Image / Bencher" x="80" y="32" width="1257" height="240">
+        <symbol id="520:182013" name="Size=page" x="76" y="20" width="268" height="200" />
+        <symbol id="520:182014" name="Size=panel" x="528" y="45" width="201" height="150" />
+        <symbol id="520:182015" name="Size=card" x="981" y="70" width="134" height="100" />
       </frame>
     </frame>
   </section>

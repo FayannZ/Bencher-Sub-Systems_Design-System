@@ -1,0 +1,468 @@
+{
+  "collection": {
+    "id": "VariableCollectionId:534:954",
+    "key": "c0b2646cf4337853d5c8d580ee6cd8d716a5d688",
+    "name": "Bencher · Icon Size",
+    "modes": [
+      {
+        "name": "Value",
+        "modeId": "534:0"
+      }
+    ],
+    "defaultModeId": "534:0",
+    "variableIds": [
+      "VariableID:534:955",
+      "VariableID:534:956",
+      "VariableID:534:957",
+      "VariableID:534:958",
+      "VariableID:534:959",
+      "VariableID:534:960",
+      "VariableID:534:961",
+      "VariableID:534:962",
+      "VariableID:534:963",
+      "VariableID:534:964",
+      "VariableID:534:965",
+      "VariableID:534:966",
+      "VariableID:534:967",
+      "VariableID:534:968",
+      "VariableID:534:969",
+      "VariableID:534:970",
+      "VariableID:534:971",
+      "VariableID:534:972",
+      "VariableID:534:973",
+      "VariableID:534:974",
+      "VariableID:534:975",
+      "VariableID:534:976",
+      "VariableID:534:977"
+    ]
+  },
+  "variables": [
+    {
+      "id": "VariableID:534:955",
+      "key": "52bda685a0a9a87fca70bb1781cd82fb2bc085a1",
+      "name": "size/12",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 12 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-12)"
+      },
+      "valuesByMode": {
+        "534:0": 12
+      }
+    },
+    {
+      "id": "VariableID:534:956",
+      "key": "49868065e1f752b5424c2030480755b3098ff6f9",
+      "name": "size/14",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 14 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-14)"
+      },
+      "valuesByMode": {
+        "534:0": 14
+      }
+    },
+    {
+      "id": "VariableID:534:957",
+      "key": "337145ec7bea85d3bed4b9062bf6b1a8249bd5c9",
+      "name": "size/16",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 16 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-16)"
+      },
+      "valuesByMode": {
+        "534:0": 16
+      }
+    },
+    {
+      "id": "VariableID:534:958",
+      "key": "b31ac442490f220fbe3524f95a4e762a02bfa390",
+      "name": "size/18",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 18 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-18)"
+      },
+      "valuesByMode": {
+        "534:0": 18
+      }
+    },
+    {
+      "id": "VariableID:534:959",
+      "key": "566d69829dcd3edc41a955b491a5e47dd96f4655",
+      "name": "size/20",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 20 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-20)"
+      },
+      "valuesByMode": {
+        "534:0": 20
+      }
+    },
+    {
+      "id": "VariableID:534:960",
+      "key": "f3bcbe9be57b5d5d462f8d315dc62a3a0e5bdeb0",
+      "name": "size/22",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 22 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-22)"
+      },
+      "valuesByMode": {
+        "534:0": 22
+      }
+    },
+    {
+      "id": "VariableID:534:961",
+      "key": "d0f83a560ddc4c19b62d2d85784e427ff77b2aa8",
+      "name": "size/24",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 24 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-24)"
+      },
+      "valuesByMode": {
+        "534:0": 24
+      }
+    },
+    {
+      "id": "VariableID:534:962",
+      "key": "602c7801b98474f4ccc08c85cec9662cc5d7d7c4",
+      "name": "size/28",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 28 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-28)"
+      },
+      "valuesByMode": {
+        "534:0": 28
+      }
+    },
+    {
+      "id": "VariableID:534:963",
+      "key": "d48328e6e9efb62b4ee1e8db15b908a790be9bec",
+      "name": "size/32",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 32 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-32)"
+      },
+      "valuesByMode": {
+        "534:0": 32
+      }
+    },
+    {
+      "id": "VariableID:534:964",
+      "key": "38b51903c23fdd00952c7145a6a0bddad0a91550",
+      "name": "size/36",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 36 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-36)"
+      },
+      "valuesByMode": {
+        "534:0": 36
+      }
+    },
+    {
+      "id": "VariableID:534:965",
+      "key": "468ccb3181ef0a64dd671095dc30250312b06d0f",
+      "name": "size/48",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "图标外框的宽和高均为 48 px。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-size-48)"
+      },
+      "valuesByMode": {
+        "534:0": 48
+      }
+    },
+    {
+      "id": "VariableID:534:966",
+      "key": "ae82b1a9e6cc25232fc6adcc3c716147504c2ac3",
+      "name": "chevron/H0",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "H0 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-h0)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:963"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:967",
+      "key": "8d718d095abe09579dd53556e5064211b7804517",
+      "name": "chevron/H1",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "H1 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-h1)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:961"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:968",
+      "key": "5c06610e1c412810a93d0fabc3e1182a1e806101",
+      "name": "chevron/H2",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "H2 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-h2)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:959"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:969",
+      "key": "28f86df9001e77989ed62262f216b431917e1af9",
+      "name": "chevron/H3",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "H3 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-h3)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:957"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:970",
+      "key": "d14dc4e001a24ff148edda0a4d713fafeea56f23",
+      "name": "chevron/Huge",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "Huge 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-huge)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:957"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:971",
+      "key": "5dfbef1200ae9c99f7886cfa8350dfe06ce6c44d",
+      "name": "chevron/H4",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "H4 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-h4)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:957"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:972",
+      "key": "04587c70224f266a9af3aba242ef8d31fbeb446b",
+      "name": "chevron/Large",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "Large 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-large)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:956"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:973",
+      "key": "ccfa6ee12c700cc89154c5a0635d28375b22cffa",
+      "name": "chevron/Base",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "Base 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-base)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:955"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:974",
+      "key": "a3a4559bf4d33592eff4eeef8d05c07f3d8ad374",
+      "name": "chevron/Small",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "Small 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-small)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:955"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:975",
+      "key": "6de3b6dcd497c76e65866ad07b23fa7678f1867e",
+      "name": "chevron/XSmall",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "XSmall 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-xsmall)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:955"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:976",
+      "key": "773fc868a42ef4a8716338d37515095e4be24db8",
+      "name": "chevron/XXSmall",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "XXSmall 字阶旁的折叠或下拉箭头。以标题字阶为准，展开与收起保持相同尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-xxsmall)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:955"
+        }
+      }
+    },
+    {
+      "id": "VariableID:534:977",
+      "key": "8ecf5147f92feb81e3ac2cb686f956bb28033c6f",
+      "name": "chevron/Select",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:534:954",
+      "description": "选择框尾部的下拉箭头，沿用控件默认尺寸。",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-icon-chevron-select)"
+      },
+      "valuesByMode": {
+        "534:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:955"
+        }
+      }
+    }
+  ]
+}

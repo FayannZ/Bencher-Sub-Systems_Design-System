@@ -1,6 +1,7 @@
 import { jsx as _jsx, jsxs as _jsxs, Fragment as _Fragment } from "react/jsx-runtime";
 import { Children, Fragment, isValidElement, useEffect, useState } from "react";
-import { BookOpenIcon, ChevronDownIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
+import { Chevron } from "./Chevron.js";
+import { BookOpenIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
 import { PixelArrow } from "./Brand.js";
 import { workspaceMetrics } from "./generated/workspace.js";
 const cx = (name, other) => other ? name + " " + other : name;
@@ -89,7 +90,7 @@ export function WorkspaceCourseOutline({ label = "课程目录", progress, expan
                 if (expanded === undefined)
                     setChoice(!shown);
                 onExpandedChange?.(!shown);
-            }, children: [_jsx(ChevronDownIcon, { size: 12 }), _jsx("span", { children: label }), progress] });
+            }, children: [_jsx(Chevron, { textStyle: "Base" }), _jsx("span", { children: label }), progress] });
     };
     return _jsxs("div", { ...props, className: cx("bencher-course-outline", className), "data-expanded": open, children: [trigger(true), trigger(false), _jsx("div", { className: "bn-chapters", children: children })] });
 }

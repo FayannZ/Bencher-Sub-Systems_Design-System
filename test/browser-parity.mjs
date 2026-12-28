@@ -432,7 +432,7 @@ try {
           stacked, gap: Math.round(stacked ? b.top - a.bottom : b.left - a.right),
         };
       });
-      const margin = width >= 992 ? 28 : 16;
+      const margin = width >= 992 ? 32 : 16;
       const gutter = width >= 992 ? 16 : width >= 768 ? 12 : 8;
       assert.deepEqual(actualGrid, {
         columns: width >= 1200 ? 24 : width >= 768 ? 12 : 6,
@@ -444,10 +444,38 @@ try {
     const layout = JSON.parse(readFileSync("components/ant-layout.json")).components.find(c => c.name === "WS / Layout");
     const { layers: source, styles: sourceStyles } = JSON.parse(readFileSync("figma/nodes/ant-layout.json"));
     assert.equal(layout.variants.length, 16);
+    await page.goto(pathToFileURL(join(dir, "index.html")).href + "?sizing#" + mode);
+    await page.waitForSelector("#chevrons svg");
+    const sizes = [32,24,20,16,16,16,14,12,12,12,12,12];
+    const chevronBoxes = await page.locator("#chevrons svg").evaluateAll(nodes => nodes.map(n => {
+      const { width, height } = n.getBoundingClientRect();
+      const path = n.querySelector("path");
+      return [width, height, getComputedStyle(path).strokeWidth, getComputedStyle(path).vectorEffect];
+    }));
+    assert.deepEqual(chevronBoxes, sizes.flatMap(s => Array.from({length:3}, () => [s,s,"2px","non-scaling-stroke"])));
+    for (const width of [767,768]) {
+      await page.setViewportSize({width,height:900});
+      const images = await page.locator("img[data-bencher-loading]").evaluateAll(nodes =>
+        Promise.all(nodes.map(async n => { await n.decode(); return [n.width,n.height]; })));
+      assert.deepEqual(images, [width < 768 ? [201,150] : [268,200],[201,150],[134,100]]);
+    }
+    console.log(mode, "36 Chevron variants and responsive loading images passed");
     await page.goto(pathToFileURL(join(dir, "index.html")).href + "?workspace#" + mode);
     const toggle = page.locator(".bn-footer > button");
     await toggle.waitFor();
     await page.evaluate(() => document.fonts.ready);
+    for (const width of [991,992,1152,1153,1199,1200]) {
+      await page.setViewportSize({ width, height: 800 });
+      const dims = await page.evaluate(() => {
+        const s = getComputedStyle(document.querySelector(".bn-main"));
+        return [s.paddingTop, s.paddingRight, s.paddingBottom, s.paddingLeft,
+          document.querySelector(".bn-content").getBoundingClientRect().width,
+          getComputedStyle(document.querySelector(".bn-course-columns")).display];
+      });
+      const inset = width < 992 ? 16 : 32;
+      assert.deepEqual(dims, ["24px", inset+"px", "32px", inset+"px", width-224-12-2-inset*2,
+        width <= 1152 ? "flex" : "grid"], mode+" workspace "+width);
+    }
     for (const { id, width, height, values } of layout.variants) {
       await page.setViewportSize({ width, height });
       const folded = values["侧栏"] === "收起";

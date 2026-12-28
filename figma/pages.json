@@ -92,8 +92,8 @@
       "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-6",
       "board": "boards/ant-layout.svg",
       "layers": "figma/layers/ant-layout.xml",
-      "componentFamilies": 24,
-      "componentsIncludingVariants": 66,
+      "componentFamilies": 26,
+      "componentsIncludingVariants": 68,
       "catalog": "components/ant-layout.json",
       "nodeSnapshot": "figma/nodes/ant-layout.json"
     },
@@ -244,11 +244,12 @@
       "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75725",
       "board": "boards/ant-icon.svg",
       "layers": "figma/layers/ant-icon.xml",
-      "componentFamilies": 5242,
-      "componentsIncludingVariants": 5252,
+      "componentFamilies": 5243,
+      "componentsIncludingVariants": 5288,
       "catalog": "components/ant-icon.json",
       "nodeSnapshot": "figma/nodes/ant-icon.json",
-      "iconSizesBoard": "boards/ant-icon-sizes.svg"
+      "iconSizesBoard": "boards/ant-icon-sizes.svg",
+      "chevronBoard": "boards/chevron.svg"
     },
     {
       "id": "2:75726",
@@ -311,8 +312,8 @@
       "url": "https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75731",
       "board": "boards/ant-empty.svg",
       "layers": "figma/layers/ant-empty.xml",
-      "componentFamilies": 3,
-      "componentsIncludingVariants": 12,
+      "componentFamilies": 4,
+      "componentsIncludingVariants": 15,
       "catalog": "components/ant-empty.json",
       "nodeSnapshot": "figma/nodes/ant-empty.json"
     }

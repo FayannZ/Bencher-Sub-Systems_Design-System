@@ -233,7 +233,7 @@
   --ws-spacing-shell-seam: var(--ws-spacing-scale-0);
   --ws-spacing-shell-header-body: var(--ws-spacing-scale-24);
   --ws-spacing-shell-body-footer: var(--ws-spacing-scale-24);
-  --ws-spacing-shell-top: var(--ws-spacing-scale-28);
+  --ws-spacing-shell-top: var(--ws-spacing-scale-24);
   --ws-spacing-shell-bottom: var(--ws-spacing-scale-32);
   --ws-spacing-shell-feature: var(--ws-spacing-scale-48);
   --ws-spacing-shell-split: var(--ws-spacing-scale-16);
@@ -265,12 +265,40 @@
   --ws-spacing-offset-screen: var(--ws-spacing-scale-24);
   --ws-spacing-offset-compact: var(--ws-spacing-scale-16);
   --ws-spacing-offset-collision: var(--ws-spacing-scale-8);
-  --ws-spacing-grid-margin: var(--ws-spacing-scale-28);
+  --ws-spacing-grid-margin: var(--ws-spacing-scale-32);
   --ws-spacing-grid-margin-sm: var(--ws-spacing-scale-16);
   --ws-spacing-grid-gutter: var(--ws-spacing-scale-16);
   --ws-spacing-grid-gutter-md: var(--ws-spacing-scale-12);
   --ws-spacing-grid-gutter-sm: var(--ws-spacing-scale-8);
   --ws-spacing-content-title-subtitle-h0: var(--ws-spacing-scale-12);
+}
+
+/* Figma Bencher · Icon Size */
+
+:root {
+  --ws-icon-size-12: 12px;
+  --ws-icon-size-14: 14px;
+  --ws-icon-size-16: 16px;
+  --ws-icon-size-18: 18px;
+  --ws-icon-size-20: 20px;
+  --ws-icon-size-22: 22px;
+  --ws-icon-size-24: 24px;
+  --ws-icon-size-28: 28px;
+  --ws-icon-size-32: 32px;
+  --ws-icon-size-36: 36px;
+  --ws-icon-size-48: 48px;
+  --ws-icon-chevron-h0: var(--ws-icon-size-32);
+  --ws-icon-chevron-h1: var(--ws-icon-size-24);
+  --ws-icon-chevron-h2: var(--ws-icon-size-20);
+  --ws-icon-chevron-h3: var(--ws-icon-size-16);
+  --ws-icon-chevron-huge: var(--ws-icon-size-16);
+  --ws-icon-chevron-h4: var(--ws-icon-size-16);
+  --ws-icon-chevron-large: var(--ws-icon-size-14);
+  --ws-icon-chevron-base: var(--ws-icon-size-12);
+  --ws-icon-chevron-small: var(--ws-icon-size-12);
+  --ws-icon-chevron-xsmall: var(--ws-icon-size-12);
+  --ws-icon-chevron-xxsmall: var(--ws-icon-size-12);
+  --ws-icon-chevron-select: var(--ws-icon-size-12);
 }
 
 /* Empty Image / Closed Job */

@@ -1,5 +1,6 @@
 import { Children, Fragment, isValidElement, useEffect, useState, type ComponentPropsWithoutRef, type ReactNode } from "react";
-import { BookOpenIcon, ChevronDownIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
+import { Chevron } from "./Chevron.js";
+import { BookOpenIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
 import { PixelArrow } from "./Brand.js";
 import { workspaceMetrics } from "./generated/workspace.js";
 
@@ -199,7 +200,7 @@ export function WorkspaceCourseOutline({ label = "课程目录", progress, expan
         if (expanded === undefined) setChoice(!shown);
         onExpandedChange?.(!shown);
       }}>
-      <ChevronDownIcon size={12} /><span>{label}</span>{progress}
+      <Chevron textStyle="Base" /><span>{label}</span>{progress}
     </button>;
   };
   return <div {...props} className={cx("bencher-course-outline", className)} data-expanded={open}>

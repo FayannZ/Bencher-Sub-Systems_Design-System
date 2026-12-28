@@ -3,6 +3,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 import { metrics, menuAlternateIcon, designPage, buttonSizes, buttonStateCss, alertIconSize, alertStrokeWidth, popconfirmIconSize } from "./component-metrics.mjs";
 import { bencherEffects } from "./surface-effects.mjs";
+import { bencherIconSizes, iconSizeCss } from "./icon-sizes.mjs";
 import { bencherSpacing, gridLength, spacingCss } from "./spacing.mjs";
 import { alertRadius, buttonRadius, libraryCss, fontStack, brandValue, cardValue, workspaceValue } from "./library.mjs";
 
@@ -251,6 +252,8 @@ writeFileSync(new URL("styles/tokens.css", root), [
   cssBlock('[data-bencher-theme="dark"]', changedInDark),
   "/* Figma spacing scale and semantic aliases. */",
   cssBlock(":root", [...spacingCss]),
+  "/* Figma Bencher · Icon Size */",
+  cssBlock(":root", [...iconSizeCss]),
   "/* Empty Image / Closed Job */",
   cssBlock(":root", Object.entries(closedJobSizes).flatMap(([size, dimensions]) =>
     Object.entries(dimensions).map(([axis, px]) => [`empty-closed-job-${size}-${axis}`, px + "px"]))),
@@ -263,6 +266,17 @@ writeFileSync(new URL("src/generated/closed-job.ts", root),
   "// Generated from Figma Empty Image / Closed Job variants.\n" +
   "export const closedJobImageSizes = " + JSON.stringify(closedJobSizes, null, 2) + " as const;\n" +
   "export const defaultClosedJobSize = " + JSON.stringify(closedJobDefault) + ";\n");
+writeFileSync(new URL("src/generated/icon-sizes.ts", root),
+  "// Generated from tokens/icon-sizes.json. Numeric lengths in CSS pixels.\n" +
+  "export const bencherIconSizes = " + JSON.stringify(bencherIconSizes, null, 2) + " as const;\n");
+const loading = JSON.parse(readFileSync(new URL("components/ant-empty.json", root), "utf8"))
+  .components.find(family => family.name === "Loading Image / Bencher");
+const loadingSizes = Object.fromEntries(loading.variants.map(v => [v.values.Size, [v.width, v.height]]));
+const loadingSvg = readFileSync(new URL("styles/loading/bencher-loading.svg", root)).toString("base64");
+writeFileSync(new URL("src/generated/loading-image.ts", root),
+  "// Generated from the Figma Loading Image variants and the motion-safe SVG.\n" +
+  "export const loadingImageSizes = " + JSON.stringify(loadingSizes, null, 2) + " as const;\n" +
+  'export const loadingImageUrl: string = "data:image/svg+xml;base64,' + loadingSvg + '";\n');
 const rail = Object.fromEntries(["expanded", "compact", "folded", "mobile"].map(k => [k, workspaceValue("rail/" + k)]));
 writeFileSync(new URL("src/generated/workspace.ts", root),
   "// Generated from tokens/workspace.json\nexport const workspaceMetrics = " +

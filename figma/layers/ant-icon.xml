@@ -10513,4 +10513,361 @@
       <text id="103:6253" name="Label/user-round-stethoscope" x="313" y="18047" width="138" height="13" />
     </frame>
   </section>
+  <frame id="535:1017" name="折叠与下拉箭头 · Chevron sizing" x="1616" y="0" width="1440" height="1366">
+    <frame id="535:1018" name="适用范围" x="64" y="64" width="1312" height="76">
+      <frame id="535:1019" name="标题" x="0" y="0" width="1312" height="40">
+        <text id="535:1020" name="折叠与下拉箭头" x="0" y="0" width="196" height="40" />
+        <text id="535:1021" name="Chevron sizing" x="212" y="6" width="143" height="28" />
+      </frame>
+      <text id="535:1022" name="先看箭头旁文字的字阶，再查箭头尺寸。选择框尾部沿用控件规格，标题折叠箭头跟随标题字阶。" x="0" y="48" width="860" height="28" />
+    </frame>
+    <frame id="535:1023" name="典型用法" x="64" y="172" width="1312" height="193">
+      <frame id="535:1024" name="按题目层级折叠" x="0" y="0" width="792" height="193">
+        <frame id="535:1025" name="全部题目" x="28" y="28" width="736" height="56">
+          <text id="535:1030" name="全部题目" x="0" y="10" width="104" height="36" />
+          <frame id="535:1031" name="留白" x="116" y="27.5" width="490" height="1" />
+          <text id="535:1032" name="H2" x="618" y="16" width="22" height="24" />
+          <text id="535:1033" name="20" x="652" y="14" width="24" height="28" />
+          <text id="535:1034" name="px" x="688" y="17" width="16" height="22" />
+          <instance id="535:1026" name="Chevron · H2 / Down" x="716" y="18" width="20" height="20" />
+        </frame>
+        <rectangle id="535:1035" name="分隔线" x="28" y="96" width="736" height="1" />
+        <frame id="535:1036" name="金融" x="28" y="109" width="736" height="56">
+          <text id="535:1041" name="金融" x="32" y="14" width="40" height="28" />
+          <frame id="535:1042" name="留白" x="84" y="27.5" width="526" height="1" />
+          <text id="535:1043" name="H3" x="622" y="16" width="22" height="24" />
+          <text id="535:1044" name="16" x="656" y="14" width="24" height="28" />
+          <text id="535:1045" name="px" x="692" y="17" width="16" height="22" />
+          <instance id="535:1037" name="Chevron · H3 / Right" x="720" y="20" width="16" height="16" />
+        </frame>
+      </frame>
+      <frame id="535:1046" name="选择框尾部" x="816" y="0" width="496" height="193">
+        <frame id="535:1047" name="下拉箭头" x="28" y="39.5" width="440" height="28">
+          <text id="535:1048" name="选择框" x="0" y="0" width="60" height="28" />
+          <text id="535:1049" name="Select" x="72" y="2" width="49" height="24" />
+          <frame id="535:1050" name="留白" x="133" y="13.5" width="243" height="1" />
+          <text id="535:1051" name="12" x="388" y="0" width="24" height="28" />
+          <text id="535:1052" name="px" x="424" y="3" width="16" height="22" />
+        </frame>
+        <instance id="535:1053" name="Select" x="28" y="83.5" width="440" height="32" />
+        <text id="535:1084" name="字号或控件高度变化时，尾部箭头保持原尺寸。" x="28" y="131.5" width="294" height="22" />
+      </frame>
+    </frame>
+    <frame id="535:1085" name="按字阶查找箭头" x="64" y="397" width="1312" height="749">
+      <frame id="535:1086" name="表头" x="0" y="0" width="1312" height="52">
+        <frame id="535:1087" name="字阶" x="0" y="14" width="172" height="24">
+          <text id="535:1088" name="字阶" x="16" y="0" width="32" height="24" />
+        </frame>
+        <frame id="535:1089" name="字号" x="172" y="14" width="128" height="24">
+          <text id="535:1090" name="字号" x="16" y="0" width="32" height="24" />
+        </frame>
+        <frame id="535:1091" name="箭头边长" x="300" y="14" width="164" height="24">
+          <text id="535:1092" name="箭头边长" x="16" y="0" width="64" height="24" />
+        </frame>
+        <frame id="535:1093" name="尺寸变量" x="464" y="14" width="284" height="24">
+          <text id="535:1094" name="尺寸变量" x="16" y="0" width="64" height="24" />
+        </frame>
+        <frame id="535:1095" name="搭配示例" x="748" y="14" width="332" height="24">
+          <text id="535:1096" name="搭配示例" x="16" y="0" width="64" height="24" />
+        </frame>
+        <frame id="535:1097" name="向下" x="1080" y="15" width="84" height="22">
+          <text id="535:1098" name="向下" x="38" y="0" width="28" height="22" />
+        </frame>
+        <frame id="535:1099" name="向右" x="1164" y="15" width="64" height="22">
+          <text id="535:1100" name="向右" x="18" y="0" width="28" height="22" />
+        </frame>
+        <frame id="535:1101" name="向上" x="1228" y="15" width="64" height="22">
+          <text id="535:1102" name="向上" x="18" y="0" width="28" height="22" />
+        </frame>
+      </frame>
+      <frame id="535:1103" name="字阶与方向" x="0" y="52" width="1312" height="696">
+        <frame id="535:1104" name="字阶映射" x="0" y="0" width="1080" height="696">
+          <frame id="535:1105" name="H0" x="0" y="12" width="1080" height="56">
+            <frame id="535:1106" name="H0" x="0" y="16" width="172" height="24">
+              <text id="535:1107" name="H0" x="16" y="0" width="22" height="24" />
+            </frame>
+            <frame id="535:1108" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1109" name="48" x="16" y="0" width="20" height="24" />
+              <text id="535:1110" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1111" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1112" name="32" x="16" y="0" width="20" height="24" />
+              <text id="535:1113" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1114" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1115" name="chevron/H0" x="16" y="0" width="89" height="24" />
+            </frame>
+            <frame id="535:1116" name="搭配示例" x="748" y="0" width="332" height="56">
+              <text id="535:1121" name="题库" x="16" y="0" width="96" height="56" />
+              <instance id="535:1117" name="Chevron · H0 / Down" x="120" y="12" width="32" height="32" />
+            </frame>
+          </frame>
+          <frame id="535:1122" name="H1" x="0" y="68" width="1080" height="56">
+            <frame id="535:1123" name="H1" x="0" y="16" width="172" height="24">
+              <text id="535:1124" name="H1" x="16" y="0" width="22" height="24" />
+            </frame>
+            <frame id="535:1125" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1126" name="28" x="16" y="0" width="20" height="24" />
+              <text id="535:1127" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1128" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1129" name="24" x="16" y="0" width="20" height="24" />
+              <text id="535:1130" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1131" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1132" name="chevron/H1" x="16" y="0" width="89" height="24" />
+            </frame>
+            <frame id="535:1133" name="搭配示例" x="748" y="8" width="332" height="40">
+              <text id="535:1138" name="题目列表" x="16" y="0" width="112" height="40" />
+              <instance id="535:1134" name="Chevron · H1 / Down" x="136" y="8" width="24" height="24" />
+            </frame>
+          </frame>
+          <frame id="535:1139" name="H2" x="0" y="124" width="1080" height="56">
+            <frame id="535:1140" name="H2" x="0" y="16" width="172" height="24">
+              <text id="535:1141" name="H2" x="16" y="0" width="22" height="24" />
+            </frame>
+            <frame id="535:1142" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1143" name="26" x="16" y="0" width="20" height="24" />
+              <text id="535:1144" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1145" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1146" name="20" x="16" y="0" width="20" height="24" />
+              <text id="535:1147" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1148" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1149" name="chevron/H2" x="16" y="0" width="89" height="24" />
+            </frame>
+            <frame id="535:1150" name="搭配示例" x="748" y="10" width="332" height="36">
+              <text id="535:1155" name="全部题目" x="16" y="0" width="104" height="36" />
+              <instance id="535:1151" name="Chevron · H2 / Down" x="128" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <frame id="535:1156" name="H3" x="0" y="180" width="1080" height="56">
+            <frame id="535:1157" name="H3" x="0" y="16" width="172" height="24">
+              <text id="535:1158" name="H3" x="16" y="0" width="22" height="24" />
+            </frame>
+            <frame id="535:1159" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1160" name="20" x="16" y="0" width="20" height="24" />
+              <text id="535:1161" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1162" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1163" name="16" x="16" y="0" width="20" height="24" />
+              <text id="535:1164" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1165" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1166" name="chevron/H3" x="16" y="0" width="89" height="24" />
+            </frame>
+            <frame id="535:1167" name="搭配示例" x="748" y="14" width="332" height="28">
+              <text id="535:1172" name="金融" x="16" y="0" width="40" height="28" />
+              <instance id="535:1168" name="Chevron · H3 / Down" x="64" y="6" width="16" height="16" />
+            </frame>
+          </frame>
+          <frame id="535:1173" name="Huge" x="0" y="236" width="1080" height="56">
+            <frame id="535:1174" name="Huge" x="0" y="16" width="172" height="24">
+              <text id="535:1175" name="Huge" x="16" y="0" width="41" height="24" />
+            </frame>
+            <frame id="535:1176" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1177" name="20" x="16" y="0" width="20" height="24" />
+              <text id="535:1178" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1179" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1180" name="16" x="16" y="0" width="20" height="24" />
+              <text id="535:1181" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1182" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1183" name="chevron/Huge" x="16" y="0" width="107" height="24" />
+            </frame>
+            <frame id="535:1184" name="搭配示例" x="748" y="14" width="332" height="28">
+              <text id="535:1189" name="评审记录" x="16" y="0" width="80" height="28" />
+              <instance id="535:1185" name="Chevron · Huge / Down" x="104" y="6" width="16" height="16" />
+            </frame>
+          </frame>
+          <frame id="535:1190" name="H4" x="0" y="292" width="1080" height="56">
+            <frame id="535:1191" name="H4" x="0" y="16" width="172" height="24">
+              <text id="535:1192" name="H4" x="16" y="0" width="22" height="24" />
+            </frame>
+            <frame id="535:1193" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1194" name="18" x="16" y="0" width="20" height="24" />
+              <text id="535:1195" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1196" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1197" name="16" x="16" y="0" width="20" height="24" />
+              <text id="535:1198" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1199" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1200" name="chevron/H4" x="16" y="0" width="89" height="24" />
+            </frame>
+            <frame id="535:1201" name="搭配示例" x="748" y="14" width="332" height="28">
+              <text id="535:1206" name="任务说明" x="16" y="0" width="72" height="28" />
+              <instance id="535:1202" name="Chevron · H4 / Down" x="96" y="6" width="16" height="16" />
+            </frame>
+          </frame>
+          <frame id="535:1207" name="Large" x="0" y="348" width="1080" height="56">
+            <frame id="535:1208" name="Large" x="0" y="16" width="172" height="24">
+              <text id="535:1209" name="Large" x="16" y="0" width="44" height="24" />
+            </frame>
+            <frame id="535:1210" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1211" name="16" x="16" y="0" width="20" height="24" />
+              <text id="535:1212" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1213" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1214" name="14" x="16" y="0" width="20" height="24" />
+              <text id="535:1215" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1216" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1217" name="chevron/Large" x="16" y="0" width="110" height="24" />
+            </frame>
+            <frame id="535:1218" name="搭配示例" x="748" y="16" width="332" height="24">
+              <text id="535:1223" name="基础信息" x="16" y="0" width="64" height="24" />
+              <instance id="535:1219" name="Chevron · Large / Down" x="88" y="5" width="14" height="14" />
+            </frame>
+          </frame>
+          <frame id="535:1224" name="Base" x="0" y="404" width="1080" height="56">
+            <frame id="535:1225" name="Base" x="0" y="16" width="172" height="24">
+              <text id="535:1226" name="Base" x="16" y="0" width="38" height="24" />
+            </frame>
+            <frame id="535:1227" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1228" name="14" x="16" y="0" width="20" height="24" />
+              <text id="535:1229" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1230" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1231" name="12" x="16" y="0" width="20" height="24" />
+              <text id="535:1232" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1233" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1234" name="chevron/Base" x="16" y="0" width="104" height="24" />
+            </frame>
+            <frame id="535:1235" name="搭配示例" x="748" y="17" width="332" height="22">
+              <text id="535:1240" name="更多条件" x="16" y="0" width="56" height="22" />
+              <instance id="535:1236" name="Chevron · Base / Down" x="80" y="5" width="12" height="12" />
+            </frame>
+          </frame>
+          <frame id="535:1241" name="Small" x="0" y="460" width="1080" height="56">
+            <frame id="535:1242" name="Small" x="0" y="16" width="172" height="24">
+              <text id="535:1243" name="Small" x="16" y="0" width="42" height="24" />
+            </frame>
+            <frame id="535:1244" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1245" name="12" x="16" y="0" width="20" height="24" />
+              <text id="535:1246" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1247" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1248" name="12" x="16" y="0" width="20" height="24" />
+              <text id="535:1249" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1250" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1251" name="chevron/Small" x="16" y="0" width="108" height="24" />
+            </frame>
+            <frame id="535:1252" name="搭配示例" x="748" y="18" width="332" height="20">
+              <text id="535:1257" name="查看详情" x="16" y="0" width="48" height="20" />
+              <instance id="535:1253" name="Chevron · Small / Down" x="72" y="4" width="12" height="12" />
+            </frame>
+          </frame>
+          <frame id="535:1258" name="XSmall" x="0" y="516" width="1080" height="56">
+            <frame id="535:1259" name="XSmall" x="0" y="16" width="172" height="24">
+              <text id="535:1260" name="XSmall" x="16" y="0" width="53" height="24" />
+            </frame>
+            <frame id="535:1261" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1262" name="11" x="16" y="0" width="20" height="24" />
+              <text id="535:1263" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1264" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1265" name="12" x="16" y="0" width="20" height="24" />
+              <text id="535:1266" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1267" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1268" name="chevron/XSmall" x="16" y="0" width="118" height="24" />
+            </frame>
+            <frame id="535:1269" name="搭配示例" x="748" y="19" width="332" height="18">
+              <text id="535:1274" name="辅助说明" x="16" y="0" width="44" height="18" />
+              <instance id="535:1270" name="Chevron · XSmall / Down" x="68" y="3" width="12" height="12" />
+            </frame>
+          </frame>
+          <frame id="535:1275" name="XXSmall" x="0" y="572" width="1080" height="56">
+            <frame id="535:1276" name="XXSmall" x="0" y="16" width="172" height="24">
+              <text id="535:1277" name="XXSmall" x="16" y="0" width="63" height="24" />
+            </frame>
+            <frame id="535:1278" name="字号" x="172" y="16" width="128" height="24">
+              <text id="535:1279" name="10" x="16" y="0" width="20" height="24" />
+              <text id="535:1280" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1281" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1282" name="12" x="16" y="0" width="20" height="24" />
+              <text id="535:1283" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1284" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1285" name="chevron/XXSmall" x="16" y="0" width="128" height="24" />
+            </frame>
+            <frame id="535:1286" name="搭配示例" x="748" y="20.5" width="332" height="15">
+              <text id="535:1291" name="补充信息" x="16" y="0" width="40" height="15" />
+              <instance id="535:1287" name="Chevron · XXSmall / Down" x="64" y="1.5" width="12" height="12" />
+            </frame>
+          </frame>
+          <frame id="535:1292" name="Select" x="0" y="628" width="1080" height="56">
+            <frame id="535:1293" name="Select" x="0" y="16" width="172" height="24">
+              <text id="535:1294" name="Select" x="16" y="0" width="49" height="24" />
+            </frame>
+            <frame id="535:1295" name="字号" x="172" y="17" width="128" height="22">
+              <text id="535:1296" name="控件固定" x="16" y="0" width="56" height="22" />
+            </frame>
+            <frame id="535:1297" name="箭头边长" x="300" y="16" width="164" height="24">
+              <text id="535:1298" name="12" x="16" y="0" width="20" height="24" />
+              <text id="535:1299" name="px" x="44" y="1" width="16" height="22" />
+            </frame>
+            <frame id="535:1300" name="变量" x="464" y="16" width="284" height="24">
+              <text id="535:1301" name="chevron/Select" x="16" y="0" width="115" height="24" />
+            </frame>
+            <frame id="535:1302" name="搭配示例" x="748" y="17" width="332" height="22">
+              <text id="535:1307" name="全部状态" x="16" y="0" width="56" height="22" />
+              <instance id="535:1303" name="Chevron · Select / Down" x="80" y="5" width="12" height="12" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="534:1113" name="Chevron / By type" x="1080" y="0" width="232" height="696">
+          <symbol id="534:978" name="Text style=H0, Direction=Down" x="36" y="24" width="32" height="32" />
+          <symbol id="534:983" name="Text style=H0, Direction=Right" x="100" y="24" width="32" height="32" />
+          <symbol id="534:988" name="Text style=H0, Direction=Up" x="164" y="24" width="32" height="32" />
+          <symbol id="534:991" name="Text style=H1, Direction=Down" x="40" y="84" width="24" height="24" />
+          <symbol id="534:995" name="Text style=H1, Direction=Right" x="104" y="84" width="24" height="24" />
+          <symbol id="534:999" name="Text style=H1, Direction=Up" x="168" y="84" width="24" height="24" />
+          <symbol id="534:1002" name="Text style=H2, Direction=Down" x="42" y="142" width="20" height="20" />
+          <symbol id="534:1006" name="Text style=H2, Direction=Right" x="106" y="142" width="20" height="20" />
+          <symbol id="534:1010" name="Text style=H2, Direction=Up" x="170" y="142" width="20" height="20" />
+          <symbol id="534:1013" name="Text style=H3, Direction=Down" x="44" y="200" width="16" height="16" />
+          <symbol id="534:1017" name="Text style=H3, Direction=Right" x="108" y="200" width="16" height="16" />
+          <symbol id="534:1021" name="Text style=H3, Direction=Up" x="172" y="200" width="16" height="16" />
+          <symbol id="534:1024" name="Text style=Huge, Direction=Down" x="44" y="256" width="16" height="16" />
+          <symbol id="534:1028" name="Text style=Huge, Direction=Right" x="108" y="256" width="16" height="16" />
+          <symbol id="534:1032" name="Text style=Huge, Direction=Up" x="172" y="256" width="16" height="16" />
+          <symbol id="534:1035" name="Text style=H4, Direction=Down" x="44" y="312" width="16" height="16" />
+          <symbol id="534:1039" name="Text style=H4, Direction=Right" x="108" y="312" width="16" height="16" />
+          <symbol id="534:1043" name="Text style=H4, Direction=Up" x="172" y="312" width="16" height="16" />
+          <symbol id="534:1046" name="Text style=Large, Direction=Down" x="45" y="369" width="14" height="14" />
+          <symbol id="534:1050" name="Text style=Large, Direction=Right" x="109" y="369" width="14" height="14" />
+          <symbol id="534:1054" name="Text style=Large, Direction=Up" x="173" y="369" width="14" height="14" />
+          <symbol id="534:1057" name="Text style=Base, Direction=Down" x="46" y="426" width="12" height="12" />
+          <symbol id="534:1061" name="Text style=Base, Direction=Right" x="110" y="426" width="12" height="12" />
+          <symbol id="534:1065" name="Text style=Base, Direction=Up" x="174" y="426" width="12" height="12" />
+          <symbol id="534:1068" name="Text style=Small, Direction=Down" x="46" y="482" width="12" height="12" />
+          <symbol id="534:1072" name="Text style=Small, Direction=Right" x="110" y="482" width="12" height="12" />
+          <symbol id="534:1076" name="Text style=Small, Direction=Up" x="174" y="482" width="12" height="12" />
+          <symbol id="534:1079" name="Text style=XSmall, Direction=Down" x="46" y="538" width="12" height="12" />
+          <symbol id="534:1083" name="Text style=XSmall, Direction=Right" x="110" y="538" width="12" height="12" />
+          <symbol id="534:1087" name="Text style=XSmall, Direction=Up" x="174" y="538" width="12" height="12" />
+          <symbol id="534:1090" name="Text style=XXSmall, Direction=Down" x="46" y="594" width="12" height="12" />
+          <symbol id="534:1094" name="Text style=XXSmall, Direction=Right" x="110" y="594" width="12" height="12" />
+          <symbol id="534:1098" name="Text style=XXSmall, Direction=Up" x="174" y="594" width="12" height="12" />
+          <symbol id="534:1101" name="Text style=Select, Direction=Down" x="46" y="650" width="12" height="12" />
+          <symbol id="534:1106" name="Text style=Select, Direction=Right" x="110" y="650" width="12" height="12" />
+          <symbol id="534:1110" name="Text style=Select, Direction=Up" x="174" y="650" width="12" height="12" />
+        </frame>
+      </frame>
+      <rectangle id="535:1308" name="分隔线" x="0" y="748" width="1312" height="1" />
+    </frame>
+    <frame id="535:1309" name="实施规则" x="64" y="1178" width="1312" height="124">
+      <text id="535:1310" name="交互与对齐" x="0" y="0" width="100" height="28" />
+      <text id="535:1311" name="折叠面板收起时向右，展开时向下。下拉菜单关闭时向下，打开时可转向上。方向切换不改变尺寸。" x="0" y="36" width="704" height="24" />
+      <text id="535:1312" name="标题文字在左，折叠或展开箭头在右。箭头与文字首行垂直居中，整行标题均可点击。尺寸按图标外框边长计算。" x="0" y="68" width="800" height="24" />
+      <text id="535:1313" name="优先使用字阶变量。同一层级不随选中、悬停或加粗改变尺寸。图标按钮、品牌标志和插图沿用各自规范。" x="0" y="100" width="752" height="24" />
+    </frame>
+  </frame>
 </canvas>

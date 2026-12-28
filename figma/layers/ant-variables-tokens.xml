@@ -31806,8 +31806,8 @@
         <frame id="454:178586" name="grid/margin" x="16" y="16" width="270" height="24">
           <text id="454:178587" name="grid/margin" x="0" y="0" width="89" height="24" />
         </frame>
-        <frame id="454:178588" name="24" x="302" y="16" width="112" height="24">
-          <text id="454:178589" name="24" x="0" y="0" width="20" height="24" />
+        <frame id="454:178588" name="32" x="302" y="16" width="112" height="24">
+          <text id="454:178589" name="32" x="0" y="0" width="20" height="24" />
         </frame>
         <frame id="454:178590" name="主框左右内边距" x="430" y="16" width="326" height="24">
           <text id="454:178591" name="主框左右内边距" x="0" y="0" width="112" height="24" />
@@ -31834,6 +31834,326 @@
     <frame id="454:178603" name="关联规范" x="56" y="480" width="1328" height="24">
       <text id="454:178604" name="间距与内边距的单位为像素。" x="0" y="0" width="208" height="24" />
       <text id="454:178605" name="查看布局页的主框示例与筛选行主组件" x="232" y="0" width="272" height="24" />
+    </frame>
+  </frame>
+  <frame id="535:1671" name="Bencher · Icon Size  /  图标尺寸" x="15120" y="0" width="1440" height="1092">
+    <frame id="535:1672" name="图标尺寸" x="64" y="64" width="1312" height="72">
+      <frame id="535:1673" name="标题" x="0" y="0" width="1312" height="40">
+        <text id="535:1674" name="图标尺寸" x="0" y="0" width="112" height="40" />
+        <text id="535:1675" name="Bencher · Icon Size" x="128" y="6" width="183" height="28" />
+      </frame>
+      <text id="535:1676" name="下拉与折叠箭头按相邻文字的字阶取值。选择框使用独立变量。尺寸单位为像素，宽高相同。" x="0" y="48" width="656" height="24" />
+    </frame>
+    <frame id="535:1677" name="基础尺寸" x="64" y="164" width="1312" height="116">
+      <text id="535:1678" name="基础尺寸" x="0" y="0" width="80" height="28" />
+      <frame id="535:1679" name="图标外框边长" x="0" y="40" width="1312" height="76">
+        <frame id="535:1680" name="size/12" x="0" y="12" width="119" height="52">
+          <text id="535:1681" name="12" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1682" name="size/12" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1683" name="size/14" x="119" y="12" width="119" height="52">
+          <text id="535:1684" name="14" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1685" name="size/14" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1686" name="size/16" x="238" y="12" width="119" height="52">
+          <text id="535:1687" name="16" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1688" name="size/16" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1689" name="size/18" x="357" y="12" width="119" height="52">
+          <text id="535:1690" name="18" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1691" name="size/18" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1692" name="size/20" x="476" y="12" width="119" height="52">
+          <text id="535:1693" name="20" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1694" name="size/20" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1695" name="size/22" x="595" y="12" width="119" height="52">
+          <text id="535:1696" name="22" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1697" name="size/22" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1698" name="size/24" x="714" y="12" width="119" height="52">
+          <text id="535:1699" name="24" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1700" name="size/24" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1701" name="size/28" x="833" y="12" width="119" height="52">
+          <text id="535:1702" name="28" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1703" name="size/28" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1704" name="size/32" x="952" y="12" width="119" height="52">
+          <text id="535:1705" name="32" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1706" name="size/32" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1707" name="size/36" x="1071" y="12" width="119" height="52">
+          <text id="535:1708" name="36" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1709" name="size/36" x="38.5" y="32" width="42" height="20" />
+        </frame>
+        <frame id="535:1710" name="size/48" x="1190" y="12" width="119" height="52">
+          <text id="535:1711" name="48" x="47.5" y="0" width="24" height="28" />
+          <text id="535:1712" name="size/48" x="38.5" y="32" width="42" height="20" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="535:1713" name="箭头尺寸变量" x="64" y="308" width="1312" height="636">
+      <frame id="535:1714" name="索引表头" x="0" y="0" width="1312" height="48">
+        <frame id="535:1715" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1716" name="对应字阶" x="16" y="0" width="64" height="24" />
+        </frame>
+        <frame id="535:1717" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1718" name="语义变量" x="16" y="0" width="64" height="24" />
+        </frame>
+        <frame id="535:1719" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1720" name="引用来源" x="16" y="0" width="64" height="24" />
+        </frame>
+        <frame id="535:1721" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1722" name="边长" x="16" y="0" width="32" height="24" />
+        </frame>
+        <frame id="535:1723" name="代码变量名" x="818" y="12" width="494" height="24">
+          <text id="535:1724" name="代码变量名" x="16" y="0" width="80" height="24" />
+        </frame>
+      </frame>
+      <frame id="535:1725" name="chevron/H0" x="0" y="48" width="1312" height="48">
+        <frame id="535:1726" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1727" name="H0" x="16" y="0" width="22" height="24" />
+          <text id="535:1728" name="48" x="46" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1729" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1730" name="chevron/H0" x="16" y="0" width="89" height="24" />
+        </frame>
+        <frame id="535:1731" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1732" name="size/32" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1733" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1734" name="32" x="16" y="0" width="20" height="24" />
+          <text id="535:1735" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1736" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1737" name="var(--ws-icon-chevron-h0)" x="16" y="0" width="180" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1738" name="分隔线" x="0" y="96" width="1312" height="1" />
+      <frame id="535:1739" name="chevron/H1" x="0" y="97" width="1312" height="48">
+        <frame id="535:1740" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1741" name="H1" x="16" y="0" width="22" height="24" />
+          <text id="535:1742" name="28" x="46" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1743" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1744" name="chevron/H1" x="16" y="0" width="89" height="24" />
+        </frame>
+        <frame id="535:1745" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1746" name="size/24" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1747" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1748" name="24" x="16" y="0" width="20" height="24" />
+          <text id="535:1749" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1750" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1751" name="var(--ws-icon-chevron-h1)" x="16" y="0" width="180" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1752" name="分隔线" x="0" y="145" width="1312" height="1" />
+      <frame id="535:1753" name="chevron/H2" x="0" y="146" width="1312" height="48">
+        <frame id="535:1754" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1755" name="H2" x="16" y="0" width="22" height="24" />
+          <text id="535:1756" name="26" x="46" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1757" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1758" name="chevron/H2" x="16" y="0" width="89" height="24" />
+        </frame>
+        <frame id="535:1759" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1760" name="size/20" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1761" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1762" name="20" x="16" y="0" width="20" height="24" />
+          <text id="535:1763" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1764" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1765" name="var(--ws-icon-chevron-h2)" x="16" y="0" width="180" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1766" name="分隔线" x="0" y="194" width="1312" height="1" />
+      <frame id="535:1767" name="chevron/H3" x="0" y="195" width="1312" height="48">
+        <frame id="535:1768" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1769" name="H3" x="16" y="0" width="22" height="24" />
+          <text id="535:1770" name="20" x="46" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1771" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1772" name="chevron/H3" x="16" y="0" width="89" height="24" />
+        </frame>
+        <frame id="535:1773" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1774" name="size/16" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1775" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1776" name="16" x="16" y="0" width="20" height="24" />
+          <text id="535:1777" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1778" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1779" name="var(--ws-icon-chevron-h3)" x="16" y="0" width="180" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1780" name="分隔线" x="0" y="243" width="1312" height="1" />
+      <frame id="535:1781" name="chevron/Huge" x="0" y="244" width="1312" height="48">
+        <frame id="535:1782" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1783" name="Huge" x="16" y="0" width="41" height="24" />
+          <text id="535:1784" name="20" x="65" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1785" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1786" name="chevron/Huge" x="16" y="0" width="107" height="24" />
+        </frame>
+        <frame id="535:1787" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1788" name="size/16" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1789" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1790" name="16" x="16" y="0" width="20" height="24" />
+          <text id="535:1791" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1792" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1793" name="var(--ws-icon-chevron-huge)" x="16" y="0" width="196" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1794" name="分隔线" x="0" y="292" width="1312" height="1" />
+      <frame id="535:1795" name="chevron/H4" x="0" y="293" width="1312" height="48">
+        <frame id="535:1796" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1797" name="H4" x="16" y="0" width="22" height="24" />
+          <text id="535:1798" name="18" x="46" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1799" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1800" name="chevron/H4" x="16" y="0" width="89" height="24" />
+        </frame>
+        <frame id="535:1801" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1802" name="size/16" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1803" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1804" name="16" x="16" y="0" width="20" height="24" />
+          <text id="535:1805" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1806" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1807" name="var(--ws-icon-chevron-h4)" x="16" y="0" width="180" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1808" name="分隔线" x="0" y="341" width="1312" height="1" />
+      <frame id="535:1809" name="chevron/Large" x="0" y="342" width="1312" height="48">
+        <frame id="535:1810" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1811" name="Large" x="16" y="0" width="44" height="24" />
+          <text id="535:1812" name="16" x="68" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1813" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1814" name="chevron/Large" x="16" y="0" width="110" height="24" />
+        </frame>
+        <frame id="535:1815" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1816" name="size/14" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1817" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1818" name="14" x="16" y="0" width="20" height="24" />
+          <text id="535:1819" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1820" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1821" name="var(--ws-icon-chevron-large)" x="16" y="0" width="196" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1822" name="分隔线" x="0" y="390" width="1312" height="1" />
+      <frame id="535:1823" name="chevron/Base" x="0" y="391" width="1312" height="48">
+        <frame id="535:1824" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1825" name="Base" x="16" y="0" width="38" height="24" />
+          <text id="535:1826" name="14" x="62" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1827" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1828" name="chevron/Base" x="16" y="0" width="104" height="24" />
+        </frame>
+        <frame id="535:1829" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1830" name="size/12" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1831" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1832" name="12" x="16" y="0" width="20" height="24" />
+          <text id="535:1833" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1834" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1835" name="var(--ws-icon-chevron-base)" x="16" y="0" width="195" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1836" name="分隔线" x="0" y="439" width="1312" height="1" />
+      <frame id="535:1837" name="chevron/Small" x="0" y="440" width="1312" height="48">
+        <frame id="535:1838" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1839" name="Small" x="16" y="0" width="42" height="24" />
+          <text id="535:1840" name="12" x="66" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1841" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1842" name="chevron/Small" x="16" y="0" width="108" height="24" />
+        </frame>
+        <frame id="535:1843" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1844" name="size/12" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1845" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1846" name="12" x="16" y="0" width="20" height="24" />
+          <text id="535:1847" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1848" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1849" name="var(--ws-icon-chevron-small)" x="16" y="0" width="197" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1850" name="分隔线" x="0" y="488" width="1312" height="1" />
+      <frame id="535:1851" name="chevron/XSmall" x="0" y="489" width="1312" height="48">
+        <frame id="535:1852" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1853" name="XSmall" x="16" y="0" width="53" height="24" />
+          <text id="535:1854" name="11" x="77" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1855" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1856" name="chevron/XSmall" x="16" y="0" width="118" height="24" />
+        </frame>
+        <frame id="535:1857" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1858" name="size/12" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1859" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1860" name="12" x="16" y="0" width="20" height="24" />
+          <text id="535:1861" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1862" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1863" name="var(--ws-icon-chevron-xsmall)" x="16" y="0" width="204" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1864" name="分隔线" x="0" y="537" width="1312" height="1" />
+      <frame id="535:1865" name="chevron/XXSmall" x="0" y="538" width="1312" height="48">
+        <frame id="535:1866" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1867" name="XXSmall" x="16" y="0" width="63" height="24" />
+          <text id="535:1868" name="10" x="87" y="1" width="17" height="22" />
+        </frame>
+        <frame id="535:1869" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1870" name="chevron/XXSmall" x="16" y="0" width="128" height="24" />
+        </frame>
+        <frame id="535:1871" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1872" name="size/12" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1873" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1874" name="12" x="16" y="0" width="20" height="24" />
+          <text id="535:1875" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1876" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1877" name="var(--ws-icon-chevron-xxsmall)" x="16" y="0" width="212" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1878" name="分隔线" x="0" y="586" width="1312" height="1" />
+      <frame id="535:1879" name="chevron/Select" x="0" y="587" width="1312" height="48">
+        <frame id="535:1880" name="对应字阶" x="0" y="12" width="216" height="24">
+          <text id="535:1881" name="Select" x="16" y="0" width="49" height="24" />
+        </frame>
+        <frame id="535:1882" name="语义变量" x="216" y="12" width="266" height="24">
+          <text id="535:1883" name="chevron/Select" x="16" y="0" width="115" height="24" />
+        </frame>
+        <frame id="535:1884" name="引用来源" x="482" y="12" width="188" height="24">
+          <text id="535:1885" name="size/12" x="16" y="0" width="55" height="24" />
+        </frame>
+        <frame id="535:1886" name="边长" x="670" y="12" width="148" height="24">
+          <text id="535:1887" name="12" x="16" y="0" width="20" height="24" />
+          <text id="535:1888" name="px" x="44" y="1" width="16" height="22" />
+        </frame>
+        <frame id="535:1889" name="代码变量名" x="818" y="13" width="494" height="22">
+          <text id="535:1890" name="var(--ws-icon-chevron-select)" x="16" y="0" width="203" height="22" />
+        </frame>
+      </frame>
+      <rectangle id="535:1891" name="分隔线" x="0" y="635" width="1312" height="1" />
+    </frame>
+    <frame id="535:1892" name="取值约定" x="64" y="972" width="1312" height="56">
+      <text id="535:1893" name="折叠标题文字在左，箭头在右。箭头尺寸按字阶取值，未指定字阶时沿用正文档。代码变量名供项目接入时使用。" x="0" y="0" width="800" height="24" />
+      <text id="535:1894" name="查看图标页的字阶示例与箭头组件" x="0" y="32" width="240" height="24" />
     </frame>
   </frame>
 </canvas>
