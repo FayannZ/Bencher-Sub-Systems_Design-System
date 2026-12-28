@@ -466,7 +466,7 @@
 <text fill="black" fill-opacity="0.88" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="3064" y="291.091">UNDO</tspan></text>
 </g>
 <g clip-path="url(#clip111_2_75724)">
-<g filter="url(#filter2_d_2_75724)">
+<g>
 <path d="M3057 329C3057 325.686 3059.69 323 3063 323H3112C3115.31 323 3118 325.686 3118 329V341C3118 344.314 3115.31 347 3112 347H3063C3059.69 347 3057 344.314 3057 341V329Z" fill="#1769FF" shape-rendering="crispEdges"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="3064" y="340.091">Accept</tspan></text>
 </g>
@@ -501,15 +501,6 @@
 <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
 <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.5 0"/>
 <feBlend mode="normal" in2="shape" result="effect1_innerShadow_2_75724"/>
-</filter>
-<filter id="filter2_d_2_75724" x="3057" y="323" width="61" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="2"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0.0196078 0 0 0 0 0.568627 0 0 0 0 1 0 0 0 0.1 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2_75724"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2_75724" result="shape"/>
 </filter>
 <filter id="filter3_i_2_75724" x="3057" y="404" width="104" height="24" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>

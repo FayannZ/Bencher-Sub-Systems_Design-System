@@ -87,8 +87,10 @@ export function generateNativeIconStyles({ root, paths, aliases }) {
       const front = firstPrimary < 0 ? layers.findIndex(n => n.tag === "path") : firstPrimary;
       const back = layers.findIndex(n => n.attrs?.fill === secondary);
       if (layers[front]?.tag !== "path") continue;
-      const box = rect + "visibility:visible;mask-origin:fill-box;mask-clip:fill-box;mask-position:center;mask-size:100% 100%;mask-repeat:no-repeat;";
-      rules.push(selector + " > :not(title):not(desc){visibility:hidden}");
+      const box = rect + "visibility:inherit;mask-origin:fill-box;mask-clip:fill-box;mask-position:center;mask-size:100% 100%;mask-repeat:no-repeat;";
+      // Preserve visibility through the real SVG ancestry, including grouped paths.
+      // Only siblings of the mask paths are suppressed.
+      rules.push(selector + entry.scope + " > :not(title):not(desc){visibility:hidden}");
       rules.push(selector + entry.scope + " > path:nth-child(" + (front + 1) + "){" + box + "mask-image:" + mask.front + "}");
       if (fmt === "filled" && alertStatus.has(name)) {
         const detail = aliases["role/status." + alertStatus.get(name) + ".detail"];

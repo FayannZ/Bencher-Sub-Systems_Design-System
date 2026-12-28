@@ -67,7 +67,7 @@
   --ws-line-height-h4: 1.5555555555555556;
   --ws-shadow-elevated: 0px 9px 28px 8px rgba(0, 0, 0, 0.05), 0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 6px 16px 0px rgba(0, 0, 0, 0.08);
   --ws-shadow-button: 0 2px 0 rgba(0,0,0,0.02);
-  --ws-shadow-button-primary: 0 2px 0 rgba(5,145,255,0.1);
+  --ws-shadow-button-primary: none;
   --ws-shadow-button-danger: 0 2px 0 rgba(255,38,5,0.06);
   --ws-table-header-bg: #e9edf3;
   --ws-table-header-sort-hover-bg: #dfe6ef;

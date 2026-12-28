@@ -226,9 +226,13 @@ AntD 的 `Row` 和 `Col` 始终按 24 个逻辑单位划分。[Grid 预设](toke
 | `--ws-space-4`、`--ws-radius` | 通用间距和圆角 |
 | `--ws-button-only-icon-size-sm`、`--ws-button-only-icon-size`、`--ws-button-only-icon-size-lg` | 默认纯图标按钮的图标尺寸，依次为 14、16、18 px |
 | `--ws-control-height-sm`、`--ws-control-height` | 小号和常规控件高度 |
-| `--ws-shadow-elevated`、`--ws-shadow-button-primary` | 浮层和主按钮阴影 |
+| `--ws-shadow-elevated`、`--ws-shadow-button-primary` | 浮层阴影、主按钮投影（浅深色均为 `none`） |
 | `--ws-shadow-medium` | 随明暗模式切换的双层阴影，可直接赋给 `box-shadow` |
 | `--ws-blur-small`、`--ws-blur-small-fill` | 半透明蒙层的 `backdrop-filter` 和 `background-color` |
+
+主按钮的实心、描边、虚线等形态均无投影。`Button/primaryShadow` 同时生成公共变量与两套主题的 `Button.primaryShadow`。普通按钮、危险按钮、键盘焦点提示单独管理。内部主操作（例如 Modal 确认按钮）随外层 DS 主题生效。
+
+标签栏宽度足够时，更多按钮及其 SVG 路径一起隐藏。只有标签溢出时才显示更多入口。原生图标替换由 `scripts/generate-native-icon-styles.mjs` 生成，路径继承实际父级的显隐。升级时同时更新组件包、主题与 `styles.css`，移除为规避该问题添加的局部省略号隐藏规则。
 
 默认使用亮色。暗色时向 `ConfigProvider` 传入同一主题入口导出的 `bencherDarkTheme`，同时在 `<html>` 设置 `data-bencher-theme="dark"`，使自定义 CSS 和弹层使用一致的模式。标志使用的品牌蓝 `--bencher-identity-blue` 固定为 `#1769FF`。`--bencher-colorPrimaryBase`、`--ws-color-primary` 和 AntD 的 `colorPrimary` 在亮色下为 `#1769FF`，暗色下为 `#8BB4FF`。实心主色上的文字和图标用 `--ws-color-on-primary`，亮色为 `#FFFFFF`，暗色为 `#101826`。组件选中态和焦点边框引用主色，悬停、按下和浅色背景沿用各自的状态变量。[全部公共变量](styles/tokens.css)
 

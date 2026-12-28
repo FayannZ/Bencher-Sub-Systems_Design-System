@@ -41,6 +41,10 @@ const SlottedButton = forwardRef(function Button({ startIcon, endIcon, icon, chi
             const controlHeight = `var(--${prefix}-control-height${cssSuffix}, ${baseline.height}px)`;
             const side = iconPlacement === "end" ? "end" : "start";
             const root = {
+                // Keep the standalone component in sync even outside a DS ConfigProvider.
+                ...(info.props.color === "primary" && theme?.components?.Button?.primaryShadow == null && {
+                    [`--${prefix}-button-primary-shadow`]: "var(--ws-shadow-button-primary, none)",
+                }),
                 "--bencher-cjk-weight": scale === "large" ? "var(--bencher-Button-fontWeightLGChinese)" : "inherit",
                 "--bencher-label-icon": baseline.label + "px",
                 "--bencher-icon-size": only ? "var(" + tokenVar + ")" : "var(--bencher-state-" + side + ", var(--bencher-label-icon))",

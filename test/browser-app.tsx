@@ -202,6 +202,18 @@ function App() {
   }
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
+  if (location.search === "?visibility") {
+    return <>
+      <Button type="primary" id="standalone">Button</Button>
+      <ConfigProvider prefixCls={dark ? "wt" : "ant"} theme={dark ? bencherDarkTheme : bencherTheme}>
+        <div id="responsive" style={{ width: 560 }}>
+          <Tabs items={["待审阅", "处理中", "已完成", "已关闭"].map((title, i) => ({
+            key: String(i), label: <span className="review">{title} <NumericText>{18 - i}</NumericText></span>,
+          }))} />
+        </div>
+      </ConfigProvider>
+    </>;
+  }
   if (location.search === "?confirm") {
     return <ConfigProvider prefixCls="wt" theme={dark ? bencherDarkTheme : bencherTheme}>
       <ConfirmExample />

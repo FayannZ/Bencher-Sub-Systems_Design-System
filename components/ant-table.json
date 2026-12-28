@@ -14723,37 +14723,6 @@
       "topRightRadius": 6,
       "bottomLeftRadius": 6,
       "bottomRightRadius": 6,
-      "effects": [
-        {
-          "type": "DROP_SHADOW",
-          "visible": true,
-          "radius": 0,
-          "boundVariables": {
-            "color": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:4f40f9b349b6f39895abee4b79549297b5d0ce7a/4213:23"
-            },
-            "offsetY": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:fd29237e8a00e557d9ae29fba759d291600cb825/508:2628"
-            }
-          },
-          "color": {
-            "r": 0.019607843831181526,
-            "g": 0.5686274766921997,
-            "b": 1,
-            "a": 0.10000000149011612
-          },
-          "offset": {
-            "x": 0,
-            "y": 2
-          },
-          "spread": 0,
-          "blendMode": "NORMAL",
-          "showShadowBehindNode": false
-        }
-      ],
-      "effectStyleId": "S:83ae2a5c59c70c1f66d4e0cacc412a33ca69e9c7,4213:22",
       "boundVariables": {
         "itemSpacing": {
           "type": "VARIABLE_ALIAS",
@@ -14813,16 +14782,6 @@
           {
             "type": "VARIABLE_ALIAS",
             "id": "VariableID:1babf972df541804a31f11a5acca0792df450c7f/4214:179"
-          }
-        ],
-        "effects": [
-          {
-            "type": "VARIABLE_ALIAS",
-            "id": "VariableID:4f40f9b349b6f39895abee4b79549297b5d0ce7a/4213:23"
-          },
-          {
-            "type": "VARIABLE_ALIAS",
-            "id": "VariableID:fd29237e8a00e557d9ae29fba759d291600cb825/508:2628"
           }
         ]
       }

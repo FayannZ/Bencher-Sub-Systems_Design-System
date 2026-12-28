@@ -1,3 +1,4 @@
+import { checkVisibility } from "./visibility-browser.mjs";
 import { checkNavigation } from "./navbar-browser.mjs";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
@@ -70,6 +71,7 @@ try {
     bundle: true, minify: true, loader: { ".woff2": "file", ".ttf": "file" }, outfile: join(dir, "app.js"), define: { "process.env.NODE_ENV": '"production"' } });
   writeFileSync(join(dir, "index.html"), '<!doctype html><link rel="stylesheet" href="app.css"><div id="root"></div><script src="app.js"></script>');
   browser = await chromium.launch({ executablePath: process.env.CHROMIUM_EXECUTABLE_PATH });
+  await checkVisibility(browser, pathToFileURL(join(dir, "index.html")).href);
   await checkNavigation(browser, pathToFileURL(join(dir, "index.html")).href);
   for (const mode of ["light", "dark"]) {
     const page = await browser.newPage();
@@ -233,7 +235,7 @@ try {
       const icons = [...node.querySelectorAll("[data-bencher-icon]")].map(n => n.getBoundingClientRect());
       const { width, height } = node.getBoundingClientRect();
       const r = parseFloat(getComputedStyle(node).borderTopLeftRadius);
-      const metrics = { id: node.dataset.id, slots: icons.map(icon => icon.width), height,
+      const metrics = { id: node.dataset.id, shadow: getComputedStyle(node).boxShadow, slots: icons.map(icon => icon.width), height,
         radius: r >= height / 2 ? "full" : r };
       if (!node.textContent) return { ...metrics, width };
       const text = document.createTreeWalker(node, NodeFilter.SHOW_TEXT).nextNode();
@@ -243,10 +245,28 @@ try {
       const gaps = [label.left - icons[0].right, icons[1].left - label.right].map(Math.round);
       return { ...metrics, font: parseFloat(getComputedStyle(node).fontSize), gaps };
     }));
+    // Check the same real controls with a hidden ancestor. A hidden button can
+    // still paint a child path even when the button itself has no visible box.
+    const internal = page.locator(".ant-modal .ant-btn-color-primary, #brand-primary .ant-btn-primary");
+    assert.ok(await internal.count() >= 2);
+    assert.ok(await internal.evaluateAll(nodes => nodes.every(n => getComputedStyle(n).boxShadow === "none")));
+    const leaked = await page.evaluate(() => {
+      const prev = document.body.style.visibility;
+      document.body.style.visibility = "hidden";
+      const leaks = [...document.querySelectorAll("svg[data-icon] path")].filter(path =>
+        getComputedStyle(path.parentElement).visibility === "hidden" && getComputedStyle(path).visibility === "visible");
+      document.body.style.visibility = prev;
+      return leaks.map(path => path.closest("svg").dataset.icon);
+    });
+    assert.deepEqual(leaked, []);
     const mismatches = [];
     assert.equal(actual.length, variants.length);
     for (let i = 0; i < actual.length; i++) {
-      const { id, ...measured } = actual[i];
+      const { id, shadow, ...measured } = actual[i];
+      if (variants[i].color === "primary") {
+        assert.equal(shadow, "none", id + " primary shadow");
+        assert.deepEqual(buttons.styles[buttons.nodes.get(id).style].effects ?? [], [], id);
+      }
       const expected = variants[i].expected;
       assert.equal(id, variants[i].id);
       if (JSON.stringify(measured) !== JSON.stringify(expected)) mismatches.push({id, measured, expected});

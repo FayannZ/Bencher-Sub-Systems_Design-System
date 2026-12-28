@@ -755,12 +755,12 @@
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="1146.9" y="327.31">AI </tspan></text>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="14" letter-spacing="0em"><tspan x="1164" y="327.31">&#x7684;&#x771f;&#x5b9e;&#x4efb;&#x52a1;&#x3002;&#10;</tspan><tspan x="1052" y="351.31">&#x9009;&#x62e9;&#x4e0e;&#x4f60;&#x4e13;&#x4e1a;&#x9886;&#x57df;&#x5339;&#x914d;&#x7684;&#x673a;&#x4f1a;&#xff0c;&#10;</tspan><tspan x="1052" y="375.31">&#x7528;&#x5224;&#x65ad;&#x529b;&#x53c2;&#x4e0e;&#x4e0b;&#x4e00;&#x4ee3;&#x6a21;&#x578b;&#x5efa;&#x8bbe;&#x3002;</tspan></text>
 <g clip-path="url(#clip15_0_1)">
-<g filter="url(#filter0_d_0_1)">
+<g>
 <path d="M970 416C970 409.373 975.373 404 982 404H1108C1114.63 404 1120 409.373 1120 416V432C1120 438.627 1114.63 444 1108 444H982C975.373 444 970 438.627 970 432V416Z" fill="#1769FF" shape-rendering="crispEdges"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="16" letter-spacing="0em"><tspan x="1081" y="430.4">  &#x2192;</tspan></text>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="985" y="430.4">&#x63a2;&#x7d22;&#x53c2;&#x4e0e;&#x673a;&#x4f1a;</tspan></text>
 </g>
-<g filter="url(#filter1_d_0_1)">
+<g>
 <mask id="path-487-inside-1_0_1" fill="white">
 <path d="M1132 416C1132 409.373 1137.37 404 1144 404H1238C1244.63 404 1250 409.373 1250 416V432C1250 438.627 1244.63 444 1238 444H1144C1137.37 444 1132 438.627 1132 432V416Z"/>
 </mask>
@@ -879,11 +879,11 @@
 <rect width="146" height="48" transform="translate(82 1156)" fill="#171717"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="92" y="1188">Bencher AI</tspan></text>
 </g>
-<g filter="url(#filter2_d_0_1)">
+<g>
 <path d="M698 1172C698 1165.37 703.373 1160 710 1160H780C786.627 1160 792 1165.37 792 1172V1188C792 1194.63 786.627 1200 780 1200H710C703.373 1200 698 1194.63 698 1188V1172Z" fill="#1769FF" shape-rendering="crispEdges"/>
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Noto Sans SC" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="713" y="1186.4">&#x67e5;&#x770b;&#x673a;&#x4f1a;</tspan></text>
 </g>
-<g filter="url(#filter3_d_0_1)">
+<g>
 <mask id="path-563-inside-2_0_1" fill="white">
 <path d="M804 1172C804 1165.37 809.373 1160 816 1160H854C860.627 1160 866 1165.37 866 1172V1188C866 1194.63 860.627 1200 854 1200H816C809.373 1200 804 1194.63 804 1188V1172Z"/>
 </mask>
@@ -901,42 +901,6 @@
 <text fill="#53544F" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0.06em"><tspan x="1125" y="1295.26">FOUNDATIONS &#xb7; </tspan></text>
 <text fill="#53544F" style="white-space: pre" xml:space="preserve" font-family="Geist Mono" font-size="12" letter-spacing="0.06em"><tspan x="1231.26" y="1295.26">01</tspan></text>
 <defs>
-<filter id="filter0_d_0_1" x="970" y="404" width="150" height="42" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="2"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0.0196078 0 0 0 0 0.568627 0 0 0 0 1 0 0 0 0.1 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
-</filter>
-<filter id="filter1_d_0_1" x="1132" y="404" width="118" height="42" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="2"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0.0196078 0 0 0 0 0.568627 0 0 0 0 1 0 0 0 0.1 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
-</filter>
-<filter id="filter2_d_0_1" x="698" y="1160" width="94" height="42" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="2"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0.0196078 0 0 0 0 0.568627 0 0 0 0 1 0 0 0 0.1 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
-</filter>
-<filter id="filter3_d_0_1" x="804" y="1160" width="62" height="42" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="2"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0.0196078 0 0 0 0 0.568627 0 0 0 0 1 0 0 0 0.1 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
-</filter>
 <clipPath id="clip0_0_1">
 <rect width="1248" height="68" fill="white" transform="translate(48)"/>
 </clipPath>

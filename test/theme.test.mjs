@@ -93,7 +93,10 @@ for (const [mode, theme] of [["Light", bencherTheme], ["Dark", bencherDarkTheme]
       assert.equal(theme.components[component][key], expected, row.name);
     }
     assert.equal(variable("shadow-elevated"), theme.token.boxShadow);
-    assert.equal(variable("shadow-button-primary"), theme.components.Button.primaryShadow);
+    assert.equal(variable("shadow-button-primary"), "none");
+    assert.equal(theme.components.Button.primaryShadow, "none");
+    assert.notEqual(theme.components.Button.defaultShadow, "none");
+    assert.notEqual(theme.components.Button.dangerShadow, "none");
     assert.equal(theme.components.Table.headerBg, mode === "Light" ? "#e9edf3" : "#0d0d0d");
     assert.equal(theme.components.Layout.headerHeight, Number(value("Layout/headerHeight", mode)));
     const actual = antd.getDesignToken(theme);
