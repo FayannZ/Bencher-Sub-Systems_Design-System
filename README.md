@@ -406,6 +406,35 @@ export function ClosedJob() {
 
 [Empty Image 插图](assets/empty/) 包含 `default`、`simple`、`custom` 和 [`closed-job`](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=103-4432)。需要图片地址时，可从同一入口导入 `emptyImages` 并读取 `emptyImages["closed-job"]`。所有插图都随包交付。
 
+### 内容为空
+
+[查看 Figma 尺寸与使用规则](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=766-121554) · [透明静态 SVG](styles/empty/content-empty.svg)
+
+内容请求成功且结果为空时使用。首次进入时可写「暂无项目」，筛选后可写「未找到符合条件的项目」。加载中、加载失败或没有权限时使用对应状态。按无内容的区域选档，整页中的一张空卡片仍用 `card`。
+
+| Size | 宽 × 高 | 适用范围 |
+| --- | --- | --- |
+| `page` | 268 × 200 px | 整页无内容，且视口宽度至少 768 px |
+| `panel` | 201 × 150 px | 表格、抽屉、弹窗，或视口宽度不足 768 px 的整页 |
+| `card` | 134 × 100 px | 单张卡片或独立区块无内容 |
+
+三档共用一份 SVG，尺寸含透明留白。插图与文案整体居中，相距 8 px。预留文案、按钮和间距后，剩余宽度或高度不足就逐档缩小。最小档仍放不下时只显示文案。
+
+在 Vite 项目中按需导入，以下为面板用法。状态文案由业务页面提供，插图使用空 `alt` 避免读屏重复。
+
+```tsx
+import emptyUrl from "@bencher/design-system/empty/content-empty.svg?url";
+
+export function EmptyProjects() {
+  return (
+    <div style={{ display: "grid", placeItems: "center", gap: 8 }}>
+      <img src={emptyUrl} width={201} height={150} alt="" />
+      <span>暂无项目</span>
+    </div>
+  );
+}
+```
+
 ### 全局加载插图
 
 [在 Figma 查看静态组件和选档规则](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=527-40923)。先判断哪个区域需要等待，再选择尺寸。宽高包含透明留白，所有尺寸共用同一份 [Bencher 动画](styles/loading/bencher-loading.svg)。
