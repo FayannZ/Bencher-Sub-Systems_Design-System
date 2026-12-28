@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { Chevron, bencherIconSizes, LoadingImage, type ChevronTextStyle, Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
+import { Chevron, bencherIconSizes, LoadingImage, ContentEmptyImage, type ChevronTextStyle, Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
   FilterRow, GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
@@ -229,6 +229,15 @@ function App() {
             <Chevron key={textStyle + direction} textStyle={textStyle} direction={direction} />))}
       </div>
       <LoadingImage /><LoadingImage size="panel" /><LoadingImage size="card" />
+      <ConfigProvider theme={dark ? bencherDarkTheme : bencherTheme}>
+        <div id="content-empty">
+          <Empty image={<ContentEmptyImage />} description="暂无项目" />
+          <Empty image={<ContentEmptyImage size="panel" />} description="未找到符合条件的项目" />
+          <Empty image={<ContentEmptyImage size="card" />} description="暂无项目" />
+          <Empty image={<ContentEmptyImage available={{ width: 268, height: 149 }} />} description="暂无项目" />
+          <Empty image={<ContentEmptyImage available={{ width: 133, height: 200 }} />} description="暂无项目" />
+        </div>
+      </ConfigProvider>
     </>;
   }
   if (location.search === "?workspace") {

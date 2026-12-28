@@ -245,6 +245,20 @@ const closedJobSizes = Object.fromEntries(closedJob.variants.map(({ id, values: 
   return [Size, { width, height }];
 }));
 const closedJobDefault = closedJob.variants.find(v => v.id === closedJob.defaultVariantId).values.Size;
+// The three Figma frames use the same artwork with transparent padding.
+const contentSvg = readFileSync(new URL("styles/empty/content-empty.svg", root)).toString("base64");
+const contentEmpty = empty.components.find(c => c.name === "Empty Image / Content Empty");
+const contentSizes = Object.fromEntries(contentEmpty.variants.map(({ id, values: { Size } }) => {
+  const { width, height } = empty.nodes.get(id);
+  return [Size, { width, height }];
+}));
+const contentDefault = contentEmpty.variants.find(v => v.id === contentEmpty.defaultVariantId).values.Size;
+mkdirSync(new URL("src/generated/", root), { recursive: true });
+writeFileSync(new URL("src/generated/content-empty.ts", root),
+  "// Generated from Figma Empty Image / Content Empty.\n" +
+  "export const contentEmptyImageSizes = " + JSON.stringify(contentSizes, null, 2) + " as const;\n" +
+  "export const defaultContentEmptySize = " + JSON.stringify(contentDefault) + ";\n" +
+  'export const contentEmptyImageUrl: string = "data:image/svg+xml;base64,' + contentSvg + '";\n');
 const changedInDark = Object.entries(dark).filter(([key, value]) => value !== light[key]);
 writeFileSync(new URL("styles/tokens.css", root), [
   "/* Generated from Figma tokens, grid and effects by npm run build. */",
@@ -254,6 +268,9 @@ writeFileSync(new URL("styles/tokens.css", root), [
   cssBlock(":root", [...spacingCss]),
   "/* Figma Bencher · Icon Size */",
   cssBlock(":root", [...iconSizeCss]),
+  "/* Empty Image / Content Empty */",
+  cssBlock(":root", Object.entries(contentSizes).flatMap(([size, dimensions]) =>
+    Object.entries(dimensions).map(([axis, px]) => [`empty-content-empty-${size}-${axis}`, px + "px"]))),
   "/* Empty Image / Closed Job */",
   cssBlock(":root", Object.entries(closedJobSizes).flatMap(([size, dimensions]) =>
     Object.entries(dimensions).map(([axis, px]) => [`empty-closed-job-${size}-${axis}`, px + "px"]))),
@@ -261,7 +278,6 @@ writeFileSync(new URL("styles/tokens.css", root), [
   ...gridBlocks,
 ].join("\n\n") + "\n");
 
-mkdirSync(new URL("src/generated/", root), { recursive: true });
 writeFileSync(new URL("src/generated/closed-job.ts", root),
   "// Generated from Figma Empty Image / Closed Job variants.\n" +
   "export const closedJobImageSizes = " + JSON.stringify(closedJobSizes, null, 2) + " as const;\n" +

@@ -7,6 +7,7 @@ export { Button } from "./Button.js";
 export { PageLayout } from "./PageLayout.js";
 export { Chevron } from "./Chevron.js";
 export { bencherIconSizes } from "./generated/icon-sizes.js";
+export { ContentEmptyImage, contentEmptyImageSize, contentEmptyImageSizes } from "./ContentEmptyImage.js";
 export { LoadingImage } from "./LoadingImage.js";
 export { loadingImageSizes } from "./generated/loading-image.js";
 export { Icon } from "./Icon.js";

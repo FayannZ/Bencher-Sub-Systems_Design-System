@@ -301,6 +301,17 @@
   --ws-icon-chevron-select: var(--ws-icon-size-12);
 }
 
+/* Empty Image / Content Empty */
+
+:root {
+  --ws-empty-content-empty-page-width: 268px;
+  --ws-empty-content-empty-page-height: 200px;
+  --ws-empty-content-empty-panel-width: 201px;
+  --ws-empty-content-empty-panel-height: 150px;
+  --ws-empty-content-empty-card-width: 134px;
+  --ws-empty-content-empty-card-height: 100px;
+}
+
 /* Empty Image / Closed Job */
 
 :root {

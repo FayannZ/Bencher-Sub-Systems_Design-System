@@ -12,6 +12,8 @@ export type { PageLayoutProps } from "./PageLayout.js";
 export { Chevron } from "./Chevron.js";
 export type { ChevronProps, ChevronDirection, ChevronTextStyle } from "./Chevron.js";
 export { bencherIconSizes } from "./generated/icon-sizes.js";
+export { ContentEmptyImage, contentEmptyImageSize, contentEmptyImageSizes } from "./ContentEmptyImage.js";
+export type { ContentEmptyImageProps, ContentEmptyImageSize, ContentEmptySpace } from "./ContentEmptyImage.js";
 export { LoadingImage } from "./LoadingImage.js";
 export type { LoadingImageProps, LoadingImageSize } from "./LoadingImage.js";
 export { loadingImageSizes } from "./generated/loading-image.js";

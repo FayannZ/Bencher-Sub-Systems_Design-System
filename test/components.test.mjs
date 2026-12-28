@@ -101,6 +101,37 @@ test("Closed Job dimensions, default and CSS lengths follow the linked Figma var
   assert.ok(!html(h(ds.EmptyImage, { type: "simple" })).includes("data-bencher-empty-size"));
 });
 
+test("Content Empty matches all three Figma illustrations and falls back on either axis", () => {
+  const read = file => readFileSync(new URL("../" + file, import.meta.url));
+  const family = JSON.parse(read("components/ant-empty.json")).components.find(c => c.name === "Empty Image / Content Empty");
+  const css = read("styles/tokens.css").toString();
+  const { layers } = JSON.parse(read("figma/nodes/ant-empty.json"));
+  assert.deepEqual(family.properties.Size.variantOptions, ["page", "panel", "card"]);
+  for (const { id, values: { Size: size } } of family.variants) {
+    const { width, height } = layers.find(n => n.id === id);
+    const svg = read("styles/empty/content-empty.svg");
+    const [, sw, sh] = svg.toString().match(/viewBox="0 0 (\d+) (\d+)"/);
+    assert.equal(width * Number(sh), height * Number(sw));
+    // Pixel snapping distorts the 1.5x version of the 134 × 100 master.
+    assert.doesNotMatch(svg.toString(), /crispEdges/);
+    assert.deepEqual(ds.contentEmptyImageSizes[size], { width, height });
+    for (const [axis, px] of Object.entries({ width, height })) {
+      assert.ok(css.includes(`--ws-empty-content-empty-${size}-${axis}: ${px}px;`));
+    }
+    const markup = html(h(ds.ContentEmptyImage, { size }));
+    assert.ok(markup.includes("data:image/svg+xml;base64," + svg.toString("base64")));
+    assert.ok(markup.includes(`width="${width}"`) && markup.includes(`height="${height}"`));
+    if (id === family.defaultVariantId) assert.equal(markup, html(h(ds.ContentEmptyImage)));
+    assert.equal(ds.contentEmptyImageSize("page", { width, height }, 768), size);
+    const smaller = { page: "panel", panel: "card", card: null }[size];
+    assert.equal(ds.contentEmptyImageSize(size, { width: width - 1, height }), smaller);
+    assert.equal(ds.contentEmptyImageSize(size, { width, height: height - 1 }), smaller);
+  }
+  assert.equal(ds.contentEmptyImageSize("page", undefined, 767), "panel");
+  assert.equal(ds.contentEmptyImageSize("card", { width: 500, height: 500 }, 1024), "card");
+  assert.ok(!html(h(ds.ContentEmptyImage, { available: { width: 0, height: 80 } })).includes("<img"));
+});
+
 test("Card uses the smaller axis, with compact and group overrides", () => {
   for (const [width, height, expected] of [
     [319.9, 500, "small"], [800, 159.9, "small"], [320, 160, "medium"],

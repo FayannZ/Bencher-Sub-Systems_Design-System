@@ -295,7 +295,7 @@ TypeScript 可从包根入口或 `@bencher/design-system/theme` 导入 `bencherE
 | Input、Form | `Input`、`Input.Password / TextArea / Search`、`Form`、`Form.Item / List / useForm` |
 | Table、Typography | `Table`、`DataTable`、`Typography.Title / Text / Paragraph / Link` |
 | Menu、Tabs、Select | `Menu`、`Tabs`、`Select`，用 `items` 或 `options` 配置子项 |
-| Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty`、`EmptyImage`、`ClosedJobImage` |
+| Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty`、`EmptyImage`、`ClosedJobImage`、`ContentEmptyImage` |
 | Modal、Message | `Modal`、`message`。用 `App.useApp()` 的 `modal` 和 `message` 继承当前主题 |
 | Pagination、Checkbox、DatePicker、Switch | `Pagination`、`Checkbox.Group`、`DatePicker.RangePicker`、`Switch` 及各自的基础控件 |
 | 品牌组件 | `PixelArrow`、`HeroGridTile`；单元格可随悬停激活，也可由 `active` 控制 |
@@ -420,7 +420,20 @@ export function ClosedJob() {
 
 三档共用一份 SVG，尺寸含透明留白。插图与文案整体居中，相距 8 px。预留文案、按钮和间距后，剩余宽度或高度不足就逐档缩小。最小档仍放不下时只显示文案。
 
-在 Vite 项目中按需导入，以下为面板用法。状态文案由业务页面提供，插图使用空 `alt` 避免读屏重复。
+在 React 页面中，先引入公共样式。组件默认使用全页档，窄屏自动降为面板档。空间受限时，传入扣除文案、按钮和间距后的可用宽高 `available`，组件会继续降档或隐藏图片区。
+
+```tsx
+import { Empty, ContentEmptyImage } from "@bencher/design-system";
+import "@bencher/design-system/styles.css";
+
+export function EmptyPanel({ width, height }: { width: number; height: number }) {
+  return <Empty image={<ContentEmptyImage size="panel" available={{ width, height }} />} description="暂无项目" />;
+}
+```
+
+自定义布局可调用 `contentEmptyImageSize(size, available, viewportWidth)` 获取档位或 `null`。尺寸可从 `contentEmptyImageSizes.panel.width` 和 `--ws-empty-content-empty-panel-width` 等变量读取。原有 `Empty` 默认插图不变。
+
+也可在 Vite 项目中按需导入原始 SVG，以下为面板用法。状态文案由业务页面提供，插图使用空 `alt` 避免读屏重复。
 
 ```tsx
 import emptyUrl from "@bencher/design-system/empty/content-empty.svg?url";
@@ -505,7 +518,7 @@ gzip 数值按 Node.js 默认压缩设置测得，实际传输体积取决于服
 
 ## 设计资源索引
 
-共 29 页，记录 248,147 个节点，其中 22,414 个节点自身隐藏，另有 121,218 个节点因祖先隐藏而不可见。131 个组件集含 2,856 个变体，另有 5,360 个独立组件，共 8,216 个变体或独立组件。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
+共 29 页，记录 248,522 个节点，其中 22,414 个节点自身隐藏，另有 121,218 个节点因祖先隐藏而不可见。132 个组件集含 2,859 个变体，另有 5,360 个独立组件，共 8,219 个变体或独立组件。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
 
 本轮对照 `5493de5` 核验了 426 个分段。6 页快照新增 1,934 个节点，更新 1,071 个原有节点。全库共 38,773 个文字层，其中 11,587 个包含 Geist Mono 片段。保留已有 Tag、字阶示例、组件总览、表单和表格的原始交付值，排除临时文字及隐藏组件的自动布局读数波动。
 
@@ -553,4 +566,4 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [26 · 日期选择器 DatePicker](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75728) | [SVG](boards/ant-datepicker.svg) | [10 组](components/ant-datepicker.json) |
 | [27 · 开关 Switch](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75729) | [SVG](boards/ant-switch.svg) | [6 组](components/ant-switch.json) |
 | [28 · 全局提示 Message](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75730) | [SVG](boards/ant-message.svg) | [1 组](components/ant-message.json) |
-| [29 · 空状态 Empty](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75731) | [SVG](boards/ant-empty.svg) | [4 组](components/ant-empty.json) |
+| [29 · 空状态 Empty](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75731) | [SVG](boards/ant-empty.svg) | [5 组](components/ant-empty.json) |

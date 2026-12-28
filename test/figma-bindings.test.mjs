@@ -68,6 +68,31 @@ test("all text ranges use the correct language binding and local paints resolve 
   }
 });
 
+test("Light and Dark H3 ratios are static labels, while H3 sizes remain bound", () => {
+  const { layers, styles } = json("figma/nodes/ant-variables-tokens.json");
+  const byId = new Map(layers.map(layer => [layer.id, layer]));
+  const size = typography.variables.find(v => v.name === "fontSize/H3");
+  const numeric = typography.variables.find(v => v.name === "fontFamily/Numeric");
+  const rows = json("tokens/ant-v6/map.json").groups.flatMap(group => group.rows);
+  const cell = (id, name, mode) => {
+    const row = rows.find(r => r.name === name);
+    const label = byId.get(id);
+    assert.equal(byId.get(label.parent).parent, row.id, id);
+    assert.equal(label.text, row.values[mode], id);
+    return styles[label.style].boundVariables;
+  };
+  for (const [mode, ratioId, sizeId] of [
+    ["Light", "2:29537", "2:29433"],
+    ["Dark", "2:29539", "2:29435"]
+  ]) {
+    const ratio = cell(ratioId, "lineHeightHeading3", mode);
+    assert.equal(byId.get(ratioId).text, "1.4", mode);
+    assert.equal(ratio?.characters, undefined, mode);
+    assert.deepEqual(ratio?.fontFamily.map(ref => ref.id), [numeric.id], mode);
+    assert.equal(cell(sizeId, "fontSizeHeading3", mode).characters.id, size.id, mode);
+  }
+});
+
 test("Card and Card Inner variants retain the corresponding radius, border and effect", () => {
   const page = designPage("ant-card");
   for (const name of ["Card", "Card Inner"]) {

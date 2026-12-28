@@ -458,8 +458,26 @@ try {
       const images = await page.locator("img[data-bencher-loading]").evaluateAll(nodes =>
         Promise.all(nodes.map(async n => { await n.decode(); return [n.width,n.height]; })));
       assert.deepEqual(images, [width < 768 ? [201,150] : [268,200],[201,150],[134,100]]);
+      const first = width < 768 ? "panel" : "page";
+      await page.waitForSelector(`#content-empty > :first-child img[data-bencher-empty-size="${first}"]`);
+      const actual = await page.locator("#content-empty > div").evaluateAll(nodes =>
+        Promise.all(nodes.map(async node => {
+          const image = node.querySelector("img");
+          const slot = node.querySelector(".ant-empty-image");
+          const description = node.querySelector(".ant-empty-description");
+          if (!image) return [slot.offsetHeight, description.offsetHeight > 0];
+          await image.decode();
+          const box = image.getBoundingClientRect();
+          const container = slot.getBoundingClientRect();
+          return [box.width, box.height, description.getBoundingClientRect().top - box.bottom,
+            Math.abs(box.left + box.right - container.left - container.right) <= 1];
+        })));
+      assert.deepEqual(actual, [
+        width < 768 ? [201,150,8,true] : [268,200,8,true], [201,150,8,true],
+        [134,100,8,true], [134,100,8,true], [0,true],
+      ], mode + " content empty at " + width);
     }
-    console.log(mode, "36 Chevron variants and responsive loading images passed");
+    console.log(mode, "36 Chevron variants, responsive loading and content empty passed");
     await page.goto(pathToFileURL(join(dir, "index.html")).href + "?workspace#" + mode);
     const toggle = page.locator(".bn-footer > button");
     await toggle.waitFor();

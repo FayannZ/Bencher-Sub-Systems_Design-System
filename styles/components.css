@@ -1,4 +1,10 @@
-/* Only this illustration owns its Empty slot height. AntD otherwise fixes it to 100px. */
+[class*="-empty-image"]:has(> [data-bencher-empty-text-only]) {
+  display: none;
+}
+[class*="-empty-image"]:has(> img[data-bencher-empty-image="content-empty"]) {
+  margin-bottom: 8px;
+}
+/* Sized illustrations own their Empty slot height. AntD otherwise fixes it to 100px. */
 [class*="-empty-image"]:has(> img[data-bencher-empty-size]) {
   height: auto;
 }

@@ -1,5 +1,6 @@
 import { createRef } from "react";
 import { PlusIcon, HeartDuotoneIcon, HeartSolidIcon, type NamedIconProps } from "@bencher/design-system/icons";
+import { ContentEmptyImage, contentEmptyImageSize, type ContentEmptyImageSize } from "@bencher/design-system";
 import { ConfigProvider, Empty, EmptyImage, ClosedJobImage, closedJobImageSizes, emptyImages, Form, Input, Modal,
   DatePicker, Icon, type ThemeConfig, type ClosedJobImageSize, type EmptyImageType } from "@bencher/design-system";
 import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
@@ -59,6 +60,12 @@ export const iconFormats = [
   // @ts-expect-error Only names from the actual catalog are accepted.
   <Icon name="lucide/duotone/nonexistent-bencher-symbol" />,
 ];
+
+export const noContent = (size?: ContentEmptyImageSize) =>
+  <Empty image={<ContentEmptyImage size={size} available={{ width: 201, height: 150 }} />} description="暂无项目" />;
+export const fitContent = contentEmptyImageSize("page", { width: 134, height: 100 }, 767);
+// @ts-expect-error The content illustration has no compact size.
+export const badContent = <ContentEmptyImage size="compact" />;
 
 export const jobClosed = <Empty image={<EmptyImage type="closed-job" />} description="职位已关闭" />;
 export const closedIllustration = (size?: ClosedJobImageSize) => <EmptyImage type="closed-job" size={size} />;
