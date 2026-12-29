@@ -152,7 +152,7 @@
   --bencher-fontStyle-Marketing-Circle: "Circle";
   --bencher-fontStyle-Marketing-Triangle: "Triangle";
   --bencher-fontStyle-Marketing-Line: "Line";
-  --bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-SemiBold);
+  --bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-Medium);
   --bencher-fontSize-H4: 18px;
   --bencher-Alert-fontWeightTitle: var(--bencher-fontWeight-Medium);
   --ws-font-wordmark: "Share Tech Mono";
@@ -363,7 +363,7 @@
   --bencher-fontStyle-Marketing-Circle: "Circle";
   --bencher-fontStyle-Marketing-Triangle: "Triangle";
   --bencher-fontStyle-Marketing-Line: "Line";
-  --bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-SemiBold);
+  --bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-Medium);
   --bencher-fontSize-H4: 18px;
   --bencher-Alert-fontWeightTitle: var(--bencher-fontWeight-Medium);
   --ws-font-wordmark: "Share Tech Mono";
@@ -982,7 +982,8 @@
   letter-spacing: 0em;
 }
 
-.bencher-button-large-semibold-cjk {
+.bencher-button-large-semibold-cjk,
+.bencher-button-large-medium-cjk {
   font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
   font-weight: var(--bencher-Button-fontWeightLGChinese);
   font-size: var(--bencher-fontSize-Large);

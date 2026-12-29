@@ -245,10 +245,10 @@
           "id": "387:1195",
           "name": "Button/fontWeightLGChinese",
           "label": "fontWeightLGChinese",
-          "description": "Chinese text in large buttons only. Uses SemiBold.",
+          "description": "Chinese text in large buttons only. Uses Medium.",
           "values": {
-            "Light": "600",
-            "Dark": "600"
+            "Light": "500",
+            "Dark": "500"
           }
         },
         {

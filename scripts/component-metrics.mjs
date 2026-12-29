@@ -50,7 +50,11 @@ export const metrics = { Button: {}, Tabs: {}, Menu: { iconSize: [...menuSizes.n
 export const buttonSizes = {};
 function icons(node) {
   const slots = buttons.children.get(node.id).filter(n => n.type === "INSTANCE" && n.name === "Icon");
-  for (const slot of slots) if (slot.width !== slot.height) throw Error("Non-square icon " + slot.id);
+  for (const slot of slots) {
+    if (slot.width !== slot.height || Number(slot.properties?.Size?.value) !== slot.width) {
+      throw Error("Button icon dimensions disagree with the Figma Size variant at " + slot.id);
+    }
+  }
   return slots.map(n => n.width);
 }
 function padding(style) {
@@ -115,48 +119,34 @@ const compactAlert = alert.variant("Alert", { ...baseAlert, Description: "False"
 export const alertIconSize = glyph(alert, compactAlert).width;
 export const alertStrokeWidth = alert.styles[compactAlert.style].strokeWeight;
 
-// Encode only variant differences. Neutral and disabled controls continue to inherit the
-// public token. :hover and :active rules follow base rules to preserve CSS precedence.
-const states = new Map();
+// Keep slot sizes invariant across interaction states, including hidden slots.
+// Only round icon-only controls need a width distinct from their height.
 const families = { Button: "primary", "Default Button": "default", "Danger Button": "danger" };
+const dimensions = new Map();
+const widths = new Map();
 for (const family of buttons.components) {
   if (!(family.name in families)) continue;
   for (const { id, values } of family.variants) {
-    const { Variant, Size, State, Shape, Disabled } = values;
+    const { Variant, Size, Shape, Disabled } = values;
     const only = values["Icon Only"] === "True";
-    const selector = [families[family.name], Variant, Size, Shape, only ? "only" : "label", Disabled === "True" ? "disabled" : "enabled"].join("-");
-    if (!states.has(selector)) states.set(selector, {});
     const node = buttons.nodes.get(id);
     const slots = icons(node);
-    if (slots.length !== (only ? 1 : 2)) throw Error("Missing Button icon slot at " + id);
-    states.get(selector)[State] = {
-      only: only ? slots[0] : null, start: only ? null : slots[0], end: only ? null : slots[1],
-      width: only ? node.width : null, height: only ? node.height : null, Size,
-    };
-  }
-}
-const rules = [];
-for (const state of ["default", "hover", "active"]) {
-  const grouped = new Map();
-  for (const [selector, records] of states) {
-    const current = records[state];
-    if (!current) continue;
-    const base = buttonSizes[current.Size];
-    const standard = { only: base.only, start: base.label, end: base.label, width: current.height };
-    const declarations = [];
-    for (const [key, fallback] of Object.entries(standard)) {
-      const value = current[key];
-      if (value == null) continue;
-      const prev = state === "active" ? (records.hover ?? records.default) : records.default;
-      if (state === "default" ? value === fallback :
-          value === prev?.[key] && value === records.default?.[key]) continue;
-      declarations.push("--bencher-state-" + key + ": " + (value === fallback ? "initial" : value + "px") + ";");
+    const expected = only ? buttonSizes[Size].only : buttonSizes[Size].label;
+    if (slots.length !== (only ? 1 : 2) || slots.some(value => value !== expected)) {
+      throw Error("Button icon slots must stay at " + expected + "px across states at " + id);
     }
-    if (!declarations.length) continue;
-    const body = declarations.join(" ");
-    if (!grouped.has(body)) grouped.set(body, []);
-    grouped.get(body).push(".bencher-btn-" + selector + (state === "default" ? "" : ":" + state));
+    const selector = [families[family.name], Variant, Size, Shape, only ? "only" : "label", Disabled === "True" ? "disabled" : "enabled"].join("-");
+    const geometry = node.width + "x" + node.height;
+    if (dimensions.has(selector) && dimensions.get(selector) !== geometry) {
+      throw Error("Button dimensions change across interaction states at " + id);
+    }
+    dimensions.set(selector, geometry);
+    if (only && node.width !== node.height) {
+      if (!widths.has(node.width)) widths.set(node.width, new Set());
+      widths.get(node.width).add(".bencher-btn-" + selector);
+    }
   }
-  for (const [body, selectors] of grouped) rules.push(selectors.join(",\n") + " { " + body + " }");
 }
-export const buttonStateCss = rules.join("\n\n") + "\n";
+export const buttonStateCss = [...widths].map(([width, selectors]) =>
+  [...selectors].join(",\n") + " { --bencher-state-width: " + width + "px; }"
+).join("\n\n") + "\n";

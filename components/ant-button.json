@@ -18943,6 +18943,340 @@
           }
         ]
       }
+    },
+    {
+      "id": "841:135047",
+      "name": "中文按钮 · Button CN",
+      "key": "dcba1d39fd4fe08ccf76c130397fadc3aecc6a16",
+      "type": "COMPONENT_SET",
+      "description": "中文按钮。Type 切换主要、默认、浅色填充、虚线、文本、链接和危险样式。Size 切换大、中、小三档。内层保留原始按钮及图标槽位。",
+      "properties": {
+        "Type": {
+          "type": "VARIANT",
+          "defaultValue": "primary",
+          "variantOptions": [
+            "primary",
+            "default",
+            "filled",
+            "dashed",
+            "text",
+            "link",
+            "danger"
+          ]
+        },
+        "Size": {
+          "type": "VARIANT",
+          "defaultValue": "large",
+          "variantOptions": [
+            "large",
+            "middle",
+            "small"
+          ]
+        }
+      },
+      "defaultVariantId": "841:134774",
+      "variants": [
+        {
+          "id": "841:134774",
+          "name": "Type=primary, Size=large",
+          "key": "112f18660fd6ad70f934786dfff5a95496edb3cd",
+          "values": {
+            "Type": "primary",
+            "Size": "large"
+          },
+          "width": 94,
+          "height": 40,
+          "description": "大号 · 主要按钮。汉字和中文标点使用 Noto Sans SC Medium 500，16 / 24 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134787",
+          "name": "Type=default, Size=large",
+          "key": "31b4e5352d93b981e165312cef506f1feb8e98a0",
+          "values": {
+            "Type": "default",
+            "Size": "large"
+          },
+          "width": 94,
+          "height": 40,
+          "description": "大号 · 默认按钮。汉字和中文标点使用 Noto Sans SC Medium 500，16 / 24 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134800",
+          "name": "Type=filled, Size=large",
+          "key": "63dfdbd515e969dcd7b843bd0ac7685e4cd0a9b5",
+          "values": {
+            "Type": "filled",
+            "Size": "large"
+          },
+          "width": 94,
+          "height": 40,
+          "description": "大号 · 浅色填充按钮。汉字和中文标点使用 Noto Sans SC Medium 500，16 / 24 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134813",
+          "name": "Type=dashed, Size=large",
+          "key": "1d1205d64854a8b43aae84f9712fb91bd044068f",
+          "values": {
+            "Type": "dashed",
+            "Size": "large"
+          },
+          "width": 94,
+          "height": 40,
+          "description": "大号 · 虚线按钮。汉字和中文标点使用 Noto Sans SC Medium 500，16 / 24 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134826",
+          "name": "Type=text, Size=large",
+          "key": "1b13de2cf913c7543bb359406d0eff81c5524c86",
+          "values": {
+            "Type": "text",
+            "Size": "large"
+          },
+          "width": 94,
+          "height": 40,
+          "description": "大号 · 文本按钮。汉字和中文标点使用 Noto Sans SC Medium 500，16 / 24 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134839",
+          "name": "Type=link, Size=large",
+          "key": "9b0d524f5e293c76b2cefcd33c1f909dca030299",
+          "values": {
+            "Type": "link",
+            "Size": "large"
+          },
+          "width": 94,
+          "height": 40,
+          "description": "大号 · 链接按钮。汉字和中文标点使用 Noto Sans SC Medium 500，16 / 24 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134852",
+          "name": "Type=danger, Size=large",
+          "key": "9450593f254f54bbcdc3758b020a2a90573d760e",
+          "values": {
+            "Type": "danger",
+            "Size": "large"
+          },
+          "width": 94,
+          "height": 40,
+          "description": "大号 · 危险按钮。汉字和中文标点使用 Noto Sans SC Medium 500，16 / 24 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134865",
+          "name": "Type=primary, Size=middle",
+          "key": "c1eb7e8ee5e9d92790d7381c6b1299926e3dc2df",
+          "values": {
+            "Type": "primary",
+            "Size": "middle"
+          },
+          "width": 86,
+          "height": 32,
+          "description": "中号 · 主要按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134878",
+          "name": "Type=default, Size=middle",
+          "key": "7aa7e5b2ac2919c5539aa9c535c4d5bf7b20c201",
+          "values": {
+            "Type": "default",
+            "Size": "middle"
+          },
+          "width": 86,
+          "height": 32,
+          "description": "中号 · 默认按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134891",
+          "name": "Type=filled, Size=middle",
+          "key": "5b315c0cead1af18401975a105998033123ff1c4",
+          "values": {
+            "Type": "filled",
+            "Size": "middle"
+          },
+          "width": 86,
+          "height": 32,
+          "description": "中号 · 浅色填充按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134904",
+          "name": "Type=dashed, Size=middle",
+          "key": "185273ef47bd5d18a926eae140f50b023fa0856a",
+          "values": {
+            "Type": "dashed",
+            "Size": "middle"
+          },
+          "width": 86,
+          "height": 32,
+          "description": "中号 · 虚线按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134917",
+          "name": "Type=text, Size=middle",
+          "key": "bfb606f29ec681f6bedac37a99fc9bedaae089bc",
+          "values": {
+            "Type": "text",
+            "Size": "middle"
+          },
+          "width": 86,
+          "height": 32,
+          "description": "中号 · 文本按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134930",
+          "name": "Type=link, Size=middle",
+          "key": "842c81a248c076ef4885fd7f7ea7344a4242a281",
+          "values": {
+            "Type": "link",
+            "Size": "middle"
+          },
+          "width": 86,
+          "height": 32,
+          "description": "中号 · 链接按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134943",
+          "name": "Type=danger, Size=middle",
+          "key": "34091d1aafad6a473329c7c8b330b6f2718c22d4",
+          "values": {
+            "Type": "danger",
+            "Size": "middle"
+          },
+          "width": 86,
+          "height": 32,
+          "description": "中号 · 危险按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134956",
+          "name": "Type=primary, Size=small",
+          "key": "c87a743efbe10703810ef84ba21c63d546dd84d7",
+          "values": {
+            "Type": "primary",
+            "Size": "small"
+          },
+          "width": 70,
+          "height": 24,
+          "description": "小号 · 主要按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134969",
+          "name": "Type=default, Size=small",
+          "key": "9d878c005af6a00c1570fe44f33d265770c7b7c0",
+          "values": {
+            "Type": "default",
+            "Size": "small"
+          },
+          "width": 70,
+          "height": 24,
+          "description": "小号 · 默认按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134982",
+          "name": "Type=filled, Size=small",
+          "key": "24ab20bca69648e0a648fdbc3abc5bbf8b347fd7",
+          "values": {
+            "Type": "filled",
+            "Size": "small"
+          },
+          "width": 70,
+          "height": 24,
+          "description": "小号 · 浅色填充按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:134995",
+          "name": "Type=dashed, Size=small",
+          "key": "ae1f46abece689750e3991e7789691ce0d1197b8",
+          "values": {
+            "Type": "dashed",
+            "Size": "small"
+          },
+          "width": 70,
+          "height": 24,
+          "description": "小号 · 虚线按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:135008",
+          "name": "Type=text, Size=small",
+          "key": "59909a174a9b83705466b06f90551e62c02f9a20",
+          "values": {
+            "Type": "text",
+            "Size": "small"
+          },
+          "width": 70,
+          "height": 24,
+          "description": "小号 · 文本按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:135021",
+          "name": "Type=link, Size=small",
+          "key": "ee8166649b50d244f846309d787eb149aaf25b0a",
+          "values": {
+            "Type": "link",
+            "Size": "small"
+          },
+          "width": 70,
+          "height": 24,
+          "description": "小号 · 链接按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        },
+        {
+          "id": "841:135034",
+          "name": "Type=danger, Size=small",
+          "key": "cf523f52d2d7623b363564139bdb863818463947",
+          "values": {
+            "Type": "danger",
+            "Size": "small"
+          },
+          "width": 70,
+          "height": 24,
+          "description": "小号 · 危险按钮。汉字和中文标点使用 Noto Sans SC Regular 400，14 / 22 px。使用内层按钮的文字属性修改中文文案。",
+          "style": 589
+        }
+      ],
+      "defaultLayer": {
+        "id": "841:134774",
+        "name": "Type=primary, Size=large",
+        "type": "COMPONENT",
+        "x": 53,
+        "y": 24,
+        "width": 94,
+        "height": 40,
+        "style": 589,
+        "children": [
+          {
+            "id": "841:134775",
+            "name": "按钮 · 确认提交",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 94,
+            "height": 40,
+            "style": 212,
+            "source": {
+              "id": "2:50654",
+              "key": "fe74e70eb9200c8edaeafaf327e35c9931f1df82",
+              "name": "Variant=solid, Size=large, State=default, Shape=default, Disabled=False, Icon Only=False"
+            }
+          }
+        ]
+      }
     }
   ],
   "styles": [
@@ -102492,6 +102826,34 @@
           }
         ]
       }
+    },
+    {
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "opacity": 1,
+      "visible": true,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "cornerRadius": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0
     }
   ]
 }

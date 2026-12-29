@@ -738,7 +738,7 @@
       "name": "Button/fontWeightLGChinese",
       "type": "FLOAT",
       "collection": "VariableCollectionId:240:124988",
-      "description": "大号按钮中的汉字和中文标点使用 SemiBold 600。英文、数字和符号沿用各自字阶。",
+      "description": "大号按钮中的汉字和中文标点使用 Medium 500。英文、数字和符号沿用各自字阶。",
       "scopes": [
         "FONT_WEIGHT"
       ],
@@ -748,7 +748,7 @@
       "valuesByMode": {
         "240:0": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:369:783"
+          "id": "VariableID:369:782"
         }
       }
     },

@@ -100,6 +100,8 @@ function textClass(s) {
   if (weight && resolve(weight) !== value) throw Error("Invalid weight " + s.name);
   const length = (field, value) => variables.has(s.boundVariables[field]?.id) ? ref(s.boundVariables[field].id) : value + "px";
   return [
+    // Retain the former public class for clients using the previous Figma style name.
+    ...(cls === "button-large-medium-cjk" ? [".bencher-button-large-semibold-cjk,"] : []),
     ".bencher-" + cls + " {",
     "  font-family: " + font + ", " + fallback + ", sans-serif;",
     "  font-weight: " + (weight ? ref(weight.id) : value) + ";",

@@ -3062,13 +3062,13 @@
   {
     "id": "S:9debab915d07e5ba9081d636bcd07c819de7377f,",
     "key": "9debab915d07e5ba9081d636bcd07c819de7377f",
-    "name": "Bencher/Button/Large/SemiBold · CJK",
-    "description": "Large 按钮的中文使用 Noto Sans SC，字重 600，字号 16 px，行高 24 px。混排时仅对中文及中文标点应用此样式。",
+    "name": "Bencher/Button/Large/Medium · CJK",
+    "description": "Large 按钮的中文使用 Noto Sans SC，字重 500，字号 16 px，行高 24 px。混排时仅对中文及中文标点应用此样式。",
     "fontName": {
       "family": "Noto Sans SC",
       "style": "Medium",
       "variationSettings": {
-        "wght": 600
+        "wght": 500
       }
     },
     "fontSize": 16,

@@ -10,6 +10,7 @@ import "@bencher/design-system/styles.css";
 
 declare global {
   interface Window {
+    chineseButtons: Array<Pick<ButtonProps, "color" | "variant" | "size"> & { id: string; text: string }>;
     variants: Array<Pick<ButtonProps, "color" | "variant" | "shape" | "size" | "disabled"> &
       { id: string; only: boolean; state: string }>;
   }
@@ -218,6 +219,17 @@ function App() {
         </div>
       </ConfigProvider>
     </>;
+  }
+  if (location.search === "?buttons") {
+    return <ConfigProvider prefixCls={dark ? "wt" : "ant"} theme={dark ? bencherDarkTheme : bencherTheme}>
+      <Button size="large" id="previous-page" startIcon={icon()}>上一页</Button>
+      <Button size="large" id="mixed-button" endIcon={icon()}>查看 12 条结果，CSV</Button>
+      <ConfigProvider componentSize="large">
+        <Button id="wrapped-button"><><span>保存，继续</span> / Next</></Button>
+      </ConfigProvider>
+      <div>{window.chineseButtons.map(({ id, size, color, variant, text }) =>
+        <Button key={id} data-cn={id} size={size} color={color} variant={variant}>{text}</Button>)}</div>
+    </ConfigProvider>;
   }
   if (location.search === "?alerts") {
     return <ConfigProvider prefixCls={dark ? "wt" : "ant"} theme={dark ? bencherDarkTheme : bencherTheme}>

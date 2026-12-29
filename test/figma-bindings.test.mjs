@@ -125,3 +125,42 @@ test("resolved snapshot checksums detect hidden text edits despite identical str
   assert.equal(hash(1, "Inter"), hash(2, "Inter"));
   assert.notEqual(hash(1, "Inter"), hash(1, "Geist"));
 });
+
+test("all Button instances keep their Figma slot dimensions and Chinese weight, including hidden layers", () => {
+  const weight = typography.variables.find(v => v.name === "Button/fontWeightLGChinese");
+  const buttons = designPage("ant-button");
+  const variants = new Map(buttons.components.flatMap(f => f.variants
+    .filter(v => v.values["Icon Only"] != null)
+    .map(v => [v.id, v.values])));
+  let slots = 0;
+  let labels = 0;
+  for (const page of json("figma/pages.json").pages) {
+    const { layers, styles } = json(page.nodeSnapshot);
+    const parents = new Map();
+    for (const layer of layers) {
+      const variant = variants.get(layer.source?.id ?? layer.id);
+      if (variant) parents.set(layer.id, variant);
+      const parent = parents.get(layer.parent);
+      if (!parent) continue;
+      if (layer.name === "Icon" && layer.type === "INSTANCE") {
+        const sizes = parent["Icon Only"] === "True" ? { small: 14, middle: 16, large: 18 } : { small: 14, middle: 16, large: 16 };
+        const size = sizes[parent.Size];
+        assert.deepEqual([layer.width, layer.height, Number(layer.properties.Size.value), layer.source.name],
+          [size, size, size, "Size=" + size], layer.id);
+        slots++;
+      }
+      if (layer.type !== "TEXT") continue;
+      for (const run of layer.runs) {
+        const style = styles[run.style];
+        const chinese = /[\p{Script=Han}\u3000-\u303f\uff01-\uff60]/u.test(layer.text.slice(run.start, run.end));
+        const largeChinese = parent.Size === "large" && chinese;
+        assert.equal(style.boundVariables?.fontWeight?.id === weight.id, largeChinese, layer.id);
+        if (largeChinese) {
+          assert.equal(style.fontName.variationSettings.wght, 500, layer.id);
+          labels++;
+        }
+      }
+    }
+  }
+  assert.ok(slots > variants.size && labels > 0);
+});

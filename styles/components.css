@@ -237,6 +237,7 @@
 }
 .bencher-btn-cjk {
   font-weight: var(--bencher-cjk-weight, inherit);
+  line-height: var(--bencher-cjk-line-height, inherit);
 }
 .bencher-numeric,
 [class*="-picker-date-panel"] td [class*="-picker-cell-inner"],

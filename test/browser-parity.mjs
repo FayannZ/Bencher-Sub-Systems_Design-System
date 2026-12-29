@@ -28,6 +28,20 @@ for (const [name, color] of [["Button", "primary"], ["Default Button", "default"
   }
 }
 
+const chineseButtons = buttons.components.find(c => c.name === "中文按钮 · Button CN").variants.map(({ id, values }) => {
+  const instance = buttons.children.get(id).find(n => n.type === "INSTANCE");
+  const source = variants.find(v => v.id === instance.source.id);
+  const label = buttons.children.get(instance.id).find(n => n.type === "TEXT");
+  const run = buttons.firstText(label);
+  const weight = run.fontName.variationSettings.wght;
+  assert.equal(source.size, values.Size, id);
+  assert.equal(weight, values.Size === "large" ? 500 : 400, id);
+  if (values.Size === "large") assert.equal(run.boundVariables.fontWeight.id, "VariableID:387:835", id);
+  return { id, size: source.size, color: source.color, variant: source.variant, text: label.text,
+    expected: [instance.height, run.fontSize, run.lineHeight.value, weight] };
+});
+assert.equal(chineseButtons.length, 21);
+
 // Look up the actual Figma nodes independently of the generator, including hidden slots.
 const pages = new Map();
 function nodeValue(slug, id, field = "height") {
@@ -89,6 +103,43 @@ try {
       const run = modal.firstText(modal.nodes.get(id));
       assert.deepEqual(actual, [run.fontSize, run.lineHeight.value, run.fontName.variationSettings.wght], selector);
     };
+    await page.addInitScript(data => { window.chineseButtons = data; }, chineseButtons);
+    await page.goto(url + "?buttons#" + mode);
+    await page.locator("#previous-page [data-bencher-icon]").waitFor();
+    await page.waitForFunction(() => !document.querySelector("[data-bencher-loading]"));
+    await page.evaluate(() => document.fonts.ready);
+    const chinese = await page.locator("[data-cn]").evaluateAll(nodes => nodes.map(el => {
+      const css = getComputedStyle(el.querySelector(".bencher-btn-cjk"));
+      return [el.offsetHeight, parseFloat(css.fontSize), parseFloat(css.lineHeight), Number(css.fontWeight)];
+    }));
+    assert.deepEqual(chinese, chineseButtons.map(b => b.expected), mode + " Chinese Button variants");
+    const mixed = await page.locator("#mixed-button").evaluate(el =>
+      [el, ...el.querySelectorAll(".bencher-btn-cjk, .bencher-numeric")].map(n => getComputedStyle(n).fontWeight));
+    assert.deepEqual(mixed, ["400", "500", "400", "500"]);
+    const wrapped = page.locator("#wrapped-button .bencher-btn-cjk");
+    assert.equal(await wrapped.textContent(), "保存，继续");
+    assert.equal(await wrapped.evaluate(el => getComputedStyle(el).fontWeight), "500");
+
+    // Exercise the real pointer path as well as the complete simulated variant matrix.
+    const previous = page.locator("#previous-page");
+    await previous.scrollIntoViewIfNeeded();
+    await page.mouse.move(0, 0);
+    const measurePrevious = () => previous.evaluate(el => {
+      const button = el.getBoundingClientRect();
+      const icon = el.querySelector("[data-bencher-icon]").getBoundingClientRect();
+      const label = el.querySelector(".bencher-btn-cjk").getBoundingClientRect();
+      return [button.width, button.height, icon.width, icon.height, label.x - button.x];
+    });
+    const resting = await measurePrevious();
+    assert.deepEqual(resting.slice(1, 4), [40, 16, 16]);
+    await previous.hover();
+    assert.deepEqual(await measurePrevious(), resting, mode + " hover must not move the icon or label");
+    await page.mouse.down();
+    assert.deepEqual(await measurePrevious(), resting, mode + " active must preserve button geometry");
+    await page.mouse.up();
+    await page.mouse.move(0, 0);
+    assert.deepEqual(await measurePrevious(), resting, mode + " pointer exit must restore button geometry");
+    console.log(mode, chinese.length, "Chinese Button variants and pointer geometry passed");
     await page.goto(url + "?alerts#" + mode);
     const alerts = page.locator('[role="alert"]');
     await alerts.nth(23).waitFor({ state: "attached" });
@@ -192,7 +243,7 @@ try {
     await page.evaluate(() => document.fonts.ready);
     await checkFace("#lang-large .bencher-btn-cjk", "NotoSansSC");
     await checkFace("#lang-large .bencher-numeric", "GeistMono");
-    assert.equal(await page.locator("#lang-large .bencher-btn-cjk").evaluate(el => getComputedStyle(el).fontWeight), "600");
+    assert.equal(await page.locator("#lang-large .bencher-btn-cjk").evaluate(el => getComputedStyle(el).fontWeight), "500");
     for (const face of ["Square", "Grid", "Circle", "Triangle", "Line"]) {
       const selector = '[data-face="' + face + '"]';
       await checkFace(selector, "GeistPixel-" + face);

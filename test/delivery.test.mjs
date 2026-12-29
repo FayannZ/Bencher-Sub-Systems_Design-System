@@ -50,8 +50,9 @@ for (const [mode, config] of [["Light", bencherTheme], ["Dark", bencherDarkTheme
     for (const { name } of components) {
       if (name === "Button/fontWeightLGChinese") {
         const css = readFileSync(new URL("../styles/bencher.css", import.meta.url), "utf8");
-        assert.ok(css.includes("--bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-SemiBold);"));
-        assert.ok(css.includes("--bencher-fontWeight-SemiBold: " + resolve(name, mode) + ";"));
+        assert.equal(Number(resolve(name, mode)), 500);
+        assert.ok(css.includes("--bencher-Button-fontWeightLGChinese: var(--bencher-fontWeight-Medium);"));
+        assert.ok(css.includes("--bencher-fontWeight-Medium: " + resolve(name, mode) + ";"));
         assert.equal(config.components.Button.fontWeightLGChinese, undefined);
         continue;
       }

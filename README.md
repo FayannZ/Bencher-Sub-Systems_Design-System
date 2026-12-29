@@ -423,7 +423,7 @@ export const AddButton = () => <Button size="small" startIcon={<PlusIcon />}>新
 
 [圆角变量](tokens/radius.json) 的八档刻度为 0、4、6、10、16、20、24 和 9999 px，依次对应 `--ws-radius-zero`、`-xs`、`-sm`、`--ws-radius`、`-lg`、`-xl`、`-xxl`、`-pill`。菜单、表格和代码标签等各自引用语义圆角。
 
-大号默认形状按钮单独使用 `--ws-button-radius-lg`（12 px），通用 `--ws-radius-lg` 仍为 16 px。DS 的 `Button` 会将纯字符串标签中的中文和中文标点单独分段，大号时使用 `--bencher-Button-fontWeightLGChinese`（600）。英文保留常规字重。自定义嵌套 JSX 可在中文片段上使用 `.bencher-btn-cjk`。
+大号默认形状按钮单独使用 `--ws-button-radius-lg`（12 px），通用 `--ws-radius-lg` 仍为 16 px。[中文按钮的 21 个变体](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/?node-id=841-135047) 使用同一公共组件 `Button`。大号按钮中的汉字和中文标点使用 Noto Sans SC Medium 500（16 / 24 px），绑定 `--bencher-Button-fontWeightLGChinese`。中小号保持 400（14 / 22 px）。英文和数字沿用 Inter 和 Geist Mono 的原字重。`Button` 自动处理纯文字、普通 `span` 和 Fragment 中的标签。自定义组件可在中文片段上使用 `.bencher-btn-cjk`。旧版 `.bencher-button-large-semibold-cjk` 与新版 `.bencher-button-large-medium-cjk` 共用字重变量。
 
 从 DS 包导入 `Card`，保留 `Card.Meta`、`Card.Grid`、`actions` 和 `extra`。设置 `noPadding` 可去除正文内边距。可点击卡片使用 `hoverable` 启用悬停投影。[卡片变量与双层投影](tokens/card.json) 随主题切换。
 
@@ -582,9 +582,9 @@ gzip 数值按 Node.js 默认压缩设置测得，实际传输体积取决于服
 
 ## 设计资源索引
 
-共 29 页，记录 248,909 个节点，其中 22,414 个节点自身隐藏，另有 121,218 个节点因祖先隐藏而不可见。133 个组件集含 2,865 个变体，另有 5,376 个独立组件，共 8,241 个变体或独立组件。总览、阴影、间距、圆角和题卡图标示例使用 PNG。题卡图标源文件和其他主要画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
+共 29 页，记录 249,452 个节点，其中 22,484 个节点自身隐藏，另有 121,498 个节点因祖先隐藏而不可见。134 个组件集含 2,886 个变体，另有 5,376 个独立组件，共 8,262 个变体或独立组件。总览、阴影、间距、圆角和题卡图标示例使用 PNG。题卡图标源文件和其他主要画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
 
-品牌页现有 197 个节点，包含全局一级页面标题的六个变体、明暗主题及窄屏示例。此前对照 `5493de5` 核验了 426 个分段。6 页快照新增 1,934 个节点，更新 1,071 个原有节点。全库共 38,826 个文字层，其中 11,600 个包含 Geist Mono 片段。保留已有 Tag、字阶示例、组件总览、表单和表格的原始交付值，排除临时文字及隐藏组件的自动布局读数波动。
+品牌页现有 197 个节点，包含全局一级页面标题的六个变体、明暗主题及窄屏示例。此前对照 `5493de5` 核验了 426 个分段。6 页快照新增 1,934 个节点，更新 1,071 个原有节点。全库共 38,989 个文字层，其中 11,620 个包含 Geist Mono 片段。保留已有 Tag、字阶示例、组件总览、表单和表格的原始交付值，排除临时文字及隐藏组件的自动布局读数波动。
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 
@@ -594,7 +594,7 @@ gzip 数值按 Node.js 默认压缩设置测得，实际传输体积取决于服
 jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyReferences}' figma/nodes/ant-button.json
 ```
 
-组件的实际变体与 Figma 变量说明表有出入时，交付值取对应变体里的图层尺寸。原始说明表保存在 `tokens/ant-v6`。例如小号纯图标按钮的默认图标是 14 px，按钮点击区域是 24 × 24 px，小号正文字号仍为 12 px。Button 的图标尺寸随尺寸、形状、状态和槽位变化，交互样式包含在包的公共样式入口中。
+组件的实际变体与 Figma 变量说明表有出入时，交付值取对应变体里的图层尺寸。原始说明表保存在 `tokens/ant-v6`。例如小号纯图标按钮的默认图标是 14 px，按钮点击区域是 24 × 24 px，小号正文字号仍为 12 px。带文字按钮的左右图标按小、中、大依次为 14、16、16 px，纯图标按钮依次为 14、16、18 px。默认、悬停、按下和禁用时图标尺寸保持一致。生成器会检查隐藏槽位、实际宽高和图标 Size 属性，发现状态间的尺寸差异时会报出 Figma 节点 ID。
 
 运行 `npm test` 会比较浅色和深色主题的公开值，编译消费方类型，并核对图层、图标变量与用途主组件之间的引用。运行 `npm run test:browser` 会打包实际交付物，在独立消费项目中编译 TypeScript，检查实际加载的中英文、数字及五种营销字体、日历面板与十个字形样张、Card 三档尺寸和交互，测量所有 Button 变体和其他组件的代表性尺寸，验证左右图标的显示、隐藏和替换。可使用 `npx playwright-core install chromium` 安装 Chromium，或通过 `CHROMIUM_EXECUTABLE_PATH` 指定本地 Chrome 的可执行文件。
 
@@ -612,7 +612,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [08 · 变量与设计令牌 Variables & tokens](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-5) | [SVG](boards/ant-variables-tokens.svg) | [85 组](components/ant-variables-tokens.json) |
 | [09 · 布局 Layout](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-6) | [SVG](boards/ant-layout.svg) | [26 组](components/ant-layout.json) |
 | [10 · 栅格 Grid](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=33-2117) | [SVG](boards/ant-grid.svg) | — |
-| [11 · 按钮 Button](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-7) | [SVG](boards/ant-button.svg) | [3 组](components/ant-button.json) |
+| [11 · 按钮 Button](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-7) | [SVG](boards/ant-button.svg) | [4 组](components/ant-button.json) |
 | [12 · 输入框 Input](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-8) | [SVG](boards/ant-input.svg) | [14 组](components/ant-input.json) |
 | [13 · 表格 Table](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-9) | [SVG](boards/ant-table.svg) | [15 组](components/ant-table.json) |
 | [14 · 菜单 Menu](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-11) | [SVG](boards/ant-menu.svg) | [20 组](components/ant-menu.json) |
