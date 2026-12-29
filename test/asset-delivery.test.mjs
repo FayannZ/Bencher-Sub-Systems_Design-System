@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { GlyphInspector, Icon } from "@bencher/design-system";
+import { GlyphInspector, Icon, getDomainIconName } from "@bencher/design-system";
 import { getIcon } from "../dist/IconSource.browser.js";
 import { loaders } from "../dist/generated/icon-loaders.js";
 import { icons as eager } from "../dist/generated/icons-roles.js";
@@ -26,9 +26,47 @@ test("all named icon exports preserve the original SVG, dimensions and accessibl
     const props = { label: name, size: 14, style: { color: "currentColor" } };
     const markup = html(named[symbol], props);
     assert.equal(markup, html(Icon, { ...props, name: asset }), asset);
-    assert.ok(markup.includes(read(path.slice(7)).toString("base64")), asset);
+    const svg = read(path.slice(7));
+    if (category === "Pixel Duotone") {
+      const paths = [...svg.toString().matchAll(/ d="([^"]+)"/g)].map(m => m[1]);
+      assert.equal(paths.length, 2);
+      assert.deepEqual([...markup.matchAll(/ d="([^"]+)"/g)].map(m => m[1]), paths, asset);
+      assert.match(markup, /shape-rendering="crispEdges"/);
+      assert.doesNotMatch(markup, /mask:/);
+    } else {
+      assert.ok(markup.includes(svg.toString("base64")), asset);
+    }
   }
   assert.equal(unused.size, 0);
+});
+
+test("domain mapping preserves both bound Figma paths and a safe fallback", () => {
+  const { domainIcons, fallback } = JSON.parse(read("icons/pixel-duotone/domain-icons.json"));
+  const { layers, styles } = JSON.parse(readFileSync(new URL("../figma/nodes/ant-icon.json", import.meta.url)));
+  const index = JSON.parse(read("icons/index.json")).filter(r => r.category === "Pixel Duotone");
+  assert.equal(index.length, 15);
+  const files = new Set(Object.values(domainIcons).concat(fallback));
+  assert.equal(files.size, index.length);
+  for (const [key, file] of Object.entries(domainIcons)) {
+    assert.equal(getDomainIconName(key), "pixel-duotone/" + file.slice(0, -4));
+  }
+  for (const key of [null, undefined, "", "unknown", "__proto__", "constructor"]) {
+    assert.equal(getDomainIconName(key), "pixel-duotone/domain/file-pen-line");
+  }
+  const byId = new Map(layers.map(n => [n.id, n]));
+  for (const { id, path } of index) {
+    const source = byId.get(id);
+    assert.ok(files.delete(path.slice("assets/icons/pixel-duotone/".length)));
+    assert.deepEqual([source.width, source.height], [28, 28]);
+    const paths = layers.filter(n => n.parent === id);
+    assert.deepEqual(paths.map(n => styles[n.style].boundVariables.fills[0].id),
+      ["VariableID:825:1096", "VariableID:187:167923"]);
+    const rendered = html(Icon, { name: path.slice("assets/icons/".length, -4) });
+    for (const variable of ["--bencher-Icon-domainInk", "--bencher-colorPrimary", "--ws-icon-size-28"]) {
+      assert.ok(rendered.includes(variable), path + " " + variable);
+    }
+  }
+  assert.equal(files.size, 0);
 });
 
 test("all role icons render immediately and every lazy group contains the original artwork", async () => {

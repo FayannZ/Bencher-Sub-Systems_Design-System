@@ -16,7 +16,7 @@ export type { ContentEmptyImageProps, ContentEmptyImageSize, ContentEmptySpace }
 export { LoadingImage } from "./LoadingImage.js";
 export type { LoadingImageProps, LoadingImageSize } from "./LoadingImage.js";
 export { loadingImageSizes } from "./generated/loading-image.js";
-export { Icon } from "./Icon.js";
+export { Icon, getDomainIconName, type DomainKey } from "./Icon.js";
 export type { IconName, IconProps } from "./Icon.js";
 export { PixelPageTitle, type PixelPageTitleProps } from "./PixelPageTitle.js";
 export { HeroGridTile, PixelArrow, PixelBar } from "./Brand.js";

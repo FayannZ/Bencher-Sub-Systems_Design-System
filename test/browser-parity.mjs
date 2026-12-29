@@ -1,3 +1,4 @@
+import { checkDomains } from "./domain-browser.mjs";
 import { checkVisibility } from "./visibility-browser.mjs";
 import { checkNavigation } from "./navbar-browser.mjs";
 import assert from "node:assert/strict";
@@ -502,6 +503,8 @@ try {
       ], mode + " content empty at " + width);
     }
     console.log(mode, "36 Chevron variants, responsive loading and content empty passed");
+    await page.goto(pathToFileURL(join(dir, "index.html")).href + "?domains#" + mode);
+    await checkDomains(page, mode);
     await page.goto(pathToFileURL(join(dir, "index.html")).href + "?workspace#" + mode);
     const toggle = page.locator(".bn-footer > button");
     await toggle.waitFor();
@@ -510,12 +513,14 @@ try {
       await page.setViewportSize({ width, height: 800 });
       const dims = await page.evaluate(() => {
         const s = getComputedStyle(document.querySelector(".bn-main"));
-        return [s.paddingTop, s.paddingRight, s.paddingBottom, s.paddingLeft,
+        const columns = document.querySelector(".bn-course-columns");
+        const gap = columns.getBoundingClientRect().top - columns.previousElementSibling.getBoundingClientRect().bottom;
+        return [gap, s.paddingTop, s.paddingRight, s.paddingBottom, s.paddingLeft,
           document.querySelector(".bn-content").getBoundingClientRect().width,
           getComputedStyle(document.querySelector(".bn-course-columns")).display];
       });
       const inset = width < 992 ? 16 : 32;
-      assert.deepEqual(dims, ["24px", inset+"px", "32px", inset+"px", width-224-12-2-inset*2,
+      assert.deepEqual(dims, [36, "24px", inset+"px", "32px", inset+"px", width-224-12-2-inset*2,
         width <= 1152 ? "flex" : "grid"], mode+" workspace "+width);
     }
     for (const { id, width, height, values } of layout.variants) {

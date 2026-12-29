@@ -10870,4 +10870,295 @@
       <text id="535:1313" name="优先使用字阶变量。同一层级不随选中、悬停或加粗改变尺寸。图标按钮、品牌标志和插图沿用各自规范。" x="0" y="100" width="752" height="24" />
     </frame>
   </frame>
+  <section id="825:1097" name="Pixel Duotone · 题卡领域" x="-32" y="1504" width="1504" height="1501">
+    <frame id="825:1098" name="题卡领域图标 · 使用规范与领域映射" x="32" y="32" width="1440" height="1437">
+      <frame id="825:1099" name="适用范围" x="64" y="64" width="1312" height="72">
+        <frame id="826:1089" name="分类名称" x="0" y="0" width="1312" height="40">
+          <text id="826:1090" name="题卡领域图标" x="0" y="0" width="168" height="40" />
+          <text id="826:1091" name="Pixel Duotone" x="184" y="6" width="132" height="28" />
+        </frame>
+        <text id="826:1092" name="适用场景" x="0" y="48" width="735" height="24" />
+      </frame>
+      <frame id="825:1100" name="题卡头部 · 实际尺寸" x="64" y="168" width="1312" height="134">
+        <frame id="826:1093" name="浅色 · 标准布局" x="0" y="0" width="480" height="134">
+          <text id="826:1094" name="浅色 · 标准布局" x="24" y="20" width="96" height="22" />
+          <frame id="826:1095" name="题卡标题组" x="24" y="58" width="432" height="56">
+            <frame id="826:1096" name="图标底块" x="0" y="0" width="56" height="56">
+              <instance id="826:1097" name="商务服务 · 题卡示例" x="14" y="14" width="28" height="28" />
+            </frame>
+            <frame id="826:1100" name="题目与一级领域" x="68" y="0" width="364" height="50">
+              <text id="826:1101" name="题目名称" x="0" y="0" width="96" height="24" />
+              <text id="826:1102" name="一级领域" x="0" y="28" width="56" height="22" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="826:1103" name="深色 · 标准布局" x="496" y="0" width="480" height="134">
+          <text id="826:1104" name="深色 · 标准布局" x="24" y="20" width="96" height="22" />
+          <frame id="826:1105" name="题卡标题组" x="24" y="58" width="432" height="56">
+            <frame id="826:1106" name="图标底块" x="0" y="0" width="56" height="56">
+              <instance id="826:1107" name="商务服务 · 题卡示例" x="14" y="14" width="28" height="28" />
+            </frame>
+            <frame id="826:1110" name="题目与一级领域" x="68" y="0" width="364" height="50">
+              <text id="826:1111" name="题目名称" x="0" y="0" width="96" height="24" />
+              <text id="826:1112" name="一级领域" x="0" y="28" width="56" height="22" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="826:1113" name="窄屏 · 内容区 320 px" x="992" y="0" width="320" height="134">
+          <text id="826:1114" name="窄屏 · 内容区 320 px" x="24" y="20" width="131" height="22" />
+          <frame id="826:1115" name="题卡标题组" x="24" y="58" width="272" height="56">
+            <frame id="826:1116" name="题目与一级领域" x="0" y="0" width="272" height="50">
+              <text id="826:1117" name="题目名称" x="0" y="0" width="96" height="24" />
+              <text id="826:1118" name="一级领域" x="0" y="28" width="56" height="22" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="825:1101" name="领域映射 · 14 个领域与 1 个备用图标" x="64" y="334" width="1312" height="600">
+        <frame id="825:1102" name="映射说明" x="0" y="0" width="1312" height="28">
+          <frame id="826:1119" name="领域映射标题" x="0" y="0" width="259" height="28">
+            <text id="826:1120" name="领域映射" x="0" y="0" width="80" height="28" />
+            <text id="826:1121" name="14 个领域 + 1 个备用图标" x="96" y="3" width="163" height="22" />
+          </frame>
+          <text id="826:1122" name="读表说明" x="951" y="3" width="361" height="22" />
+        </frame>
+        <frame id="825:1103" name="领域图标主组件" x="0" y="44" width="1312" height="556">
+          <frame id="825:1105" name="领域映射 1" x="0" y="0" width="1312" height="180">
+            <frame id="825:1106" name="金融 · finance" x="0" y="0" width="256" height="180">
+              <frame id="825:1107" name="题卡底块 · 金融" x="100" y="20" width="56" height="56">
+                <symbol id="825:1108" name="Pixel Duotone/Domain/coins" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1123" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1124" name="领域名" x="104" y="0" width="32" height="24" />
+                <text id="826:1125" name="domainKey" x="95" y="26" width="50" height="22" />
+                <text id="826:1126" name="SVG 文件名" x="88.5" y="50" width="63" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1112" name="法律 · legal" x="264" y="0" width="256" height="180">
+              <frame id="825:1113" name="题卡底块 · 法律" x="100" y="20" width="56" height="56">
+                <symbol id="825:1114" name="Pixel Duotone/Domain/scale" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1127" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1128" name="领域名" x="104" y="0" width="32" height="24" />
+                <text id="826:1129" name="domainKey" x="104" y="26" width="32" height="22" />
+                <text id="826:1130" name="SVG 文件名" x="89" y="50" width="62" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1118" name="医疗健康 · healthcare" x="528" y="0" width="256" height="180">
+              <frame id="825:1119" name="题卡底块 · 医疗健康" x="100" y="20" width="56" height="56">
+                <symbol id="825:1120" name="Pixel Duotone/Domain/heart-pulse" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1131" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1132" name="领域名" x="88" y="0" width="64" height="24" />
+                <text id="826:1133" name="domainKey" x="84" y="26" width="72" height="22" />
+                <text id="826:1134" name="SVG 文件名" x="68" y="50" width="104" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1124" name="制造 · manufacturing" x="792" y="0" width="256" height="180">
+              <frame id="825:1125" name="题卡底块 · 制造" x="100" y="20" width="56" height="56">
+                <symbol id="825:1126" name="Pixel Duotone/Domain/factory" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1135" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1136" name="领域名" x="104" y="0" width="32" height="24" />
+                <text id="826:1137" name="domainKey" x="71" y="26" width="98" height="22" />
+                <text id="826:1138" name="SVG 文件名" x="83" y="50" width="74" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1130" name="建筑地产 · constructionRealEstate" x="1056" y="0" width="256" height="180">
+              <frame id="825:1131" name="题卡底块 · 建筑地产" x="100" y="20" width="56" height="56">
+                <symbol id="825:1132" name="Pixel Duotone/Domain/building" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1139" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1140" name="领域名" x="88" y="0" width="64" height="24" />
+                <text id="826:1141" name="domainKey" x="42" y="26" width="156" height="22" />
+                <text id="826:1142" name="SVG 文件名" x="80" y="50" width="80" height="22" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="825:1136" name="领域映射 2" x="0" y="188" width="1312" height="180">
+            <frame id="825:1137" name="批发零售 · retail" x="0" y="0" width="256" height="180">
+              <frame id="825:1138" name="题卡底块 · 批发零售" x="100" y="20" width="56" height="56">
+                <symbol id="825:1139" name="Pixel Duotone/Domain/store" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1143" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1144" name="领域名" x="88" y="0" width="64" height="24" />
+                <text id="826:1145" name="domainKey" x="103" y="26" width="34" height="22" />
+                <text id="826:1146" name="SVG 文件名" x="89" y="50" width="62" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1143" name="交通物流 · logistics" x="264" y="0" width="256" height="180">
+              <frame id="825:1144" name="题卡底块 · 交通物流" x="100" y="20" width="56" height="56">
+                <symbol id="825:1145" name="Pixel Duotone/Domain/truck" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1147" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1148" name="领域名" x="88" y="0" width="64" height="24" />
+                <text id="826:1149" name="domainKey" x="92" y="26" width="56" height="22" />
+                <text id="826:1150" name="SVG 文件名" x="89" y="50" width="62" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1149" name="媒体 · media" x="528" y="0" width="256" height="180">
+              <frame id="825:1150" name="题卡底块 · 媒体" x="100" y="20" width="56" height="56">
+                <symbol id="825:1151" name="Pixel Duotone/Domain/newspaper" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1151" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1152" name="领域名" x="104" y="0" width="32" height="24" />
+                <text id="826:1153" name="domainKey" x="99.5" y="26" width="41" height="22" />
+                <text id="826:1154" name="SVG 文件名" x="70" y="50" width="100" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1155" name="信息技术 · it" x="792" y="0" width="256" height="180">
+              <frame id="825:1156" name="题卡底块 · 信息技术" x="100" y="20" width="56" height="56">
+                <symbol id="825:1157" name="Pixel Duotone/Domain/cpu" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1155" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1156" name="领域名" x="88" y="0" width="64" height="24" />
+                <text id="826:1157" name="domainKey" x="115.5" y="26" width="9" height="22" />
+                <text id="826:1158" name="SVG 文件名" x="94" y="50" width="52" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1161" name="教育 · education" x="1056" y="0" width="256" height="180">
+              <frame id="825:1162" name="题卡底块 · 教育" x="100" y="20" width="56" height="56">
+                <symbol id="825:1163" name="Pixel Duotone/Domain/graduation-cap" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1159" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1160" name="领域名" x="104" y="0" width="32" height="24" />
+                <text id="826:1161" name="domainKey" x="86.5" y="26" width="67" height="22" />
+                <text id="826:1162" name="SVG 文件名" x="55" y="50" width="130" height="22" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="825:1167" name="领域映射 3" x="0" y="376" width="1312" height="180">
+            <frame id="825:1168" name="公共管理 · publicAdmin" x="0" y="0" width="256" height="180">
+              <frame id="825:1169" name="题卡底块 · 公共管理" x="100" y="20" width="56" height="56">
+                <symbol id="825:1170" name="Pixel Duotone/Domain/landmark" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1163" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1164" name="领域名" x="88" y="0" width="64" height="24" />
+                <text id="826:1165" name="domainKey" x="78" y="26" width="84" height="22" />
+                <text id="826:1166" name="SVG 文件名" x="75.5" y="50" width="89" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1174" name="商务服务 · businessService" x="264" y="0" width="256" height="180">
+              <frame id="825:1175" name="题卡底块 · 商务服务" x="100" y="20" width="56" height="56">
+                <symbol id="825:1176" name="Pixel Duotone/Domain/briefcase-business" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1167" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1168" name="领域名" x="88" y="0" width="64" height="24" />
+                <text id="826:1169" name="domainKey" x="64.5" y="26" width="111" height="22" />
+                <text id="826:1170" name="SVG 文件名" x="43" y="50" width="154" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1180" name="游戏 · game" x="528" y="0" width="256" height="180">
+              <frame id="825:1181" name="题卡底块 · 游戏" x="100" y="20" width="56" height="56">
+                <symbol id="825:1182" name="Pixel Duotone/Domain/gamepad-2" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1171" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1172" name="领域名" x="104" y="0" width="32" height="24" />
+                <text id="826:1173" name="domainKey" x="101" y="26" width="38" height="22" />
+                <text id="826:1174" name="SVG 文件名" x="68" y="50" width="104" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1186" name="营销增长与商业化 · growth" x="792" y="0" width="256" height="180">
+              <frame id="825:1187" name="题卡底块 · 营销增长与商业化" x="100" y="20" width="56" height="56">
+                <symbol id="825:1188" name="Pixel Duotone/Domain/megaphone" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1175" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1176" name="领域名" x="56" y="0" width="128" height="24" />
+                <text id="826:1177" name="domainKey" x="96" y="26" width="48" height="22" />
+                <text id="826:1178" name="SVG 文件名" x="67" y="50" width="106" height="22" />
+              </frame>
+            </frame>
+            <frame id="825:1192" name="未识别领域 · fallback" x="1056" y="0" width="256" height="180">
+              <frame id="825:1193" name="题卡底块 · 未识别领域" x="100" y="20" width="56" height="56">
+                <symbol id="825:1194" name="Pixel Duotone/Domain/file-pen-line" x="14" y="14" width="28" height="28" />
+              </frame>
+              <frame id="826:1179" name="字段与资源" x="8" y="88" width="240" height="72">
+                <text id="826:1180" name="领域名" x="80" y="0" width="80" height="24" />
+                <text id="826:1181" name="回退条件" x="78" y="26" width="84" height="22" />
+                <text id="826:1182" name="SVG 文件名" x="66" y="50" width="108" height="22" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="825:1104" name="使用规范" x="64" y="966" width="1312" height="407">
+        <text id="826:1183" name="使用规范" x="0" y="0" width="80" height="28" />
+        <frame id="826:1184" name="规范条目" x="0" y="44" width="1312" height="293">
+          <frame id="826:1185" name="领域匹配" x="0" y="0" width="1312" height="48">
+            <frame id="826:1186" name="规则名称" x="0" y="12" width="144" height="24">
+              <text id="826:1187" name="领域匹配" x="0" y="0" width="64" height="24" />
+            </frame>
+            <text id="826:1188" name="说明" x="160" y="12" width="930" height="24" />
+          </frame>
+          <rectangle id="826:1189" name="分隔线" x="0" y="48" width="1312" height="1" />
+          <frame id="826:1190" name="使用范围" x="0" y="49" width="1312" height="48">
+            <frame id="826:1191" name="规则名称" x="0" y="12" width="144" height="24">
+              <text id="826:1192" name="使用范围" x="0" y="0" width="64" height="24" />
+            </frame>
+            <text id="826:1193" name="说明" x="160" y="12" width="656" height="24" />
+          </frame>
+          <rectangle id="826:1194" name="分隔线" x="0" y="97" width="1312" height="1" />
+          <frame id="826:1195" name="图形与底块" x="0" y="98" width="1312" height="48">
+            <frame id="826:1196" name="规则名称" x="0" y="12" width="144" height="24">
+              <text id="826:1197" name="图形与底块" x="0" y="0" width="80" height="24" />
+            </frame>
+            <text id="826:1198" name="说明" x="160" y="12" width="822" height="24" />
+          </frame>
+          <rectangle id="826:1199" name="分隔线" x="0" y="146" width="1312" height="1" />
+          <frame id="826:1200" name="标题间距" x="0" y="147" width="1312" height="48">
+            <frame id="826:1201" name="规则名称" x="0" y="12" width="144" height="24">
+              <text id="826:1202" name="标题间距" x="0" y="0" width="64" height="24" />
+            </frame>
+            <text id="826:1203" name="说明" x="160" y="12" width="723" height="24" />
+          </frame>
+          <rectangle id="826:1204" name="分隔线" x="0" y="195" width="1312" height="1" />
+          <frame id="826:1205" name="窄屏与读屏" x="0" y="196" width="1312" height="48">
+            <frame id="826:1206" name="规则名称" x="0" y="12" width="144" height="24">
+              <text id="826:1207" name="窄屏与读屏" x="0" y="0" width="80" height="24" />
+            </frame>
+            <text id="826:1208" name="说明" x="160" y="12" width="780" height="24" />
+          </frame>
+          <rectangle id="826:1209" name="分隔线" x="0" y="244" width="1312" height="1" />
+          <frame id="826:1210" name="双色比例" x="0" y="245" width="1312" height="48">
+            <frame id="826:1211" name="规则名称" x="0" y="12" width="144" height="24">
+              <text id="826:1212" name="双色比例" x="0" y="0" width="64" height="24" />
+            </frame>
+            <text id="826:1213" name="说明" x="160" y="12" width="810" height="24" />
+          </frame>
+        </frame>
+        <frame id="826:1214" name="主题色对照" x="0" y="353" width="1312" height="54">
+          <frame id="826:1215" name="浅色 · 颜色与占比" x="0" y="0" width="648" height="54">
+            <text id="826:1216" name="浅色" x="24" y="16" width="28" height="22" />
+            <frame id="826:1217" name="主体" x="76" y="16" width="115" height="22">
+              <rectangle id="826:1218" name="主体" x="0" y="3" width="16" height="16" />
+              <text id="826:1219" name="主体 #1F1F1F" x="24" y="0" width="91" height="22" />
+            </frame>
+            <frame id="826:1220" name="点缀" x="215" y="16" width="115" height="22">
+              <rectangle id="826:1221" name="点缀" x="0" y="3" width="16" height="16" />
+              <text id="826:1222" name="点缀 #1769FF" x="24" y="0" width="91" height="22" />
+            </frame>
+            <frame id="826:1223" name="底块" x="354" y="16" width="115" height="22">
+              <rectangle id="826:1224" name="底块" x="0" y="3" width="16" height="16" />
+              <text id="826:1225" name="底块 #E6F4FF" x="24" y="0" width="91" height="22" />
+            </frame>
+          </frame>
+          <frame id="826:1226" name="深色 · 颜色与占比" x="664" y="0" width="648" height="54">
+            <text id="826:1227" name="深色" x="24" y="16" width="28" height="22" />
+            <frame id="826:1228" name="主体" x="76" y="16" width="117" height="22">
+              <rectangle id="826:1229" name="主体" x="0" y="3" width="16" height="16" />
+              <text id="826:1230" name="主体 #F2F6FC" x="24" y="0" width="93" height="22" />
+            </frame>
+            <frame id="826:1231" name="点缀" x="217" y="16" width="117" height="22">
+              <rectangle id="826:1232" name="点缀" x="0" y="3" width="16" height="16" />
+              <text id="826:1233" name="点缀 #8BB4FF" x="24" y="0" width="93" height="22" />
+            </frame>
+            <frame id="826:1234" name="底块" x="358" y="16" width="117" height="22">
+              <rectangle id="826:1235" name="底块" x="0" y="3" width="16" height="16" />
+              <text id="826:1236" name="底块 #16294A" x="24" y="0" width="93" height="22" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </section>
 </canvas>

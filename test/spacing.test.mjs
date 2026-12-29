@@ -26,6 +26,37 @@ test("all spacing values and aliases reach the public CSS and both TS entry poin
   }
 });
 
+test("flow headers use 36px in all layout variants, diagrams and nested instances", () => {
+  const header = variables.find(v => v.name === "shell/header-body");
+  assert.equal(byId.get(value(header).id).name, "scale/36");
+  assert.equal(bencherSpacing.shell["header-body"], 36);
+  assert.equal(bencherSpacing.scale[24], 24);
+  const consumers = new Set();
+  const guides = new Set();
+  for (const page of read("figma/pages.json").pages) {
+    const { layers, styles } = read(page.nodeSnapshot);
+    for (const n of layers) {
+      const style = styles[n.style];
+      for (const [field, ref] of Object.entries(style.boundVariables ?? {})) {
+        if (ref.id !== header.id) continue;
+        const guide = field === "height";
+        assert.equal(guide ? n.height : style[field], 36, page.name + " " + n.id);
+        (guide ? guides : consumers).add(n.id);
+      }
+    }
+  }
+  assert.ok(consumers.size >= 45);
+  for (const id of ["163:808", "164:1455", "165:777", "165:883", "446:126020", "449:172798"]) {
+    assert.ok(consumers.has(id), id);
+  }
+  for (const id of ["446:130498", "446:130539"]) assert.ok(guides.has(id), id);
+  const { components, styles } = read("components/ant-layout.json");
+  for (const variant of components.find(c => c.id === "449:173967").variants) {
+    assert.ok(consumers.has(variant.id));
+    assert.equal(styles[variant.style].itemSpacing, 36);
+  }
+});
+
 test("every section spacing binding resolves to 48 px, including hidden instances", () => {
   const sections = variables.find(v => v.name === "region/sections");
   assert.equal(byId.get(value(sections).id).name, "scale/48");

@@ -14,8 +14,12 @@ function paint(v, mode) {
   const value = v.valuesByMode[mode] ?? v.valuesByMode[workspace.collection.defaultModeId];
   if (value.type !== "VARIABLE_ALIAS") return value;
   const target = aliases.get(value.id);
-  const targetMode = mode === card.collection.modes[1].modeId ? 1 : 0;
-  return paint(target, target.valuesByMode[mode] ? mode : brand.collection.modes[targetMode].modeId);
+  // Resolve by mode name in the target collection. Dark brand ink references Card Dark.
+  const collections = [brand.collection, card.collection, workspace.collection];
+  const owner = collections.find(c => c.variableIds.includes(target.id));
+  const sourceMode = collections.flatMap(c => c.modes).find(m => m.modeId === mode);
+  const targetMode = owner.modes.find(m => m.name === sourceMode.name)?.modeId ?? owner.defaultModeId;
+  return paint(target, targetMode);
 }
 const rgb = c => [c.r, c.g, c.b].map(n => Math.round(n * 255)).join(",");
 const allowed = new Map([...aliases.values()].filter(v => v.type === "COLOR").map(v =>

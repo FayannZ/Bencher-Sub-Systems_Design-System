@@ -231,7 +231,7 @@
   --ws-spacing-region-tabs-body: var(--ws-spacing-scale-16);
   --ws-spacing-region-empty-art: var(--ws-spacing-scale-24);
   --ws-spacing-shell-seam: var(--ws-spacing-scale-0);
-  --ws-spacing-shell-header-body: var(--ws-spacing-scale-24);
+  --ws-spacing-shell-header-body: var(--ws-spacing-scale-36);
   --ws-spacing-shell-body-footer: var(--ws-spacing-scale-24);
   --ws-spacing-shell-top: var(--ws-spacing-scale-24);
   --ws-spacing-shell-bottom: var(--ws-spacing-scale-32);

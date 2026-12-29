@@ -314253,6 +314253,636 @@
           }
         ]
       }
+    },
+    {
+      "id": "825:1108",
+      "name": "Pixel Duotone/Domain/coins",
+      "key": "0bb5a1489a3bbba63774029acee4cb6f146f5ec2",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 金融。一级领域键 domainKey = finance。资源 coins.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1108",
+        "name": "Pixel Duotone/Domain/coins",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1110",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 0,
+            "width": 28,
+            "height": 28,
+            "style": 24
+          },
+          {
+            "id": "825:1111",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 16,
+            "y": 12,
+            "width": 8,
+            "height": 12,
+            "style": 25
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1114",
+      "name": "Pixel Duotone/Domain/scale",
+      "key": "2270936f66765de0fb891028f7003b80dbcd3638",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 法律。一级领域键 domainKey = legal。资源 scale.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1114",
+        "name": "Pixel Duotone/Domain/scale",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1116",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 1,
+            "y": 0,
+            "width": 26,
+            "height": 28,
+            "style": 26
+          },
+          {
+            "id": "825:1117",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 1,
+            "y": 16,
+            "width": 26,
+            "height": 4,
+            "style": 27
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1120",
+      "name": "Pixel Duotone/Domain/heart-pulse",
+      "key": "8464c0f7d95c64a88134bfb1e6487ad1d0344ceb",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 医疗健康。一级领域键 domainKey = healthcare。资源 heart-pulse.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1120",
+        "name": "Pixel Duotone/Domain/heart-pulse",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1122",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 0,
+            "width": 28,
+            "height": 28,
+            "style": 28
+          },
+          {
+            "id": "825:1123",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 6,
+            "y": 8,
+            "width": 14,
+            "height": 10,
+            "style": 29
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1126",
+      "name": "Pixel Duotone/Domain/factory",
+      "key": "0539319bb0622b4d6008eeb0bb57bafd28f2c540",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 制造。一级领域键 domainKey = manufacturing。资源 factory.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1126",
+        "name": "Pixel Duotone/Domain/factory",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1128",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 1,
+            "y": 2,
+            "width": 26,
+            "height": 24,
+            "style": 30
+          },
+          {
+            "id": "825:1129",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 3,
+            "y": 6,
+            "width": 18,
+            "height": 16,
+            "style": 31
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1132",
+      "name": "Pixel Duotone/Domain/building",
+      "key": "4720a6e29f2a4c55f1cb56965d876d1fbc856652",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 建筑地产。一级领域键 domainKey = constructionRealEstate。资源 building.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1132",
+        "name": "Pixel Duotone/Domain/building",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1134",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 1,
+            "y": 1,
+            "width": 26,
+            "height": 26,
+            "style": 32
+          },
+          {
+            "id": "825:1135",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 3,
+            "y": 5,
+            "width": 20,
+            "height": 20,
+            "style": 33
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1139",
+      "name": "Pixel Duotone/Domain/store",
+      "key": "1c14f5ed2bae76e39bbad6c81106bee134106bcc",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 批发零售。一级领域键 domainKey = retail。资源 store.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1139",
+        "name": "Pixel Duotone/Domain/store",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1141",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 1,
+            "width": 28,
+            "height": 26,
+            "style": 34
+          },
+          {
+            "id": "825:1142",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 6,
+            "y": 3,
+            "width": 16,
+            "height": 10,
+            "style": 35
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1145",
+      "name": "Pixel Duotone/Domain/truck",
+      "key": "b233fd8c0a825b570b128cddffb51c88527bcb23",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 交通物流。一级领域键 domainKey = logistics。资源 truck.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1145",
+        "name": "Pixel Duotone/Domain/truck",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1147",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 2,
+            "y": 3,
+            "width": 26,
+            "height": 22,
+            "style": 36
+          },
+          {
+            "id": "825:1148",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 7,
+            "width": 12,
+            "height": 10,
+            "style": 37
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1151",
+      "name": "Pixel Duotone/Domain/newspaper",
+      "key": "580219293b88c196af3ed176946507cfe4f7e5d6",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 媒体。一级领域键 domainKey = media。资源 newspaper.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1151",
+        "name": "Pixel Duotone/Domain/newspaper",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1153",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 1,
+            "y": 2,
+            "width": 26,
+            "height": 24,
+            "style": 38
+          },
+          {
+            "id": "825:1154",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 9,
+            "y": 10,
+            "width": 8,
+            "height": 8,
+            "style": 39
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1157",
+      "name": "Pixel Duotone/Domain/cpu",
+      "key": "8557f186072dc365510d5ddee040717b8b48087f",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 信息技术。一级领域键 domainKey = it。资源 cpu.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1157",
+        "name": "Pixel Duotone/Domain/cpu",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1159",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 1,
+            "y": 1,
+            "width": 26,
+            "height": 26,
+            "style": 40
+          },
+          {
+            "id": "825:1160",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 9,
+            "y": 9,
+            "width": 10,
+            "height": 8,
+            "style": 41
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1163",
+      "name": "Pixel Duotone/Domain/graduation-cap",
+      "key": "629e7a1ee5f11dfb8694a7269e3c022f100a00a3",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 教育。一级领域键 domainKey = education。资源 graduation-cap.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1163",
+        "name": "Pixel Duotone/Domain/graduation-cap",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1165",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 3,
+            "width": 28,
+            "height": 18,
+            "style": 42
+          },
+          {
+            "id": "825:1166",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 6,
+            "y": 19,
+            "width": 22,
+            "height": 6,
+            "style": 43
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1170",
+      "name": "Pixel Duotone/Domain/landmark",
+      "key": "4447886bc291724e45a225012db6f64a6204b442",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 公共管理。一级领域键 domainKey = publicAdmin。资源 landmark.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1170",
+        "name": "Pixel Duotone/Domain/landmark",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1172",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 6,
+            "width": 28,
+            "height": 22,
+            "style": 44
+          },
+          {
+            "id": "825:1173",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 2,
+            "y": 0,
+            "width": 24,
+            "height": 6,
+            "style": 45
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1176",
+      "name": "Pixel Duotone/Domain/briefcase-business",
+      "key": "447854b99b3e5c25f8a380af9aa73de88f45d979",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 商务服务。一级领域键 domainKey = businessService。资源 briefcase-business.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1176",
+        "name": "Pixel Duotone/Domain/briefcase-business",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1178",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 2,
+            "width": 28,
+            "height": 24,
+            "style": 46
+          },
+          {
+            "id": "825:1179",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 10,
+            "y": 12,
+            "width": 8,
+            "height": 8,
+            "style": 47
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1182",
+      "name": "Pixel Duotone/Domain/gamepad-2",
+      "key": "1ff567bc12c80636782a409172b13c2cf11832a1",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 游戏。一级领域键 domainKey = game。资源 gamepad-2.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1182",
+        "name": "Pixel Duotone/Domain/gamepad-2",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1184",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 3,
+            "width": 28,
+            "height": 22,
+            "style": 48
+          },
+          {
+            "id": "825:1185",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 6,
+            "y": 7,
+            "width": 16,
+            "height": 8,
+            "style": 49
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1188",
+      "name": "Pixel Duotone/Domain/megaphone",
+      "key": "6ddb2bbff80ebedd1122bad7394d1859ef807b38",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 营销增长与商业化。一级领域键 domainKey = growth。资源 megaphone.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1188",
+        "name": "Pixel Duotone/Domain/megaphone",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1190",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 0,
+            "y": 2,
+            "width": 22,
+            "height": 24,
+            "style": 50
+          },
+          {
+            "id": "825:1191",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 22,
+            "y": 4,
+            "width": 6,
+            "height": 18,
+            "style": 51
+          }
+        ]
+      }
+    },
+    {
+      "id": "825:1194",
+      "name": "Pixel Duotone/Domain/file-pen-line",
+      "key": "c4f23c65451a6758912eced2211a136b00f8c0b8",
+      "type": "COMPONENT",
+      "description": "领题中心 · 进行中的题 · 未识别领域。一级领域键缺失或未命中时使用，fallback 不是业务键。资源 file-pen-line.svg。图标 28 × 28 px，居中放入 56 × 56 px 底块，圆角 12 px。保留双色及透明留白。",
+      "properties": {},
+      "width": 28,
+      "height": 28,
+      "defaultLayer": {
+        "id": "825:1194",
+        "name": "Pixel Duotone/Domain/file-pen-line",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 14,
+        "width": 28,
+        "height": 28,
+        "style": 23,
+        "children": [
+          {
+            "id": "825:1196",
+            "name": "主体 · 80%",
+            "type": "VECTOR",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 26,
+            "style": 52
+          },
+          {
+            "id": "825:1197",
+            "name": "点缀 · 20%",
+            "type": "VECTOR",
+            "x": 13,
+            "y": 11,
+            "width": 12,
+            "height": 10,
+            "style": 53
+          }
+        ]
+      }
     }
   ],
   "styles": [
@@ -315206,6 +315836,1710 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "width": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:962"
+        },
+        "height": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:534:962"
+        }
+      },
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 2 0 L 14 0 L 14 2 L 2 2 L 2 0 Z M 2 2 L 2 6 L 0 6 L 0 2 L 2 2 Z M 14 2 L 16 2 L 16 6 L 14 6 L 14 2 Z M 2 6 L 12 6 L 12 8 L 2 8 L 2 6 Z M 16 6 L 24 6 L 24 8 L 26 8 L 26 10 L 28 10 L 28 24 L 26 24 L 26 26 L 24 26 L 24 28 L 16 28 L 16 26 L 14 26 L 14 24 L 12 24 L 12 10 L 14 10 L 14 8 L 16 8 L 16 6 Z M 2 8 L 2 10 L 8 10 L 8 12 L 2 12 L 2 16 L 6 16 L 6 18 L 2 18 L 2 22 L 6 22 L 6 24 L 0 24 L 0 8 L 2 8 Z M 18 8 L 18 10 L 16 10 L 16 12 L 14 12 L 14 22 L 16 22 L 16 24 L 18 24 L 18 26 L 22 26 L 22 24 L 24 24 L 24 22 L 26 22 L 26 12 L 24 12 L 24 10 L 22 10 L 22 8 L 18 8 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 2 0 L 2 2 L 6 2 L 6 0 L 8 0 L 8 4 L 6 4 L 6 6 L 8 6 L 8 8 L 6 8 L 6 12 L 2 12 L 2 8 L 0 8 L 0 6 L 2 6 L 2 4 L 0 4 L 0 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 12 0 L 14 0 L 14 4 L 16 4 L 16 6 L 24 6 L 24 8 L 22 8 L 22 10 L 24 10 L 24 14 L 26 14 L 26 16 L 22 16 L 22 12 L 20 12 L 20 16 L 16 16 L 16 14 L 18 14 L 18 10 L 20 10 L 20 8 L 16 8 L 16 10 L 14 10 L 14 22 L 16 22 L 16 24 L 20 24 L 20 26 L 22 26 L 22 28 L 4 28 L 4 26 L 6 26 L 6 24 L 10 24 L 10 22 L 12 22 L 12 10 L 10 10 L 10 8 L 6 8 L 6 10 L 8 10 L 8 14 L 10 14 L 10 16 L 6 16 L 6 12 L 4 12 L 4 16 L 0 16 L 0 14 L 2 14 L 2 10 L 4 10 L 4 8 L 2 8 L 2 6 L 10 6 L 10 4 L 12 4 L 12 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 10 0 L 10 2 L 8 2 L 8 4 L 2 4 L 2 2 L 0 2 L 0 0 Z M 16 0 L 26 0 L 26 2 L 24 2 L 24 4 L 18 4 L 18 2 L 16 2 L 16 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 4 0 L 10 0 L 10 2 L 12 2 L 12 4 L 16 4 L 16 2 L 18 2 L 18 0 L 24 0 L 24 2 L 26 2 L 26 4 L 28 4 L 28 12 L 26 12 L 26 6 L 24 6 L 24 4 L 18 4 L 18 6 L 16 6 L 16 8 L 12 8 L 12 6 L 10 6 L 10 4 L 4 4 L 4 6 L 2 6 L 2 12 L 0 12 L 0 4 L 2 4 L 2 2 L 4 2 L 4 0 Z M 0 14 L 6 14 L 6 16 L 8 16 L 8 20 L 10 20 L 10 22 L 12 22 L 12 24 L 16 24 L 16 22 L 18 22 L 18 20 L 20 20 L 20 16 L 22 16 L 22 14 L 28 14 L 28 16 L 24 16 L 24 20 L 22 20 L 22 22 L 20 22 L 20 24 L 18 24 L 18 26 L 16 26 L 16 28 L 12 28 L 12 26 L 10 26 L 10 24 L 8 24 L 8 22 L 6 22 L 6 20 L 4 20 L 4 16 L 0 16 L 0 14 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 4 0 L 6 0 L 6 2 L 8 2 L 8 8 L 10 8 L 10 6 L 12 6 L 12 4 L 14 4 L 14 8 L 12 8 L 12 10 L 6 10 L 6 4 L 4 4 L 4 6 L 2 6 L 2 8 L 0 8 L 0 4 L 2 4 L 2 2 L 4 2 L 4 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 8 0 L 8 12 L 10 12 L 10 10 L 12 10 L 12 8 L 14 8 L 14 12 L 12 12 L 12 14 L 6 14 L 6 2 L 2 2 L 2 22 L 24 22 L 24 8 L 22 8 L 22 6 L 26 6 L 26 24 L 0 24 L 0 0 Z M 14 6 L 18 6 L 18 10 L 20 10 L 20 8 L 22 8 L 22 12 L 20 12 L 20 14 L 16 14 L 16 8 L 14 8 L 14 6 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 4 0 L 4 2 L 0 2 L 0 0 Z M 2 12 L 6 12 L 6 16 L 2 16 L 2 12 Z M 8 12 L 12 12 L 12 16 L 8 16 L 8 12 Z M 14 12 L 18 12 L 18 16 L 14 16 L 14 12 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 6 0 L 20 0 L 20 8 L 26 8 L 26 26 L 0 26 L 0 12 L 6 12 L 6 0 Z M 8 2 L 8 24 L 10 24 L 10 20 L 12 20 L 12 24 L 14 24 L 14 20 L 16 20 L 16 24 L 18 24 L 18 2 L 8 2 Z M 20 10 L 20 24 L 24 24 L 24 10 L 20 10 Z M 2 14 L 2 24 L 6 24 L 6 14 L 2 14 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 8 0 L 10 0 L 10 2 L 8 2 L 8 0 Z M 12 0 L 14 0 L 14 2 L 12 2 L 12 0 Z M 8 4 L 10 4 L 10 6 L 8 6 L 8 4 Z M 12 4 L 14 4 L 14 6 L 12 6 L 12 4 Z M 8 8 L 10 8 L 10 10 L 8 10 L 8 8 Z M 12 8 L 14 8 L 14 10 L 12 10 L 12 8 Z M 18 8 L 20 8 L 20 12 L 18 12 L 18 8 Z M 0 12 L 2 12 L 2 16 L 0 16 L 0 12 Z M 8 12 L 10 12 L 10 14 L 8 14 L 8 12 Z M 12 12 L 14 12 L 14 14 L 12 14 L 12 12 Z M 18 14 L 20 14 L 20 18 L 18 18 L 18 14 Z M 10 16 L 12 16 L 12 20 L 10 20 L 10 16 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 4 0 L 24 0 L 24 6 L 22 6 L 22 2 L 6 2 L 6 6 L 4 6 L 4 0 Z M 4 6 L 4 10 L 2 10 L 2 12 L 0 12 L 0 8 L 2 8 L 2 6 L 4 6 Z M 24 6 L 26 6 L 26 8 L 28 8 L 28 12 L 26 12 L 26 10 L 24 10 L 24 6 Z M 2 12 L 8 12 L 8 14 L 4 14 L 4 24 L 14 24 L 14 16 L 22 16 L 22 24 L 24 24 L 24 14 L 20 14 L 20 12 L 26 12 L 26 26 L 20 26 L 20 18 L 16 18 L 16 26 L 2 26 L 2 12 Z M 12 10 L 16 10 L 16 12 L 18 12 L 18 14 L 10 14 L 10 12 L 12 12 L 12 10 Z M 6 16 L 12 16 L 12 22 L 6 22 L 6 16 Z M 10 18 L 8 18 L 8 20 L 10 20 L 10 18 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 2 0 L 6 0 L 6 6 L 4 6 L 4 8 L 2 8 L 2 10 L 0 10 L 0 6 L 2 6 L 2 0 Z M 10 0 L 14 0 L 14 6 L 16 6 L 16 10 L 14 10 L 14 8 L 12 8 L 12 6 L 10 6 L 10 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 16 0 L 16 4 L 22 4 L 22 6 L 24 6 L 24 10 L 26 10 L 26 18 L 24 18 L 24 22 L 16 22 L 16 18 L 10 18 L 10 22 L 2 22 L 2 18 L 0 18 L 0 14 L 2 14 L 2 16 L 14 16 L 14 2 L 2 2 L 2 4 L 0 4 L 0 0 Z M 16 6 L 16 12 L 22 12 L 22 8 L 20 8 L 20 6 L 16 6 Z M 16 14 L 16 16 L 24 16 L 24 14 L 16 14 Z M 4 18 L 4 20 L 8 20 L 8 18 L 4 18 Z M 18 18 L 18 20 L 22 20 L 22 18 L 18 18 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 10 0 L 10 2 L 0 2 L 0 0 Z M 0 4 L 12 4 L 12 6 L 0 6 L 0 4 Z M 2 8 L 8 8 L 8 10 L 2 10 L 2 8 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 4 0 L 26 0 L 26 22 L 24 22 L 24 2 L 6 2 L 6 22 L 24 22 L 24 24 L 2 24 L 2 22 L 4 22 L 4 8 L 2 8 L 2 22 L 0 22 L 0 6 L 4 6 L 4 0 Z M 8 4 L 20 4 L 20 6 L 8 6 L 8 4 Z M 18 8 L 22 8 L 22 10 L 18 10 L 18 8 Z M 18 12 L 22 12 L 22 14 L 18 14 L 18 12 Z M 8 18 L 14 18 L 14 20 L 8 20 L 8 18 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 8 0 L 8 8 L 0 8 L 0 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 6 0 L 8 0 L 8 4 L 12 4 L 12 0 L 14 0 L 14 4 L 18 4 L 18 0 L 20 0 L 20 4 L 22 4 L 22 6 L 26 6 L 26 8 L 22 8 L 22 12 L 26 12 L 26 14 L 22 14 L 22 18 L 26 18 L 26 20 L 22 20 L 22 22 L 20 22 L 20 26 L 18 26 L 18 22 L 14 22 L 14 26 L 12 26 L 12 22 L 8 22 L 8 26 L 6 26 L 6 22 L 4 22 L 4 20 L 0 20 L 0 18 L 4 18 L 4 14 L 0 14 L 0 12 L 4 12 L 4 8 L 0 8 L 0 6 L 4 6 L 4 4 L 6 4 L 6 0 Z M 6 6 L 6 20 L 20 20 L 20 6 L 6 6 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 10 0 L 10 8 L 8 8 L 8 4 L 6 4 L 6 6 L 4 6 L 4 8 L 0 8 L 0 6 L 2 6 L 2 4 L 4 4 L 4 2 L 0 2 L 0 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 10 0 L 18 0 L 18 2 L 22 2 L 22 4 L 26 4 L 26 6 L 28 6 L 28 16 L 26 16 L 26 10 L 22 10 L 22 12 L 18 12 L 18 14 L 10 14 L 10 12 L 6 12 L 6 10 L 2 10 L 2 8 L 0 8 L 0 6 L 2 6 L 2 4 L 6 4 L 6 2 L 10 2 L 10 0 Z M 12 2 L 12 4 L 8 4 L 8 6 L 4 6 L 4 8 L 8 8 L 8 10 L 12 10 L 12 12 L 16 12 L 16 10 L 20 10 L 20 8 L 24 8 L 24 6 L 20 6 L 20 4 L 16 4 L 16 2 L 12 2 Z M 6 12 L 6 16 L 8 16 L 8 18 L 4 18 L 4 12 L 6 12 Z M 22 12 L 24 12 L 24 18 L 20 18 L 20 16 L 22 16 L 22 12 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 20 0 L 22 0 L 22 4 L 20 4 L 20 0 Z M 0 2 L 6 2 L 6 4 L 10 4 L 10 2 L 16 2 L 16 4 L 12 4 L 12 6 L 4 6 L 4 4 L 0 4 L 0 2 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 4 0 L 4 2 L 24 2 L 24 0 L 28 0 L 28 4 L 0 4 L 0 0 Z M 4 6 L 6 6 L 6 16 L 10 16 L 10 6 L 12 6 L 12 16 L 16 16 L 16 6 L 18 6 L 18 16 L 22 16 L 22 6 L 24 6 L 24 16 L 26 16 L 26 18 L 2 18 L 2 16 L 4 16 L 4 6 Z M 0 20 L 28 20 L 28 22 L 0 22 L 0 20 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 8 0 L 16 0 L 16 2 L 20 2 L 20 4 L 24 4 L 24 6 L 18 6 L 18 4 L 14 4 L 14 2 L 10 2 L 10 4 L 6 4 L 6 6 L 0 6 L 0 4 L 4 4 L 4 2 L 8 2 L 8 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 8 0 L 20 0 L 20 4 L 26 4 L 26 6 L 2 6 L 2 4 L 8 4 L 8 0 Z M 10 2 L 10 4 L 18 4 L 18 2 L 10 2 Z M 2 6 L 2 12 L 10 12 L 10 14 L 2 14 L 2 22 L 0 22 L 0 6 L 2 6 Z M 26 6 L 28 6 L 28 22 L 26 22 L 26 14 L 18 14 L 18 12 L 26 12 L 26 6 Z M 2 22 L 26 22 L 26 24 L 2 24 L 2 22 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 8 0 L 8 8 L 0 8 L 0 0 Z M 2 2 L 2 4 L 6 4 L 6 2 L 2 2 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 4 0 L 24 0 L 24 2 L 26 2 L 26 6 L 28 6 L 28 20 L 26 20 L 26 22 L 22 22 L 22 20 L 20 20 L 20 18 L 16 18 L 16 16 L 12 16 L 12 18 L 8 18 L 8 20 L 6 20 L 6 22 L 2 22 L 2 20 L 0 20 L 0 6 L 2 6 L 2 2 L 4 2 L 4 0 Z M 6 2 L 6 4 L 4 4 L 4 8 L 2 8 L 2 18 L 6 18 L 6 16 L 10 16 L 10 14 L 18 14 L 18 16 L 22 16 L 22 18 L 26 18 L 26 8 L 24 8 L 24 4 L 22 4 L 22 2 L 6 2 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 12 0 L 16 0 L 16 4 L 12 4 L 12 0 Z M 2 2 L 4 2 L 4 4 L 6 4 L 6 6 L 4 6 L 4 8 L 2 8 L 2 6 L 0 6 L 0 4 L 2 4 L 2 2 Z M 12 4 L 12 8 L 8 8 L 8 4 L 12 4 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 18 0 L 22 0 L 22 2 L 20 2 L 20 20 L 22 20 L 22 22 L 18 22 L 18 20 L 14 20 L 14 18 L 12 18 L 12 24 L 4 24 L 4 16 L 2 16 L 2 14 L 8 14 L 8 8 L 2 8 L 2 6 L 10 6 L 10 4 L 14 4 L 14 2 L 18 2 L 18 0 Z M 18 4 L 16 4 L 16 6 L 12 6 L 12 8 L 10 8 L 10 14 L 12 14 L 12 16 L 16 16 L 16 18 L 18 18 L 18 4 Z M 2 8 L 2 14 L 0 14 L 0 8 L 2 8 Z M 6 16 L 6 22 L 10 22 L 10 16 L 6 16 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 4 0 L 4 2 L 2 2 L 2 4 L 0 4 L 0 0 Z M 0 6 L 6 6 L 6 8 L 0 8 L 0 6 Z M 0 10 L 6 10 L 6 12 L 0 12 L 0 10 Z M 0 14 L 2 14 L 2 16 L 4 16 L 4 18 L 0 18 L 0 14 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.12156862765550613,
+            "g": 0.12156862765550613,
+            "b": 0.12156862765550613
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:825:1096"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:825:1096"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 2 0 L 16 0 L 16 2 L 18 2 L 18 4 L 20 4 L 20 6 L 22 6 L 22 10 L 20 10 L 20 8 L 14 8 L 14 2 L 4 2 L 4 4 L 2 4 L 2 22 L 4 22 L 4 24 L 18 24 L 18 22 L 20 22 L 20 20 L 22 20 L 22 26 L 2 26 L 2 24 L 0 24 L 0 2 L 2 2 L 2 0 Z M 4 8 L 12 8 L 12 10 L 4 10 L 4 8 Z M 4 12 L 10 12 L 10 14 L 4 14 L 4 12 Z M 4 16 L 8 16 L 8 18 L 4 18 L 4 16 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:187:167923"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:187:167923"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 8 0 L 12 0 L 12 4 L 8 4 L 8 0 Z M 4 2 L 6 2 L 6 4 L 8 4 L 8 6 L 6 6 L 6 8 L 4 8 L 4 10 L 0 10 L 0 6 L 2 6 L 2 4 L 4 4 L 4 2 Z"
+        }
+      ],
       "visible": true
     }
   ]

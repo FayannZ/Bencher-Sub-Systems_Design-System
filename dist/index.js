@@ -10,7 +10,7 @@ export { bencherIconSizes } from "./generated/icon-sizes.js";
 export { ContentEmptyImage, contentEmptyImageSize, contentEmptyImageSizes } from "./ContentEmptyImage.js";
 export { LoadingImage } from "./LoadingImage.js";
 export { loadingImageSizes } from "./generated/loading-image.js";
-export { Icon } from "./Icon.js";
+export { Icon, getDomainIconName } from "./Icon.js";
 export { PixelPageTitle } from "./PixelPageTitle.js";
 export { HeroGridTile, PixelArrow, PixelBar } from "./Brand.js";
 export { EmptyImage, ClosedJobImage, emptyImages, closedJobImageSizes } from "./EmptyImage.js";

@@ -68,12 +68,12 @@
               <vector id="446:125969" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1692" height="910" />
               <symbol id="446:125970" name="WS / 侧栏 / 224" x="0" y="8" width="224" height="890" />
               <frame id="446:126019" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="1456" height="890">
-                <frame id="446:126020" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="1454" height="1093.140625">
+                <frame id="446:126020" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="1454" height="1105.140625">
                   <frame id="446:126021" name="页面标题" x="32" y="24" width="1390" height="66">
                     <text id="446:126022" name="把你的工作，变成模型做不出的题" x="0" y="0" width="1390" height="40" />
                     <text id="446:126023" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="1390" height="22" />
                   </frame>
-                  <frame id="446:126024" name="课程栅格 · 24 列 / 16 px / C 1390" x="32" y="114" width="1390" height="947.140625">
+                  <frame id="446:126024" name="课程栅格 · 24 列 / 16 px / C 1390" x="32" y="126" width="1390" height="947.140625">
                     <symbol id="446:126025" name="WS / 课程目录 / 展开" x="0" y="0" width="276.9166564941406" height="468" />
                     <frame id="446:126102" name="课程 · 认识任务" x="292.9166564941406" y="0" width="745.5833740234375" height="947.140625">
                       <frame id="446:126103" name="章节与内容切换" x="25" y="25" width="704.25" height="32">
@@ -313,23 +313,23 @@
                 <frame id="446:130496" name="副标题" x="33" y="69" width="1138" height="22">
                   <text id="446:130497" name="说明   /   22" x="534" y="0" width="70" height="22" />
                 </frame>
-                <frame id="446:130498" name="标题组到主体" x="33" y="91" width="1138" height="24">
-                  <text id="446:130499" name="24" x="560.5" y="0" width="17" height="24" />
+                <frame id="446:130498" name="标题组到主体" x="33" y="91" width="1138" height="36">
+                  <text id="446:130499" name="36" x="560.5" y="6" width="17" height="24" />
                 </frame>
-                <frame id="446:130500" name="内容区域" x="33" y="115" width="224.4166717529297" height="178">
-                  <text id="446:130501" name="5 列" x="94.70833587646484" y="77" width="35" height="24" />
+                <frame id="446:130500" name="内容区域" x="33" y="127" width="224.4166717529297" height="166">
+                  <text id="446:130501" name="5 列" x="94.70833587646484" y="71" width="35" height="24" />
                 </frame>
-                <frame id="446:130502" name="横向列距" x="257.4166564941406" y="115" width="16" height="178">
-                  <text id="446:130503" name="16" x="1" y="77" width="14" height="24" />
+                <frame id="446:130502" name="横向列距" x="257.4166564941406" y="127" width="16" height="166">
+                  <text id="446:130503" name="16" x="1" y="71" width="14" height="24" />
                 </frame>
-                <frame id="446:130504" name="内容区域" x="273.4166564941406" y="115" width="609.0833129882812" height="178">
-                  <text id="446:130505" name="13 列" x="281.0416564941406" y="77" width="47" height="24" />
+                <frame id="446:130504" name="内容区域" x="273.4166564941406" y="127" width="609.0833129882812" height="166">
+                  <text id="446:130505" name="13 列" x="281.0416564941406" y="71" width="47" height="24" />
                 </frame>
-                <frame id="446:130506" name="横向列距" x="882.5" y="115" width="16" height="178">
-                  <text id="446:130507" name="16" x="1" y="77" width="14" height="24" />
+                <frame id="446:130506" name="横向列距" x="882.5" y="127" width="16" height="166">
+                  <text id="446:130507" name="16" x="1" y="71" width="14" height="24" />
                 </frame>
-                <frame id="446:130508" name="内容区域" x="898.5" y="115" width="272.5" height="178">
-                  <text id="446:130509" name="6 列" x="118.75" y="77" width="35" height="24" />
+                <frame id="446:130508" name="内容区域" x="898.5" y="127" width="272.5" height="166">
+                  <text id="446:130509" name="6 列" x="118.75" y="71" width="35" height="24" />
                 </frame>
                 <frame id="446:130510" name="同级卡片行距" x="33" y="293" width="1138" height="16">
                   <text id="446:130511" name="16" x="561.5" y="0" width="15" height="16" />
@@ -373,11 +373,11 @@
                 <frame id="446:130537" name="副标题" x="17" y="69" width="721" height="22">
                   <text id="446:130538" name="说明   /   22" x="325.5" y="0" width="70" height="22" />
                 </frame>
-                <frame id="446:130539" name="标题组到主体" x="17" y="91" width="721" height="24">
-                  <text id="446:130540" name="24" x="352" y="0" width="17" height="24" />
+                <frame id="446:130539" name="标题组到主体" x="17" y="91" width="721" height="36">
+                  <text id="446:130540" name="36" x="352" y="6" width="17" height="24" />
                 </frame>
-                <frame id="446:130541" name="内容区域" x="17" y="115" width="721" height="178">
-                  <text id="446:130542" name="目录收起，单列铺满 12 列" x="249.5" y="77" width="222" height="24" />
+                <frame id="446:130541" name="内容区域" x="17" y="127" width="721" height="166">
+                  <text id="446:130542" name="目录收起，单列铺满 12 列" x="249.5" y="71" width="222" height="24" />
                 </frame>
                 <frame id="446:130543" name="同级卡片行距" x="17" y="293" width="721" height="16">
                   <text id="446:130544" name="16" x="353" y="0" width="15" height="16" />
@@ -416,9 +416,7 @@
               <rounded-rectangle id="446:130560" name="图例" x="0" y="0" width="22" height="22" />
               <frame id="446:130561" name="内容间距" x="38" y="0" width="276" height="109">
                 <text id="446:130562" name="内容间距" x="0" y="0" width="76" height="26" />
-                <text id="446:130563" name="标题与说明 4
-标题组到主体 24
-卡片行距 16，列距随栅格" x="0" y="31" width="195" height="78" />
+                <text id="446:130563" name="标题与说明 4&#10;标题组到主体 36&#10;卡片行距 16，列距随栅格" x="0" y="31" width="195" height="78" />
               </frame>
             </frame>
             <frame id="446:130564" name="内容区" x="0" y="413" width="321" height="57">
@@ -448,12 +446,12 @@
               <vector id="446:126322" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1137" height="800" />
               <instance id="446:126323" name="侧栏 / 224" x="0" y="8" width="224" height="780" />
               <frame id="446:126356" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="917" height="780">
-                <frame id="446:126357" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="915" height="1319.640625">
+                <frame id="446:126357" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="915" height="1331.640625">
                   <frame id="446:126358" name="页面标题" x="32" y="24" width="851" height="66">
                     <text id="446:126359" name="把你的工作，变成模型做不出的题" x="0" y="0" width="851" height="40" />
                     <text id="446:126360" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="851" height="22" />
                   </frame>
-                  <frame id="446:126361" name="课程栅格 · 12 列 / 16 px / C 851" x="32" y="114" width="851" height="1173.640625">
+                  <frame id="446:126361" name="课程栅格 · 12 列 / 16 px / C 851" x="32" y="126" width="851" height="1173.640625">
                     <instance id="446:126362" name="课程目录 · 展开" x="0" y="0" width="200.75" height="468" />
                     <frame id="446:126423" name="课程与课后文档" x="216.75" y="0" width="634.25" height="1173.640625">
                       <frame id="446:126424" name="课程 · 认识任务" x="0" y="0" width="634.25" height="879.640625">
@@ -594,12 +592,12 @@
               <vector id="446:126631" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1136" height="800" />
               <instance id="446:126632" name="侧栏 / 224" x="0" y="8" width="224" height="780" />
               <frame id="446:126665" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="916" height="780">
-                <frame id="446:126666" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="914" height="1506">
+                <frame id="446:126666" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="914" height="1518">
                   <frame id="446:126667" name="页面标题" x="32" y="24" width="850" height="66">
                     <text id="446:126668" name="把你的工作，变成模型做不出的题" x="0" y="0" width="850" height="40" />
                     <text id="446:126669" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="850" height="22" />
                   </frame>
-                  <frame id="446:126670" name="课程栅格 · 12 列 / 16 px / C 850" x="32" y="114" width="850" height="1360">
+                  <frame id="446:126670" name="课程栅格 · 12 列 / 16 px / C 850" x="32" y="126" width="850" height="1360">
                     <symbol id="446:126671" name="WS / 课程目录 / 收起" x="0" y="0" width="850" height="49" />
                     <frame id="446:126689" name="课程 · 认识任务" x="0" y="65" width="850" height="1001">
                       <frame id="446:126690" name="章节与内容切换" x="25" y="25" width="800" height="32">
@@ -772,12 +770,12 @@
               <vector id="446:126921" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1024" height="768" />
               <instance id="446:126922" name="侧栏 / 224" x="0" y="8" width="224" height="748" />
               <frame id="446:126955" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="788" height="748">
-                <frame id="446:126956" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="786" height="1443">
+                <frame id="446:126956" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="786" height="1455">
                   <frame id="446:126957" name="页面标题" x="32" y="24" width="722" height="66">
                     <text id="446:126958" name="把你的工作，变成模型做不出的题" x="0" y="0" width="722" height="40" />
                     <text id="446:126959" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="722" height="22" />
                   </frame>
-                  <frame id="446:126960" name="课程栅格 · 12 列 / 16 px / C 722" x="32" y="114" width="722" height="1297">
+                  <frame id="446:126960" name="课程栅格 · 12 列 / 16 px / C 722" x="32" y="126" width="722" height="1297">
                     <instance id="446:126961" name="课程目录 · 收起" x="0" y="0" width="722" height="49" />
                     <frame id="446:126970" name="课程 · 认识任务" x="0" y="65" width="722" height="938">
                       <frame id="446:126971" name="章节与内容切换" x="25" y="25" width="688" height="32">
@@ -916,12 +914,12 @@
               <vector id="446:127177" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1024" height="768" />
               <symbol id="446:127178" name="WS / 侧栏 / 60" x="0" y="8" width="60" height="748" />
               <frame id="446:127202" name="主框 · R16 / Shadow · medium-left" x="60" y="8" width="952" height="748">
-                <frame id="446:127203" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="950" height="1341.15625">
+                <frame id="446:127203" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="950" height="1353.15625">
                   <frame id="446:127204" name="页面标题" x="32" y="24" width="886" height="66">
                     <text id="446:127205" name="把你的工作，变成模型做不出的题" x="0" y="0" width="886" height="40" />
                     <text id="446:127206" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="886" height="22" />
                   </frame>
-                  <frame id="446:127207" name="课程栅格 · 12 列 / 16 px / C 886" x="32" y="114" width="886" height="1195.15625">
+                  <frame id="446:127207" name="课程栅格 · 12 列 / 16 px / C 886" x="32" y="126" width="886" height="1195.15625">
                     <instance id="446:127208" name="课程目录 · 展开" x="0" y="0" width="209.5" height="468" />
                     <frame id="446:127269" name="课程与课后文档" x="225.5" y="0" width="660.5" height="1195.15625">
                       <frame id="446:127270" name="课程 · 认识任务" x="0" y="0" width="660.5" height="901.15625">
@@ -1178,12 +1176,12 @@
               <vector id="446:127577" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="991" height="768" />
               <instance id="446:127578" name="侧栏 / 60" x="0" y="8" width="60" height="748" />
               <frame id="446:127602" name="主框 · R16 / Shadow · medium-left" x="60" y="8" width="919" height="748">
-                <frame id="446:127603" name="wt-page / 上 24 · 左右 16 · 下 32" x="1" y="1" width="917" height="1314.5">
+                <frame id="446:127603" name="wt-page / 上 24 · 左右 16 · 下 32" x="1" y="1" width="917" height="1326.5">
                   <frame id="446:127604" name="页面标题" x="16" y="24" width="885" height="66">
                     <text id="446:127605" name="把你的工作，变成模型做不出的题" x="0" y="0" width="885" height="40" />
                     <text id="446:127606" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="885" height="22" />
                   </frame>
-                  <frame id="446:127607" name="课程栅格 · 12 列 / 12 px / C 885" x="16" y="114" width="885" height="1168.5">
+                  <frame id="446:127607" name="课程栅格 · 12 列 / 12 px / C 885" x="16" y="126" width="885" height="1168.5">
                     <instance id="446:127608" name="课程目录 · 展开" x="0" y="0" width="287" height="468" />
                     <frame id="446:127669" name="课程与课后文档" x="299" y="0" width="586" height="1168.5">
                       <frame id="446:127670" name="课程 · 认识任务" x="0" y="0" width="586" height="874.5">
@@ -1324,12 +1322,12 @@
               <vector id="446:127877" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="930" height="768" />
               <symbol id="446:127878" name="WS / 侧栏 / 140" x="0" y="8" width="140" height="748" />
               <frame id="446:127920" name="主框 · R16 / Shadow · medium-left" x="140" y="8" width="778" height="748">
-                <frame id="446:127921" name="wt-page / 上 24 · 左右 16 · 下 32" x="1" y="1" width="776" height="1446.375">
+                <frame id="446:127921" name="wt-page / 上 24 · 左右 16 · 下 32" x="1" y="1" width="776" height="1458.375">
                   <frame id="446:127922" name="页面标题" x="16" y="24" width="744" height="66">
                     <text id="446:127923" name="把你的工作，变成模型做不出的题" x="0" y="0" width="744" height="40" />
                     <text id="446:127924" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="744" height="22" />
                   </frame>
-                  <frame id="446:127925" name="课程栅格 · 12 列 / 12 px / C 744" x="16" y="114" width="744" height="1300.375">
+                  <frame id="446:127925" name="课程栅格 · 12 列 / 12 px / C 744" x="16" y="126" width="744" height="1300.375">
                     <instance id="446:127926" name="课程目录 · 收起" x="0" y="0" width="744" height="49" />
                     <frame id="446:127935" name="课程 · 认识任务" x="0" y="65" width="744" height="941.375">
                       <frame id="446:127936" name="章节与内容切换" x="25" y="25" width="694" height="32">
@@ -1468,12 +1466,12 @@
               <vector id="446:128142" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="390" height="844" />
               <instance id="446:128143" name="侧栏 / 140" x="0" y="8" width="140" height="828" />
               <frame id="446:128176" name="主框 · R16 / Shadow · medium-left" x="140" y="8" width="242" height="828">
-                <frame id="446:128177" name="wt-page / 上 24 · 左右 16 · 下 32" x="1" y="1" width="240" height="1918.875">
+                <frame id="446:128177" name="wt-page / 上 24 · 左右 16 · 下 32" x="1" y="1" width="240" height="1930.875">
                   <frame id="446:128178" name="页面标题" x="16" y="24" width="208" height="168">
                     <text id="446:128179" name="把你的工作，变成模型做不出的题" x="0" y="0" width="208" height="120" />
                     <text id="446:128180" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="124" width="208" height="44" />
                   </frame>
-                  <frame id="446:128181" name="课程栅格 · 6 列 / 8 px / C 208" x="16" y="216" width="208" height="1670.875">
+                  <frame id="446:128181" name="课程栅格 · 6 列 / 8 px / C 208" x="16" y="228" width="208" height="1670.875">
                     <instance id="446:128182" name="课程目录 · 收起" x="0" y="0" width="208" height="49" />
                     <frame id="446:128191" name="课程 · 认识任务" x="0" y="65" width="208" height="1170.875">
                       <frame id="446:128192" name="章节与内容切换" x="17" y="25" width="174" height="90">
@@ -1616,12 +1614,12 @@
               <vector id="446:128400" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="390" height="844" />
               <symbol id="446:128401" name="WS / 侧栏 / 52" x="0" y="8" width="52" height="828" />
               <frame id="446:128425" name="主框 · R16 / Shadow · medium-left" x="52" y="8" width="330" height="828">
-                <frame id="446:128426" name="wt-page / 上 24 · 左右 16 · 下 32" x="1" y="1" width="328" height="1620.375">
+                <frame id="446:128426" name="wt-page / 上 24 · 左右 16 · 下 32" x="1" y="1" width="328" height="1632.375">
                   <frame id="446:128427" name="页面标题" x="16" y="24" width="296" height="128">
                     <text id="446:128428" name="把你的工作，变成模型做不出的题" x="0" y="0" width="296" height="80" />
                     <text id="446:128429" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="84" width="296" height="44" />
                   </frame>
-                  <frame id="446:128430" name="课程栅格 · 6 列 / 8 px / C 296" x="16" y="176" width="296" height="1412.375">
+                  <frame id="446:128430" name="课程栅格 · 6 列 / 8 px / C 296" x="16" y="188" width="296" height="1412.375">
                     <instance id="446:128431" name="课程目录 · 收起" x="0" y="0" width="296" height="49" />
                     <frame id="446:128440" name="课程 · 认识任务" x="0" y="65" width="296" height="979.375">
                       <frame id="446:128441" name="章节与内容切换" x="25" y="25" width="246" height="62">
@@ -1772,12 +1770,12 @@
               <vector id="446:128655" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1280" height="481" />
               <instance id="446:128656" name="侧栏 / 224" x="0" y="8" width="224" height="461" />
               <frame id="446:128689" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="1044" height="461">
-                <frame id="446:128690" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="1042" height="1011.609375">
+                <frame id="446:128690" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="1042" height="1023.609375">
                   <frame id="446:128691" name="页面标题" x="32" y="24" width="978" height="66">
                     <text id="446:128692" name="把你的工作，变成模型做不出的题" x="0" y="0" width="978" height="40" />
                     <text id="446:128693" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="978" height="22" />
                   </frame>
-                  <frame id="446:128694" name="课程栅格 · 24 列 / 16 px / C 978" x="32" y="114" width="978" height="865.609375">
+                  <frame id="446:128694" name="课程栅格 · 24 列 / 16 px / C 978" x="32" y="126" width="978" height="865.609375">
                     <instance id="446:128695" name="课程目录 · 展开" x="0" y="0" width="191.0833282470703" height="468" />
                     <frame id="446:128756" name="课程 · 认识任务" x="207.0833282470703" y="0" width="522.4166870117188" height="865.609375">
                       <frame id="446:128757" name="章节与内容切换" x="25" y="25" width="481.0833435058594" height="32">
@@ -1916,12 +1914,12 @@
               <vector id="446:128963" name="装饰网格 · 28 × 28  /  1 px  /  x 0 · y 15" x="0" y="0" width="1280" height="480" />
               <symbol id="446:128964" name="WS / 侧栏 / 224 · 矮屏" x="0" y="8" width="224" height="460" />
               <frame id="446:129006" name="主框 · R16 / Shadow · medium-left" x="224" y="8" width="1044" height="460">
-                <frame id="446:129007" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="1042" height="1011.609375">
+                <frame id="446:129007" name="wt-page / 上 24 · 左右 32 · 下 32" x="1" y="1" width="1042" height="1023.609375">
                   <frame id="446:129008" name="页面标题" x="32" y="24" width="978" height="66">
                     <text id="446:129009" name="把你的工作，变成模型做不出的题" x="0" y="0" width="978" height="40" />
                     <text id="446:129010" name="依次通过 5 章测验并确认出题承诺，完成项目必修。" x="0" y="44" width="978" height="22" />
                   </frame>
-                  <frame id="446:129011" name="课程栅格 · 24 列 / 16 px / C 978" x="32" y="114" width="978" height="865.609375">
+                  <frame id="446:129011" name="课程栅格 · 24 列 / 16 px / C 978" x="32" y="126" width="978" height="865.609375">
                     <instance id="446:129012" name="课程目录 · 展开" x="0" y="0" width="191.0833282470703" height="468" />
                     <frame id="446:129073" name="课程 · 认识任务" x="207.0833282470703" y="0" width="522.4166870117188" height="865.609375">
                       <frame id="446:129074" name="章节与内容切换" x="25" y="25" width="481.0833435058594" height="32">
@@ -2163,12 +2161,12 @@
       <text id="449:172797" name="内容组件不含外边距。标题、文档和课程随容器伸缩，主框统一管理留白" x="253" y="33" width="693" height="34" />
     </frame>
     <frame id="449:173967" name="WS / 项目必修" x="80" y="1632" width="3168" height="3334.1875">
-      <symbol id="449:172798" name="版式=三栏 · 5+13+6" x="40" y="36" width="1154" height="960.359375" />
-      <symbol id="449:173018" name="版式=两栏 · 3+9" x="1260" y="36" width="900" height="1284.3125" />
-      <symbol id="449:173239" name="版式=两栏 · 4+8" x="2220" y="36" width="885" height="1258.5" />
-      <symbol id="449:173460" name="版式=单列" x="40" y="1412.3125" width="744" height="1390.375" />
-      <symbol id="449:173628" name="版式=单列 · 小屏" x="852" y="1412.3125" width="296" height="1564.375" />
-      <symbol id="449:173797" name="版式=单列 · 极窄" x="1216" y="1412.3125" width="208" height="1862.875" />
+      <symbol id="449:172798" name="版式=三栏 · 5+13+6" x="40" y="36" width="1154" height="972.359375" />
+      <symbol id="449:173018" name="版式=两栏 · 3+9" x="1260" y="36" width="900" height="1296.3125" />
+      <symbol id="449:173239" name="版式=两栏 · 4+8" x="2220" y="36" width="885" height="1270.5" />
+      <symbol id="449:173460" name="版式=单列" x="40" y="1412.3125" width="744" height="1402.375" />
+      <symbol id="449:173628" name="版式=单列 · 小屏" x="852" y="1412.3125" width="296" height="1576.375" />
+      <symbol id="449:173797" name="版式=单列 · 极窄" x="1216" y="1412.3125" width="208" height="1874.875" />
     </frame>
     <symbol id="449:173968" name="WS / 自由内容" x="1390" y="360" width="860" height="278" />
     <text id="449:174022" name="自由内容   /   原生 Slot" x="1390" y="260" width="238" height="36" />
@@ -2177,7 +2175,7 @@
       <text id="449:174025" name="替换内容时无需复制主框。" x="0" y="0" width="264" height="32" />
       <text id="449:174026" name="业务组件使用横向填满、纵向适应内容，外层保留滚动和圆角裁切。" x="0" y="44" width="540" height="30" />
     </frame>
-    <symbol id="452:18959" name="WS / 课程页" x="80" y="5038.1875" width="1154" height="960.359375" />
+    <symbol id="452:18959" name="WS / 课程页" x="80" y="5038.1875" width="1154" height="972.359375" />
   </section>
   <section id="454:119317" name="WS · 主框筛选行  /  Filter row" x="16180" y="0" width="1600" height="952">
     <frame id="454:137669" name="主框筛选行 · 等宽布局" x="80" y="80" width="1440" height="784">

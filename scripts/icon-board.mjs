@@ -11,7 +11,7 @@ const textPattern = /<text data-figma-id="([^"]+)"[^>]*>(.*?)<\/text>/g;
 
 export function labelBoxes() {
   const { layers, styles } = read("figma/nodes/ant-icon.json");
-  const catalog = new Map(read("assets/icons/index.json").filter(n => n.id).map(n => [n.id, n]));
+  const catalog = new Map(read("assets/icons/index.json").filter(n => n.id && n.category === "Lucide Extended").map(n => [n.id, n]));
   const font = read("tokens/typography.json").variables.find(v => v.name === "fontFamily/English");
   const positions = new Map(), siblings = new Map(), boxes = new Map();
   for (const n of layers) {

@@ -144,7 +144,7 @@ test("published brand variables and type classes match all Figma brand modes and
   for (const [index, { modeId }] of collection.modes.entries()) {
     const blockCss = css.split('[data-bencher-theme="dark"]')[index];
     const properties = new Map([...blockCss.matchAll(/(--[\w-]+): ([^;]+);/g)].map(match => match.slice(1)));
-    const published = [...variables, ...workspace.variables, ...json("tokens/typography.json").variables];
+    const published = [...variables, ...workspace.variables, ...json("tokens/card.json").variables, ...json("tokens/typography.json").variables];
     const key = name => published.find(v => v.name === name)?.codeSyntax.WEB?.match(/^var\((--[\w-]+)\)$/)?.[1]
       ?? "--bencher-" + name.replaceAll("/", "-");
     for (const variable of variables) {

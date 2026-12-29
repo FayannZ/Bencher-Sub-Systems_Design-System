@@ -62,15 +62,15 @@
       </frame>
       <frame id="163:803" name="shell/header-body" x="888" y="28" width="288" height="122">
         <frame id="163:804" name="距离" x="20" y="0" width="248" height="56">
-          <text id="163:805" name="24" x="0" y="0" width="58" height="56" />
+          <text id="163:805" name="36" x="0" y="0" width="58" height="56" />
           <text id="163:806" name="px" x="66" y="17" width="16" height="22" />
         </frame>
         <frame id="163:807" name="场景" x="20" y="68" width="248" height="24">
-          <frame id="163:808" name="shell/header-body" x="0" y="4" width="26" height="16">
+          <frame id="163:808" name="shell/header-body" x="0" y="4" width="38" height="16">
             <rounded-rectangle id="163:809" name="起点" x="0" y="0" width="1" height="16" />
-            <rounded-rectangle id="163:810" name="终点" x="25" y="0" width="1" height="16" />
+            <rounded-rectangle id="163:810" name="终点" x="37" y="0" width="1" height="16" />
           </frame>
-          <text id="163:811" name="流式页头与主体" x="38" y="0" width="112" height="24" />
+          <text id="163:811" name="流式页头与主体" x="50" y="0" width="112" height="24" />
         </frame>
         <text id="163:812" name="shell/header-body" x="20" y="104" width="116" height="18" />
       </frame>
@@ -1502,12 +1502,12 @@
               <text id="164:1453" name="shell/header-body" x="0" y="0" width="116" height="18" />
             </frame>
             <frame id="164:1454" name="实际距离" x="423" y="15.5" width="67" height="12">
-              <frame id="164:1455" name="shell/header-body" x="0" y="0" width="26" height="12">
+              <frame id="164:1455" name="shell/header-body" x="0" y="0" width="38" height="12">
                 <rounded-rectangle id="164:1456" name="起点" x="0" y="0" width="1" height="12" />
-                <rounded-rectangle id="164:1457" name="终点" x="25" y="0" width="1" height="12" />
+                <rounded-rectangle id="164:1457" name="终点" x="37" y="0" width="1" height="12" />
               </frame>
             </frame>
-            <text id="164:1458" name="24 px" x="506" y="10.5" width="66" height="22" />
+            <text id="164:1458" name="36 px" x="506" y="10.5" width="66" height="22" />
           </frame>
           <rounded-rectangle id="164:1459" name="行线" x="0" y="88" width="572" height="1" />
           <frame id="164:1460" name="shell/body-footer · 流式主体与页尾操作" x="0" y="89" width="572" height="43">
@@ -2117,7 +2117,7 @@
       </frame>
     </frame>
   </frame>
-  <frame id="165:760" name="04 · 布局示例 Layout" x="4544" y="128" width="1344" height="1782">
+  <frame id="165:760" name="04 · 布局示例 Layout" x="4544" y="128" width="1344" height="1806">
     <frame id="165:761" name="规范说明" x="72" y="56" width="1200" height="142">
       <frame id="165:762" name="Bencher Design" x="0" y="0" width="1200" height="18">
         <frame id="165:763" name="Foundations" x="0" y="0" width="252" height="18">
@@ -2135,13 +2135,13 @@
       </frame>
       <rounded-rectangle id="165:771" name="分隔线" x="0" y="141" width="1200" height="1" />
     </frame>
-    <frame id="165:772" name="桌面工作台 · 示例" x="72" y="238" width="1200" height="365">
+    <frame id="165:772" name="桌面工作台 · 示例" x="72" y="238" width="1200" height="377">
       <frame id="165:773" name="任务概览" x="0" y="0" width="1200" height="36">
         <text id="165:774" name="任务概览" x="0" y="0" width="104" height="36" />
         <text id="165:775" name="桌面工作区局部    /    保留 Bencher Button 原生图文间距" x="849" y="6.5" width="351" height="23" />
       </frame>
-      <frame id="165:776" name="工作台与标注" x="0" y="56" width="1200" height="309">
-        <frame id="165:777" name="流式布局 · 页头至主体" x="0" y="0" width="768" height="309">
+      <frame id="165:776" name="工作台与标注" x="0" y="56" width="1200" height="321">
+        <frame id="165:777" name="流式布局 · 页头至主体" x="0" y="0" width="768" height="321">
           <frame id="165:778" name="页头" x="32" y="24" width="704" height="63">
             <frame id="165:779" name="标题组" x="0" y="0" width="140" height="63">
               <text id="165:780" name="团队任务" x="0" y="0" width="104" height="36" />
@@ -2149,7 +2149,7 @@
             </frame>
             <instance id="165:782" name="新建任务 · Bencher Button" x="594" y="15.5" width="110" height="32" />
           </frame>
-          <frame id="165:829" name="主体至页尾" x="32" y="111" width="704" height="166">
+          <frame id="165:829" name="主体至页尾" x="32" y="123" width="704" height="166">
             <frame id="165:830" name="并列任务卡片" x="0" y="0" width="704" height="119">
               <frame id="165:831" name="待处理" x="0" y="0" width="224" height="119">
                 <text id="165:832" name="待处理" x="24" y="24" width="42" height="23" />
@@ -2170,7 +2170,7 @@
             </frame>
           </frame>
         </frame>
-        <frame id="165:843" name="逐层标注" x="800" y="16.5" width="400" height="276">
+        <frame id="165:843" name="逐层标注" x="800" y="22.5" width="400" height="276">
           <frame id="165:844" name="标题 → 副标题" x="0" y="0" width="400" height="45">
             <text id="165:845" name="标题 → 副标题" x="0" y="11" width="142" height="23" />
             <text id="165:846" name="content/title-subtitle" x="154" y="13.5" width="174" height="18" />
@@ -2186,7 +2186,7 @@
           <frame id="165:854" name="页头 → 主体" x="0" y="92" width="400" height="45">
             <text id="165:855" name="页头 → 主体" x="0" y="11" width="142" height="23" />
             <text id="165:856" name="shell/header-body" x="154" y="13.5" width="174" height="18" />
-            <text id="165:857" name="24 px" x="340" y="11.5" width="60" height="22" />
+            <text id="165:857" name="36 px" x="340" y="11.5" width="60" height="22" />
           </frame>
           <rounded-rectangle id="165:858" name="分隔" x="0" y="137" width="400" height="1" />
           <frame id="165:859" name="卡片 → 卡片" x="0" y="138" width="400" height="45">
@@ -2210,23 +2210,23 @@
         </frame>
       </frame>
     </frame>
-    <frame id="165:874" name="结构选择" x="72" y="643" width="1200" height="340">
+    <frame id="165:874" name="结构选择" x="72" y="655" width="1200" height="352">
       <frame id="165:875" name="页头、主体与页脚" x="0" y="0" width="1200" height="36">
         <text id="165:876" name="页头、主体与页脚" x="0" y="0" width="208" height="36" />
         <text id="165:877" name="蓝色显示额外间距    /    三个区域之间只选一种连接方式" x="861" y="6.5" width="339" height="23" />
       </frame>
-      <frame id="165:878" name="两种连接方式" x="0" y="56" width="1200" height="284">
-        <frame id="165:879" name="自由内容流" x="0" y="0" width="572" height="284">
+      <frame id="165:878" name="两种连接方式" x="0" y="56" width="1200" height="296">
+        <frame id="165:879" name="自由内容流" x="0" y="0" width="572" height="296">
           <frame id="165:880" name="排布方式" x="0" y="0" width="572" height="24">
             <text id="165:881" name="随内容滚动的独立区块" x="0" y="0" width="160" height="24" />
-            <text id="165:882" name="24  /  24 px" x="476" y="1" width="96" height="22" />
+            <text id="165:882" name="36  /  24 px" x="476" y="1" width="96" height="22" />
           </frame>
-          <frame id="165:883" name="页头与主体" x="0" y="36" width="572" height="213">
+          <frame id="165:883" name="页头与主体" x="0" y="36" width="572" height="225">
             <frame id="165:884" name="页头" x="0" y="0" width="572" height="47">
               <text id="165:885" name="页头" x="20" y="12" width="28" height="23" />
               <text id="165:886" name="HEADER" x="500" y="14.5" width="52" height="18" />
             </frame>
-            <frame id="165:887" name="主体与页脚" x="0" y="71" width="572" height="142">
+            <frame id="165:887" name="主体与页脚" x="0" y="83" width="572" height="142">
               <frame id="165:888" name="主体" x="0" y="0" width="572" height="71">
                 <text id="165:889" name="主体" x="20" y="24" width="28" height="23" />
                 <text id="165:890" name="BODY" x="516" y="26.5" width="36" height="18" />
@@ -2237,7 +2237,7 @@
               </frame>
             </frame>
           </frame>
-          <text id="165:894" name="从上一区域的外框量到下一区域，各留 24 px。" x="0" y="261" width="572" height="23" />
+          <text id="165:894" name="从上到下按外框量距，两处间距依次为 36 / 24 px。" x="0" y="273" width="572" height="23" />
         </frame>
         <frame id="165:895" name="连续外壳" x="628" y="0" width="572" height="284">
           <frame id="165:896" name="排布方式" x="0" y="0" width="572" height="24">
@@ -2264,7 +2264,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="165:911" name="13 · 栅格与页面 Grid" x="72" y="1023" width="1200" height="413">
+    <frame id="165:911" name="13 · 栅格与页面 Grid" x="72" y="1047" width="1200" height="413">
       <frame id="165:912" name="响应式栅格" x="0" y="0" width="1200" height="36">
         <text id="165:913" name="响应式栅格" x="0" y="0" width="130" height="36" />
         <text id="165:914" name="13   /   Grid     ·     延用 Bencher 的 4 组断点，仅压缩示意列宽，边距与栏距为原值" x="684" y="6.5" width="516" height="23" />
@@ -2406,7 +2406,7 @@
         <rounded-rectangle id="165:1028" name="分隔" x="0" y="356" width="1200" height="1" />
       </frame>
     </frame>
-    <frame id="165:1029" name="应用步骤" x="72" y="1476" width="1200" height="178">
+    <frame id="165:1029" name="应用步骤" x="72" y="1500" width="1200" height="178">
       <frame id="165:1030" name="落地检查" x="0" y="0" width="1200" height="36">
         <text id="165:1031" name="落地检查" x="0" y="0" width="104" height="36" />
       </frame>
@@ -2434,7 +2434,7 @@
         </frame>
       </frame>
     </frame>
-    <frame id="165:1048" name="参考与索引" x="72" y="1694" width="1200" height="40">
+    <frame id="165:1048" name="参考与索引" x="72" y="1718" width="1200" height="40">
       <rounded-rectangle id="165:1049" name="分隔线" x="0" y="0" width="1200" height="1" />
       <frame id="165:1050" name="参考" x="0" y="17" width="1200" height="23">
         <text id="165:1051" name="本页为布局规范示例。已有组件保留内部尺寸，场景变量用于组合与新增布局。" x="0" y="0" width="490" height="23" />

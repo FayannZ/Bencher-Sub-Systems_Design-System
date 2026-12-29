@@ -44,7 +44,15 @@ test("every icon key renders its own source SVG and brand states keep their artw
   for (const { path } of icons) {
     const name = path.slice("assets/icons/".length, -4);
     const markup = html(h(ds.Icon, { name, label: name }));
-    assert.ok(markup.includes(readFileSync(new URL(path, root)).toString("base64")), name);
+    const svg = readFileSync(new URL(path, root));
+    if (name.startsWith("pixel-duotone/domain/")) {
+      const paths = [...svg.toString().matchAll(/ d="([^"]+)"/g)];
+      assert.equal(paths.length, 2);
+      for (const [, pathData] of paths) assert.ok(markup.includes('d="' + pathData + '"'), name);
+      assert.ok(markup.includes('aria-label="' + name + '"'));
+    } else {
+      assert.ok(markup.includes(svg.toString("base64")), name);
+    }
   }
   assert.match(html(h(ds.PixelArrow, { alt: "Bencher" })), /alt="Bencher"/);
   assert.match(html(h(ds.HeroGridTile, { active: true })), /data-active="true"/);

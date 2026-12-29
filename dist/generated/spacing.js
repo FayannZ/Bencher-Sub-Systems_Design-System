@@ -110,7 +110,7 @@ export const bencherSpacing = {
     },
     "shell": {
         "seam": 0,
-        "header-body": 24,
+        "header-body": 36,
         "body-footer": 24,
         "top": 24,
         "bottom": 32,

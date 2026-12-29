@@ -30,6 +30,16 @@ for (const { path } of records) {
 for (const [alias, target] of Object.entries(aliases)) {
   if (!paths.has(target) || paths.has(alias)) throw Error("Invalid icon alias " + alias + " → " + target);
 }
+const { domainIcons, fallback } = read("assets/icons/pixel-duotone/domain-icons.json");
+function domainName(file) {
+  const asset = "pixel-duotone/" + file.replace(/\.svg$/, "");
+  if (!paths.has(asset)) throw Error("Unknown domain artwork " + file);
+  return asset;
+}
+const domains = Object.fromEntries(Object.entries(domainIcons).map(([k, file]) => [k, domainName(file)]));
+writeFileSync(new URL("domain-icons.ts", generated),
+  "export const domainIcons = " + JSON.stringify(domains, null, 2) + " as const;\n" +
+  "export const fallback = " + JSON.stringify(domainName(fallback)) + ";\n");
 // Emit independent, pure named exports. A static import retains just the requested
 // artwork. Dynamic lookups use the per-group map, SSR uses the synchronous index.
 const imports = [], parts = [], loaders = [];
@@ -48,7 +58,9 @@ function exportName(asset) {
   return result;
 }
 
-for (const [bucket, entries] of [...buckets].sort(([a], [b]) => a.localeCompare(b))) {
+// Keep existing generated import IDs stable when appending a new icon family.
+const sortKey = key => key === "pixel-duotone" ? "zz-" + key : key;
+for (const [bucket, entries] of [...buckets].sort(([a], [b]) => sortKey(a).localeCompare(sortKey(b)))) {
   const part = "part" + parts.length;
   const file = "./icons-" + bucket + ".js";
   const lines = [], map = [];

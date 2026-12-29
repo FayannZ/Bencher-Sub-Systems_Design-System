@@ -53480,5 +53480,155 @@
     "style": "compat",
     "category": "Typography compatibility",
     "path": "assets/icons/compat/two-tone/trademark-circle.svg"
+  },
+  {
+    "id": "825:1108",
+    "name": "coins",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/coins.svg",
+    "sha256": "e802f6c8ca5af745f137e2b2bfb3335fa23da25e9b8a7da8b0348861098a0e39"
+  },
+  {
+    "id": "825:1114",
+    "name": "scale",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/scale.svg",
+    "sha256": "c4448e125037ac1c67cfad9c849b281873fc9c7eeff74fcd1f79d60b553bcbed"
+  },
+  {
+    "id": "825:1120",
+    "name": "heart-pulse",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/heart-pulse.svg",
+    "sha256": "5358fe331a650cf3a4198d85661ab40452b62f51af72afff57f9f6700ba75c4c"
+  },
+  {
+    "id": "825:1126",
+    "name": "factory",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/factory.svg",
+    "sha256": "f422154de3388aae2a0a5b7079ff464f1544270bba8235c028e7ae8307059e7f"
+  },
+  {
+    "id": "825:1132",
+    "name": "building",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/building.svg",
+    "sha256": "c6c1cdc9faef131df2e8c2fe6bbbf192fef1442b7b89ced23c13ae91977dad9a"
+  },
+  {
+    "id": "825:1139",
+    "name": "store",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/store.svg",
+    "sha256": "f87d2baf444f4bedaae8ea885f280fec2cebe3e4b075dd3f7db67c3c8aaf798b"
+  },
+  {
+    "id": "825:1145",
+    "name": "truck",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/truck.svg",
+    "sha256": "2fa1812beb9d976e2097eef9ec11df42896bad3ea5f8dfc40dc2ab4935178ab2"
+  },
+  {
+    "id": "825:1151",
+    "name": "newspaper",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/newspaper.svg",
+    "sha256": "9f12de85f20f2d2bbdadd6a6bea80a6d07a4aab518802c676e925a912f408fed"
+  },
+  {
+    "id": "825:1157",
+    "name": "cpu",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/cpu.svg",
+    "sha256": "810310941cf31330a0319df943e5768e2d110b3a9573ea1e0accc37b792fe8f6"
+  },
+  {
+    "id": "825:1163",
+    "name": "graduation-cap",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/graduation-cap.svg",
+    "sha256": "996eb7db5f8bbc714ba55342c5d7995525be7fad675893043c4707f5bff8fc30"
+  },
+  {
+    "id": "825:1170",
+    "name": "landmark",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/landmark.svg",
+    "sha256": "34eb37ad061d767d46b2ce1e6b3a453ea189857f402f977d9c849195e11b0f52"
+  },
+  {
+    "id": "825:1176",
+    "name": "briefcase-business",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/briefcase-business.svg",
+    "sha256": "a078e2e29e132c6c2a730eae1d04c22f55b2226bcca348017bf69d870fb1887c"
+  },
+  {
+    "id": "825:1182",
+    "name": "gamepad-2",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/gamepad-2.svg",
+    "sha256": "5854191a9ab1ea77e2455c0de4422a8442b133da723db632951e5f5eccd31a07"
+  },
+  {
+    "id": "825:1188",
+    "name": "megaphone",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/megaphone.svg",
+    "sha256": "2812ea64abf91d34f31b2058b651d1604fc32d3d8d6cec15eb98c51dedf9baf7"
+  },
+  {
+    "id": "825:1194",
+    "name": "file-pen-line",
+    "width": 28,
+    "height": 28,
+    "category": "Pixel Duotone",
+    "style": "domain",
+    "path": "assets/icons/pixel-duotone/domain/file-pen-line.svg",
+    "sha256": "7d8e4321a1a1c9521d293a465d30352972c99a0fc57a39640abd17610cde2a82"
   }
 ]

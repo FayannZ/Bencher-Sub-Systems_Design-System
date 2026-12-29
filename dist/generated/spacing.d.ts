@@ -109,7 +109,7 @@ export declare const bencherSpacing: {
     };
     readonly shell: {
         readonly seam: 0;
-        readonly "header-body": 24;
+        readonly "header-body": 36;
         readonly "body-footer": 24;
         readonly top: 24;
         readonly bottom: 32;

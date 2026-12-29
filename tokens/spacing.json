@@ -1802,7 +1802,7 @@
       "name": "shell/header-body",
       "type": "FLOAT",
       "collection": "VariableCollectionId:162:804",
-      "description": "流式页头与主体 · 24 px。没有固定底板或公共边线时，页面标题组或操作栏到首个模块。",
+      "description": "流式页头与主体 · 36 px。没有固定底板或公共边线时，页面标题组或操作栏到首个模块。",
       "scopes": [
         "GAP"
       ],
@@ -1812,7 +1812,7 @@
       "valuesByMode": {
         "162:1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:162:774"
+          "id": "VariableID:162:777"
         }
       }
     },

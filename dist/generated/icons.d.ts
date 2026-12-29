@@ -1,4 +1,19 @@
 export declare const icons: {
+    "pixel-duotone/domain/coins": string;
+    "pixel-duotone/domain/scale": string;
+    "pixel-duotone/domain/heart-pulse": string;
+    "pixel-duotone/domain/factory": string;
+    "pixel-duotone/domain/building": string;
+    "pixel-duotone/domain/store": string;
+    "pixel-duotone/domain/truck": string;
+    "pixel-duotone/domain/newspaper": string;
+    "pixel-duotone/domain/cpu": string;
+    "pixel-duotone/domain/graduation-cap": string;
+    "pixel-duotone/domain/landmark": string;
+    "pixel-duotone/domain/briefcase-business": string;
+    "pixel-duotone/domain/gamepad-2": string;
+    "pixel-duotone/domain/megaphone": string;
+    "pixel-duotone/domain/file-pen-line": string;
     "lucide/solid/zap-off": string;
     "lucide/solid/zap": string;
     "lucide/solid/zoom-in": string;

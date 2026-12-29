@@ -118,7 +118,8 @@
       "VariableID:466:2445",
       "VariableID:466:2446",
       "VariableID:466:2447",
-      "VariableID:466:2448"
+      "VariableID:466:2448",
+      "VariableID:825:1096"
     ]
   },
   "variables": [
@@ -2781,6 +2782,31 @@
           "b": 0.15294118225574493,
           "a": 1
         }
+      }
+    },
+    {
+      "id": "VariableID:825:1096",
+      "key": "9199764f7cada03088f30c3af93fcf90713b2c5c",
+      "name": "Icon/domainInk",
+      "type": "COLOR",
+      "description": "题卡领域像素双色图标的主轮廓，覆盖着色面积的 80%。浅色使用 #1F1F1F，深色跟随卡片标题色。",
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.12156862765550613,
+          "g": 0.12156862765550613,
+          "b": 0.12156862765550613,
+          "a": 1
+        },
+        "324:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:250:2156"
+        }
+      },
+      "scopes": [
+        "SHAPE_FILL"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--bencher-Icon-domainInk)"
       }
     }
   ]

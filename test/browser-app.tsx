@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { Chevron, bencherIconSizes, LoadingImage, ContentEmptyImage, type ChevronTextStyle, Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
+import { getDomainIconName, Chevron, bencherIconSizes, LoadingImage, ContentEmptyImage, type ChevronTextStyle, Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
   FilterRow, GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
@@ -202,6 +202,11 @@ function App() {
   }
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
+  if (location.search === "?domains") {
+    const keys = ["finance", "legal", "healthcare", "manufacturing", "constructionRealEstate", "retail", "logistics",
+      "media", "it", "education", "publicAdmin", "businessService", "game", "growth", "unknown"];
+    return <>{keys.map(key => <Icon key={key} name={getDomainIconName(key)} label={key} />)}</>;
+  }
   if (location.search === "?visibility") {
     return <>
       <Button type="primary" id="standalone">Button</Button>
@@ -261,7 +266,7 @@ function App() {
         account: <button aria-label="账号菜单">张</button>,
         accountDetails: <><strong>张走查</strong><Tag>出题专家</Tag></>,
       }}>
-        <WorkspaceCourse outline="认识任务" references="参考文档">
+        <WorkspaceCourse heading={<div>项目必修</div>} outline="认识任务" references="参考文档">
           <FilterRow>
             <Input.Search /><Select /><Input /><input hidden /><Input />
           </FilterRow>

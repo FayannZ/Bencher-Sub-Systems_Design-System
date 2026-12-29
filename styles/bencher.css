@@ -112,6 +112,7 @@
   --bencher-Menu-verticalItemDisabledColor: var(--ws-menu-vertical-disabled-color);
   --ws-menu-vertical-bg: var(--rail);
   --bencher-Menu-verticalBg: var(--ws-menu-vertical-bg);
+  --bencher-Icon-domainInk: #1f1f1f;
   --bencher-fontFamily-Chinese: "Noto Sans SC";
   --bencher-fontFamily-English: "Inter";
   --bencher-fontFamily-Numeric: "Geist Mono";
@@ -322,6 +323,7 @@
   --bencher-Menu-verticalItemDisabledColor: var(--ws-menu-vertical-disabled-color);
   --ws-menu-vertical-bg: #151c27;
   --bencher-Menu-verticalBg: var(--ws-menu-vertical-bg);
+  --bencher-Icon-domainInk: var(--ws-card-text-title);
   --bencher-fontFamily-Chinese: "Noto Sans SC";
   --bencher-fontFamily-English: "Inter";
   --bencher-fontFamily-Numeric: "Geist Mono";

@@ -74,4 +74,5 @@ export const loaders = {
     "solid-v": () => import("./icons-solid-v.js").then(m => m.icons),
     "solid-w": () => import("./icons-solid-w.js").then(m => m.icons),
     "solid-z": () => import("./icons-solid-z.js").then(m => m.icons),
+    "pixel-duotone": () => import("./icons-pixel-duotone.js").then(m => m.icons),
 };

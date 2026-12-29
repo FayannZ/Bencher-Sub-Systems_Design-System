@@ -6,7 +6,7 @@ Bencher 子系统设计规范。窄屏展开时导航字标保持单行，收起
 
 - WorkSpace 使用 React 组件、Ant Design 6 主题和公共 CSS 的方式见下节。
 - 引入 [公共样式](styles/styles.css) 即可使用 104 个品牌变量、74 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
-- 从 [图标索引](assets/icons/index.json) 查找 5,241 个 Lucide 原稿变体（2,133 outlined、1,658 solid、1,450 duotone）及旧名称使用的兼容图形。品牌标志、一级页面标题竖标和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
+- 从 [图标索引](assets/icons/index.json) 查找 5,241 个 Lucide 原稿变体（2,133 outlined、1,658 solid、1,450 duotone）、15 个 Pixel Duotone 题卡图标及旧名称使用的兼容图形。品牌标志、一级页面标题竖标和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
 - 查阅 [Ant v6 规范表](tokens/ant-v6/) 中的 Seed、Map、Alias、Components、Colors、Responsive 和 Text Styles。JSON 保留原表中的明暗值、响应式列和别名，颜色透明度独立记录。
 
 ```css
@@ -253,7 +253,7 @@ function ProjectShell({ page, items, navigate, account, children }: {
 | Alert 带描述（含横幅）左右内距 | `--ws-spacing-inset-alert-description-x` | `bencherSpacing.inset["alert-description-x"]` | 16 px |
 | Alert 带描述（含横幅）上下内距 | `--ws-spacing-inset-alert-description-y` | `bencherSpacing.inset["alert-description-y"]` | 16 px |
 | 一级分区之间（含独立提示区） | `--ws-spacing-region-sections` | `bencherSpacing.region.sections` | 48 px |
-| 流式页头与主体 | `--ws-spacing-shell-header-body` | `bencherSpacing.shell["header-body"]` | 24 px |
+| 流式页头与主体 | `--ws-spacing-shell-header-body` | `bencherSpacing.shell["header-body"]` | 36 px |
 
 提供描述时，浅色和深色主题的 `Alert.withDescriptionPadding` 均按 Bencher 主组件生成，覆盖 Ant 参考表的旧值。未提供描述时保持上下 8 px、左右 12 px。
 
@@ -380,6 +380,17 @@ export function ProjectDialog({ open, onClose }: { open: boolean; onClose: () =>
 | 明确指定原稿风格 | `<Icon name="lucide/duotone/heart" />`，也可选 `solid` 或 `outlined` |
 | 旧页面直接升级 | 原有 `<Icon name="outlined/delete" />` 继续表示删除，映射到垃圾桶 |
 | 直接使用 Ant 图标 | 保留 `import { SearchOutlined } from "@ant-design/icons"` 及 `<SearchOutlined />`，在应用入口引入 DS 公共样式 |
+
+领题中心「进行中的题」可使用 [题卡领域图标](boards/ant-icon-domain.png)。14 个领域和 1 个备用图标保留 28 × 28 px 双色路径。用 56 × 56 px 底块居中承载，与标题组相隔 12 px。浅色主体和点缀为 #1F1F1F 和 #1769FF，深色为 #F2F6FC 和 #8BB4FF。领域键区分大小写，空值和未知领域均显示 file-pen-line。内容区宽度 ≤ 340 px 时，题卡应隐藏图标和底块并收回间距。保留标题与领域文字，装饰性图标无需传 label。[领域对照表](assets/icons/pixel-duotone/domain-icons.json)
+
+```tsx
+import { Icon, getDomainIconName } from "@bencher/design-system";
+import { PixelDuotoneDomainCoinsIcon } from "@bencher/design-system/icons";
+import "@bencher/design-system/styles.css";
+
+<Icon name={getDomainIconName("finance")} />;
+<PixelDuotoneDomainCoinsIcon label="金融" />;
+```
 
 Figma 和 React 共用 85 个用途名。[图标变量](tokens/icons.json) 保存 68 个图形映射和 85 个用途别名。可从 [用途主组件](components/ant-variables-tokens.json) 的实例引用追到 [图标主组件](components/ant-icon.json) 和对应的 SVG。业务代码可用 `role/…` 绑定用途，也可以用完整的 `lucide/<format>/<slug>` 精确选择图形。原稿各风格的覆盖范围不同，TypeScript 会补全实际存在的组合。旧名称与 Lucide 原名重叠时，简写优先保留旧语义。例如，`outlined/delete` 表示删除，`lucide/outlined/delete` 表示退格。
 
@@ -571,7 +582,7 @@ gzip 数值按 Node.js 默认压缩设置测得，实际传输体积取决于服
 
 ## 设计资源索引
 
-共 29 页，记录 248,675 个节点，其中 22,414 个节点自身隐藏，另有 121,218 个节点因祖先隐藏而不可见。133 个组件集含 2,865 个变体，另有 5,361 个独立组件，共 8,226 个变体或独立组件。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
+共 29 页，记录 248,909 个节点，其中 22,414 个节点自身隐藏，另有 121,218 个节点因祖先隐藏而不可见。133 个组件集含 2,865 个变体，另有 5,376 个独立组件，共 8,241 个变体或独立组件。总览、阴影、间距、圆角和题卡图标示例使用 PNG。题卡图标源文件和其他主要画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
 
 品牌页现有 197 个节点，包含全局一级页面标题的六个变体、明暗主题及窄屏示例。此前对照 `5493de5` 核验了 426 个分段。6 页快照新增 1,934 个节点，更新 1,071 个原有节点。全库共 38,826 个文字层，其中 11,600 个包含 Geist Mono 片段。保留已有 Tag、字阶示例、组件总览、表单和表格的原始交付值，排除临时文字及隐藏组件的自动布局读数波动。
 
@@ -613,7 +624,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [20 · 标签 Tag](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75722) | [SVG](boards/ant-tag.svg) | [2 组](components/ant-tag.json) |
 | [21 · 弹窗 Modal](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75723) | [SVG](boards/ant-modal.svg) | [7 组](components/ant-modal.json) |
 | [22 · 警告提示 Alert](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75724) | [SVG](boards/ant-alert.svg) | [5 组](components/ant-alert.json) |
-| [23 · 图标 Icon](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75725) | [SVG](boards/ant-icon.svg) · [尺寸示例](boards/ant-icon-sizes.svg) · [箭头](boards/chevron.svg) | [5,243 组](components/ant-icon.json) · [图标索引](assets/icons/index.json) |
+| [23 · 图标 Icon](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75725) | [SVG](boards/ant-icon.svg) · [尺寸示例](boards/ant-icon-sizes.svg) · [箭头](boards/chevron.svg) · [题卡领域](boards/ant-icon-domain.png) | [5,258 组](components/ant-icon.json) · [图标索引](assets/icons/index.json) |
 | [24 · 分页 Pagination](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75726) | [SVG](boards/ant-pagination.svg) | [4 组](components/ant-pagination.json) |
 | [25 · 复选框 Checkbox](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75727) | [SVG](boards/ant-checkbox.svg) | [2 组](components/ant-checkbox.json) |
 | [26 · 日期选择器 DatePicker](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75728) | [SVG](boards/ant-datepicker.svg) | [10 组](components/ant-datepicker.json) |

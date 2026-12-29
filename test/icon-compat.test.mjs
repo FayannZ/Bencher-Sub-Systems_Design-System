@@ -67,14 +67,16 @@ test("Figma variables, role masters and every nested icon slot resolve to the pu
   const roles = read("roles.json");
   const assets = new Map(read("index.json").filter(asset => asset.id).map(asset => [asset.id, asset]));
   const nodes = json("figma/nodes/ant-icon.json").layers;
-  const masters = new Map(nodes.filter(n => n.type === "COMPONENT" && n.name.startsWith("Lucide/")).map(n => [n.id, n]));
+  const masters = new Map(nodes.filter(n => n.type === "COMPONENT" &&
+    (n.name.startsWith("Lucide/") || n.name.startsWith("Pixel Duotone/Domain/"))).map(n => [n.id, n]));
   assert.equal(masters.size, assets.size);
   for (const [id, master] of masters) {
     const asset = assets.get(id);
     assert.ok(asset, master.name);
     const svg = readFileSync(new URL("../" + asset.path, import.meta.url), "utf8").trim();
     assert.equal(createHash("sha256").update(svg).digest("hex"), asset.sha256, master.name);
-    assert.equal(master.name, "Lucide/" + asset.style + "/" + asset.name);
+    assert.equal(master.name, asset.category === "Pixel Duotone"
+      ? "Pixel Duotone/Domain/" + asset.name : "Lucide/" + asset.style + "/" + asset.name);
     assert.deepEqual([asset.width, asset.height], [master.width, master.height]);
   }
   const map = collections.find(c => c.name === "Bencher · Icon Map");

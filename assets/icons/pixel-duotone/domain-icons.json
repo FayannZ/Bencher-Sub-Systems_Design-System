@@ -1,0 +1,19 @@
+{
+  "domainIcons": {
+    "finance": "domain/coins.svg",
+    "legal": "domain/scale.svg",
+    "healthcare": "domain/heart-pulse.svg",
+    "manufacturing": "domain/factory.svg",
+    "constructionRealEstate": "domain/building.svg",
+    "retail": "domain/store.svg",
+    "logistics": "domain/truck.svg",
+    "media": "domain/newspaper.svg",
+    "it": "domain/cpu.svg",
+    "education": "domain/graduation-cap.svg",
+    "publicAdmin": "domain/landmark.svg",
+    "businessService": "domain/briefcase-business.svg",
+    "game": "domain/gamepad-2.svg",
+    "growth": "domain/megaphone.svg"
+  },
+  "fallback": "domain/file-pen-line.svg"
+}

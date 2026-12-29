@@ -6460,7 +6460,7 @@
                 "x": 33,
                 "y": 25,
                 "width": 1138,
-                "height": 955.484375,
+                "height": 967.484375,
                 "style": 92,
                 "source": {
                   "id": "452:18959",
@@ -7365,7 +7365,7 @@
             "版式": "三栏 · 5+13+6"
           },
           "width": 1154,
-          "height": 960.359375,
+          "height": 972.359375,
           "description": "",
           "style": 102
         },
@@ -7377,7 +7377,7 @@
             "版式": "两栏 · 3+9"
           },
           "width": 900,
-          "height": 1284.3125,
+          "height": 1296.3125,
           "description": "",
           "style": 102
         },
@@ -7389,7 +7389,7 @@
             "版式": "两栏 · 4+8"
           },
           "width": 885,
-          "height": 1258.5,
+          "height": 1270.5,
           "description": "",
           "style": 102
         },
@@ -7401,7 +7401,7 @@
             "版式": "单列"
           },
           "width": 744,
-          "height": 1390.375,
+          "height": 1402.375,
           "description": "",
           "style": 102
         },
@@ -7413,7 +7413,7 @@
             "版式": "单列 · 小屏"
           },
           "width": 296,
-          "height": 1564.375,
+          "height": 1576.375,
           "description": "",
           "style": 102
         },
@@ -7425,7 +7425,7 @@
             "版式": "单列 · 极窄"
           },
           "width": 208,
-          "height": 1862.875,
+          "height": 1874.875,
           "description": "",
           "style": 102
         }
@@ -7437,7 +7437,7 @@
         "x": 40,
         "y": 36,
         "width": 1154,
-        "height": 960.359375,
+        "height": 972.359375,
         "style": 102,
         "children": [
           {
@@ -7591,7 +7591,7 @@
             "name": "内容区",
             "type": "FRAME",
             "x": 0,
-            "y": 90,
+            "y": 102,
             "width": 1154,
             "height": 870.359375,
             "style": 106,
@@ -10738,7 +10738,7 @@
       "description": "Layout 默认业务内容。课程栅格跟随视口与侧栏组合，替换整个业务内容时选外层 Layout。",
       "properties": {},
       "width": 1154,
-      "height": 960.359375,
+      "height": 972.359375,
       "defaultLayer": {
         "id": "452:18959",
         "name": "WS / 课程页",
@@ -10746,7 +10746,7 @@
         "x": 80,
         "y": 5038.1875,
         "width": 1154,
-        "height": 960.359375,
+        "height": 972.359375,
         "style": 158,
         "children": [
           {
@@ -10756,7 +10756,7 @@
             "x": 0,
             "y": 0,
             "width": 1154,
-            "height": 960.359375,
+            "height": 972.359375,
             "style": 156,
             "source": {
               "id": "449:172798",
@@ -18289,7 +18289,7 @@
       "paddingBottom": 0,
       "paddingLeft": 0,
       "paddingRight": 0,
-      "itemSpacing": 24,
+      "itemSpacing": 36,
       "counterAxisSpacing": 0,
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
@@ -22031,7 +22031,7 @@
       "paddingBottom": 0,
       "paddingLeft": 0,
       "paddingRight": 0,
-      "itemSpacing": 24,
+      "itemSpacing": 36,
       "counterAxisSpacing": 0,
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
