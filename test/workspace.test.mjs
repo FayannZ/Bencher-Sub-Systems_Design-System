@@ -22,7 +22,7 @@ test("WorkSpace public slots and navigation render in the server response", () =
     defaultCollapsed: true, documentButton: h(WorkspaceDocumentButton),
   }, h(WorkspaceCourse, { outline: "目录", references: "资料" }, "内容")));
   assert.match(html, /<img [^>]*class="bn-logo"[^>]*alt=""[^>]*><span class="bn-wordmark">/);
-  for (const text of ['aria-current="page"', 'aria-expanded="false"', 'aria-label="文档入口"',
+  for (const text of ['aria-current="page"', 'aria-expanded="false"', 'aria-label="专家必读"',
     'data-folded="true"', "Bencher AI", "目录", "资料", "内容", "disabled", "bencher-ws-grid"]) {
     assert.ok(html.replace(/\s+/g, " ").includes(text), text);
   }

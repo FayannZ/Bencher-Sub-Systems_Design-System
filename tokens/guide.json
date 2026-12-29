@@ -1,0 +1,52 @@
+{
+  "pageId": "2:7",
+  "styles": [
+    {
+      "id": "S:fa6af839c4dc24ce40aa4225613179d0d263c8cd,",
+      "key": "fa6af839c4dc24ce40aa4225613179d0d263c8cd",
+      "name": "WS/Guide/悬浮路标",
+      "description": "",
+      "boundVariables": {},
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {},
+          "color": {
+            "r": 0.08235294371843338,
+            "g": 0.22745098173618317,
+            "b": 0.47058823704719543,
+            "a": 0.1599999964237213
+          },
+          "offset": {
+            "x": 0,
+            "y": 5
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": true
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 1.600000023841858,
+          "boundVariables": {},
+          "color": {
+            "r": 0.08235294371843338,
+            "g": 0.22745098173618317,
+            "b": 0.47058823704719543,
+            "a": 0.18000000715255737
+          },
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": true
+        }
+      ]
+    }
+  ]
+}

@@ -20,7 +20,7 @@ function cssValue(block, key) {
 
 test("Modal Base, its variants and the Radius example reference the local H2 style", () => {
   const h2 = styles.find(s => s.name === "Brand/Heading/H2 · Latin");
-  for (const [page, count] of [["ant-modal", 12], ["radius", 1]]) {
+  for (const [page, count] of [["ant-modal", 17], ["radius", 1]]) {
     const snapshot = read(`figma/nodes/${page}.json`);
     const titles = snapshot.layers.filter(n => n.type === "TEXT" && n.name === "Modal Title");
     assert.equal(titles.length, count);

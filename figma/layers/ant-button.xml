@@ -1289,4 +1289,115 @@
       </frame>
     </frame>
   </section>
+  <section id="855:3639" name="悬浮按钮 · 专家必读 / Guide launcher" x="2028" y="3340" width="1828" height="1208">
+    <symbol id="855:3640" name="WS / 双向路标 / Artwork" x="1356" y="148" width="72" height="72">
+      <frame id="855:3641" name="路标 · 书本与反馈群" x="0" y="0" width="72" height="72">
+        <vector id="855:3642" name="palette/white" x="4" y="0" width="64" height="66" />
+        <vector id="855:3643" name="identity/blue" x="6" y="2" width="60" height="58" />
+        <vector id="855:3644" name="palette/blue-tint-62p5" x="6" y="8" width="28" height="50" />
+        <vector id="855:3645" name="palette/blue-tint-40" x="14" y="8" width="44" height="54" />
+        <vector id="855:3646" name="identity/navy" x="6" y="8" width="60" height="52" />
+        <vector id="855:3647" name="Guide/edge" x="22" y="34" width="34" height="30" />
+      </frame>
+    </symbol>
+    <frame id="855:3684" name="WS / 专家必读 / 悬浮按钮" x="1356" y="326" width="392" height="122">
+      <symbol id="855:3648" name="State=Default" x="16" y="25" width="72" height="72">
+        <instance id="855:3649" name="双向路标" x="0" y="0" width="72" height="72" />
+      </symbol>
+      <symbol id="855:3657" name="State=Hover" x="112" y="25" width="72" height="72">
+        <instance id="855:3658" name="双向路标" x="0" y="-2" width="72" height="72" />
+      </symbol>
+      <symbol id="855:3666" name="State=Pressed" x="208" y="25" width="72" height="72">
+        <instance id="855:3667" name="双向路标" x="0" y="2" width="72" height="72" />
+      </symbol>
+      <symbol id="855:3675" name="State=Focus" x="304" y="25" width="72" height="72">
+        <instance id="855:3676" name="双向路标" x="0" y="0" width="72" height="72" />
+      </symbol>
+    </frame>
+    <text id="855:3685" name="主组件与图形" x="1356" y="80" width="120" height="28" />
+    <text id="855:3686" name="双向路标  /  72 × 72 px" x="1356" y="245" width="155" height="22" />
+    <text id="855:3687" name="状态名 · 默认" x="1372" y="467" width="72" height="22" />
+    <frame id="855:3688" name="使用边界" x="1356" y="532" width="392" height="508">
+      <text id="855:3689" name="使用边界" x="24" y="24" width="72" height="28" />
+      <frame id="855:3690" name="范围" x="24" y="76" width="344" height="72">
+        <text id="855:3691" name="全局入口" x="0" y="0" width="344" height="24" />
+        <text id="855:3692" name="用于同时提供项目文档和运营答疑的工作台。单个页面的帮助说明或表单提示用就近的" x="0" y="28" width="344" height="44" />
+      </frame>
+      <frame id="855:3693" name="焦点" x="24" y="172" width="344" height="72">
+        <text id="855:3694" name="键盘与焦点" x="0" y="0" width="344" height="24" />
+        <text id="855:3695" name="无障碍名称为「专家必读」。通过 Tab 聚焦，按 Enter 或空格打开。关" x="0" y="28" width="344" height="44" />
+      </frame>
+      <frame id="855:3696" name="层级" x="24" y="268" width="344" height="72">
+        <text id="855:3697" name="位置与层级" x="0" y="0" width="344" height="24" />
+        <text id="855:3698" name="随视口固定，叠加安全区。避开底部操作栏与主要按钮。弹窗打开时，入口置于遮罩下" x="0" y="28" width="344" height="44" />
+      </frame>
+    </frame>
+    <frame id="855:3699" name="双向路标 · 入口与交互规范" x="80" y="80" width="1216" height="968">
+      <frame id="855:3700" name="标题区" x="40" y="40" width="1136" height="72">
+        <text id="855:3701" name="专家必读  /  双向路标" x="0" y="0" width="242" height="36" />
+        <text id="855:3702" name="工作台全局帮助入口。上方书本代表外链文档，下方气泡代表反馈群。两个方向共用一" x="0" y="44" width="1136" height="24" />
+      </frame>
+      <frame id="855:3703" name="图形与视口定位" x="40" y="136" width="1136" height="368">
+        <frame id="855:3704" name="图形放大 · 三倍" x="0" y="0" width="368" height="368">
+          <instance id="855:3705" name="矢量放大图" x="76" y="57" width="216" height="216" />
+          <text id="855:3713" name="像素网格 36 × 36，单格 2 px" x="87.5" y="289" width="193" height="22" />
+        </frame>
+        <frame id="855:3714" name="常规视口" x="384" y="0" width="368" height="368">
+          <frame id="855:3715" name="定位说明" x="24" y="24" width="320" height="58">
+            <text id="855:3716" name="常规视口" x="0" y="0" width="72" height="28" />
+            <text id="855:3717" name="屏宽大于 991 px，距右侧和底部各 24 px。" x="0" y="36" width="320" height="22" />
+          </frame>
+          <frame id="855:3718" name="固定在右下角" x="24" y="272" width="320" height="72">
+            <instance id="855:3719" name="专家必读 · 72 × 72" x="248" y="0" width="72" height="72" />
+          </frame>
+        </frame>
+        <frame id="855:3728" name="紧凑视口" x="768" y="0" width="368" height="368">
+          <frame id="855:3729" name="定位说明" x="16" y="16" width="336" height="58">
+            <text id="855:3730" name="紧凑视口" x="0" y="0" width="72" height="28" />
+            <text id="855:3731" name="屏宽不超过 991 px，距右侧和底部各 16 px。" x="0" y="36" width="336" height="22" />
+          </frame>
+          <frame id="855:3732" name="固定在右下角" x="16" y="280" width="336" height="72">
+            <instance id="855:3733" name="专家必读 · 72 × 72" x="264" y="0" width="72" height="72" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="855:3742" name="交互状态" x="40" y="528" width="72" height="28" />
+      <frame id="855:3743" name="状态对照" x="40" y="580" width="1136" height="176">
+        <frame id="855:3744" name="Default" x="0" y="0" width="272" height="176">
+          <instance id="855:3745" name="Default" x="100" y="33" width="72" height="72" />
+          <text id="855:3754" name="默认 · 保留像素白边" x="69.5" y="121" width="133" height="22" />
+        </frame>
+        <frame id="855:3755" name="Hover" x="288" y="0" width="272" height="176">
+          <instance id="855:3756" name="Hover" x="100" y="33" width="72" height="72" />
+          <text id="855:3765" name="悬停 · 图形上移 2 px" x="65.5" y="121" width="141" height="22" />
+        </frame>
+        <frame id="855:3766" name="Pressed" x="576" y="0" width="272" height="176">
+          <instance id="855:3767" name="Pressed" x="100" y="33" width="72" height="72" />
+          <text id="855:3776" name="按下 · 图形下移 2 px" x="65.5" y="121" width="141" height="22" />
+        </frame>
+        <frame id="855:3777" name="Focus" x="864" y="0" width="272" height="176">
+          <instance id="855:3778" name="Focus" x="100" y="33" width="72" height="72" />
+          <text id="855:3787" name="聚焦 · 2 px 外描边" x="72.5" y="121" width="127" height="22" />
+        </frame>
+      </frame>
+      <frame id="855:3788" name="使用与交付" x="40" y="780" width="1136" height="72">
+        <frame id="855:3789" name="语义" x="0" y="0" width="550" height="72">
+          <text id="855:3790" name="一个按钮，两种用途" x="0" y="0" width="550" height="24" />
+          <text id="855:3791" name="保持书本、气泡、指向和白边完整，勿在图案后叠加圆底。图形状态变化不影响 72" x="0" y="28" width="550" height="44" />
+        </frame>
+        <frame id="855:3792" name="关联" x="586" y="0" width="550" height="72">
+          <text id="855:3793" name="关联弹窗" x="0" y="0" width="550" height="24" />
+          <text id="855:3794" name="在「21 · 弹窗」的专家必读规范中查看文档与反馈群双栏布局。链接按项目配置" x="0" y="28" width="550" height="44" />
+        </frame>
+      </frame>
+      <frame id="860:3713" name="跨页导航" x="40" y="876" width="1136" height="52">
+        <text id="860:3714" name="查看专家必读弹窗与联用示例 ↗" x="16" y="15" width="199" height="22" />
+        <text id="860:3715" name="查看窄屏布局与反馈群配置 ↗" x="239" y="15" width="185" height="22" />
+        <text id="860:3716" name="查看工作台布局 ↗" x="448" y="15" width="115" height="22" />
+      </frame>
+    </frame>
+    <text id="860:3710" name="状态名 · 悬停" x="1468" y="467" width="72" height="22" />
+    <text id="860:3711" name="状态名 · 按下" x="1564" y="467" width="72" height="22" />
+    <text id="860:3712" name="状态名 · 聚焦" x="1660" y="467" width="72" height="22" />
+  </section>
 </canvas>

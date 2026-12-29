@@ -1,7 +1,8 @@
 import { jsx as _jsx, jsxs as _jsxs, Fragment as _Fragment } from "react/jsx-runtime";
 import { Children, Fragment, isValidElement, useEffect, useState } from "react";
 import { Chevron } from "./Chevron.js";
-import { BookOpenIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
+import { GuideLauncher } from "./Guide.js";
+import { PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
 import { PixelArrow } from "./Brand.js";
 import { workspaceMetrics } from "./generated/workspace.js";
 const cx = (name, other) => other ? name + " " + other : name;
@@ -19,8 +20,8 @@ export { Navbar as WorkspaceSidebar };
 export function WorkspaceGrid({ className, ...props }) {
     return _jsx("div", { "aria-hidden": "true", ...props, className: cx("bencher-ws-grid", className) });
 }
-export function WorkspaceDocumentButton({ children, className, ...props }) {
-    return _jsx("button", { type: "button", "aria-label": "\u6587\u6863\u5165\u53E3", ...props, className: cx("bencher-ws-doc", className), children: children ?? _jsx(BookOpenIcon, { size: 18 }) });
+export function WorkspaceDocumentButton({ className, ...props }) {
+    return _jsx(GuideLauncher, { className: cx("bn-workspace-doc", className), ...props });
 }
 /** Opt-in navigation policy for a persistent WS/TF shell. Never key the editor by collapsed. */
 export function useWorkspaceNavbar(page) {

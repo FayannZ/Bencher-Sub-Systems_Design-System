@@ -42,7 +42,7 @@
     "build": "node scripts/generate-tokens.mjs && node scripts/generate-artwork.mjs && tsc -p tsconfig.json",
     "test": "npm run build && tsc -p test/tsconfig.json && node --test test/*.test.mjs && node scripts/verify-layers.mjs && node test/bundle-budget.mjs",
     "test:budget": "npm run build && node test/bundle-budget.mjs",
-    "test:browser": "npm run build && node test/browser-parity.mjs && node test/icon-board-browser.mjs"
+    "test:browser": "npm run build && node test/browser-parity.mjs && node test/button-matrix.mjs && node test/icon-board-browser.mjs"
   },
   "peerDependencies": {
     "antd": "^6.0.0",

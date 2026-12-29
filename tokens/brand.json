@@ -119,7 +119,17 @@
       "VariableID:466:2446",
       "VariableID:466:2447",
       "VariableID:466:2448",
-      "VariableID:825:1096"
+      "VariableID:825:1096",
+      "VariableID:855:3627",
+      "VariableID:855:3628",
+      "VariableID:855:3629",
+      "VariableID:855:3630",
+      "VariableID:855:3631",
+      "VariableID:855:3632",
+      "VariableID:855:3633",
+      "VariableID:855:3634",
+      "VariableID:855:3635",
+      "VariableID:855:3636"
     ]
   },
   "variables": [
@@ -2807,6 +2817,306 @@
       ],
       "codeSyntax": {
         "WEB": "var(--bencher-Icon-domainInk)"
+      }
+    },
+    {
+      "id": "VariableID:855:3627",
+      "key": "36712030434318e7f62615cd258d7487bda99f6d",
+      "name": "Guide/secondary",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-secondary)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.3490196168422699,
+          "g": 0.3490196168422699,
+          "b": 0.3490196168422699,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.7529411911964417,
+          "g": 0.8078431487083435,
+          "b": 0.8784313797950745,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3628",
+      "key": "2e9aaf470c2e51eb1466a6df9ef2856bff09560b",
+      "name": "Guide/edge",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-edge)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.062745101749897,
+          "g": 0.27450981736183167,
+          "b": 0.6784313917160034,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.062745101749897,
+          "g": 0.27450981736183167,
+          "b": 0.6784313917160034,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3629",
+      "key": "ca2c97c98c7555bbd7c404ae66881bba931cbb93",
+      "name": "Guide/muted",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-muted)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.43921568989753723,
+          "g": 0.4627451002597809,
+          "b": 0.5058823823928833,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.6666666865348816,
+          "g": 0.7333333492279053,
+          "b": 0.8274509906768799,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3630",
+      "key": "d9eeba23f62fc23d736701f253de4f2a27a75491",
+      "name": "Guide/plate",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-plate)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.9411764740943909,
+          "g": 0.9647058844566345,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.13333334028720856,
+          "g": 0.18039216101169586,
+          "b": 0.24705882370471954,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3631",
+      "key": "f1057363f7d14170e2b8043f52c1feff1fed07dc",
+      "name": "Guide/rule",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-rule)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.9411764740943909,
+          "g": 0.9411764740943909,
+          "b": 0.9411764740943909,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.20392157137393951,
+          "g": 0.250980406999588,
+          "b": 0.32156863808631897,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3632",
+      "key": "3fb93fe9c954dfdca9c3ca53f4e5f8d38f0964ff",
+      "name": "Guide/meta",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-meta)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.1921568661928177,
+          "g": 0.3137255012989044,
+          "b": 0.5058823823928833,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.7058823704719543,
+          "g": 0.8078431487083435,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3633",
+      "key": "2f2a41ed494dd8caedfed4580a9814a44c14935c",
+      "name": "Guide/washTop",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-wash-top)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.9686274528503418,
+          "g": 0.9803921580314636,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.13333334028720856,
+          "g": 0.18039216101169586,
+          "b": 0.24705882370471954,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3634",
+      "key": "4318a30a79ee24ba51fb21efd2a5c56e04ab133a",
+      "name": "Guide/washBottom",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-wash-bottom)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.9098039269447327,
+          "g": 0.9450980424880981,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.08627451211214066,
+          "g": 0.16078431904315948,
+          "b": 0.29019609093666077,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3635",
+      "key": "ec6ccc138e075dc3525439bc889ec7484dd775b9",
+      "name": "Guide/washLine",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-wash-line)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.8274509906768799,
+          "g": 0.8941176533699036,
+          "b": 1,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.21176470816135406,
+          "g": 0.3450980484485626,
+          "b": 0.49803921580314636,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:855:3636",
+      "key": "ff225e21fb63e6acf5d1be7ce74e4eeab7a4d695",
+      "name": "Guide/tag",
+      "type": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL",
+        "STROKE_COLOR"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-guide-tag)"
+      },
+      "valuesByMode": {
+        "2:0": {
+          "r": 0.9490196108818054,
+          "g": 0.9529411792755127,
+          "b": 0.9607843160629272,
+          "a": 1
+        },
+        "324:1": {
+          "r": 0.20392157137393951,
+          "g": 0.250980406999588,
+          "b": 0.32156863808631897,
+          "a": 1
+        }
       }
     }
   ]

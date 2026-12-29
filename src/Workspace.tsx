@@ -1,6 +1,7 @@
 import { Children, Fragment, isValidElement, useEffect, useState, type ComponentPropsWithoutRef, type ReactNode } from "react";
 import { Chevron } from "./Chevron.js";
-import { BookOpenIcon, PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
+import { GuideLauncher } from "./Guide.js";
+import { PanelLeftCloseIcon, PanelLeftOpenIcon, BookOpenSolidIcon } from "./generated/named-icons.js";
 import { PixelArrow } from "./Brand.js";
 import { workspaceMetrics } from "./generated/workspace.js";
 
@@ -82,10 +83,8 @@ export type WorkspaceSidebarProps = NavbarProps;
 export function WorkspaceGrid({ className, ...props }: DivProps) {
   return <div aria-hidden="true" {...props} className={cx("bencher-ws-grid", className)} />;
 }
-export function WorkspaceDocumentButton({ children, className, ...props }: ButtonProps) {
-  return <button type="button" aria-label="文档入口" {...props} className={cx("bencher-ws-doc", className)}>
-    {children ?? <BookOpenIcon size={18} />}
-  </button>;
+export function WorkspaceDocumentButton({ className, ...props }: ButtonProps) {
+  return <GuideLauncher className={cx("bn-workspace-doc", className)} {...props} />;
 }
 /** The host resolves the page before render. Keep overlays and filters out of pageId. */
 export type WorkspacePage =

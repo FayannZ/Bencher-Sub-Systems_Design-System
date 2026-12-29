@@ -51,4 +51,272 @@
       </frame>
     </frame>
   </section>
+  <section id="856:1241" name="专家必读 · 资源与反馈 / Resource modal" x="0" y="3882" width="3096" height="2656">
+    <text id="856:1242" name="文档行与反馈群  /  子组件" x="1456" y="76" width="227" height="28" />
+    <symbol id="856:1243" name="WS / 必读图标 / 使用指南" x="1456" y="149" width="24" height="24">
+      <frame id="856:1244" name="使用指南" x="0" y="0" width="24" height="24">
+        <vector id="856:1245" name="Icon/domainInk" x="1" y="3" width="22" height="18" />
+        <vector id="856:1246" name="colorPrimary" x="3" y="9" width="18" height="6" />
+      </frame>
+    </symbol>
+    <symbol id="856:1247" name="WS / 必读图标 / 质检指南" x="1556" y="149" width="24" height="24">
+      <frame id="856:1248" name="质检指南" x="0" y="0" width="24" height="24">
+        <vector id="856:1249" name="Icon/domainInk" x="2" y="1" width="20" height="22" />
+        <vector id="856:1250" name="colorPrimary" x="6" y="9" width="12" height="10" />
+      </frame>
+    </symbol>
+    <symbol id="856:1251" name="WS / 必读图标 / 复核指南" x="1656" y="149" width="24" height="24">
+      <frame id="856:1252" name="复核指南" x="0" y="0" width="24" height="24">
+        <vector id="856:1253" name="Icon/domainInk" x="1" y="1" width="22" height="22" />
+        <vector id="856:1254" name="colorPrimary" x="7" y="7" width="6" height="6" />
+      </frame>
+    </symbol>
+    <symbol id="856:1255" name="WS / 必读图标 / 红线与清退" x="1756" y="149" width="24" height="24">
+      <frame id="856:1256" name="红线与清退" x="0" y="0" width="24" height="24">
+        <vector id="856:1257" name="Icon/domainInk" x="2" y="1" width="20" height="22" />
+        <vector id="856:1258" name="colorPrimary" x="10" y="7" width="4" height="10" />
+      </frame>
+    </symbol>
+    <symbol id="856:1259" name="WS / 必读图标 / 营销增长" x="1856" y="149" width="24" height="24">
+      <frame id="856:1260" name="营销增长" x="0" y="0" width="24" height="24">
+        <vector id="856:1261" name="Icon/domainInk" x="0" y="1.714285969734192" width="18.85714340209961" height="20.571426391601562" />
+        <vector id="856:1262" name="colorPrimary" x="18.85714340209961" y="3.4285709857940674" width="5.142856597900391" height="15.428572654724121" />
+      </frame>
+    </symbol>
+    <text id="856:1263" name="使用指南" x="1456" y="190" width="48" height="20" />
+    <text id="856:1264" name="质检指南" x="1556" y="190" width="48" height="20" />
+    <text id="856:1265" name="复核指南" x="1656" y="190" width="48" height="20" />
+    <text id="856:1266" name="红线与清退" x="1756" y="190" width="60" height="20" />
+    <text id="856:1267" name="营销增长" x="1856" y="190" width="48" height="20" />
+    <frame id="856:1310" name="WS / 专家必读 / 文档行" x="1456" y="238" width="638" height="307">
+      <symbol id="856:1268" name="State=Default" x="20" y="16" width="598" height="73">
+        <frame id="856:1269" name="文档类别" x="0" y="16.5" width="40" height="40">
+          <instance id="856:1270" name="文档图标" x="8" y="8" width="24" height="24" />
+        </frame>
+        <frame id="856:1274" name="文档标题与说明" x="56" y="11.5" width="498" height="50">
+          <text id="856:1275" name="文档标题" x="0" y="0" width="498" height="24" />
+          <text id="856:1276" name="文档说明" x="0" y="28" width="498" height="22" />
+        </frame>
+        <frame id="856:1277" name="外部链接" x="570" y="22.5" width="28" height="28">
+          <instance id="856:1278" name="Lucide/outlined/arrow-up-right" x="4" y="4" width="20" height="20" />
+        </frame>
+        <frame id="856:1281" name="行分隔线" x="56" y="72" width="542" height="1" />
+      </symbol>
+      <symbol id="856:1282" name="State=Hover" x="20" y="117" width="598" height="73">
+        <frame id="856:1283" name="文档类别" x="0" y="16.5" width="40" height="40">
+          <instance id="856:1284" name="文档图标" x="8" y="8" width="24" height="24" />
+        </frame>
+        <frame id="856:1288" name="文档标题与说明" x="56" y="11.5" width="498" height="50">
+          <text id="856:1289" name="文档标题" x="0" y="0" width="498" height="24" />
+          <text id="856:1290" name="文档说明" x="0" y="28" width="498" height="22" />
+        </frame>
+        <frame id="856:1291" name="外部链接" x="570" y="22.5" width="28" height="28">
+          <instance id="856:1292" name="Lucide/outlined/arrow-up-right" x="4" y="4" width="20" height="20" />
+        </frame>
+        <frame id="856:1295" name="行分隔线" x="56" y="72" width="542" height="1" />
+      </symbol>
+      <symbol id="856:1296" name="State=Focus" x="20" y="218" width="598" height="73">
+        <frame id="856:1297" name="文档类别" x="0" y="16.5" width="40" height="40">
+          <instance id="856:1298" name="文档图标" x="8" y="8" width="24" height="24" />
+        </frame>
+        <frame id="856:1302" name="文档标题与说明" x="56" y="11.5" width="498" height="50">
+          <text id="856:1303" name="文档标题" x="0" y="0" width="498" height="24" />
+          <text id="856:1304" name="文档说明" x="0" y="28" width="498" height="22" />
+        </frame>
+        <frame id="856:1305" name="外部链接" x="570" y="22.5" width="28" height="28">
+          <instance id="856:1306" name="Lucide/outlined/arrow-up-right" x="4" y="4" width="20" height="20" />
+        </frame>
+        <frame id="856:1309" name="行分隔线" x="56" y="72" width="542" height="1" />
+      </symbol>
+    </frame>
+    <text id="856:1311" name="默认" x="2112" y="278" width="24" height="20" />
+    <text id="856:1312" name="悬停" x="2112" y="379" width="24" height="20" />
+    <text id="856:1313" name="聚焦" x="2112" y="480" width="24" height="20" />
+    <symbol id="856:1314" name="WS / 专家必读 / 群码示意" x="2678" y="164" width="135" height="135">
+      <rectangle id="856:1315" name="二维码图片 · 仅示意，替换为真实群码" x="9" y="9" width="117" height="117" />
+    </symbol>
+    <symbol id="856:1316" name="WS / 专家必读 / 反馈群" x="2256" y="152" width="320" height="404">
+      <frame id="856:1317" name="品牌网格 · 上沿淡出" x="0" y="0" width="320" height="176">
+        <vector id="856:1318" name="Vector" x="0" y="0" width="320" height="176" />
+      </frame>
+      <frame id="856:1319" name="群名称" x="16" y="0" width="288" height="96">
+        <text id="856:1320" name="扫码加入反馈群" x="81" y="28.5" width="126" height="28" />
+        <text id="856:1321" name="项目反馈群" x="2" y="61.5" width="284" height="22" />
+      </frame>
+      <instance id="856:1322" name="群码 · 设计占位" x="92.5" y="96" width="135" height="135" />
+      <frame id="856:1324" name="扫码渠道" x="16" y="231" width="288" height="53">
+        <text id="856:1325" name="使用微信或企业微信扫码加入" x="53" y="15.5" width="182" height="22" />
+      </frame>
+      <frame id="856:1326" name="分隔线" x="24" y="284" width="272" height="1" />
+      <frame id="856:1327" name="答疑范围" x="16" y="285" width="288" height="74">
+        <text id="856:1328" name="咨询说明" x="6" y="15" width="276" height="44" />
+      </frame>
+      <frame id="856:1329" name="运营在线时间" x="16" y="359" width="288" height="26">
+        <instance id="856:1330" name="Lucide/outlined/clock" x="38" y="5.5" width="15" height="15" />
+        <text id="856:1333" name="运营在线" x="61" y="3" width="52" height="20" />
+        <frame id="860:9743" name="时段与日期" x="121" y="3" width="129" height="20">
+          <text id="860:9744" name="工作日标签" x="0" y="0" width="39" height="20" />
+          <text id="856:1334" name="运营时段数值" x="43" y="0" width="86" height="20" />
+        </frame>
+      </frame>
+    </symbol>
+    <text id="856:1335" name="请替换为项目真实群码" x="2670" y="323" width="140" height="22" />
+    <text id="856:1336" name="以下为内容插槽与可复用弹窗" x="1456" y="620" width="234" height="28" />
+    <symbol id="857:1616" name="WS / 专家必读 / 内容 / 双栏" x="1456" y="704" width="952" height="508">
+      <frame id="857:1617" name="标题与适用角色" x="0" y="0" width="952" height="84">
+        <frame id="857:1618" name="标题行" x="0" y="0" width="952" height="36">
+          <text id="857:1619" name="专家必读" x="0" y="0" width="104" height="36" />
+          <frame id="857:1620" name="角色标签" x="116" y="7" width="64" height="22">
+            <text id="857:1621" name="出题专家" x="8" y="1" width="48" height="20" />
+          </frame>
+        </frame>
+        <text id="857:1622" name="引导文案" x="0" y="44" width="952" height="22" />
+      </frame>
+      <frame id="857:1623" name="标题分隔线" x="0" y="84" width="952" height="1" />
+      <frame id="857:1624" name="标题至内容留白" x="0" y="85" width="1" height="19" />
+      <frame id="857:1625" name="文档与反馈群" x="0" y="104" width="952" height="404">
+        <frame id="857:1626" name="标准与规范" x="0" y="0" width="598" height="404">
+          <frame id="857:1627" name="文档数量" x="0" y="0" width="598" height="39">
+            <text id="857:1628" name="标准与规范" x="0" y="2.5" width="90" height="28" />
+            <frame id="860:9745" name="数量及单位" x="547" y="6.5" width="51" height="20">
+              <text id="857:1629" name="文档数量数值" x="0" y="0" width="8" height="20" />
+              <text id="860:9746" name="数量单位" x="12" y="0" width="39" height="20" />
+            </frame>
+          </frame>
+          <instance id="857:1630" name="文档 1 · 专家工作台使用指南" x="0" y="39" width="598" height="73" />
+          <instance id="857:1647" name="文档 2 · 专家工作台质检指南" x="0" y="112" width="598" height="73" />
+          <instance id="857:1664" name="文档 3 · 专家工作台复核指南" x="0" y="185" width="598" height="73" />
+          <instance id="857:1681" name="文档 4 · 红线与清退规范" x="0" y="258" width="598" height="73" />
+          <instance id="857:1698" name="文档 5 · 营销增长方向出题标准" x="0" y="331" width="598" height="73" />
+        </frame>
+        <instance id="857:1715" name="反馈群 · 按项目配置" x="632" y="0" width="320" height="404" />
+      </frame>
+    </symbol>
+    <symbol id="857:1884" name="WS / 专家必读 / 内容 / 单列" x="2504" y="704" width="310" height="768">
+      <frame id="857:1885" name="标题与适用角色" x="0" y="0" width="310" height="100">
+        <frame id="857:1886" name="标题行" x="0" y="0" width="310" height="36">
+          <text id="857:1887" name="专家必读" x="0" y="0" width="104" height="36" />
+          <frame id="857:1888" name="角色标签" x="116" y="7" width="64" height="22">
+            <text id="857:1889" name="出题专家" x="8" y="1" width="48" height="20" />
+          </frame>
+        </frame>
+        <text id="857:1890" name="引导文案" x="0" y="44" width="310" height="44" />
+      </frame>
+      <frame id="857:1891" name="标题分隔线" x="0" y="100" width="310" height="1" />
+      <frame id="857:1892" name="标题至内容留白" x="0" y="101" width="1" height="19" />
+      <frame id="857:1893" name="文档与反馈群" x="0" y="120" width="310" height="648">
+        <frame id="857:1894" name="标准与规范" x="0" y="0" width="310" height="395">
+          <frame id="857:1895" name="文档数量" x="0" y="0" width="310" height="30">
+            <text id="857:1896" name="标准与规范" x="0" y="0" width="90" height="28" />
+            <frame id="860:9747" name="数量及单位" x="259" y="4" width="51" height="20">
+              <text id="857:1897" name="文档数量数值" x="0" y="0" width="8" height="20" />
+              <text id="860:9748" name="数量单位" x="12" y="0" width="39" height="20" />
+            </frame>
+          </frame>
+          <instance id="857:1898" name="文档 1 · 专家工作台使用指南" x="0" y="30" width="310" height="73" />
+          <instance id="857:1915" name="文档 2 · 专家工作台质检指南" x="0" y="103" width="310" height="73" />
+          <instance id="857:1932" name="文档 3 · 专家工作台复核指南" x="0" y="176" width="310" height="73" />
+          <instance id="857:1949" name="文档 4 · 红线与清退规范" x="0" y="249" width="310" height="73" />
+          <instance id="857:1966" name="文档 5 · 营销增长方向出题标准" x="0" y="322" width="310" height="73" />
+        </frame>
+        <instance id="857:1983" name="反馈群 · 按项目配置" x="0" y="407" width="310" height="404" />
+      </frame>
+    </symbol>
+    <frame id="857:2152" name="WS / 专家必读 / Modal" x="1456" y="1560" width="1560" height="896">
+      <symbol id="857:1734" name="Layout=Wide" x="40" y="48" width="1000" height="548">
+        <instance id="857:1735" name="Modal Base · 资源查阅" x="0" y="0" width="1000" height="548" />
+      </symbol>
+      <symbol id="857:2002" name="Layout=Compact" x="1130" y="48" width="358" height="808">
+        <instance id="857:2003" name="Modal Base · 资源查阅" x="0" y="0" width="358" height="808" />
+      </symbol>
+    </frame>
+    <text id="857:2153" name="专家必读  /  主组件" x="1456" y="1480" width="167" height="28" />
+    <frame id="859:1775" name="专家必读 · 双栏与入口联用" x="80" y="80" width="1280" height="914">
+      <frame id="859:1776" name="资源索引型弹窗" x="40" y="32" width="1200" height="66">
+        <frame id="859:1777" name="规范与来源" x="0" y="0" width="1200" height="36">
+          <text id="859:1778" name="专家必读  /  文档与反馈群" x="0" y="0" width="294" height="36" />
+          <text id="859:1779" name="查看双向路标组件与交互规范 ↗" x="1001" y="7" width="199" height="22" />
+        </frame>
+        <text id="859:1780" name="面向工作台内需要查阅外部指南、规范或联系运营的专家。同一入口打开资源索引，不" x="0" y="44" width="658" height="22" />
+      </frame>
+      <frame id="859:1781" name="常规视口 · 入口和弹窗实例" x="40" y="122" width="1200" height="612">
+        <frame id="859:1782" name="原型入口" x="24" y="216" width="132" height="180">
+          <instance id="859:1783" name="专家必读 · 点击预览" x="30" y="20" width="72" height="72" />
+          <text id="859:1799" name="双向路标" x="34" y="104" width="64" height="24" />
+          <text id="859:1800" name="72 × 72 px" x="29" y="140" width="74" height="20" />
+        </frame>
+        <instance id="859:1801" name="双栏 · 专家必读" x="176" y="32" width="1000" height="548" />
+      </frame>
+      <frame id="859:1949" name="双栏布局参数" x="40" y="758" width="1200" height="120">
+        <frame id="859:1950" name="容器" x="0" y="0" width="376" height="94">
+          <text id="859:1951" name="居中浮层" x="0" y="0" width="376" height="24" />
+          <text id="859:1952" name="设计宽 1000 px，示例高 548 px，圆角 16 px。上下内边距 " x="0" y="28" width="376" height="66" />
+        </frame>
+        <frame id="859:1953" name="分栏" x="412" y="0" width="376" height="72">
+          <text id="859:1954" name="自适应分栏" x="0" y="0" width="376" height="24" />
+          <text id="859:1955" name="可用内容宽 952 px。左栏占剩余空间，示例宽 598 px。栏间距 34" x="0" y="28" width="376" height="44" />
+        </frame>
+        <frame id="859:1956" name="文档" x="824" y="0" width="376" height="72">
+          <text id="859:1957" name="整行外链" x="0" y="0" width="376" height="24" />
+          <text id="859:1958" name="每行最小高度 73 px。标题和说明间距 4 px，长文案换行撑高。按整行打" x="0" y="28" width="376" height="44" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="859:1959" name="适用范围 · 自适应与内容维护" x="80" y="1042" width="1280" height="898">
+      <frame id="859:1960" name="紧凑视口 · 390 px 示例" x="40" y="28" width="414" height="842">
+        <instance id="859:1961" name="单列滚动 · 专家必读" x="28" y="17" width="358" height="808" />
+      </frame>
+      <frame id="859:2109" name="布局规则" x="502" y="28" width="738" height="793">
+        <text id="859:2110" name="窄屏与内容规则" x="0" y="0" width="182" height="36" />
+        <frame id="859:2111" name="切换条件" x="0" y="56" width="738" height="72">
+          <text id="859:2112" name="宽度不足时改为单列" x="0" y="0" width="738" height="24" />
+          <text id="859:2113" name="先给视口两侧各留 16 px。若弹窗无法容纳 420 px 的文档栏、34 " x="0" y="28" width="738" height="44" />
+        </frame>
+        <frame id="859:2114" name="滚动" x="0" y="148" width="738" height="72">
+          <text id="859:2115" name="保留标题与关闭入口" x="0" y="0" width="738" height="24" />
+          <text id="859:2116" name="优先展示文档，再展示反馈群。内容超过可用高度时仅正文纵向滚动，保持关闭按钮可" x="0" y="28" width="738" height="44" />
+        </frame>
+        <frame id="859:2117" name="边界" x="0" y="240" width="738" height="72">
+          <text id="859:2118" name="何时用 Modal，何时用 Dialog" x="0" y="0" width="738" height="24" />
+          <text id="859:2119" name="需要浏览多份文档或扫码时使用 Modal，无须确认页脚。只有在用户需要决定是" x="0" y="28" width="738" height="44" />
+        </frame>
+        <frame id="859:2120" name="数据" x="0" y="332" width="738" height="72">
+          <text id="859:2121" name="按项目及角色配置" x="0" y="0" width="738" height="24" />
+          <text id="859:2122" name="展示当前角色可访问的文档，数量跟随有效链接变化。若暂无文档，显示暂无可用文档" x="0" y="28" width="738" height="44" />
+        </frame>
+        <frame id="859:2123" name="二维码" x="0" y="424" width="738" height="72">
+          <text id="859:2124" name="反馈群与二维码" x="0" y="0" width="738" height="24" />
+          <text id="859:2125" name="当前群码仅供设计示意，不能入群。替换为当前项目的真实群码，保留白色静区，禁止" x="0" y="28" width="738" height="44" />
+        </frame>
+        <frame id="859:2126" name="编辑" x="0" y="516" width="738" height="72">
+          <text id="859:2127" name="在实例中维护内容" x="0" y="0" width="738" height="24" />
+          <text id="859:2128" name="选择内容插槽中的文档行，更换标题、说明和图标。隐藏最后一行分隔线。切换反馈群" x="0" y="28" width="738" height="44" />
+        </frame>
+        <frame id="859:2129" name="交叉引用" x="0" y="608" width="738" height="24">
+          <text id="859:2130" name="查看主组件 ↗" x="0" y="0" width="87" height="22" />
+          <text id="859:2131" name="查看工作台布局 ↗" x="111" y="0" width="115" height="22" />
+          <text id="859:2132" name="查看 Modal 与 Dialog ↗" x="250" y="0" width="153" height="22" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="859:2133" name="原型浮层 · 专家必读" x="80" y="2010" width="1000" height="548">
+      <instance id="859:2134" name="专家必读 · 可关闭" x="0" y="0" width="1000" height="548" />
+    </frame>
+    <frame id="859:2282" name="联用原型说明" x="1112" y="2010" width="248" height="548">
+      <text id="859:2283" name="联用原型" x="20" y="24" width="80" height="28" />
+      <frame id="859:2284" name="打开" x="20" y="76" width="208" height="72">
+        <text id="859:2285" name="打开入口" x="0" y="0" width="208" height="24" />
+        <text id="859:2286" name="在上方的双栏示例中进入演示，点击左侧路标。" x="0" y="28" width="208" height="44" />
+      </frame>
+      <frame id="859:2287" name="关闭" x="20" y="172" width="208" height="72">
+        <text id="859:2288" name="关闭浮层" x="0" y="0" width="208" height="24" />
+        <text id="859:2289" name="点击弹窗右上角的关闭图标返回。" x="0" y="28" width="208" height="44" />
+      </frame>
+      <frame id="859:2290" name="范围" x="20" y="268" width="208" height="94">
+        <text id="859:2291" name="示例范围" x="0" y="0" width="208" height="24" />
+        <text id="859:2292" name="预览展示弹窗的打开和关闭。外部链接及真实二维码由业务系统提供。" x="0" y="28" width="208" height="66" />
+      </frame>
+      <text id="859:2293" name="返回双栏示例 ↗" x="20" y="386" width="101" height="22" />
+    </frame>
+  </section>
 </canvas>

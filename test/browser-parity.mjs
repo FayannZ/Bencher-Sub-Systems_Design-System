@@ -161,7 +161,7 @@ try {
       return [button.width, button.height, icon.width, icon.height, label.x - button.x];
     });
     const resting = await measurePrevious();
-    assert.deepEqual(resting.slice(1, 4), [40, 16, 16]);
+    assert.deepEqual(resting, [102, 40, 16, 16, 39]);
     await previous.hover();
     assert.deepEqual(await measurePrevious(), resting, mode + " hover must not move the icon or label");
     await page.mouse.down();
@@ -354,11 +354,8 @@ try {
       const metrics = { id: node.dataset.id, shadow: getComputedStyle(node).boxShadow, slots: icons.map(icon => icon.width), height,
         radius: r >= height / 2 ? "full" : r };
       if (!node.textContent) return { ...metrics, width };
-      const text = document.createTreeWalker(node, NodeFilter.SHOW_TEXT).nextNode();
-      const range = document.createRange();
-      range.selectNodeContents(text);
-      const label = range.getBoundingClientRect();
-      const gaps = [label.left - icons[0].right, icons[1].left - label.right].map(Math.round);
+      const label = node.querySelector("[data-bencher-button-label]").getBoundingClientRect();
+      const gaps = [label.left - icons[0].right, icons[1].left - label.right];
       return { ...metrics, font: parseFloat(getComputedStyle(node).fontSize), gaps };
     }));
     // Check the same real controls with a hidden ancestor. A hidden button can

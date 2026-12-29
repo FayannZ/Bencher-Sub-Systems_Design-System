@@ -5,7 +5,7 @@ Bencher 子系统设计规范。窄屏展开时导航字标保持单行，收起
 ## 在项目中使用
 
 - WorkSpace 使用 React 组件、Ant Design 6 主题和公共 CSS 的方式见下节。
-- 引入 [公共样式](styles/styles.css) 即可使用 104 个品牌变量、74 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
+- 引入 [公共样式](styles/styles.css) 即可使用 115 个品牌变量、75 个字阶类及圆角、卡片样式。色值别名使用 `var()`，时长使用毫秒，尺寸使用像素。
 - 从 [图标索引](assets/icons/index.json) 查找 5,241 个 Lucide 原稿变体（2,133 outlined、1,658 solid、1,450 duotone）、15 个 Pixel Duotone 题卡图标及旧名称使用的兼容图形。品牌标志、一级页面标题竖标和 Hero 单元格的两个状态位于 [品牌资源](assets/brand/)。
 - 查阅 [Ant v6 规范表](tokens/ant-v6/) 中的 Seed、Map、Alias、Components、Colors、Responsive 和 Text Styles。JSON 保留原表中的明暗值、响应式列和别名，颜色透明度独立记录。
 
@@ -181,6 +181,29 @@ export function Workbench({ openDocs }: { openDocs: () => void }) {
 - 纵向 `Menu` 默认图标为 20 px，悬停、按下、危险和禁用变体为 14 px。工作台 `Navbar` 的默认图标在各状态下保持 20 px。传入显式尺寸可覆盖默认值。
 - 表头使用 [Bencher · Table](tokens/table.json) 的浅深模式值。保留原始 Ant v6 说明表，产品使用 `bencherTheme.components.Table` 或 `bencherDarkTheme.components.Table`。例如 `--ant-Table-headerBg` 引用 `--ws-table-header-bg`，浅色默认值为 `#e9edf3`。
 
+### 专家必读
+
+在 `WorkspaceLayout` 的 `documentButton` 插槽里传入 `<WorkspaceGuide {...props} />` 即可联动入口和弹窗。已有点击逻辑可继续使用 `WorkspaceDocumentButton`。两者在工作台中均采用 72 × 72 px 点击区和 54 px 图形。独立使用 `GuideLauncher` 时按 Button 页使用 72 px 图形。悬停和按下只移动图形。
+
+```tsx
+import { WorkspaceGuide } from "@bencher/design-system";
+
+export function Reading({ qrSrc }: { qrSrc?: string }) {
+  return <WorkspaceGuide
+    roleLabel="出题专家"
+    documents={[{
+      icon: "usage",
+      title: "专家工作台使用指南",
+      description: "从领题到结算的出题流程",
+      href: "/help/expert",
+    }]}
+    feedback={{ groupName: "项目答疑群", qrSrc }}
+  />;
+}
+```
+
+调用方按角色提供有权限的文档链接，支持 HTTP(S) 地址、站内绝对路径和页内锚点。图标可用 `usage`、`quality`、`review`、`policy`、`growth` 或自定义图形。没有文档和未发布群码时分别显示缺省提示。设计示意码仅保存在 Figma 归档，请使用当前项目的真实群码。可用内容宽度不足 774 px 时文档和反馈群改为单列，关闭或按 Esc 后焦点回到入口。
+
 #### WS 与 TF 的 Navbar 开合规则
 
 [三种导航状态、主框宽度与流程图](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=560-10915)
@@ -344,6 +367,7 @@ TypeScript 可从包根入口或 `@bencher/design-system/theme` 导入 `bencherE
 | --- | --- |
 | 工作台 | `WorkspaceLayout`、`Navbar`、`WorkspaceSidebar`、`NavbarItem`、`WorkspaceCourse`、`WorkspaceCourseOutline`、`WorkspaceCourseCover`、`WorkspaceGrid`、`WorkspaceDocumentButton`、`FilterRow` |
 | Layout、Grid | `PageLayout`、`Layout.Header / Sider / Content / Footer`、`Row`、`Col` |
+| 专家必读 | `WorkspaceGuide`、`GuideLauncher`、`GuideArtwork`、`GuideModal`、`GuideContent`、`GuideDocumentRow`、`GuideIcon`、`GuideFeedback`、`GuideQRCode` |
 | Button、Icon | `Button`、`Icon`；`startIcon` 和 `endIcon` 可分别显示，也可同时显示 |
 | Input、Form | `Input`、`Input.Password / TextArea / Search`、`Form`、`Form.Item / List / useForm` |
 | Table、Typography | `Table`、`DataTable`、`Typography.Title / Text / Paragraph / Link` |
@@ -425,7 +449,7 @@ export const AddButton = () => <Button size="small" startIcon={<PlusIcon />}>新
 
 大号默认形状按钮单独使用 `--ws-button-radius-lg`（12 px），通用 `--ws-radius-lg` 仍为 16 px。[中文按钮的 21 个变体](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/?node-id=841-135047) 使用同一公共组件 `Button`。大号按钮中的汉字和中文标点使用 Noto Sans SC Medium 500（16 / 24 px），绑定 `--bencher-Button-fontWeightLGChinese`。中小号保持 400（14 / 22 px）。英文和数字沿用 Inter 和 Geist Mono 的原字重。`Button` 自动处理纯文字、普通 `span` 和 Fragment 中的标签。自定义组件可在中文片段上使用 `.bencher-btn-cjk`。旧版 `.bencher-button-large-semibold-cjk` 与新版 `.bencher-button-large-medium-cjk` 共用字重变量。
 
-纯文字 `Button` 按 Figma 从外框到文字框的距离排版，左右各包含一次内描边。宽度随内容变化。下表以 px 为单位。
+带文字的 `Button` 将内描边计入两侧留白，开启图标槽时只增加图标和图文间距。中号「新建任务」带一个 16 px 图标时宽 110 px，大号「上一页」带一个 16 px 图标时宽 102 px。下表是关闭两侧图标后的尺寸。下表以 px 为单位。
 
 | 尺寸 | 默认形状每侧间距 | 圆头每侧间距 | 默认形状「继续出题」宽度 | 英文 Button 宽度（默认 / 圆头） |
 | --- | ---: | ---: | ---: | ---: |
@@ -433,7 +457,7 @@ export const AddButton = () => <Button size="small" startIcon={<PlusIcon />}>新
 | middle | 15 | 16 | 86 | 74 / 76 |
 | large | 15 | 20 | 94 | 81 / 91 |
 
-纯文字按钮默认关闭两个汉字间的自动空格，需要时可显式设置 `autoInsertSpace`。保留 `block`、自定义内边距及带图标按钮的布局。纯文字按钮的拉丁字形使用与设计稿字宽匹配的本地 Inter（@fontsource-variable/inter 5.0.8，[许可](styles/fonts/inter/LICENSE-button)）。支持 CSS `calc-size()` 和 `round()` 的浏览器将文字框向上取整到像素，其他浏览器保留原生小数宽度。
+纯文字按钮默认关闭两个汉字间的自动空格，需要时可显式设置 `autoInsertSpace`。保留 `block`、自定义内边距及带图标按钮的布局。带文字按钮的拉丁字形使用与设计稿字宽匹配的本地 Inter（@fontsource-variable/inter 5.0.8，[许可](styles/fonts/inter/LICENSE-button)）。支持 CSS `calc-size()` 和 `round()` 的浏览器将文字框向上取整到像素，其他浏览器保留原生小数宽度。
 
 从 DS 包导入 `Card`，保留 `Card.Meta`、`Card.Grid`、`actions` 和 `extra`。设置 `noPadding` 可去除正文内边距。可点击卡片使用 `hoverable` 启用悬停投影。[卡片变量与双层投影](tokens/card.json) 随主题切换。
 
@@ -592,9 +616,7 @@ gzip 数值按 Node.js 默认压缩设置测得，实际传输体积取决于服
 
 ## 设计资源索引
 
-共 29 页，记录 249,452 个节点，其中 22,484 个节点自身隐藏，另有 121,498 个节点因祖先隐藏而不可见。134 个组件集含 2,886 个变体，另有 5,376 个独立组件，共 8,262 个变体或独立组件。总览、阴影、间距、圆角和题卡图标示例使用 PNG。题卡图标源文件和其他主要画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
-
-品牌页现有 197 个节点，包含全局一级页面标题的六个变体、明暗主题及窄屏示例。此前对照 `5493de5` 核验了 426 个分段。6 页快照新增 1,934 个节点，更新 1,071 个原有节点。全库共 38,989 个文字层，其中 11,620 个包含 Geist Mono 片段。保留已有 Tag、字阶示例、组件总览、表单和表格的原始交付值，排除临时文字及隐藏组件的自动布局读数波动。
+共 29 页，记录 250,973 个节点，其中 22,526 个节点自身隐藏，另有 121,662 个节点因祖先隐藏而不可见。137 个组件集含 2,895 个变体，另有 5,386 个独立组件，共 8,281 个变体或独立组件。全库共 39,257 个文字层，其中 11,649 个包含 Geist Mono 片段。总览、阴影、间距、圆角和题卡图标示例使用 PNG。题卡图标源文件和其他主要画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 
@@ -622,7 +644,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [08 · 变量与设计令牌 Variables & tokens](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-5) | [SVG](boards/ant-variables-tokens.svg) | [85 组](components/ant-variables-tokens.json) |
 | [09 · 布局 Layout](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-6) | [SVG](boards/ant-layout.svg) | [26 组](components/ant-layout.json) |
 | [10 · 栅格 Grid](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=33-2117) | [SVG](boards/ant-grid.svg) | — |
-| [11 · 按钮 Button](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-7) | [SVG](boards/ant-button.svg) | [4 组](components/ant-button.json) |
+| [11 · 按钮 Button](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-7) | [SVG](boards/ant-button.svg) | [6 组](components/ant-button.json) |
 | [12 · 输入框 Input](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-8) | [SVG](boards/ant-input.svg) | [14 组](components/ant-input.json) |
 | [13 · 表格 Table](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-9) | [SVG](boards/ant-table.svg) | [15 组](components/ant-table.json) |
 | [14 · 菜单 Menu](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-11) | [SVG](boards/ant-menu.svg) | [20 组](components/ant-menu.json) |
@@ -632,7 +654,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | [18 · 选择器 Select](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75720) | [SVG](boards/ant-select.svg) | [10 组](components/ant-select.json) |
 | [19 · 卡片 Card](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75721) | [SVG](boards/ant-card.svg) | [11 组](components/ant-card.json) |
 | [20 · 标签 Tag](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75722) | [SVG](boards/ant-tag.svg) | [2 组](components/ant-tag.json) |
-| [21 · 弹窗 Modal](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75723) | [SVG](boards/ant-modal.svg) | [7 组](components/ant-modal.json) |
+| [21 · 弹窗 Modal](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75723) | [SVG](boards/ant-modal.svg) | [18 组](components/ant-modal.json) |
 | [22 · 警告提示 Alert](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75724) | [SVG](boards/ant-alert.svg) | [5 组](components/ant-alert.json) |
 | [23 · 图标 Icon](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75725) | [SVG](boards/ant-icon.svg) · [尺寸示例](boards/ant-icon-sizes.svg) · [箭头](boards/chevron.svg) · [题卡领域](boards/ant-icon-domain.png) | [5,258 组](components/ant-icon.json) · [图标索引](assets/icons/index.json) |
 | [24 · 分页 Pagination](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-75726) | [SVG](boards/ant-pagination.svg) | [4 组](components/ant-pagination.json) |

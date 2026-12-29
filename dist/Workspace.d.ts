@@ -36,7 +36,7 @@ export declare function Navbar({ items, brand, account, accountDetails, selected
 export { Navbar as WorkspaceSidebar };
 export type WorkspaceSidebarProps = NavbarProps;
 export declare function WorkspaceGrid({ className, ...props }: DivProps): import("react").JSX.Element;
-export declare function WorkspaceDocumentButton({ children, className, ...props }: ButtonProps): import("react").JSX.Element;
+export declare function WorkspaceDocumentButton({ className, ...props }: ButtonProps): import("react").JSX.Element;
 /** The host resolves the page before render. Keep overlays and filters out of pageId. */
 export type WorkspacePage = {
     level: "primary";

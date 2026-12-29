@@ -113,6 +113,26 @@
   --ws-menu-vertical-bg: var(--rail);
   --bencher-Menu-verticalBg: var(--ws-menu-vertical-bg);
   --bencher-Icon-domainInk: #1f1f1f;
+  --ws-guide-secondary: #595959;
+  --bencher-Guide-secondary: var(--ws-guide-secondary);
+  --ws-guide-edge: #1046ad;
+  --bencher-Guide-edge: var(--ws-guide-edge);
+  --ws-guide-muted: #707681;
+  --bencher-Guide-muted: var(--ws-guide-muted);
+  --ws-guide-plate: #f0f6ff;
+  --bencher-Guide-plate: var(--ws-guide-plate);
+  --ws-guide-rule: #f0f0f0;
+  --bencher-Guide-rule: var(--ws-guide-rule);
+  --ws-guide-meta: #315081;
+  --bencher-Guide-meta: var(--ws-guide-meta);
+  --ws-guide-wash-top: #f7faff;
+  --bencher-Guide-washTop: var(--ws-guide-wash-top);
+  --ws-guide-wash-bottom: #e8f1ff;
+  --bencher-Guide-washBottom: var(--ws-guide-wash-bottom);
+  --ws-guide-wash-line: #d3e4ff;
+  --bencher-Guide-washLine: var(--ws-guide-wash-line);
+  --ws-guide-tag: #f2f3f5;
+  --bencher-Guide-tag: var(--ws-guide-tag);
   --bencher-fontFamily-Chinese: "Noto Sans SC";
   --bencher-fontFamily-English: "Inter";
   --bencher-fontFamily-Numeric: "Geist Mono";
@@ -324,6 +344,26 @@
   --ws-menu-vertical-bg: #151c27;
   --bencher-Menu-verticalBg: var(--ws-menu-vertical-bg);
   --bencher-Icon-domainInk: var(--ws-card-text-title);
+  --ws-guide-secondary: #c0cee0;
+  --bencher-Guide-secondary: var(--ws-guide-secondary);
+  --ws-guide-edge: #1046ad;
+  --bencher-Guide-edge: var(--ws-guide-edge);
+  --ws-guide-muted: #aabbd3;
+  --bencher-Guide-muted: var(--ws-guide-muted);
+  --ws-guide-plate: #222e3f;
+  --bencher-Guide-plate: var(--ws-guide-plate);
+  --ws-guide-rule: #344052;
+  --bencher-Guide-rule: var(--ws-guide-rule);
+  --ws-guide-meta: #b4ceff;
+  --bencher-Guide-meta: var(--ws-guide-meta);
+  --ws-guide-wash-top: #222e3f;
+  --bencher-Guide-washTop: var(--ws-guide-wash-top);
+  --ws-guide-wash-bottom: #16294a;
+  --bencher-Guide-washBottom: var(--ws-guide-wash-bottom);
+  --ws-guide-wash-line: #36587f;
+  --bencher-Guide-washLine: var(--ws-guide-wash-line);
+  --ws-guide-tag: #344052;
+  --bencher-Guide-tag: var(--ws-guide-tag);
   --bencher-fontFamily-Chinese: "Noto Sans SC";
   --bencher-fontFamily-English: "Inter";
   --bencher-fontFamily-Numeric: "Geist Mono";
@@ -1010,6 +1050,14 @@
 .bencher-bencher-alert-title-large-latin {
   font-family: var(--bencher-fontFamily-English), "Noto Sans SC", sans-serif;
   font-weight: var(--bencher-Alert-fontWeightTitle);
+  font-size: var(--bencher-fontSize-Large);
+  line-height: var(--bencher-lineHeight-Large);
+  letter-spacing: 0em;
+}
+
+.bencher-bencher-large-bold-cjk {
+  font-family: var(--bencher-fontFamily-Chinese), "Inter", sans-serif;
+  font-weight: var(--bencher-fontWeight-Bold);
   font-size: var(--bencher-fontSize-Large);
   line-height: var(--bencher-lineHeight-Large);
   letter-spacing: 0em;

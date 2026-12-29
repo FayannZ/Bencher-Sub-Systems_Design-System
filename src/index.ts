@@ -33,3 +33,4 @@ export type { GlyphInspectorProps, PixelFace, GlyphView } from "./GlyphInspector
 
 export * from "./Workspace.js";
 export { workspaceMetrics } from "./generated/workspace.js";
+export * from "./Guide.js";

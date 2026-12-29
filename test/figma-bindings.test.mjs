@@ -129,7 +129,7 @@ test("resolved snapshot checksums detect hidden text edits despite identical str
 test("all Button instances keep their Figma slot dimensions and Chinese weight, including hidden layers", () => {
   const weight = typography.variables.find(v => v.name === "Button/fontWeightLGChinese");
   const buttons = designPage("ant-button");
-  const variants = new Map(buttons.components.flatMap(f => f.variants
+  const variants = new Map(buttons.components.flatMap(f => (f.variants ?? [])
     .filter(v => v.values["Icon Only"] != null)
     .map(v => [v.id, v.values])));
   let slots = 0;

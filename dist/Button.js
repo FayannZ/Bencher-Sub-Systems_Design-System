@@ -64,7 +64,7 @@ const SlottedButton = forwardRef(function Button({ startIcon, endIcon, icon, chi
             const configured = theme?.components?.Button?.[tokenKey] ?? baseline.only;
             const onlySize = typeof configured === "number" ? configured + "px" : configured;
             const controlHeight = `var(--${prefix}-control-height${cssSuffix}, ${baseline.height}px)`;
-            const plain = textOnly && !info.props.loading && (shape === "default" || shape === "round");
+            const withLabel = !only && !info.props.loading && (shape === "default" || shape === "round");
             const inset = shape === "round" ? baseline.roundTextInset + "px" :
                 `var(--${prefix}-button-padding-inline${cssSuffix}, ${baseline.textInset}px)`;
             const root = {
@@ -77,7 +77,7 @@ const SlottedButton = forwardRef(function Button({ startIcon, endIcon, icon, chi
                 "--bencher-label-icon": baseline.label + "px",
                 "--bencher-icon-size": only ? "var(" + tokenVar + ")" : "var(--bencher-label-icon)",
                 // CSS puts the border outside padding. Figma already includes it in the text inset.
-                ...(plain && {
+                ...(withLabel && {
                     paddingInline: `calc(${inset} - var(--${getPrefixCls()}-btn-border-width, var(--${prefix}-line-width, 1px)))`,
                 }),
                 ...(only && {
@@ -92,18 +92,21 @@ const SlottedButton = forwardRef(function Button({ startIcon, endIcon, icon, chi
                 ...custom,
                 root,
                 icon: { fontSize: "var(--bencher-icon-size)", ...custom?.icon },
-                ...(plain && {
+                ...(withLabel && {
                     content: {
-                        // Match the Figma HUG text box while keeping arbitrary labels intrinsic.
-                        inlineSize: "calc-size(max-content, round(up, size, 1px))",
+                        // The trailing icon belongs outside the HUG text box.
+                        ...(both ? { display: "inline-flex", alignItems: "center", columnGap: "inherit" }
+                            : { inlineSize: "calc-size(max-content, round(up, size, 1px))" }),
+                        blockSize: scale === "large" ? "var(--bencher-lineHeight-Large, 24px)" : "var(--bencher-lineHeight-Base, 22px)",
+                        lineHeight: scale === "large" ? "var(--bencher-lineHeight-Large, 24px)" : "var(--bencher-lineHeight-Base, 22px)",
                         fontFamily: '"Bencher Button Inter", var(--bencher-fontFamily-English, "Inter"), var(--bencher-fontFamily-Chinese, "Noto Sans SC"), sans-serif',
                         ...custom?.content,
                     },
                 }),
-                ...(both && {
+                ...(both && !withLabel && {
                     content: { display: "inline-flex", alignItems: "center", columnGap: "inherit", ...custom?.content },
                 }),
             };
-        }, children: both ? _jsxs(_Fragment, { children: [label, _jsx("span", { style: endSlotStyle, children: endIcon })] }) : label }));
+        }, children: both ? _jsxs(_Fragment, { children: [_jsx("span", { "data-bencher-button-label": "", style: { inlineSize: "calc-size(max-content, round(up, size, 1px))" }, children: label }), _jsx("span", { style: endSlotStyle, children: endIcon })] }) : label }));
 });
 export const Button = Object.assign(SlottedButton, { Group: AntButton.Group });

@@ -3236,5 +3236,49 @@
         "id": "VariableID:459:178385"
       }
     }
+  },
+  {
+    "id": "S:f45e40f8ba35cb6f9aeaa13b234b3722eba38cd5,",
+    "key": "f45e40f8ba35cb6f9aeaa13b234b3722eba38cd5",
+    "name": "Bencher/Large/Bold · CJK",
+    "description": "",
+    "fontName": {
+      "family": "Noto Sans SC",
+      "style": "Bold",
+      "variationSettings": {
+        "wght": 700
+      }
+    },
+    "fontSize": 16,
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0
+    },
+    "paragraphSpacing": 0,
+    "paragraphIndent": 0,
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "boundVariables": {
+      "fontSize": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:769"
+      },
+      "fontFamily": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:240:124989"
+      },
+      "lineHeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:770"
+      },
+      "fontWeight": {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:369:784"
+      }
+    }
   }
 ]
