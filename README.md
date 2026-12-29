@@ -242,7 +242,7 @@ function ProjectShell({ page, items, navigate, account, children }: {
 
 ### 间距与响应式栅格
 
-[Spacing 画板](boards/spacing.png) 为 13 类场景定义了 90 条间距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。
+[间距变量](tokens/spacing.json) 为 13 类场景定义了 92 条间距规则，包含 [Spacing 画板](boards/spacing.png) 中的 90 条规则和 [Alert 画板](boards/ant-alert.svg) 的两条专用内距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。
 
 | 场景 | CSS | TypeScript | 默认值 |
 | --- | --- | --- | --- |
@@ -250,8 +250,12 @@ function ProjectShell({ page, items, navigate, account, children }: {
 | H0 标题与副标题（无副标题时不预留） | `--ws-spacing-content-title-subtitle-h0` | `bencherSpacing.content["title-subtitle-h0"]` | 12 px |
 | 功能图标与文字 | `--ws-spacing-inline-icon-text` | `bencherSpacing.inline["icon-text"]` | 8 px |
 | 同级卡片换行 | `--ws-spacing-region-cards` | `bencherSpacing.region.cards` | 16 px |
+| Alert 带描述（含横幅）左右内距 | `--ws-spacing-inset-alert-description-x` | `bencherSpacing.inset["alert-description-x"]` | 16 px |
+| Alert 带描述（含横幅）上下内距 | `--ws-spacing-inset-alert-description-y` | `bencherSpacing.inset["alert-description-y"]` | 16 px |
 | 一级分区之间（含独立提示区） | `--ws-spacing-region-sections` | `bencherSpacing.region.sections` | 48 px |
 | 流式页头与主体 | `--ws-spacing-shell-header-body` | `bencherSpacing.shell["header-body"]` | 24 px |
+
+提供描述时，浅色和深色主题的 `Alert.withDescriptionPadding` 均按 Bencher 主组件生成，覆盖 Ant 参考表的旧值。未提供描述时保持上下 8 px、左右 12 px。
 
 在栅格内，主区和辅区的横向距离由栏距承担，卡片不再叠加横向间距。手机上两块面板换行，纵向仍留 16 px。外层页面用 Page 页边距，内层 Stretch 使用 0 px 边距。
 

@@ -124,6 +124,8 @@ export declare const bencherSpacing: {
         readonly "nav-x": 16;
         readonly "alert-x": 12;
         readonly "alert-y": 8;
+        readonly "alert-description-x": 16;
+        readonly "alert-description-y": 16;
     };
     readonly cell: {
         readonly default: 16;

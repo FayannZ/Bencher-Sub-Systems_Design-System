@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { bencherSpacing } from "@bencher/design-system";
-import { bencherSpacing as themeSpacing } from "@bencher/design-system/theme";
+import { bencherSpacing as themeSpacing, bencherTheme, bencherDarkTheme } from "@bencher/design-system/theme";
 
 const read = path => JSON.parse(readFileSync(new URL("../" + path, import.meta.url)));
 const { variables, collections } = read("tokens/spacing.json");
@@ -61,7 +61,9 @@ test("spacing rulers and mobile grid panels use their actual Figma bindings", ()
       assert.equal(style[field], bencherSpacing[group][name], node.id + " " + field);
     }
   }
-  assert.deepEqual(bound, new Set(byId.keys()));
+  // Two component-specific aliases live on Alert itself, outside the spacing rulers.
+  const insets = new Set(["inset/alert-description-x", "inset/alert-description-y"]);
+  assert.deepEqual(bound, new Set(variables.filter(v => !insets.has(v.name)).map(v => v.id)));
   const button = sample.layers.find(n => n.type === "INSTANCE" && n.source?.id === "2:49710");
   const [icon, label] = sample.layers.filter(n => n.parent === button.id && n.visible);
   assert.equal(label.transform[0][2] - icon.transform[0][2] - icon.width, bencherSpacing.inline["icon-text"]);
@@ -73,4 +75,32 @@ test("spacing rulers and mobile grid panels use their actual Figma bindings", ()
   assert.equal(second.transform[1][2] - first.transform[1][2] - first.height, bencherSpacing.region.cards);
   assert.equal(bencherSpacing.region.cards, 16);
   assert.equal(bencherSpacing.grid["gutter-sm"], 8);
+});
+
+test("only described Alerts bind the two local 16px insets, including banners", () => {
+  const catalog = read("components/ant-alert.json");
+  const page = read("figma/nodes/ant-alert.json");
+  const { variants } = catalog.components.find(c => c.name === "Alert");
+  assert.equal(variants.length, 24);
+  assert.equal(variants.filter(v => v.values.Description === "True").length, 12);
+  for (const variant of variants) {
+    const detailed = variant.values.Description === "True";
+    const node = page.layers.find(l => l.id === variant.id);
+    assert.deepEqual([variant.height, node.height], detailed ? [130, 130] : [40, 40]);
+    for (const [field, axis] of Object.entries({ paddingLeft: "x", paddingRight: "x", paddingTop: "y", paddingBottom: "y" })) {
+      const name = "alert-description-" + axis;
+      const variable = variables.find(v => v.name === "inset/" + name);
+      assert.equal(bencherSpacing.inset[name], 16);
+      for (const style of [page.styles[node.style], catalog.styles[variant.style]]) {
+        assert.equal(style[field], detailed ? 16 : axis === "x" ? 12 : 8, variant.name);
+        const ref = style.boundVariables[field];
+        if (detailed) assert.equal(ref.id, variable.id, variant.name);
+        else assert.ok(!byId.get(ref?.id)?.name.startsWith("inset/alert-description-"), variant.name);
+      }
+    }
+  }
+  for (const theme of [bencherTheme, bencherDarkTheme]) {
+    assert.equal(theme.components.Alert.withDescriptionPadding, "16px");
+    assert.equal(theme.components.Alert.defaultPadding, "8px 12px");
+  }
 });

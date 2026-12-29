@@ -100,6 +100,20 @@
   line-height: var(--bencher-lineHeight-Large);
 }
 
+/* Match the described Alert's auto layout, including the zero gap before
+   .Alert Extra. Leave AntD's vertical collapse animation in control on exit. */
+[role="alert"][class*="-alert-with-description"]:not([class*="-alert-motion-leave-active"]) {
+  padding: var(--ws-spacing-inset-alert-description-y) var(--ws-spacing-inset-alert-description-x);
+}
+[role="alert"][class*="-alert-with-description"] > [class*="-alert-actions"] {
+  margin-inline-start: 0;
+}
+/* Match the 22px line box and 7px inline insets of the small text action. */
+[role="alert"][class*="-alert-with-description"] > [class*="-alert-actions"] > [class*="-btn-sm"][class*="-btn-variant-text"] {
+  border-inline-width: 0;
+  line-height: var(--bencher-lineHeight-Base);
+}
+
 /* AntD shares the Modal title tokens with confirm dialogs. The Figma
    Dialog title stays Large/Bold, including its first-line icon alignment. */
 [class*="-modal-confirm"] [class*="-modal-confirm-paragraph"] > [class*="-modal-confirm-title"] {

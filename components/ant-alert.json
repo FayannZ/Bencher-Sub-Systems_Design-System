@@ -249,7 +249,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"success\" description=\"Detailed description and advice.\" variant=\"outlined\" showIcon />",
           "style": 12
         },
@@ -264,7 +264,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"success\" description=\"Detailed description and advice.\" showIcon />",
           "style": 13
         },
@@ -279,7 +279,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"info\" description=\"Detailed description and advice.\" variant=\"outlined\" showIcon />",
           "style": 14
         },
@@ -294,7 +294,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"info\" description=\"Detailed description and advice.\" showIcon />",
           "style": 15
         },
@@ -309,7 +309,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"warning\" description=\"Detailed description and advice.\" variant=\"outlined\" showIcon />",
           "style": 16
         },
@@ -324,7 +324,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"warning\" description=\"Detailed description and advice.\" showIcon />",
           "style": 17
         },
@@ -339,7 +339,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"error\" description=\"Detailed description and advice.\" variant=\"outlined\" showIcon />",
           "style": 18
         },
@@ -354,7 +354,7 @@
             "Variant": "filled"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"error\" description=\"Detailed description and advice.\" showIcon />",
           "style": 19
         },
@@ -369,7 +369,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"success\" description=\"Detailed description and advice.\" banner variant=\"outlined\" showIcon />",
           "style": 20
         },
@@ -384,7 +384,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"info\" description=\"Detailed description and advice.\" banner variant=\"outlined\" showIcon />",
           "style": 21
         },
@@ -399,7 +399,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"warning\" description=\"Detailed description and advice.\" banner variant=\"outlined\" showIcon />",
           "style": 22
         },
@@ -414,7 +414,7 @@
             "Variant": "outlined"
           },
           "width": 360,
-          "height": 162,
+          "height": 130,
           "description": "import { Alert } from 'antd';\n\n<Alert message=\"Message\" type=\"error\" description=\"Detailed description and advice.\" banner variant=\"outlined\" showIcon />",
           "style": 23
         }
@@ -2259,10 +2259,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -2320,19 +2320,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
@@ -2387,10 +2387,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -2429,19 +2429,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
@@ -2490,10 +2490,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -2551,19 +2551,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
@@ -2618,10 +2618,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -2660,19 +2660,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
@@ -2721,10 +2721,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -2782,19 +2782,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
@@ -2849,10 +2849,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -2891,19 +2891,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
@@ -2952,10 +2952,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -3013,19 +3013,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
@@ -3080,10 +3080,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -3122,19 +3122,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "topLeftRadius": {
           "type": "VARIABLE_ALIAS",
@@ -3183,10 +3183,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -3225,19 +3225,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "fills": [
           {
@@ -3270,10 +3270,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -3312,19 +3312,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "fills": [
           {
@@ -3357,10 +3357,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -3399,19 +3399,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "fills": [
           {
@@ -3444,10 +3444,10 @@
       "layoutSizingVertical": "HUG",
       "primaryAxisAlignItems": "CENTER",
       "counterAxisAlignItems": "MIN",
-      "paddingTop": 20,
-      "paddingRight": 24,
-      "paddingBottom": 20,
-      "paddingLeft": 24,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
       "itemSpacing": 0,
       "counterAxisSpacing": 0,
       "clipsContent": true,
@@ -3486,19 +3486,19 @@
       "boundVariables": {
         "paddingLeft": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingTop": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "paddingRight": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:efed16b9030dcd75a1d4796001824b877c8e1a10/508:4812"
+          "id": "VariableID:811:1555"
         },
         "paddingBottom": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d80b46c3e1d3a2e74409d14524dd3f6bfa7bf3a7/508:4824"
+          "id": "VariableID:811:1556"
         },
         "fills": [
           {

@@ -88,6 +88,30 @@ try {
       const run = modal.firstText(modal.nodes.get(id));
       assert.deepEqual(actual, [run.fontSize, run.lineHeight.value, run.fontName.variationSettings.wght], selector);
     };
+    await page.goto(url + "?alerts#" + mode);
+    const alerts = page.locator('[role="alert"]');
+    await alerts.nth(23).waitFor({ state: "attached" });
+    await page.evaluate(async () => { await document.fonts.ready; });
+    const layouts = await alerts.evaluateAll(items => items.map(item => {
+      const box = item.getBoundingClientRect();
+      const rect = part => {
+        const r = item.querySelector('[class*="-alert-' + part + '"]').getBoundingClientRect();
+        return [r.left - box.left, r.top - box.top, r.width, r.height].map(Math.round);
+      };
+      const layout = [box.width, box.height, getComputedStyle(item).padding];
+      if (item.className.includes("-alert-with-description")) {
+        layout.push(rect("icon"), rect("title"), rect("description"), rect("actions"),
+          getComputedStyle(item.querySelector("button")).lineHeight);
+      }
+      return layout;
+    }));
+    assert.equal(layouts.length, 24);
+    for (const [i, layout] of layouts.entries()) {
+      assert.deepEqual(layout, i < 12 ? [360, 40, "8px 12px"] :
+        [360, 130, "16px", [16, 16, 24, 24], [52, 16, 236, 24], [52, 48, 236, 66], [288, 16, 56, 24], "22px"],
+        mode + " Alert variant " + i);
+    }
+    console.log(mode, layouts.length, "Alert variants including action and line wrapping passed");
     await page.goto(url + "?confirm#" + mode);
     await checkTitle(".wt-modal-confirm-title", "2:81704");
     const offset = await page.locator(".wt-modal-confirm-body > .anticon").evaluate(el =>

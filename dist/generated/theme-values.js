@@ -752,7 +752,7 @@ export const light = {
         "Alert": {
             "defaultPadding": "8px 12px",
             "withDescriptionIconSize": 24,
-            "withDescriptionPadding": "20px 24px",
+            "withDescriptionPadding": "16px",
             "borderRadiusLG": 8
         },
         "Drawer": {
@@ -1574,7 +1574,7 @@ export const dark = {
         "Alert": {
             "defaultPadding": "8px 12px",
             "withDescriptionIconSize": 24,
-            "withDescriptionPadding": "20px 24px",
+            "withDescriptionPadding": "16px",
             "borderRadiusLG": 8
         },
         "Drawer": {

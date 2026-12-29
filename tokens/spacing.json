@@ -159,7 +159,9 @@
         "VariableID:162:891",
         "VariableID:162:892",
         "VariableID:162:893",
-        "VariableID:394:129553"
+        "VariableID:394:129553",
+        "VariableID:811:1555",
+        "VariableID:811:1556"
       ]
     }
   ],
@@ -2591,6 +2593,46 @@
         "162:1": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:162:769"
+        }
+      }
+    },
+    {
+      "id": "VariableID:811:1555",
+      "key": "c25ff76a4ad2cff483afb366edb56069066dff0d",
+      "name": "inset/alert-description-x",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "带描述的 Alert 左右内边距，16 px。仅用于 Description=True，含横幅。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-alert-description-x)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:811:1556",
+      "key": "f986834efcc503aed15a881068f937d078b55b5c",
+      "name": "inset/alert-description-y",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "带描述的 Alert 上下内边距，16 px。仅用于 Description=True，含横幅。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-inset-alert-description-y)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:771"
         }
       }
     }

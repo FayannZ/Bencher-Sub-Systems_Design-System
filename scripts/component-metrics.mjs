@@ -105,7 +105,12 @@ metrics.Modal = {
   titleLineHeight: modalTitle.lineHeight.value / modalTitle.fontSize,
 };
 metrics.Message = { fontSizeLG: glyph(message, message.variant("Message", { Type: "info" })).width };
-metrics.Alert = { withDescriptionIconSize: glyph(alert, alert.variant("Alert", { ...baseAlert, Description: "True" })).width };
+// The Bencher component binds its own insets independently of the Ant reference table.
+const detailedAlert = alert.variant("Alert", { ...baseAlert, Description: "True" });
+metrics.Alert = {
+  withDescriptionIconSize: glyph(alert, detailedAlert).width,
+  withDescriptionPadding: padding(alert.styles[detailedAlert.style]),
+};
 const compactAlert = alert.variant("Alert", { ...baseAlert, Description: "False" });
 export const alertIconSize = glyph(alert, compactAlert).width;
 export const alertStrokeWidth = alert.styles[compactAlert.style].strokeWeight;

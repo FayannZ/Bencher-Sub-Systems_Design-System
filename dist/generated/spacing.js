@@ -124,7 +124,9 @@ export const bencherSpacing = {
         "bar-y": 12,
         "nav-x": 16,
         "alert-x": 12,
-        "alert-y": 8
+        "alert-y": 8,
+        "alert-description-x": 16,
+        "alert-description-y": 16
     },
     "cell": {
         "default": 16,

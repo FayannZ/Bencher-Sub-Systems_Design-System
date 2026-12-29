@@ -214,6 +214,18 @@ function App() {
       </ConfigProvider>
     </>;
   }
+  if (location.search === "?alerts") {
+    return <ConfigProvider prefixCls={dark ? "wt" : "ant"} theme={dark ? bencherDarkTheme : bencherTheme}>
+      <div style={{ width: 360 }}>
+        {[false, true].map(detailed => (["success", "warning", "error", "info"] as const).map(type =>
+          (["outlined", "filled", "banner"] as const).map(kind =>
+            <Alert key={type + kind + detailed} showIcon type={type} banner={kind === "banner"}
+              variant={kind === "filled" ? "filled" : "outlined"} title="Alert component for feedback."
+              description={detailed ? "When you need a persistent static container which is closable by user actions." : undefined}
+              action={<Button size="small" type="text">UNDO</Button>} />)))}
+      </div>
+    </ConfigProvider>;
+  }
   if (location.search === "?confirm") {
     return <ConfigProvider prefixCls="wt" theme={dark ? bencherDarkTheme : bencherTheme}>
       <ConfirmExample />
