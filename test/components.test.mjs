@@ -58,8 +58,8 @@ test("PixelBar keeps the extended SVG, fixed size and decorative semantics", () 
   }));
   const image = markup.match(/<img [^>]+>/)?.[0];
   assert.ok(image?.includes('src="data:image/svg+xml;base64,' + source.toString("base64") + '"'));
-  for (const attr of ['class="title-marker"', 'width="12"', 'height="28"', 'alt=""', 'aria-hidden="true"',
-    'draggable="false"', "flex:none", "width:12px", "height:28px", "pointer-events:none"]) {
+  for (const attr of ['class="title-marker"', 'width="12"', 'height="32"', 'alt=""', 'aria-hidden="true"',
+    'draggable="false"', "flex:none", "width:12px", "height:32px", "pointer-events:none"]) {
     assert.ok(image.includes(attr), attr);
   }
   assert.doesNotMatch(image, /tabindex|role=/i);

@@ -12,7 +12,7 @@ test("one accessible heading survives server rendering without a canvas implemen
     assert.equal(html.match(/<h1\b/g)?.length, 1);
     assert.match(html, /<h1 id="title" class="bencher-pixel-page-title bencher-heading-h1-latin local">/);
     assert.equal(html.match(/<img\b/g)?.length, 1);
-    assert.match(html, /width="12" height="28" alt="" aria-hidden="true"/);
+    assert.match(html, /width="12" height="32" alt="" aria-hidden="true"/);
     assert.match(html, /<canvas aria-hidden="true"[^>]*><\/canvas>/);
     assert.match(html, /class="bencher-cjk"/);
     if (title.includes("12")) assert.match(html, /class="bencher-numeric">12<\/span>/);

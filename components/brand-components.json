@@ -264,18 +264,18 @@
       "name": "Bencher / Pixel bar",
       "key": "2b3be841505bf7f8b694dd1284aeeee9f300a9bd",
       "type": "COMPONENT",
-      "description": "全局一级页标题的左侧像素竖标。12 × 28 px，顶端距首行上沿 4 px，底端距下沿 8 px。配合 A3 像素投影使用，文字距竖标 8 px。",
+      "description": "全局一级页面标题左侧的像素竖标。尺寸 12 × 32 px，在首行 40 px 行高中上下各留 4 px，底边与 A3 首行像素投影齐平。距文字 8 px。",
       "properties": {},
       "width": 12,
-      "height": 28,
+      "height": 32,
       "defaultLayer": {
         "id": "805:766",
         "name": "Bencher / Pixel bar",
         "type": "COMPONENT",
         "x": 82,
-        "y": 27,
+        "y": 25,
         "width": 12,
-        "height": 28,
+        "height": 32,
         "style": 11,
         "children": [
           {
@@ -285,7 +285,7 @@
             "x": 0,
             "y": 0,
             "width": 12,
-            "height": 28,
+            "height": 32,
             "style": 12
           },
           {
@@ -293,7 +293,7 @@
             "name": "Base / identity/navy",
             "type": "VECTOR",
             "x": 0,
-            "y": 24,
+            "y": 28,
             "width": 4,
             "height": 4,
             "style": 13
@@ -423,7 +423,7 @@
                 "x": 0,
                 "y": 4,
                 "width": 12,
-                "height": 28,
+                "height": 32,
                 "style": 11,
                 "source": {
                   "id": "805:766",
@@ -1111,7 +1111,7 @@
       "vectorPaths": [
         {
           "windingRule": "NONZERO",
-          "data": "M 0 0 L 8 0 L 8 20 L 4 20 L 4 24 L 0 24 L 0 0 Z M 4 24 L 8 24 L 8 28 L 4 28 L 4 24 Z M 8 20 L 12 20 L 12 24 L 8 24 L 8 20 Z"
+          "data": "M 0 0 L 8 0 L 8 24 L 4 24 L 4 28 L 0 28 L 0 0 Z M 4 28 L 8 28 L 8 32 L 4 32 L 4 28 Z M 8 24 L 12 24 L 12 28 L 8 28 L 8 24 Z"
         }
       ],
       "visible": true
