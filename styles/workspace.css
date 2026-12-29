@@ -11,7 +11,7 @@
   --rail-width: var(--ws-rail-expanded);
   --rail-folded-width: var(--ws-rail-folded);
   --ws-shell-edge: 12px;
-  --ws-shell-x: var(--ws-spacing-grid-margin);
+  --ws-shell-x: var(--ws-spacing-shell-inline);
   --ws-doc-offset: 24px;
   position: relative;
   isolation: isolate;

@@ -161,7 +161,8 @@
         "VariableID:162:893",
         "VariableID:394:129553",
         "VariableID:811:1555",
-        "VariableID:811:1556"
+        "VariableID:811:1556",
+        "VariableID:871:19876"
       ]
     }
   ],
@@ -2633,6 +2634,26 @@
         "162:1": {
           "type": "VARIABLE_ALIAS",
           "id": "VariableID:162:771"
+        }
+      }
+    },
+    {
+      "id": "VariableID:871:19876",
+      "key": "83ab283319ae1447c65b26abde2e71171cf581b5",
+      "name": "shell/inline",
+      "type": "FLOAT",
+      "collection": "VariableCollectionId:162:804",
+      "description": "工作台主框左右内边距 · 48 px。容器宽度 ≥ 992 px 时使用，窄屏沿用 16 px。",
+      "scopes": [
+        "GAP"
+      ],
+      "codeSyntax": {
+        "WEB": "var(--ws-spacing-shell-inline)"
+      },
+      "valuesByMode": {
+        "162:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:780"
         }
       }
     }

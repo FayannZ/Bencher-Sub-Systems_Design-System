@@ -115,6 +115,7 @@ export declare const bencherSpacing: {
         readonly bottom: 32;
         readonly feature: 48;
         readonly split: 16;
+        readonly inline: 48;
     };
     readonly inset: {
         readonly card: 24;

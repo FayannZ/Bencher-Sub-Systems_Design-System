@@ -273,6 +273,7 @@
   --ws-spacing-content-title-subtitle-h0: var(--ws-spacing-scale-12);
   --ws-spacing-inset-alert-description-x: var(--ws-spacing-scale-16);
   --ws-spacing-inset-alert-description-y: var(--ws-spacing-scale-16);
+  --ws-spacing-shell-inline: var(--ws-spacing-scale-48);
 }
 
 /* Figma Bencher · Icon Size */

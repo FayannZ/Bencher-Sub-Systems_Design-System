@@ -26,6 +26,15 @@ test("all spacing values and aliases reach the public CSS and both TS entry poin
   }
 });
 
+test("workspace inline padding is independent of the grid and vertical padding", () => {
+  const inline = variables.find(v => v.name === "shell/inline");
+  assert.equal(byId.get(value(inline).id).name, "scale/48");
+  const { shell, grid } = bencherSpacing;
+  assert.deepEqual([shell.top, shell.inline, shell.bottom, grid.margin, grid["margin-sm"]], [24, 48, 32, 32, 16]);
+  const workspace = readFileSync(new URL("../styles/workspace.css", import.meta.url), "utf8");
+  assert.ok(workspace.includes("--ws-shell-x: " + inline.codeSyntax.WEB + ";"));
+});
+
 test("flow headers use 36px in all layout variants, diagrams and nested instances", () => {
   const header = variables.find(v => v.name === "shell/header-body");
   assert.equal(byId.get(value(header).id).name, "scale/36");

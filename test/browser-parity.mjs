@@ -597,7 +597,7 @@ try {
     const toggle = page.locator(".bn-footer > button");
     await toggle.waitFor();
     await page.evaluate(() => document.fonts.ready);
-    for (const width of [991,992,1152,1153,1199,1200]) {
+    for (const width of [991,992,1152,1153,1184,1185,1199,1200]) {
       await page.setViewportSize({ width, height: 800 });
       const dims = await page.evaluate(() => {
         const s = getComputedStyle(document.querySelector(".bn-main"));
@@ -607,9 +607,9 @@ try {
           document.querySelector(".bn-content").getBoundingClientRect().width,
           getComputedStyle(document.querySelector(".bn-course-columns")).display];
       });
-      const inset = width < 992 ? 16 : 32;
+      const inset = width < 992 ? 16 : 48;
       assert.deepEqual(dims, [36, "24px", inset+"px", "32px", inset+"px", width-224-12-2-inset*2,
-        width <= 1152 ? "flex" : "grid"], mode+" workspace "+width);
+        width <= 1184 ? "flex" : "grid"], mode+" workspace "+width);
     }
     for (const { id, width, height, values } of layout.variants) {
       await page.setViewportSize({ width, height });
@@ -633,6 +633,7 @@ try {
         const filters = [...node(".bencher-filter-row").children].map(e => rect(e)[2]);
         const cover = rect(node(".bencher-course-cover"));
         return {
+          sidePadding: [getComputedStyle(node(".bn-main")).paddingLeft, getComputedStyle(node(".bn-main")).paddingRight],
           shell: [".bencher-navbar", ".bn-main", ".bencher-ws-doc"].map(s => rect(node(s))),
           brand: [localRect(logo), localRect(mark)],
           markVisible: mark.getClientRects().length > 0,
@@ -654,6 +655,10 @@ try {
         };
       });
       assert.deepEqual(actual.shell, spec.map(n => [n.transform[0][2], n.transform[1][2], n.width, n.height]), id);
+      const padding = width < 992 ? "16px" : "48px";
+      const main = sourceStyles[spec[1].style];
+      assert.deepEqual([main.paddingLeft + "px", main.paddingRight + "px"], [padding, padding], "Figma main padding " + id);
+      assert.deepEqual(actual.sidePadding, [padding, padding], mode + " main padding " + id);
       const brand = source.find(n => n.parent === spec[0].id && n.name === "品牌区");
       const children = source.filter(n => n.parent === brand.id);
       assert.deepEqual(children.map(c => c.type), ["INSTANCE", "TEXT"], id);

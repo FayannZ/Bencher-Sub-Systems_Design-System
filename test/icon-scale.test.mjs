@@ -75,7 +75,7 @@ test("Figma shell and grid padding reach the corresponding workspace consumers",
   assert.deepEqual([bencherSpacing.shell.top,bencherSpacing.shell.bottom,
     bencherSpacing.grid.margin,bencherSpacing.grid["margin-sm"]], [24,32,32,16]);
   const keys = new Map(json("tokens/spacing.json").variables.filter(v =>
-    ["shell/top","shell/bottom","grid/margin","grid/margin-sm"].includes(v.name)).map(v=>[v.id,v.name.split("/")]));
+    ["shell/top","shell/bottom","shell/inline","grid/margin","grid/margin-sm"].includes(v.name)).map(v=>[v.id,v.name.split("/")]));
   const tested = new Set();
   for (const p of json("figma/pages.json").pages) {
     const {layers,styles} = json(p.nodeSnapshot);

@@ -115,7 +115,8 @@ export const bencherSpacing = {
         "top": 24,
         "bottom": 32,
         "feature": 48,
-        "split": 16
+        "split": 16,
+        "inline": 48
     },
     "inset": {
         "card": 24,

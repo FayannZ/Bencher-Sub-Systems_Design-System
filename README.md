@@ -141,9 +141,9 @@ import "@bencher/design-system/styles.css";
 
 ### 工作台布局与导航
 
-[导航层级示例](boards/navbar.png)展示一级页面沿用偏好，独立作业页初始收起，可临时展开。返回一级页面时恢复偏好。224 px 侧栏展开时，桌面课程页在 1152 px 仍为单栏，1153 px 起为双栏。分栏取决于可用内容宽度是否超过 850 px。
+[导航层级示例](boards/navbar.png)展示一级页面沿用偏好，独立作业页初始收起，可临时展开。返回一级页面时恢复偏好。224 px 侧栏展开时，桌面课程页在 1184 px 仍为单栏，1185 px 起为双栏。分栏取决于可用内容宽度是否超过 850 px。
 
-`WorkspaceLayout` 对应 [WS / Layout](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=449-174412)。主区上边距 24 px、下边距 32 px。可用容器宽度达到 992 px 时，左右边距各 32 px，小于该宽度时各 16 px。容器宽度大于 930 px 时展开侧栏为 224 px，其余为 140 px。收起时为 60 px，宽度不超过 540 px 时为 52 px。高度不超过 480 px 时缩小上下留白。通用 `PageLayout` 的侧栏默认值仍为 256 px。
+`WorkspaceLayout` 对应 [WS / Layout](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=449-174412)。主区上边距 24 px、下边距 32 px。可用容器宽度达到 992 px 时，主框左右内边距各 48 px，小于该宽度时各 16 px。通用栅格的外边距保持不变。容器宽度大于 930 px 时展开侧栏为 224 px，其余为 140 px。收起时为 60 px，宽度不超过 540 px 时为 52 px。高度不超过 480 px 时缩小上下留白。通用 `PageLayout` 的侧栏默认值仍为 256 px。
 
 ```tsx
 import {
@@ -265,7 +265,7 @@ function ProjectShell({ page, items, navigate, account, children }: {
 
 ### 间距与响应式栅格
 
-[间距变量](tokens/spacing.json) 为 13 类场景定义了 92 条间距规则，包含 [Spacing 画板](boards/spacing.png) 中的 90 条规则和 [Alert 画板](boards/ant-alert.svg) 的两条专用内距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。
+[间距变量](tokens/spacing.json) 为 13 类场景定义了 93 条间距规则，包含 [Spacing 画板](boards/spacing.png) 中的 90 条规则、工作台主框横向内距和 [Alert 画板](boards/ant-alert.svg) 的两条专用内距规则。每条规则都引用 [42 档基础值](tokens/spacing.json) 中的一档，梯度来自 [Tailwind Spacing UI Kit](https://www.figma.com/design/KV8GRqSZGw9kmhTWI8L07b/Tailwind-Spacing-UI-Kit--Community-?node-id=1-66)。CSS 使用 Figma 变量的 Web 名称。TypeScript 从包根入口或 `@bencher/design-system/theme` 导入 `bencherSpacing` 和类型 `BencherSpacing`，数值单位为 px。
 
 | 场景 | CSS | TypeScript | 默认值 |
 | --- | --- | --- | --- |
@@ -273,6 +273,7 @@ function ProjectShell({ page, items, navigate, account, children }: {
 | H0 标题与副标题（无副标题时不预留） | `--ws-spacing-content-title-subtitle-h0` | `bencherSpacing.content["title-subtitle-h0"]` | 12 px |
 | 功能图标与文字 | `--ws-spacing-inline-icon-text` | `bencherSpacing.inline["icon-text"]` | 8 px |
 | 同级卡片换行 | `--ws-spacing-region-cards` | `bencherSpacing.region.cards` | 16 px |
+| 工作台主框左右内距（容器 ≥ 992 px） | `--ws-spacing-shell-inline` | `bencherSpacing.shell.inline` | 48 px |
 | Alert 带描述（含横幅）左右内距 | `--ws-spacing-inset-alert-description-x` | `bencherSpacing.inset["alert-description-x"]` | 16 px |
 | Alert 带描述（含横幅）上下内距 | `--ws-spacing-inset-alert-description-y` | `bencherSpacing.inset["alert-description-y"]` | 16 px |
 | 一级分区之间（含独立提示区） | `--ws-spacing-region-sections` | `bencherSpacing.region.sections` | 48 px |
