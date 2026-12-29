@@ -20,14 +20,24 @@ function buttonScale(size: ButtonProps["size"]) {
 }
 
 // Format inline labels without rendering, cloning or interpreting custom components.
-function formatLabel(value: ReactNode): ReactNode {
+function formatLabel(value: ReactNode, textOnly: boolean): ReactNode {
+  // Figma keeps a trailing arrow and its spaces in the regular CJK run.
+  if (textOnly && typeof value === "string") {
+    const arrow = value.match(/\p{Script=Han}([ \t]*[\u2190-\u2199])$/u)?.[1];
+    if (arrow) {
+      return <span>
+        {dataRuns(value.slice(0, -arrow.length), true)}
+        <span className="bencher-cjk" style={{ whiteSpace: "pre" }}>{arrow}</span>
+      </span>;
+    }
+  }
   if (typeof value === "string" || typeof value === "number") return dataRuns(String(value), true);
-  if (Array.isArray(value)) return value.map(formatLabel);
+  if (Array.isArray(value)) return value.map(item => formatLabel(item, textOnly));
   if (isValidElement<{ children?: ReactNode; className?: string; style?: CSSProperties }>(value)
       && (value.type === Fragment || value.type === "span")) {
     const { children, className, style } = value.props;
     if (children == null || style?.fontWeight != null || /\bbencher-(?:btn-cjk|numeric)\b/.test(className ?? "")) return value;
-    const formatted = formatLabel(children);
+    const formatted = formatLabel(children, textOnly);
     if (formatted !== children) return cloneElement(value, {}, formatted);
   }
   return value;
@@ -36,17 +46,20 @@ function formatLabel(value: ReactNode): ReactNode {
 const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(function Button(
   { startIcon, endIcon, icon, children, classNames, styles, ...props }, ref,
 ) {
-  const { theme, getPrefixCls } = useContext(ConfigProvider.ConfigContext);
+  const { theme, getPrefixCls, button } = useContext(ConfigProvider.ConfigContext);
   const prefix = (typeof theme?.cssVar === "object" && theme.cssVar.prefix) || getPrefixCls();
   const hasStart = startIcon != null && typeof startIcon !== "boolean";
   const hasEnd = endIcon != null && typeof endIcon !== "boolean";
   const both = hasStart && hasEnd;
   const only = !both && !children && children !== 0;
-  const parts = formatLabel(children);
+  const textOnly = !only && !hasStart && !hasEnd && !icon;
+  const parts = formatLabel(children, textOnly);
   const label = Array.isArray(parts) && !Array.isArray(children) ? <span>{parts}</span> : parts;
   const placement = hasStart ? "start" : hasEnd ? "end" : props.iconPlacement;
   return (
-    <AntButton {...props} ref={ref} icon={hasStart ? startIcon : hasEnd ? endIcon : icon} iconPlacement={placement}
+    <AntButton {...props} ref={ref}
+      autoInsertSpace={props.autoInsertSpace ?? button?.autoInsertSpace ?? (textOnly ? false : undefined)}
+      icon={hasStart ? startIcon : hasEnd ? endIcon : icon} iconPlacement={placement}
       classNames={info => {
         const custom = typeof classNames === "function" ? classNames(info) : classNames;
         const { color, variant, size, shape, disabled } = info.props;
@@ -65,6 +78,9 @@ const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(fu
         const configured = theme?.components?.Button?.[tokenKey] ?? baseline.only;
         const onlySize = typeof configured === "number" ? configured + "px" : configured;
         const controlHeight = `var(--${prefix}-control-height${cssSuffix}, ${baseline.height}px)`;
+        const plain = textOnly && !info.props.loading && (shape === "default" || shape === "round");
+        const inset = shape === "round" ? baseline.roundTextInset + "px" :
+          `var(--${prefix}-button-padding-inline${cssSuffix}, ${baseline.textInset}px)`;
         const root = {
           // Keep the standalone component in sync even outside a DS ConfigProvider.
           ...(info.props.color === "primary" && theme?.components?.Button?.primaryShadow == null && {
@@ -74,6 +90,10 @@ const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(fu
           "--bencher-cjk-line-height": scale === "large" ? "var(--bencher-lineHeight-Large)" : "var(--bencher-lineHeight-Base)",
           "--bencher-label-icon": baseline.label + "px",
           "--bencher-icon-size": only ? "var(" + tokenVar + ")" : "var(--bencher-label-icon)",
+          // CSS puts the border outside padding. Figma already includes it in the text inset.
+          ...(plain && {
+            paddingInline: `calc(${inset} - var(--${getPrefixCls()}-btn-border-width, var(--${prefix}-line-width, 1px)))`,
+          }),
           ...(only && {
             [tokenVar]: onlySize,
             ...(shape === "round" && !block && { width: `var(--bencher-state-width, ${controlHeight})` }),
@@ -86,6 +106,14 @@ const SlottedButton = forwardRef<ComponentRef<typeof AntButton>, ButtonProps>(fu
           ...custom,
           root,
           icon: { fontSize: "var(--bencher-icon-size)", ...custom?.icon },
+          ...(plain && {
+            content: {
+              // Match the Figma HUG text box while keeping arbitrary labels intrinsic.
+              inlineSize: "calc-size(max-content, round(up, size, 1px))",
+              fontFamily: '"Bencher Button Inter", var(--bencher-fontFamily-English, "Inter"), var(--bencher-fontFamily-Chinese, "Noto Sans SC"), sans-serif',
+              ...custom?.content,
+            },
+          }),
           ...(both && {
             content: { display: "inline-flex", alignItems: "center", columnGap: "inherit", ...custom?.content },
           }),

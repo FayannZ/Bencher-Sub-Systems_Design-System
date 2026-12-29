@@ -18,7 +18,7 @@ Bencher 子系统设计规范。窄屏展开时导航字标保持单行，收起
 }
 ```
 
-中英文分别绑定 [Noto Sans SC 和 Inter](tokens/typography.json)。公共样式随包加载本地 WOFF2 字体，按 Unicode 范围加载实际使用的字形分片。混排字体栈将 Inter 放在前面，让英文优先使用 Inter，中文使用 Noto Sans SC。构建时请保留 CSS 引用的字体资源。字体来自 Fontsource Variable 5.3.2，保留 [Inter 许可](styles/fonts/inter/LICENSE) 和 [Noto Sans SC 许可](styles/fonts/noto-sans-sc/LICENSE)。[文字样式定义](typography/styles.json) · [双语字阶样张](typography/specimens.json)
+中英文分别绑定 [Noto Sans SC 和 Inter](tokens/typography.json)。公共样式随包加载本地 WOFF2 字体，按 Unicode 范围加载实际使用的字形分片。混排字体栈将 Inter 放在前面，让英文优先使用 Inter，中文使用 Noto Sans SC。构建时请保留 CSS 引用的字体资源。常规字体来自 Fontsource Variable 5.3.2，保留 [Inter 许可](styles/fonts/inter/LICENSE) 和 [Noto Sans SC 许可](styles/fonts/noto-sans-sc/LICENSE)。[文字样式定义](typography/styles.json) · [双语字阶样张](typography/specimens.json)
 
 ### 数据、营销标题与字形样张
 
@@ -424,6 +424,16 @@ export const AddButton = () => <Button size="small" startIcon={<PlusIcon />}>新
 [圆角变量](tokens/radius.json) 的八档刻度为 0、4、6、10、16、20、24 和 9999 px，依次对应 `--ws-radius-zero`、`-xs`、`-sm`、`--ws-radius`、`-lg`、`-xl`、`-xxl`、`-pill`。菜单、表格和代码标签等各自引用语义圆角。
 
 大号默认形状按钮单独使用 `--ws-button-radius-lg`（12 px），通用 `--ws-radius-lg` 仍为 16 px。[中文按钮的 21 个变体](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/?node-id=841-135047) 使用同一公共组件 `Button`。大号按钮中的汉字和中文标点使用 Noto Sans SC Medium 500（16 / 24 px），绑定 `--bencher-Button-fontWeightLGChinese`。中小号保持 400（14 / 22 px）。英文和数字沿用 Inter 和 Geist Mono 的原字重。`Button` 自动处理纯文字、普通 `span` 和 Fragment 中的标签。自定义组件可在中文片段上使用 `.bencher-btn-cjk`。旧版 `.bencher-button-large-semibold-cjk` 与新版 `.bencher-button-large-medium-cjk` 共用字重变量。
+
+纯文字 `Button` 按 Figma 从外框到文字框的距离排版，左右各包含一次内描边。宽度随内容变化。下表以 px 为单位。
+
+| 尺寸 | 默认形状每侧间距 | 圆头每侧间距 | 默认形状「继续出题」宽度 | 英文 Button 宽度（默认 / 圆头） |
+| --- | ---: | ---: | ---: | ---: |
+| small | 7 | 12 | 70 | 58 / 68 |
+| middle | 15 | 16 | 86 | 74 / 76 |
+| large | 15 | 20 | 94 | 81 / 91 |
+
+纯文字按钮默认关闭两个汉字间的自动空格，需要时可显式设置 `autoInsertSpace`。保留 `block`、自定义内边距及带图标按钮的布局。纯文字按钮的拉丁字形使用与设计稿字宽匹配的本地 Inter（@fontsource-variable/inter 5.0.8，[许可](styles/fonts/inter/LICENSE-button)）。支持 CSS `calc-size()` 和 `round()` 的浏览器将文字框向上取整到像素，其他浏览器保留原生小数宽度。
 
 从 DS 包导入 `Card`，保留 `Card.Meta`、`Card.Grid`、`actions` 和 `extra`。设置 `noPadding` 可去除正文内边距。可点击卡片使用 `hoverable` 启用悬停投影。[卡片变量与双层投影](tokens/card.json) 随主题切换。
 

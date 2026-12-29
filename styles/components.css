@@ -108,10 +108,13 @@
 [role="alert"][class*="-alert-with-description"] > [class*="-alert-actions"] {
   margin-inline-start: 0;
 }
-/* Match the 22px line box and 7px inline insets of the small text action. */
+/* DS buttons already account for the inside stroke. Keep the legacy
+   border adjustment only for direct AntD actions. */
 [role="alert"][class*="-alert-with-description"] > [class*="-alert-actions"] > [class*="-btn-sm"][class*="-btn-variant-text"] {
-  border-inline-width: 0;
   line-height: var(--bencher-lineHeight-Base);
+}
+[role="alert"][class*="-alert-with-description"] > [class*="-alert-actions"] > [class*="-btn-sm"][class*="-btn-variant-text"]:not([class*="bencher-btn-"]) {
+  border-inline-width: 0;
 }
 
 /* AntD shares the Modal title tokens with confirm dialogs. The Figma

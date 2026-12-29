@@ -57,6 +57,18 @@ function icons(node) {
   }
   return slots.map(n => n.width);
 }
+// Figma measures the inset from the outside edge, including the inside stroke.
+function textInset(node) {
+  const style = buttons.styles[node.style];
+  const children = buttons.children.get(node.id);
+  const text = children.find(child => child.type === "TEXT");
+  if (!text?.visible || children.some(child => child !== text && child.visible) ||
+      style.strokeAlign !== "INSIDE" || style.paddingLeft !== style.paddingRight ||
+      text.transform[0][2] !== style.paddingLeft || node.width !== text.width + 2 * style.paddingLeft) {
+    throw Error("Unexpected text-only Button layout at " + node.id);
+  }
+  return style.paddingLeft;
+}
 function padding(style) {
   const a = ["paddingTop", "paddingRight", "paddingBottom", "paddingLeft"].map(k => style[k] === 0 ? "0" : style[k] + "px");
   if (a[1] === a[3]) {
@@ -73,7 +85,11 @@ for (const [Size, suffix] of Object.entries(sizes)) {
   const only = buttons.variant("Button", { ...neutral, "Icon Only": "True" });
   const label = buttons.variant("Button", { ...neutral, "Icon Only": "False" });
   const text = buttons.firstText(label);
-  buttonSizes[Size] = { only: icons(only)[0], label: icons(label)[0], height: only.height };
+  const round = buttons.variant("Button", { ...neutral, Shape: "round", "Icon Only": "False" });
+  buttonSizes[Size] = {
+    only: icons(only)[0], label: icons(label)[0], height: only.height,
+    textInset: textInset(label), roundTextInset: textInset(round),
+  };
   metrics.Button["onlyIconSize" + suffix] = icons(only)[0];
   metrics.Button["contentFontSize" + suffix] = text.fontSize;
   metrics.Button["contentLineHeight" + suffix] = text.lineHeight.value / text.fontSize;
@@ -130,6 +146,9 @@ for (const family of buttons.components) {
     const { Variant, Size, Shape, Disabled } = values;
     const only = values["Icon Only"] === "True";
     const node = buttons.nodes.get(id);
+    if (!only && textInset(node) !== buttonSizes[Size][Shape === "round" ? "roundTextInset" : "textInset"]) {
+      throw Error("Inconsistent text-only Button inset at " + id);
+    }
     const slots = icons(node);
     const expected = only ? buttonSizes[Size].only : buttonSizes[Size].label;
     if (slots.length !== (only ? 1 : 2) || slots.some(value => value !== expected)) {

@@ -11,8 +11,9 @@ import "@bencher/design-system/styles.css";
 declare global {
   interface Window {
     chineseButtons: Array<Pick<ButtonProps, "color" | "variant" | "size"> & { id: string; text: string }>;
+    plainButtons: Window["variants"];
     variants: Array<Pick<ButtonProps, "color" | "variant" | "shape" | "size" | "disabled"> &
-      { id: string; only: boolean; state: string }>;
+      { id: string; only: boolean; state: string; text?: string }>;
   }
 }
 
@@ -227,6 +228,11 @@ function App() {
       <ConfigProvider componentSize="large">
         <Button id="wrapped-button"><><span>保存，继续</span> / Next</></Button>
       </ConfigProvider>
+      <div style={{ width: 300 }}>
+        <Button size="large" id="short-button">提交</Button>
+        <Button size="large" block id="block-button">提交</Button>
+        <Button size="large" style={{ paddingInline: 20 }} id="custom-padding">继续出题</Button>
+      </div>
       <div>{window.chineseButtons.map(({ id, size, color, variant, text }) =>
         <Button key={id} data-cn={id} size={size} color={color} variant={variant}>{text}</Button>)}</div>
     </ConfigProvider>;
@@ -308,6 +314,9 @@ function App() {
         shape={shape} disabled={disabled} startIcon={icon(only ? {size: "var(--ant-button-only-icon-size" +
           (size === "small" ? "-sm" : size === "large" ? "-lg" : "") + ")"} : {})}
         endIcon={only ? undefined : icon()}>{only ? null : "Button"}</Button>)}
+    <div>{window.plainButtons.map(({ id, color, variant, shape, size, disabled, state, text }) =>
+      <Button key={id} data-plain={id} data-state={state} color={color} variant={variant} size={size}
+        shape={shape} disabled={disabled}>{text}</Button>)}</div>
   </ConfigProvider>;
 }
 createRoot(document.getElementById("root")!).render(<App />);

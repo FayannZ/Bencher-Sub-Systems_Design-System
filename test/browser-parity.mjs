@@ -18,7 +18,9 @@ for (const [name, color] of [["Button", "primary"], ["Default Button", "default"
     const node = buttons.nodes.get(id);
     const slots = buttons.children.get(id).filter(n => n.name === "Icon");
     const only = values["Icon Only"] === "True";
+    const label = buttons.children.get(id).find(n => n.type === "TEXT");
     variants.push({ id, color, variant: values.Variant, shape: values.Shape, size: values.Size, disabled: values.Disabled === "True",
+      text: label?.text, plain: label && [node.width, node.height, label.transform[0][2], label.width],
       only, state: values.State, expected: { slots: slots.map(n => n.width), height: node.height,
         radius: values.Shape === "default" ? buttons.styles[node.style].cornerRadius : "full",
         ...(only ? { width: node.width } : {
@@ -37,10 +39,32 @@ const chineseButtons = buttons.components.find(c => c.name === "中文按钮 · 
   assert.equal(source.size, values.Size, id);
   assert.equal(weight, values.Size === "large" ? 500 : 400, id);
   if (values.Size === "large") assert.equal(run.boundVariables.fontWeight.id, "VariableID:387:835", id);
-  return { id, size: source.size, color: source.color, variant: source.variant, text: label.text,
-    expected: [instance.height, run.fontSize, run.lineHeight.value, weight] };
+  return { id, instanceId: instance.id, size: source.size, color: source.color, variant: source.variant, text: label.text,
+    expected: [instance.width, instance.height, label.transform[0][2], label.width, false,
+      run.fontSize, run.lineHeight.value, weight] };
 });
 assert.equal(chineseButtons.length, 21);
+
+// Include real labels such as Chinese with numbers, punctuation, Latin text or arrows.
+const textVariants = variants.filter(v => !v.only);
+assert.equal(textVariants.length, 432);
+const plainButtons = [...textVariants];
+const byMaster = new Map(textVariants.map(v => [v.id, v]));
+const chineseIds = new Set(chineseButtons.map(b => b.instanceId));
+const brand = JSON.parse(readFileSync(new URL("../figma/nodes/bencher-design.json", import.meta.url)));
+for (const layers of [[...buttons.nodes.values()], brand.layers]) {
+  for (const node of layers) {
+    if (node.type !== "INSTANCE" || chineseIds.has(node.id)) continue;
+    const source = byMaster.get(node.source?.id);
+    if (!source) continue;
+    const visible = layers.filter(child => child.parent === node.id && child.visible);
+    if (visible.length !== 1 || visible[0].type !== "TEXT") continue;
+    const [label] = visible;
+    plainButtons.push({ ...source, id: node.id, text: label.text,
+      plain: [node.width, node.height, label.transform[0][2], label.width] });
+  }
+}
+assert.equal(plainButtons.length - textVariants.length, 18, "Button and brand page text examples");
 
 // Look up the actual Figma nodes independently of the generator, including hidden slots.
 const pages = new Map();
@@ -93,6 +117,7 @@ try {
     const errors = [];
     page.on("pageerror", e => errors.push(e.message));
     await page.addInitScript(data => { window.variants = data; }, variants);
+    await page.addInitScript(data => { window.plainButtons = data; }, plainButtons);
     const url = pathToFileURL(join(dir, "index.html")).href;
     const checkTitle = async (selector, id) => {
       const actual = await page.locator(selector).evaluate(el => {
@@ -110,9 +135,14 @@ try {
     await page.evaluate(() => document.fonts.ready);
     const chinese = await page.locator("[data-cn]").evaluateAll(nodes => nodes.map(el => {
       const css = getComputedStyle(el.querySelector(".bencher-btn-cjk"));
-      return [el.offsetHeight, parseFloat(css.fontSize), parseFloat(css.lineHeight), Number(css.fontWeight)];
+      const b = el.getBoundingClientRect(), t = el.firstElementChild.getBoundingClientRect();
+      return [b.width, b.height, t.left - b.left, t.width, el.scrollWidth > el.clientWidth,
+        parseFloat(css.fontSize), parseFloat(css.lineHeight), Number(css.fontWeight)];
     }));
     assert.deepEqual(chinese, chineseButtons.map(b => b.expected), mode + " Chinese Button variants");
+    const widths = await page.locator("#short-button, #block-button, #custom-padding").evaluateAll(nodes =>
+      nodes.map(n => n.getBoundingClientRect().width));
+    assert.deepEqual(widths, [62, 300, 106], mode + " two characters, block and padding overrides");
     const mixed = await page.locator("#mixed-button").evaluate(el =>
       [el, ...el.querySelectorAll(".bencher-btn-cjk, .bencher-numeric")].map(n => getComputedStyle(n).fontWeight));
     assert.deepEqual(mixed, ["400", "500", "400", "500"]);
@@ -307,6 +337,16 @@ try {
       for (let i = 0; i < nodeIds.length; i += 40) await Promise.all(nodeIds.slice(i, i + 40).map(nodeId =>
         cdp.send("CSS.forcePseudoState", { nodeId, forcedPseudoClasses: state === "active" ? ["active", "hover"] : ["hover"] })));
     }
+    // Compare fractional DOM geometry directly, including the hidden-icon case.
+    const plain = await page.locator("[data-plain]").evaluateAll(nodes => nodes.map(el => {
+      const b = el.getBoundingClientRect(), t = el.firstElementChild.getBoundingClientRect();
+      return [el.dataset.plain, b.width, b.height, t.left - b.left, t.width, el.scrollWidth > el.clientWidth];
+    }));
+    assert.equal(plain.length, plainButtons.length);
+    for (const [i, v] of plainButtons.entries()) {
+      assert.deepEqual(plain[i], [v.id, ...v.plain, false], mode + " text-only Button " + v.id);
+    }
+    console.log(mode, plain.length, "text-only Button variants and instances passed");
     const actual = await page.locator("[data-id]").evaluateAll(nodes => nodes.map(node => {
       const icons = [...node.querySelectorAll("[data-bencher-icon]")].map(n => n.getBoundingClientRect());
       const { width, height } = node.getBoundingClientRect();
