@@ -44,44 +44,50 @@ export function TypeSamples() {
 
 ## 全局一级页面标题
 
-[竖标主组件](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=805-766) · [浅深色示例与使用规范](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=805-760) · [SVG 原稿](assets/brand/pixel-bar.svg)
+[标题组件与六个变体](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=808-830) · [明暗主题、换行示例和规范](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=805-760) · [竖标主组件](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher-DS?node-id=805-766) · [竖标 SVG](assets/brand/pixel-bar.svg)
 
-Bencher 及全部作业平台共用 `Bencher / Pixel bar`。一级菜单直接打开的页面，在主内容区唯一的 H1 左侧放一枚竖标。举例来说，「项目必修」「领题中心」「我的题目」使用竖标。进入题目详情、编辑、独立作业、质检、复核或返修流程后不再使用。侧栏、页签、分区、卡片、弹窗和抽屉标题也不使用。
+Bencher 和各作业平台共用 A3 像素投影标题。一级菜单直达的页面在主内容区使用一次 `PixelPageTitle`，例如「我的题目」「项目必修」「领题中心」。详情、编辑、独立作业、质检、复核、返修等下钻页面，以及导航、页签、卡片、分区、弹窗和抽屉的标题不使用。具体层级以菜单与页面的映射为准。
 
-| 项目 | 使用规则 |
+| 元素 | 尺寸与位置 |
 | --- | --- |
-| 位置 | 竖标左缘与主内容区的筛选栏或正文左缘对齐。保留原页面内边距。竖标距标题文字 8 px，文字起点向右移 20 px。 |
-| 尺寸与字阶 | 竖标固定 12 × 24 px，使用 4 px 像素网格。H1 字号 28 px，行高 40 px，字重 700。中文使用 Noto Sans SC，英文使用 Inter。 |
-| 首行与操作 | 竖标与首行垂直居中，距首行顶边 8 px。长标题换行后仍与首行对齐。刷新等操作位于标题右侧，间距 8 px。窄屏可将操作换到下一行，竖标不缩放。 |
-| 颜色 | 主体为 `identity/blue`（`#1769FF`），左下角一格为 `identity/navy`（`#153A78`）。明暗主题保持原色，不拉伸、旋转或随状态变色。 |
-| 交互与读屏 | 竖标仅作装饰，空替代文本并设置 `aria-hidden="true"`。不响应点击、悬停或键盘聚焦。标题保留原有文本语义，操作按钮放在 H1 外。 |
+| 左侧竖标 | `PixelBar` 固定 **12 × 28 px**，左缘与筛选栏或正文对齐。相对首行左上角为 (0, 4)，下缘在 32 px 处。相较旧版仅向上增加一层 4 px 像素，底部破型保持原位。 |
+| 标题 | 文字在 (20, 0) 起排，与竖标相距 8 px。H1 字号 28 px，行高 40 px，字重 700。中文 Noto Sans SC，英文 Inter，独立数字 Geist Mono。 |
+| A3 投影 | 透明底纹置于文字下层，左上角为 (12, 0)。按字形覆盖率以 4 × 4 px 为一格采样，向右、向下各错一格。格子的不透明度为 5.7%、10.6%、15.7%、22.6%。保留完整的前景文字。 |
+| 颜色 | 竖标主体和投影使用 `identity/blue`（`#1769FF`），竖标左下角一格使用 `identity/navy`（`#153A78`）。明暗主题保持品牌色，前景文字跟随主题。 |
+| 操作 | 刷新等操作放在 H1 外，紧随文字并留 8 px。底纹最多延伸到操作区起点。空间不足时把操作移到下一行。 |
+| 可访问性 | 标题保留可选中的 H1 文本。装饰图层对读屏隐藏，不接受点击或焦点。强制颜色模式关闭投影。 |
 
-在应用入口引入一次 `@bencher/design-system/styles.css`。从公共入口引用 `PixelBar`，组件自带原图和固定尺寸，标题容器负责间距。以下示例使用中文 H1。
+### 长度和换行
+
+投影跟随实际字形。文字、字体、排版宽度变化都要重新采样，包括四个字换成另外四个字的情况。禁止按字数拉伸或重复平铺旧图。英文、数字和混排以实际排版宽度为准。
+
+每行文字左、右各预留 8 px。投影画布覆盖最长行的文字宽度加 16 px，高度等于行数乘 40 px，装饰不占据文字的排版宽度。多行标题逐行绘制，所有行的文字左缘相同。竖标及衔接像素只在首行出现，收尾散格只在末行出现。父级避免裁掉右侧 8 px 的装饰。
+
+| 示例 | 最长行文字宽 | 透明投影尺寸 | 标题布局尺寸 |
+| --- | ---: | ---: | ---: |
+| 项目 | 56 px | 72 × 40 px | 76 × 40 px |
+| 我的题目、领题中心、项目必修 | 112 px | 128 × 40 px | 132 × 40 px |
+| 复核工作台 | 140 px | 156 × 40 px | 160 × 40 px |
+| 项目成员权限管理 | 224 px | 240 × 40 px | 244 × 40 px |
+| 项目成员 / 权限管理（两行） | 112 px | 128 × 80 px | 132 × 80 px |
+
+### 在 Figma 中换标题
+
+1. 插入 `Bencher / Pixel page title`，切换「标题」变体会同时更换文字和投影。六个预设均复用现有 `Bencher / Pixel bar`。
+2. 自定义标题时，原生文字覆盖不会重绘矢量投影。在完整仓库内打开 [投影导出工具](tools/pixel-title.html)，输入最终文案和文字区最大宽度（不含左侧 20 px）。可手动换行。浏览器提示字体回退时，先选取对应字体再导出。
+3. 在品牌页复制一个匹配的变体或为本地示例创建可编辑副本。修改文字后重新核对中、英、数字各段的字体变量。在标题容器内用新 SVG 替换原投影，设置绝对位置 (12, 0)，关闭裁剪，保持原尺寸。四组路径绑定 `identity/blue` 并保留各自的原始透明度。单独编辑文字层时勿将标题转曲。
+4. 投影采样代码与产品组件共用。若改动采样或文字分段逻辑，运行 `node scripts/generate-pixel-title.mjs` 更新导出工具。
+
+### 在网页中使用
+
+在入口引入一次公共样式。直接传标题字符串，无需按长度选择资源，也无需再叠加 `PixelBar`。组件随文字、字体加载和容器尺寸变化重绘，服务端先输出语义化标题和竖标。旧项目若单独使用 `PixelBar`，将顶部偏移从 8 px 改为 4 px。
 
 ```tsx
-import { PixelBar } from "@bencher/design-system";
+import "@bencher/design-system/styles.css";
+import { PixelPageTitle } from "@bencher/design-system";
 
-export function PageHeading() {
-  return (
-    <h1 className="page-heading bencher-heading-h1-cjk">
-      <PixelBar className="page-heading-mark" />
-      <span>我的题目</span>
-    </h1>
-  );
-}
-```
-
-```css
-.page-heading {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  margin: 0;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-.page-heading-mark {
-  margin-block-start: calc((var(--bencher-lineHeight-H1) - 24px) / 2);
+export function PageHeading({ title }: { title: string }) {
+  return <PixelPageTitle>{title}</PixelPageTitle>;
 }
 ```
 
@@ -341,7 +347,7 @@ TypeScript 可从包根入口或 `@bencher/design-system/theme` 导入 `bencherE
 | Card、Tag、Alert、Empty | `Card`、`Card.Meta`、`Tag`、`Alert`、`Empty`、`EmptyImage`、`ClosedJobImage`、`ContentEmptyImage` |
 | Modal、Message | `Modal`、`message`。用 `App.useApp()` 的 `modal` 和 `message` 继承当前主题 |
 | Pagination、Checkbox、DatePicker、Switch | `Pagination`、`Checkbox.Group`、`DatePicker.RangePicker`、`Switch` 及各自的基础控件 |
-| 品牌组件 | `PixelArrow`、[`PixelBar`](#全局一级页面标题)、`HeroGridTile`；单元格可随悬停激活，也可由 `active` 控制 |
+| 品牌组件 | `PixelArrow`、[`PixelPageTitle`](#全局一级页面标题)、`PixelBar`、`HeroGridTile`；单元格可随悬停激活，也可由 `active` 控制 |
 
 配合 `styles.css` 与 Bencher 主题，普通 `Modal` 的 `title` 使用 [H2](figma/nodes/ant-modal.json)（26px / 36px、700），标题下方留 8px。自定义标题可引用 `--ws-modal-title-font-size`、`--ws-modal-title-line-height`（倍数）和 `--ws-modal-title-font-weight`。确认框使用独立的 Dialog 字阶（16px / 24px、700）。
 
@@ -561,9 +567,9 @@ gzip 数值按 Node.js 默认压缩设置测得，实际传输体积取决于服
 
 ## 设计资源索引
 
-共 29 页，记录 248,558 个节点，其中 22,414 个节点自身隐藏，另有 121,218 个节点因祖先隐藏而不可见。132 个组件集含 2,859 个变体，另有 5,361 个独立组件，共 8,220 个变体或独立组件。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
+共 29 页，记录 248,675 个节点，其中 22,414 个节点自身隐藏，另有 121,218 个节点因祖先隐藏而不可见。133 个组件集含 2,865 个变体，另有 5,361 个独立组件，共 8,226 个变体或独立组件。总览、阴影、间距和圆角使用 PNG，其余画板使用 SVG。组件目录的 `style` 索引指向同一文件的样式表。
 
-品牌页新增像素竖标主组件、两种主题示例与使用说明，共增加 36 个节点。此前对照 `5493de5` 核验了 426 个分段。6 页快照新增 1,934 个节点，更新 1,071 个原有节点。全库共 38,807 个文字层，其中 11,597 个包含 Geist Mono 片段。保留已有 Tag、字阶示例、组件总览、表单和表格的原始交付值，排除临时文字及隐藏组件的自动布局读数波动。
+品牌页现有 197 个节点，包含全局一级页面标题的六个变体、明暗主题及窄屏示例。此前对照 `5493de5` 核验了 426 个分段。6 页快照新增 1,934 个节点，更新 1,071 个原有节点。全库共 38,826 个文字层，其中 11,600 个包含 Geist Mono 片段。保留已有 Tag、字阶示例、组件总览、表单和表格的原始交付值，排除临时文字及隐藏组件的自动布局读数波动。
 
 每页的 `nodeSnapshot` 指向 [完整图层清单](figma/nodes/)。清单按 Figma 原顺序记录每个节点的 ID、父节点和本层 `visible`，包括隐藏实例的子层。实例保留组件引用和可配置属性，文字和图形保留对应的样式记录。位图填充的原图按 Figma 图像哈希保存在 [位图目录](assets/images/)。祖先隐藏时，子层自身仍可标记为可见。组件目录中的 `defaultLayer` 供快速查看；按任意变体 ID 在对应的 `nodeSnapshot` 中沿 `parent` 查找即可得到该变体的子树。交互控件的内部图层通过原生控件的状态、插槽和属性使用，例如 `Form.Item` 的帮助文字、`Table` 的展开行和按钮的两个图标。
 
@@ -582,7 +588,7 @@ jq '.layers[] | select(.parent == "2:49714") | {id, name, visible, propertyRefer
 | Figma 页面 | 离线画板 | 组件定义 |
 | --- | --- | --- |
 | [01 · 设计系统 Bencher Design](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=0-1) | [SVG](boards/bencher-design.svg) | — |
-| [02 · 品牌组件 Brand components](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-2) | [SVG](boards/brand-components.svg) | [3 组](components/brand-components.json) |
+| [02 · 品牌组件 Brand components](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-2) | [SVG](boards/brand-components.svg) | [4 组](components/brand-components.json) |
 | [03 · 字阶 Typography](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=2-10) | [SVG](boards/ant-typography.svg) | [7 组](components/ant-typography.json) |
 | [04 · 阴影 Shadow](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=148-774) | [PNG](boards/shadow.png) | — |
 | [05 · 间距 Spacing](https://www.figma.com/design/j8tBL2I8uq6VtvJNzcNqcl/Bencher---Sub-Systems_Design-System?node-id=162-760) | [PNG](boards/spacing.png) | — |

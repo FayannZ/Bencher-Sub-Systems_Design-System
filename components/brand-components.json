@@ -264,18 +264,18 @@
       "name": "Bencher / Pixel bar",
       "key": "2b3be841505bf7f8b694dd1284aeeee9f300a9bd",
       "type": "COMPONENT",
-      "description": "一级菜单直达页面的唯一主标题左侧使用。固定 12 × 24 px，与标题首行垂直居中，距文字 8 px。明暗主题同色。仅作装饰，不响应交互。",
+      "description": "全局一级页标题的左侧像素竖标。12 × 28 px，顶端距首行上沿 4 px，底端距下沿 8 px。配合 A3 像素投影使用，文字距竖标 8 px。",
       "properties": {},
       "width": 12,
-      "height": 24,
+      "height": 28,
       "defaultLayer": {
         "id": "805:766",
         "name": "Bencher / Pixel bar",
         "type": "COMPONENT",
-        "x": 92,
-        "y": 21,
+        "x": 82,
+        "y": 27,
         "width": 12,
-        "height": 24,
+        "height": 28,
         "style": 11,
         "children": [
           {
@@ -285,7 +285,7 @@
             "x": 0,
             "y": 0,
             "width": 12,
-            "height": 24,
+            "height": 28,
             "style": 12
           },
           {
@@ -293,10 +293,208 @@
             "name": "Base / identity/navy",
             "type": "VECTOR",
             "x": 0,
-            "y": 20,
+            "y": 24,
             "width": 4,
             "height": 4,
             "style": 13
+          }
+        ]
+      }
+    },
+    {
+      "id": "808:830",
+      "name": "Bencher / Pixel page title",
+      "key": "ae3cf2992df2e22229816b534e695bfe83e613d8",
+      "type": "COMPONENT_SET",
+      "description": "全局一级页 H1。选择「标题」变体可同时更换文字和投影。自定义文案须按实际字形重生成底纹。标题文字可编辑，竖标和投影仅作装饰。",
+      "properties": {
+        "标题": {
+          "type": "VARIANT",
+          "defaultValue": "我的题目",
+          "variantOptions": [
+            "我的题目",
+            "领题中心",
+            "项目必修",
+            "复核工作台",
+            "项目",
+            "项目成员权限管理"
+          ]
+        }
+      },
+      "defaultVariantId": "808:764",
+      "variants": [
+        {
+          "id": "808:764",
+          "name": "标题=我的题目",
+          "key": "1e2e2ac03229348860a54613fce3c527b458754f",
+          "values": {
+            "标题": "我的题目"
+          },
+          "width": 132,
+          "height": 40,
+          "description": "",
+          "style": 14
+        },
+        {
+          "id": "808:775",
+          "name": "标题=领题中心",
+          "key": "0b0327a1447335067d843a703a37d5cb9ba5c1c1",
+          "values": {
+            "标题": "领题中心"
+          },
+          "width": 132,
+          "height": 40,
+          "description": "",
+          "style": 14
+        },
+        {
+          "id": "808:786",
+          "name": "标题=项目必修",
+          "key": "6187e728691860f33d40c87b8c663cf7168e6c22",
+          "values": {
+            "标题": "项目必修"
+          },
+          "width": 132,
+          "height": 40,
+          "description": "",
+          "style": 14
+        },
+        {
+          "id": "808:797",
+          "name": "标题=复核工作台",
+          "key": "d78396310a645dc6e3c34a28f1469b41156e8484",
+          "values": {
+            "标题": "复核工作台"
+          },
+          "width": 160,
+          "height": 40,
+          "description": "",
+          "style": 14
+        },
+        {
+          "id": "808:808",
+          "name": "标题=项目",
+          "key": "5273d6ea2f90ba8945a72737e0411adf9cbeb4f4",
+          "values": {
+            "标题": "项目"
+          },
+          "width": 76,
+          "height": 40,
+          "description": "",
+          "style": 14
+        },
+        {
+          "id": "808:819",
+          "name": "标题=项目成员权限管理",
+          "key": "d5733ce6ba7d49646035613caa450652d424b7e2",
+          "values": {
+            "标题": "项目成员权限管理"
+          },
+          "width": 244,
+          "height": 40,
+          "description": "",
+          "style": 14
+        }
+      ],
+      "defaultLayer": {
+        "id": "808:764",
+        "name": "标题=我的题目",
+        "type": "COMPONENT",
+        "x": 14,
+        "y": 16,
+        "width": 132,
+        "height": 40,
+        "style": 14,
+        "children": [
+          {
+            "id": "808:765",
+            "name": "竖标定位",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 40,
+            "style": 15,
+            "children": [
+              {
+                "id": "808:766",
+                "name": "Pixel bar",
+                "type": "INSTANCE",
+                "x": 0,
+                "y": 4,
+                "width": 12,
+                "height": 28,
+                "style": 11,
+                "source": {
+                  "id": "805:766",
+                  "key": "2b3be841505bf7f8b694dd1284aeeee9f300a9bd",
+                  "name": "Bencher / Pixel bar"
+                }
+              }
+            ]
+          },
+          {
+            "id": "808:769",
+            "name": "A3 / 像素投影 · 我的题目",
+            "type": "FRAME",
+            "x": 12,
+            "y": 0,
+            "width": 128,
+            "height": 40,
+            "style": 16,
+            "children": [
+              {
+                "id": "808:770",
+                "name": "identity/blue · 5.7%",
+                "type": "VECTOR",
+                "x": 4,
+                "y": 8,
+                "width": 124,
+                "height": 28,
+                "style": 17
+              },
+              {
+                "id": "808:771",
+                "name": "identity/blue · 10.6%",
+                "type": "VECTOR",
+                "x": 0,
+                "y": 8,
+                "width": 128,
+                "height": 28,
+                "style": 18
+              },
+              {
+                "id": "808:772",
+                "name": "identity/blue · 15.7%",
+                "type": "VECTOR",
+                "x": 4,
+                "y": 8,
+                "width": 124,
+                "height": 28,
+                "style": 19
+              },
+              {
+                "id": "808:773",
+                "name": "identity/blue · 22.6%",
+                "type": "VECTOR",
+                "x": 0,
+                "y": 12,
+                "width": 120,
+                "height": 24,
+                "style": 20
+              }
+            ]
+          },
+          {
+            "id": "808:774",
+            "name": "一级页面主标题",
+            "type": "TEXT",
+            "x": 20,
+            "y": 0,
+            "width": 112,
+            "height": 40,
+            "style": 21,
+            "text": "我的题目"
           }
         ]
       }
@@ -913,7 +1111,7 @@
       "vectorPaths": [
         {
           "windingRule": "NONZERO",
-          "data": "M 0 0 L 8 0 L 8 16 L 4 16 L 4 20 L 0 20 L 0 0 Z M 4 20 L 8 20 L 8 24 L 4 24 L 4 20 Z M 8 16 L 12 16 L 12 20 L 8 20 L 8 16 Z"
+          "data": "M 0 0 L 8 0 L 8 20 L 4 20 L 4 24 L 0 24 L 0 0 Z M 4 24 L 8 24 L 8 28 L 4 28 L 4 24 Z M 8 20 L 12 20 L 12 24 L 8 24 L 8 20 Z"
         }
       ],
       "visible": true
@@ -971,6 +1169,438 @@
           "data": "M 0 0 L 4 0 L 4 4 L 0 4 L 0 0 Z"
         }
       ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 8,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 4,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "ABSOLUTE",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": false,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "visible": true
+    },
+    {
+      "opacity": 0.05700000002980232,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2:74477"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:74477"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 4 0 L 4 4 L 0 4 L 0 0 Z M 24 0 L 28 0 L 28 4 L 24 4 L 24 0 Z M 40 0 L 44 0 L 44 4 L 40 4 L 40 0 Z M 52 0 L 56 0 L 56 4 L 52 4 L 52 0 Z M 48 4 L 52 4 L 52 8 L 48 8 L 48 4 Z M 64 4 L 68 4 L 68 8 L 64 8 L 64 4 Z M 120 4 L 124 4 L 124 8 L 120 8 L 120 4 Z M 64 8 L 68 8 L 68 12 L 64 12 L 64 8 Z M 56 12 L 60 12 L 60 16 L 56 16 L 56 12 Z M 64 12 L 68 12 L 68 16 L 64 16 L 64 12 Z M 4 16 L 8 16 L 8 20 L 4 20 L 4 16 Z M 20 20 L 24 20 L 24 24 L 20 24 L 20 20 Z M 52 20 L 56 20 L 56 24 L 52 24 L 52 20 Z M 64 20 L 68 20 L 68 24 L 64 24 L 64 20 Z M 100 20 L 112 20 L 112 24 L 100 24 L 100 20 Z M 4 24 L 12 24 L 12 28 L 4 28 L 4 24 Z M 120 24 L 124 24 L 124 28 L 120 28 L 120 24 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 0.10599999874830246,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2:74477"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:74477"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 8 0 L 12 0 L 12 4 L 8 4 L 8 0 Z M 12 4 L 16 4 L 16 8 L 12 8 L 12 4 Z M 24 4 L 28 4 L 28 8 L 24 8 L 24 4 Z M 36 4 L 40 4 L 40 8 L 36 8 L 36 4 Z M 48 4 L 52 4 L 52 8 L 48 8 L 48 4 Z M 120 4 L 124 4 L 124 8 L 120 8 L 120 4 Z M 12 8 L 16 8 L 16 12 L 12 12 L 12 8 Z M 36 8 L 40 8 L 40 12 L 36 12 L 36 8 Z M 104 8 L 116 8 L 116 12 L 104 12 L 104 8 Z M 120 8 L 124 8 L 124 12 L 120 12 L 120 8 Z M 12 12 L 16 12 L 16 16 L 12 16 L 12 12 Z M 24 12 L 28 12 L 28 16 L 24 16 L 24 12 Z M 36 12 L 40 12 L 40 16 L 36 16 L 36 12 Z M 56 12 L 60 12 L 60 16 L 56 16 L 56 12 Z M 120 12 L 124 12 L 124 16 L 120 16 L 120 12 Z M 0 16 L 4 16 L 4 20 L 0 20 L 0 16 Z M 12 16 L 16 16 L 16 20 L 12 20 L 12 16 Z M 60 16 L 64 16 L 64 20 L 60 20 L 60 16 Z M 68 16 L 72 16 L 72 20 L 68 20 L 68 16 Z M 120 16 L 124 16 L 124 20 L 120 20 L 120 16 Z M 8 20 L 16 20 L 16 24 L 8 24 L 8 20 Z M 32 20 L 40 20 L 40 24 L 32 24 L 32 20 Z M 60 20 L 64 20 L 64 24 L 60 24 L 60 20 Z M 120 20 L 128 20 L 128 24 L 120 24 L 120 20 Z M 4 24 L 8 24 L 8 28 L 4 28 L 4 24 Z M 28 24 L 32 24 L 32 28 L 28 28 L 28 24 Z M 56 24 L 60 24 L 60 28 L 56 28 L 56 24 Z M 64 24 L 68 24 L 68 28 L 64 28 L 64 24 Z M 120 24 L 124 24 L 124 28 L 120 28 L 120 24 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 0.15700000524520874,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2:74477"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:74477"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 120 0 L 124 0 L 124 4 L 120 4 L 120 0 Z M 24 4 L 28 4 L 28 8 L 24 8 L 24 4 Z M 40 4 L 44 4 L 44 8 L 40 8 L 40 4 Z M 52 4 L 56 4 L 56 8 L 52 8 L 52 4 Z M 76 4 L 84 4 L 84 8 L 76 8 L 76 4 Z M 88 4 L 92 4 L 92 8 L 88 8 L 88 4 Z M 96 4 L 100 4 L 100 8 L 96 8 L 96 4 Z M 104 4 L 112 4 L 112 8 L 104 8 L 104 4 Z M 12 8 L 24 8 L 24 12 L 12 12 L 12 8 Z M 28 8 L 32 8 L 32 12 L 28 12 L 28 8 Z M 36 8 L 40 8 L 40 12 L 36 12 L 36 8 Z M 48 8 L 64 8 L 64 12 L 48 12 L 48 8 Z M 76 8 L 80 8 L 80 12 L 76 12 L 76 8 Z M 88 8 L 92 8 L 92 12 L 88 12 L 88 8 Z M 96 8 L 100 8 L 100 12 L 96 12 L 96 8 Z M 112 8 L 116 8 L 116 12 L 112 12 L 112 8 Z M 12 12 L 20 12 L 20 16 L 12 16 L 12 12 Z M 28 12 L 32 12 L 32 16 L 28 16 L 28 12 Z M 36 12 L 44 12 L 44 16 L 36 16 L 36 12 Z M 48 12 L 52 12 L 52 16 L 48 16 L 48 12 Z M 60 12 L 64 12 L 64 16 L 60 16 L 60 12 Z M 68 12 L 92 12 L 92 16 L 68 16 L 68 12 Z M 96 12 L 116 12 L 116 16 L 96 16 L 96 12 Z M 12 16 L 16 16 L 16 20 L 12 20 L 12 16 Z M 20 16 L 24 16 L 24 20 L 20 20 L 20 16 Z M 36 16 L 44 16 L 44 20 L 36 20 L 36 16 Z M 60 16 L 64 16 L 64 20 L 60 20 L 60 16 Z M 68 16 L 72 16 L 72 20 L 68 20 L 68 16 Z M 76 16 L 92 16 L 92 20 L 76 20 L 76 16 Z M 96 16 L 112 16 L 112 20 L 96 20 L 96 16 Z M 0 20 L 4 20 L 4 24 L 0 24 L 0 20 Z M 12 20 L 20 20 L 20 24 L 12 24 L 12 20 Z M 36 20 L 44 20 L 44 24 L 36 24 L 36 20 Z M 60 20 L 64 20 L 64 24 L 60 24 L 60 20 Z M 68 20 L 72 20 L 72 24 L 68 24 L 68 20 Z M 76 20 L 80 20 L 80 24 L 76 24 L 76 20 Z M 84 20 L 92 20 L 92 24 L 84 24 L 84 20 Z M 96 20 L 100 20 L 100 24 L 96 24 L 96 20 Z M 112 20 L 116 20 L 116 24 L 112 24 L 112 20 Z M 12 24 L 24 24 L 24 28 L 12 28 L 12 24 Z M 32 24 L 44 24 L 44 28 L 32 28 L 32 24 Z M 56 24 L 60 24 L 60 28 L 56 28 L 56 24 Z M 64 24 L 72 24 L 72 28 L 64 28 L 64 24 Z M 76 24 L 92 24 L 92 28 L 76 28 L 76 24 Z M 96 24 L 100 24 L 100 28 L 96 28 L 96 24 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 0.22599999606609344,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2:74477"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:74477"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 16 0 L 24 0 L 24 4 L 16 4 L 16 0 Z M 32 0 L 36 0 L 36 4 L 32 4 L 32 0 Z M 72 0 L 80 0 L 80 4 L 72 4 L 72 0 Z M 88 0 L 92 0 L 92 4 L 88 4 L 88 0 Z M 104 0 L 108 0 L 108 4 L 104 4 L 104 0 Z M 116 0 L 120 0 L 120 4 L 116 4 L 116 0 Z M 28 4 L 32 4 L 32 8 L 28 8 L 28 4 Z M 44 4 L 52 4 L 52 8 L 44 8 L 44 4 Z M 72 4 L 80 4 L 80 8 L 72 8 L 72 4 Z M 84 4 L 92 4 L 92 8 L 84 8 L 84 4 Z M 28 8 L 32 8 L 32 12 L 28 12 L 28 8 Z M 48 8 L 52 8 L 52 12 L 48 12 L 48 8 Z M 20 12 L 24 12 L 24 16 L 20 16 L 20 12 Z M 28 12 L 36 12 L 36 16 L 28 16 L 28 12 Z M 48 12 L 52 12 L 52 16 L 48 16 L 48 12 Z M 56 12 L 60 12 L 60 16 L 56 16 L 56 12 Z M 76 12 L 80 12 L 80 16 L 76 16 L 76 12 Z M 116 12 L 120 12 L 120 16 L 116 16 L 116 12 Z M 0 16 L 4 16 L 4 20 L 0 20 L 0 16 Z M 28 16 L 32 16 L 32 20 L 28 20 L 28 16 Z M 48 16 L 52 16 L 52 20 L 48 20 L 48 16 Z M 76 16 L 80 16 L 80 20 L 76 20 L 76 16 Z M 84 16 L 88 16 L 88 20 L 84 20 L 84 16 Z M 32 20 L 36 20 L 36 24 L 32 24 L 32 20 Z M 48 20 L 52 20 L 52 24 L 48 24 L 48 20 Z M 76 20 L 80 20 L 80 24 L 76 24 L 76 20 Z M 104 20 L 120 20 L 120 24 L 104 24 L 104 20 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 0.8799999952316284,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "boundVariables": {
+        "fontSize": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:777"
+          }
+        ],
+        "fontFamily": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:240:124989"
+          }
+        ],
+        "lineHeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:778"
+          }
+        ],
+        "fontWeight": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:369:784"
+          }
+        ]
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "textTruncation": "DISABLED",
+      "paragraphIndent": 0,
+      "paragraphSpacing": 0,
       "visible": true
     }
   ]

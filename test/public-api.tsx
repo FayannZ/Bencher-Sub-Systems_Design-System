@@ -1,5 +1,5 @@
 import { createRef } from "react";
-import { PixelBar, type PixelBarProps } from "@bencher/design-system";
+import { PixelBar, PixelPageTitle, type PixelBarProps, type PixelPageTitleProps } from "@bencher/design-system";
 import { PlusIcon, HeartDuotoneIcon, HeartSolidIcon, type NamedIconProps } from "@bencher/design-system/icons";
 import { ContentEmptyImage, contentEmptyImageSize, type ContentEmptyImageSize } from "@bencher/design-system";
 import { ConfigProvider, Empty, EmptyImage, ClosedJobImage, closedJobImageSizes, emptyImages, Form, Input, Modal,
@@ -7,6 +7,11 @@ import { ConfigProvider, Empty, EmptyImage, ClosedJobImage, closedJobImageSizes,
 import { Button, Col, DataTable, PageLayout, Row, type DataTableColumns } from "@bencher/design-system";
 import { bencherTheme, bencherDarkTheme, bencherSpacing, type BencherSpacing } from "@bencher/design-system/theme";
 import "@bencher/design-system/styles.css";
+
+const page: PixelPageTitleProps = { children: "我的题目" };
+export const heading = <PixelPageTitle ref={createRef<HTMLHeadingElement>()} {...page} />;
+// @ts-expect-error Actions belong outside of the title.
+export const interactiveTitle = <PixelPageTitle><Button>Action</Button></PixelPageTitle>;
 
 const marker: PixelBarProps = { className: "title-marker" };
 export const pageTitle = <h1><PixelBar {...marker} ref={createRef<HTMLImageElement>()} />我的题目</h1>;

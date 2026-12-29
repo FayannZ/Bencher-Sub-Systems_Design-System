@@ -19,6 +19,7 @@ export type { LoadingImageProps, LoadingImageSize } from "./LoadingImage.js";
 export { loadingImageSizes } from "./generated/loading-image.js";
 export { Icon } from "./Icon.js";
 export type { IconName, IconProps } from "./Icon.js";
+export { PixelPageTitle, type PixelPageTitleProps } from "./PixelPageTitle.js";
 export { HeroGridTile, PixelArrow, PixelBar } from "./Brand.js";
 export type { HeroGridTileProps, PixelArrowProps, PixelBarProps } from "./Brand.js";
 export { EmptyImage, ClosedJobImage, emptyImages, closedJobImageSizes } from "./EmptyImage.js";
