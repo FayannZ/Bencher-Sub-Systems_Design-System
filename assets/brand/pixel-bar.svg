@@ -1,11 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="4" fill="#1769FF">
-  <rect x="-16" width="80%" height="4"/>
-  <g transform="translate(-12)">
-    <rect x="80%" width="4" height="4" fill="white"/>
-    <rect x="80%" width="4" height="4" opacity=".531"/>
+  <style>
+    #compact { display: none }
+    @media (max-width: 48px) {
+      #regular { display: none }
+      #compact { display: inline }
+    }
+  </style>
+  <defs>
+    <g id="tail">
+      <rect width="4" height="4" fill="white"/>
+      <rect width="4" height="4" opacity=".531"/>
+      <rect x="8" width="4" height="4" fill="white"/>
+      <rect x="8" width="4" height="4" opacity=".2025"/>
+    </g>
+  </defs>
+  <g id="regular">
+    <rect x="-16" width="50%" height="4"/>
+    <use href="#tail" x="50%" transform="translate(-12)"/>
   </g>
-  <g transform="translate(-4)">
-    <rect x="80%" width="4" height="4" fill="white"/>
-    <rect x="80%" width="4" height="4" opacity=".2025"/>
-  </g>
+  <svg id="compact" width="50%" height="4" viewBox="0 0 24 4" preserveAspectRatio="none">
+    <rect width="8" height="4"/>
+    <use href="#tail" x="12"/>
+  </svg>
 </svg>

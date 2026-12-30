@@ -62,7 +62,7 @@ details select, details input { width: 100%; margin: 8px 0 }
       <nav aria-label="替换为示例标题"><button>项目</button><button>我的题目</button><button>复核工作台</button></nav>
       <label for="width">文字区最大宽度（px）</label>
       <input id="width" type="number" min="28" max="5600" placeholder="按文字自然宽度">
-      <p>短线宽度为最长行的 80%，位于末行下方。可按回车指定换行位置。</p>
+      <p>短线宽度为最长行的 50%，位于末行下方。可按回车指定换行位置。</p>
       <div role="status" id="status">正在检查字体…</div>
       <details>
         <summary>选择本机字体</summary>
@@ -175,7 +175,7 @@ async function refresh() {
   box.style.height = title.offsetHeight * zoom + "px";
   title.style.transform = "scale(" + zoom + ")";
   const widthPx = title.querySelector("img").getBoundingClientRect().width / zoom;
-  id("size").textContent = Number((widthPx * .8).toFixed(2)) + " × 4 px";
+  id("size").textContent = Number((widthPx * .5).toFixed(2)) + " × 4 px";
   id("art").style.width = widthPx + "px";
   setMessage(missing.length ? "当前为近似预览。未能加载 " + missing.map(key => families[key]).join("、") +
     "。请选取对应字体。" : "当前字体已加载。", !!missing.length);

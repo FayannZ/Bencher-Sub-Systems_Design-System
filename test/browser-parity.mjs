@@ -169,12 +169,13 @@ try {
       const owner = variant.id;
       const marker = brandPage.layers.find(l => l.parent === owner && l.source?.id === "805:766");
       const group = brandPage.layers.find(l => l.parent === marker.id);
-      assert.equal(group.width, Math.fround(variant.width * .8));
+      // Figma exports fractional grid tracks at float32 precision.
+      assert.ok(Math.abs(group.width - variant.width / 2) <= variant.width / 2 * 2 ** -23, marker.id);
       // Check pixel centres away from fractional vector edges. The two
       // square cells and their gaps must stay fixed as the rule grows.
       for (let i = 0; i < variant.width * 4; i++) {
         const x = i % variant.width;
-        const end = group.width;
+        const end = variant.width / 2;
         if ([end - 16, end - 12, end - 8, end - 4, end].some(edge => x < edge && x + 1 > edge)) continue;
         const expected = x < end - 16 ? [23, 105, 255, 255]
           : x >= end - 12 && x < end - 8 ? [132, 175, 255, 255]
@@ -182,6 +183,23 @@ try {
         const rgba = heading.pixels.slice(i * 4, i * 4 + 4);
         assert.ok(rgba.every((v, c) => Math.abs(v - expected[c]) <= (c === 3 ? 0 : 1)), variant.id + " pixel " + i + " " + rgba);
       }
+    }
+    // Under 48px of text, each tail pair and the stem share one third
+    // of the painted half. At and above the breakpoint each pair caps at 8px.
+    const stripes = await page.locator("#titles h1 img").first().evaluate(image =>
+      [12, 24, 36, 48, 60].map(width => {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        const ctx = canvas.getContext("2d");
+        ctx.drawImage(image, 0, 0, width, 4);
+        return Array.from(ctx.getImageData(0, 1, width, 1).data).filter((_, i) => i % 4 === 3);
+      }));
+    for (const alpha of stripes) {
+      const end = alpha.length / 2;
+      const unit = Math.min(4, end / 6);
+      assert.deepEqual(alpha, alpha.map((_, x) =>
+        x < end - 4 * unit || (x >= end - 3 * unit && x < end - 2 * unit) ||
+        (x >= end - unit && x < end) ? 255 : 0), "pixel bar at " + alpha.length + "px");
     }
     const wrap = page.locator("#titles h1").nth(6);
     for (const [available, longest] of [[125, 112], [250, 224], [112, 112]]) {

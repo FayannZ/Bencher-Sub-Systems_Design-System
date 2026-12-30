@@ -39,12 +39,14 @@ test("server markup contains one semantic heading and one decorative underline, 
 test("the Figma marker has two separated blue tail cells backed by opaque white", () => {
   const [group] = children("805:766");
   const [line, first, second] = children(group.id);
-  assert.equal(group.width, 80);
+  assert.equal(group.width, 50);
   const blue = "VariableID:2:74477";
-  assert.deepEqual([line.transform[0][2], line.width, line.height], [0, 64, 4]);
+  assert.deepEqual([line.transform[0][2], line.width, line.height], [0, 34, 4]);
   assert.equal(styles[line.style].boundVariables.fills[0].id, blue);
-  for (const [cell, x, opacity] of [[first, 68, .531], [second, 76, .2025]]) {
-    assert.deepEqual([cell.transform[0][2], cell.width, cell.height], [x, 4, 4]);
+  for (const [pair, x, opacity] of [[first, 34, .531], [second, 42, .2025]]) {
+    assert.deepEqual([pair.transform[0][2], pair.width, pair.height], [x, 8, 4]);
+    const [cell] = children(pair.id);
+    assert.deepEqual([cell.transform[0][2], cell.width, cell.height], [4, 4, 4]);
     const bg = styles[cell.style].fills[0];
     assert.deepEqual(bg.color, { r: 1, g: 1, b: 1 });
     assert.equal(bg.opacity, 1);

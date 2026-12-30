@@ -3,7 +3,7 @@ import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { forwardRef, useLayoutEffect, useRef } from "react";
 import { PixelBar } from "./Brand.js";
 import { dataRuns } from "./Typography.js";
-// The Figma grid is 80fr / 20fr. Its container follows the longest rendered
+// The Figma grid is 50fr / 50fr. Its container follows the longest rendered
 // line, which may be shorter than the available width after a line break.
 function measureTitle(text) {
     const range = text.ownerDocument.createRange();
