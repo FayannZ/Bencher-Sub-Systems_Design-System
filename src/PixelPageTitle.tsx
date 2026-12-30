@@ -1,142 +1,47 @@
 "use client";
 
-import { forwardRef, useEffect, useRef, type ComponentPropsWithoutRef } from "react";
+import { forwardRef, useLayoutEffect, useRef, type ComponentPropsWithoutRef } from "react";
 import { PixelBar } from "./Brand.js";
 import { dataRuns } from "./Typography.js";
 
-const cell = 4;
-const lineHeight = 40;
-const scale = 3;
-const sample = cell * scale;
-const alpha = [0, .078, .145, .215, .31].map(value => +(value * .73).toFixed(3));
-
-// The mask contains rows 1–7 of one line, at 3x resolution. Leave two cells
-// before the text, then shift the sampled glyphs one cell right and down.
-export function shadowRows(mask: ImageData, first: boolean, last: boolean) {
-  const rows = [];
-  for (let y = 0; y < 7; y++) {
-    const row = [0, 0, 0];
-    for (let x = 0; x < mask.width; x += sample) {
-      let sum = 0;
-      for (let dy = 0; dy < sample; dy++) {
-        const start = ((y * sample + dy) * mask.width + x) * 4 + 3;
-        for (let dx = 0; dx < sample; dx++) sum += mask.data[start + dx * 4];
-      }
-      const coverage = sum / (255 * sample * sample);
-      row.push(coverage > .74 ? 4 : coverage > .41 ? 3 : coverage > .2 ? 2 : coverage > .094 ? 1 : 0);
-    }
-    if (last) row.push([3, 1, 0, 0, 0, 2, 1][y]);
-    rows.push(row);
-  }
-  if (first) {
-    rows[0].splice(0, 3, 0, 1, 2);
-    rows[4].splice(0, 3, 2, 0, 1);
-    rows[5].splice(0, 3, 4, 3, 2);
-    rows[6].splice(0, 3, 0, 2, 1);
-  }
-  return rows;
-}
-
-interface Run { text: string; font: string; x: number }
-interface Line { runs: Run[]; width: number }
-
-// Read browser line breaks, including those inside a CJK run. Keep each
-// contiguous text fragment together so that the canvas preserves kerning.
-function measureLines(text: HTMLElement) {
-  const doc = text.ownerDocument;
-  const bounds = text.getBoundingClientRect();
-  const walker = doc.createTreeWalker(text, NodeFilter.SHOW_TEXT);
-  const range = doc.createRange();
-  const lines: Line[] = [];
-  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-    const style = getComputedStyle(node.parentElement!);
-    const font = [style.fontWeight, style.fontSize, style.fontFamily].join(" ");
-    let offset = 0;
-    let run: Run | undefined;
-    let previous = -1;
-    for (const char of node.textContent!) {
-      range.setStart(node, offset);
-      offset += char.length;
-      range.setEnd(node, offset);
-      const box = range.getBoundingClientRect();
-      if (!box.width) continue;
-      const index = Math.floor((box.top + box.height / 2 - bounds.top) / lineHeight);
-      const line = lines[index] ??= { width: 0, runs: [] };
-      if (previous !== index || !run) {
-        run = { font, text: "", x: box.left - bounds.left };
-        line.runs.push(run);
-        previous = index;
-      }
-      run.text += char;
-      line.width = Math.max(line.width, box.right - bounds.left);
-    }
-  }
-  return lines;
-}
-
-function paintShadow(text: HTMLElement, canvas: HTMLCanvasElement) {
-  const lines = measureLines(text);
-  const pixels = canvas.getContext("2d");
-  const scratch = text.ownerDocument.createElement("canvas");
-  const mask = scratch.getContext("2d", { willReadFrequently: true });
-  if (!pixels || !mask) return;
-
-  canvas.width = text.offsetWidth + 4 * cell;
-  canvas.height = lines.length * lineHeight;
-  pixels.fillStyle = getComputedStyle(text).getPropertyValue("--bencher-identity-blue").trim() || "#1769FF";
-  scratch.height = lineHeight * scale;
-  lines.forEach(({ runs, width }, index) => {
-    // Whole cells only. Even proportional text cannot push the tail more
-    // than 8px into the gap before the adjacent action.
-    const columns = Math.floor(width / cell);
-    if (!columns) return;
-    scratch.width = columns * sample;
-    mask.scale(scale, scale);
-    for (const run of runs) {
-      mask.font = run.font;
-      mask.fillText(run.text, run.x, 30.2);
-    }
-    const image = mask.getImageData(0, sample, scratch.width, 7 * sample);
-    const rows = shadowRows(image, index === 0, index === lines.length - 1);
-    rows.forEach((row, y) => row.forEach((level, x) => {
-      if (!level) return;
-      pixels.globalAlpha = alpha[level];
-      pixels.fillRect(x * cell, index * lineHeight + (y + 2) * cell, cell, cell);
-    }));
-  });
+// The Figma grid is 80fr / 20fr. Its container follows the longest rendered
+// line, which may be shorter than the available width after a line break.
+function measureTitle(text: HTMLElement) {
+  const range = text.ownerDocument.createRange();
+  range.selectNodeContents(text);
+  const width = range.getBoundingClientRect().width;
+  const box = text.getBoundingClientRect().width;
+  const ratio = box ? Math.min(1, width / box) : 1;
+  text.parentElement!.style.setProperty("--bencher-title-measure", ratio * 100 + "%");
 }
 
 export interface PixelPageTitleProps extends Pick<ComponentPropsWithoutRef<"h1">, "className" | "id" | "lang"> {
   children: string;
 }
 
-/** A single semantic heading. The decorative canvas never contains the readable copy. */
+/** One semantic heading and one decorative underline below the final line. */
 export const PixelPageTitle = forwardRef<HTMLHeadingElement, PixelPageTitleProps>(function PixelPageTitle(
   { children, id, lang, className }, ref,
 ) {
   const copy = useRef<HTMLSpanElement>(null);
-  const shadow = useRef<HTMLCanvasElement>(null);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const text = copy.current!;
-    const canvas = shadow.current!;
-    const fonts = text.ownerDocument.fonts;
-    const redraw = () => paintShadow(text, canvas);
-    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(redraw);
+    const measure = () => measureTitle(text);
+    measure();
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(measure);
     observer?.observe(text);
-    if (!observer) window.addEventListener("resize", redraw);
-    fonts?.addEventListener("loadingdone", redraw);
-    redraw();
+    if (!observer) window.addEventListener("resize", measure);
+    text.ownerDocument.fonts?.addEventListener("loadingdone", measure);
     return () => {
       observer?.disconnect();
-      if (!observer) window.removeEventListener("resize", redraw);
-      fonts?.removeEventListener("loadingdone", redraw);
+      if (!observer) window.removeEventListener("resize", measure);
+      text.ownerDocument.fonts?.removeEventListener("loadingdone", measure);
     };
   }, [children, lang, className]);
 
   return <h1 id={id} ref={ref} lang={lang}
     className={["bencher-pixel-page-title", "bencher-heading-h1-latin", className].filter(Boolean).join(" ")}>
-    <PixelBar />
-    <canvas aria-hidden="true" ref={shadow} width={0} height={0} />
     <span ref={copy}>{dataRuns(children)}</span>
+    <PixelBar />
   </h1>;
 });

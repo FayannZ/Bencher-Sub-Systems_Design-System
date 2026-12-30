@@ -14,7 +14,7 @@ export const heading = <PixelPageTitle ref={createRef<HTMLHeadingElement>()} {..
 export const interactiveTitle = <PixelPageTitle><Button>Action</Button></PixelPageTitle>;
 
 const marker: PixelBarProps = { className: "title-marker" };
-export const pageTitle = <h1><PixelBar {...marker} ref={createRef<HTMLImageElement>()} />我的题目</h1>;
+export const pageTitle = <PixelBar {...marker} ref={createRef<HTMLImageElement>()} />;
 // @ts-expect-error The title marker has a fixed size.
 export const resizedMarker = <PixelBar width={16} />;
 // @ts-expect-error The title marker is decorative.

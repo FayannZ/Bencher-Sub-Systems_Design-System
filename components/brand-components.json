@@ -264,39 +264,85 @@
       "name": "Bencher / Pixel bar",
       "key": "2b3be841505bf7f8b694dd1284aeeee9f300a9bd",
       "type": "COMPONENT",
-      "description": "全局一级页面标题左侧的像素竖标。尺寸 12 × 32 px，在首行 40 px 行高中上下各留 4 px，底边与 A3 首行像素投影齐平。距文字 8 px。",
+      "description": "一级页面标题下方的像素短线。组件宽度跟随标题文字，首列为可见短线，次列留空。网格列宽默认 80fr 和 20fr，控制所有实例的短线比例。线高 4 px，两个尾格和两处间隔各宽 4 px。",
       "properties": {},
-      "width": 12,
-      "height": 32,
+      "width": 100,
+      "height": 4,
       "defaultLayer": {
         "id": "805:766",
         "name": "Bencher / Pixel bar",
         "type": "COMPONENT",
-        "x": 82,
-        "y": 25,
-        "width": 12,
-        "height": 32,
+        "x": 30,
+        "y": 39,
+        "width": 100,
+        "height": 4,
         "style": 11,
         "children": [
           {
-            "id": "805:768",
-            "name": "Stem / identity/blue",
-            "type": "VECTOR",
+            "id": "903:182923",
+            "name": "像素短线 · 实线与尾格",
+            "type": "FRAME",
             "x": 0,
             "y": 0,
-            "width": 12,
-            "height": 32,
-            "style": 12
-          },
-          {
-            "id": "805:769",
-            "name": "Base / identity/navy",
-            "type": "VECTOR",
-            "x": 0,
-            "y": 28,
-            "width": 4,
+            "width": 80,
             "height": 4,
-            "style": 13
+            "style": 12,
+            "children": [
+              {
+                "id": "805:768",
+                "name": "短线 / identity/blue",
+                "type": "VECTOR",
+                "x": 0,
+                "y": 0,
+                "width": 64,
+                "height": 4,
+                "style": 13
+              },
+              {
+                "id": "888:791",
+                "name": "尾格 1 / 浅蓝",
+                "type": "FRAME",
+                "x": 68,
+                "y": 0,
+                "width": 4,
+                "height": 4,
+                "style": 14,
+                "children": [
+                  {
+                    "id": "805:769",
+                    "name": "品牌蓝 / 53%",
+                    "type": "VECTOR",
+                    "x": 0,
+                    "y": 0,
+                    "width": 4,
+                    "height": 4,
+                    "style": 15
+                  }
+                ]
+              },
+              {
+                "id": "888:792",
+                "name": "尾格 2 / 浅蓝",
+                "type": "FRAME",
+                "x": 76,
+                "y": 0,
+                "width": 4,
+                "height": 4,
+                "style": 14,
+                "children": [
+                  {
+                    "id": "886:794",
+                    "name": "品牌蓝 / 20%",
+                    "type": "VECTOR",
+                    "x": 0,
+                    "y": 0,
+                    "width": 4,
+                    "height": 4,
+                    "style": 16
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -306,7 +352,7 @@
       "name": "Bencher / Pixel page title",
       "key": "ae3cf2992df2e22229816b534e695bfe83e613d8",
       "type": "COMPONENT_SET",
-      "description": "全局一级页 H1。选择「标题」变体可同时更换文字和投影。自定义文案须按实际字形重生成底纹。标题文字可编辑，竖标和投影仅作装饰。",
+      "description": "全局一级页面主标题。切换「标题」预设或直接编辑文案。短线与文字左缘对齐，总长为文字排版宽度的 80%，包含尾格和间隔。多行取最宽一行，短线仅在末行下方出现，距字底约 8 px。",
       "properties": {
         "标题": {
           "type": "VARIANT",
@@ -330,10 +376,10 @@
           "values": {
             "标题": "我的题目"
           },
-          "width": 132,
-          "height": 40,
+          "width": 112,
+          "height": 46,
           "description": "",
-          "style": 14
+          "style": 17
         },
         {
           "id": "808:775",
@@ -342,10 +388,10 @@
           "values": {
             "标题": "领题中心"
           },
-          "width": 132,
-          "height": 40,
+          "width": 112,
+          "height": 46,
           "description": "",
-          "style": 14
+          "style": 17
         },
         {
           "id": "808:786",
@@ -354,10 +400,10 @@
           "values": {
             "标题": "项目必修"
           },
-          "width": 132,
-          "height": 40,
+          "width": 112,
+          "height": 46,
           "description": "",
-          "style": 14
+          "style": 17
         },
         {
           "id": "808:797",
@@ -366,10 +412,10 @@
           "values": {
             "标题": "复核工作台"
           },
-          "width": 160,
-          "height": 40,
+          "width": 140,
+          "height": 46,
           "description": "",
-          "style": 14
+          "style": 17
         },
         {
           "id": "808:808",
@@ -378,10 +424,10 @@
           "values": {
             "标题": "项目"
           },
-          "width": 76,
-          "height": 40,
+          "width": 56,
+          "height": 46,
           "description": "",
-          "style": 14
+          "style": 17
         },
         {
           "id": "808:819",
@@ -390,10 +436,10 @@
           "values": {
             "标题": "项目成员权限管理"
           },
-          "width": 244,
-          "height": 40,
+          "width": 224,
+          "height": 46,
           "description": "",
-          "style": 14
+          "style": 17
         }
       ],
       "defaultLayer": {
@@ -402,99 +448,35 @@
         "type": "COMPONENT",
         "x": 14,
         "y": 16,
-        "width": 132,
-        "height": 40,
-        "style": 14,
+        "width": 112,
+        "height": 46,
+        "style": 17,
         "children": [
-          {
-            "id": "808:765",
-            "name": "竖标定位",
-            "type": "FRAME",
-            "x": 0,
-            "y": 0,
-            "width": 12,
-            "height": 40,
-            "style": 15,
-            "children": [
-              {
-                "id": "808:766",
-                "name": "Pixel bar",
-                "type": "INSTANCE",
-                "x": 0,
-                "y": 4,
-                "width": 12,
-                "height": 32,
-                "style": 11,
-                "source": {
-                  "id": "805:766",
-                  "key": "2b3be841505bf7f8b694dd1284aeeee9f300a9bd",
-                  "name": "Bencher / Pixel bar"
-                }
-              }
-            ]
-          },
-          {
-            "id": "808:769",
-            "name": "A3 / 像素投影 · 我的题目",
-            "type": "FRAME",
-            "x": 12,
-            "y": 0,
-            "width": 128,
-            "height": 40,
-            "style": 16,
-            "children": [
-              {
-                "id": "808:770",
-                "name": "identity/blue · 5.7%",
-                "type": "VECTOR",
-                "x": 4,
-                "y": 8,
-                "width": 124,
-                "height": 28,
-                "style": 17
-              },
-              {
-                "id": "808:771",
-                "name": "identity/blue · 10.6%",
-                "type": "VECTOR",
-                "x": 0,
-                "y": 8,
-                "width": 128,
-                "height": 28,
-                "style": 18
-              },
-              {
-                "id": "808:772",
-                "name": "identity/blue · 15.7%",
-                "type": "VECTOR",
-                "x": 4,
-                "y": 8,
-                "width": 124,
-                "height": 28,
-                "style": 19
-              },
-              {
-                "id": "808:773",
-                "name": "identity/blue · 22.6%",
-                "type": "VECTOR",
-                "x": 0,
-                "y": 12,
-                "width": 120,
-                "height": 24,
-                "style": 20
-              }
-            ]
-          },
           {
             "id": "808:774",
             "name": "一级页面主标题",
             "type": "TEXT",
-            "x": 20,
+            "x": 0,
             "y": 0,
             "width": 112,
             "height": 40,
-            "style": 21,
+            "style": 18,
             "text": "我的题目"
+          },
+          {
+            "id": "808:766",
+            "name": "像素短线",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 42,
+            "width": 112,
+            "height": 4,
+            "style": 19,
+            "source": {
+              "id": "805:766",
+              "key": "2b3be841505bf7f8b694dd1284aeeee9f300a9bd",
+              "name": "Bencher / Pixel bar"
+            }
           }
         ]
       }
@@ -1027,14 +1009,14 @@
         "horizontal": "MIN",
         "vertical": "MIN"
       },
-      "layoutMode": "NONE",
+      "layoutMode": "GRID",
       "layoutWrap": "NO_WRAP",
       "layoutPositioning": "AUTO",
       "layoutAlign": "INHERIT",
       "layoutGrow": 0,
       "layoutSizingHorizontal": "FIXED",
       "layoutSizingVertical": "FIXED",
-      "primaryAxisSizingMode": "AUTO",
+      "primaryAxisSizingMode": "FIXED",
       "counterAxisSizingMode": "FIXED",
       "primaryAxisAlignItems": "MIN",
       "counterAxisAlignItems": "MIN",
@@ -1059,6 +1041,66 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0,
+      "visible": true,
+      "gridColumnSizes": [
+        {
+          "type": "FLEX",
+          "value": 80
+        },
+        {
+          "type": "FLEX",
+          "value": 20
+        }
+      ]
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 1,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "CENTER",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 4,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
+      "boundVariables": {
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:765"
+        }
+      },
       "visible": true
     },
     {
@@ -1072,8 +1114,8 @@
       },
       "layoutPositioning": "AUTO",
       "layoutAlign": "INHERIT",
-      "layoutGrow": 0,
-      "layoutSizingHorizontal": "FIXED",
+      "layoutGrow": 1,
+      "layoutSizingHorizontal": "FILL",
       "layoutSizingVertical": "FIXED",
       "fills": [
         {
@@ -1111,62 +1153,7 @@
       "vectorPaths": [
         {
           "windingRule": "NONZERO",
-          "data": "M 0 0 L 8 0 L 8 24 L 4 24 L 4 28 L 0 28 L 0 0 Z M 4 28 L 8 28 L 8 32 L 4 32 L 4 28 Z M 8 24 L 12 24 L 12 28 L 8 28 L 8 24 Z"
-        }
-      ],
-      "visible": true
-    },
-    {
-      "opacity": 1,
-      "blendMode": "PASS_THROUGH",
-      "isMask": false,
-      "maskType": "ALPHA",
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "layoutPositioning": "AUTO",
-      "layoutAlign": "INHERIT",
-      "layoutGrow": 0,
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": true,
-          "opacity": 1,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 0.08235294371843338,
-            "g": 0.22745098173618317,
-            "b": 0.47058823704719543
-          },
-          "boundVariables": {
-            "color": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:2:74478"
-            }
-          }
-        }
-      ],
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "strokeCap": "NONE",
-      "strokeJoin": "MITER",
-      "cornerRadius": 0,
-      "cornerSmoothing": 0,
-      "boundVariables": {
-        "fills": [
-          {
-            "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2:74478"
-          }
-        ]
-      },
-      "vectorPaths": [
-        {
-          "windingRule": "NONZERO",
-          "data": "M 0 0 L 4 0 L 4 4 L 0 4 L 0 0 Z"
+          "data": "M 0 0 L 64 0 L 64 4 L 0 4 L 0 0 Z"
         }
       ],
       "visible": true
@@ -1197,8 +1184,27 @@
       "paddingBottom": 0,
       "paddingLeft": 0,
       "paddingRight": 0,
-      "itemSpacing": 8,
+      "itemSpacing": 0,
       "counterAxisSpacing": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:324:811"
+            }
+          }
+        }
+      ],
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
       "strokeCap": "NONE",
@@ -1213,6 +1219,124 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:324:811"
+          }
+        ]
+      },
+      "visible": true
+    },
+    {
+      "opacity": 0.531000018119812,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2:74477"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:74477"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 4 0 L 4 4 L 0 4 L 0 0 Z"
+        }
+      ],
+      "visible": true
+    },
+    {
+      "opacity": 0.20250000059604645,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.09019608050584793,
+            "g": 0.4117647111415863,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2:74477"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:74477"
+          }
+        ]
+      },
+      "vectorPaths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 4 0 L 4 4 L 0 4 L 0 0 Z"
+        }
+      ],
       "visible": true
     },
     {
@@ -1230,54 +1354,10 @@
       "layoutPositioning": "AUTO",
       "layoutAlign": "INHERIT",
       "layoutGrow": 0,
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "primaryAxisSizingMode": "FIXED",
-      "counterAxisSizingMode": "FIXED",
-      "primaryAxisAlignItems": "MIN",
-      "counterAxisAlignItems": "MIN",
-      "counterAxisAlignContent": "AUTO",
-      "paddingTop": 4,
-      "paddingBottom": 0,
-      "paddingLeft": 0,
-      "paddingRight": 0,
-      "itemSpacing": 0,
-      "counterAxisSpacing": 0,
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "strokeCap": "NONE",
-      "strokeJoin": "MITER",
-      "strokeTopWeight": 1,
-      "strokeRightWeight": 1,
-      "strokeBottomWeight": 1,
-      "strokeLeftWeight": 1,
-      "cornerRadius": 0,
-      "cornerSmoothing": 0,
-      "topLeftRadius": 0,
-      "topRightRadius": 0,
-      "bottomLeftRadius": 0,
-      "bottomRightRadius": 0,
-      "visible": true
-    },
-    {
-      "opacity": 1,
-      "blendMode": "PASS_THROUGH",
-      "isMask": false,
-      "maskType": "ALPHA",
-      "clipsContent": false,
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "layoutMode": "NONE",
-      "layoutWrap": "NO_WRAP",
-      "layoutPositioning": "ABSOLUTE",
-      "layoutAlign": "INHERIT",
-      "layoutGrow": 0,
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
       "primaryAxisSizingMode": "AUTO",
-      "counterAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "AUTO",
       "primaryAxisAlignItems": "MIN",
       "counterAxisAlignItems": "MIN",
       "counterAxisAlignContent": "AUTO",
@@ -1285,22 +1365,8 @@
       "paddingBottom": 0,
       "paddingLeft": 0,
       "paddingRight": 0,
-      "itemSpacing": 0,
+      "itemSpacing": 2,
       "counterAxisSpacing": 0,
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": false,
-          "opacity": 1,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 1,
-            "g": 1,
-            "b": 1
-          },
-          "boundVariables": {}
-        }
-      ],
       "strokeWeight": 1,
       "strokeAlign": "INSIDE",
       "strokeCap": "NONE",
@@ -1315,226 +1381,12 @@
       "topRightRadius": 0,
       "bottomLeftRadius": 0,
       "bottomRightRadius": 0,
-      "visible": true
-    },
-    {
-      "opacity": 0.05700000002980232,
-      "blendMode": "PASS_THROUGH",
-      "isMask": false,
-      "maskType": "ALPHA",
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "layoutPositioning": "AUTO",
-      "layoutAlign": "INHERIT",
-      "layoutGrow": 0,
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": true,
-          "opacity": 1,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 0.09019608050584793,
-            "g": 0.4117647111415863,
-            "b": 1
-          },
-          "boundVariables": {
-            "color": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:2:74477"
-            }
-          }
-        }
-      ],
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "strokeCap": "NONE",
-      "strokeJoin": "MITER",
-      "cornerRadius": 0,
-      "cornerSmoothing": 0,
       "boundVariables": {
-        "fills": [
-          {
-            "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2:74477"
-          }
-        ]
-      },
-      "vectorPaths": [
-        {
-          "windingRule": "NONZERO",
-          "data": "M 0 0 L 4 0 L 4 4 L 0 4 L 0 0 Z M 24 0 L 28 0 L 28 4 L 24 4 L 24 0 Z M 40 0 L 44 0 L 44 4 L 40 4 L 40 0 Z M 52 0 L 56 0 L 56 4 L 52 4 L 52 0 Z M 48 4 L 52 4 L 52 8 L 48 8 L 48 4 Z M 64 4 L 68 4 L 68 8 L 64 8 L 64 4 Z M 120 4 L 124 4 L 124 8 L 120 8 L 120 4 Z M 64 8 L 68 8 L 68 12 L 64 12 L 64 8 Z M 56 12 L 60 12 L 60 16 L 56 16 L 56 12 Z M 64 12 L 68 12 L 68 16 L 64 16 L 64 12 Z M 4 16 L 8 16 L 8 20 L 4 20 L 4 16 Z M 20 20 L 24 20 L 24 24 L 20 24 L 20 20 Z M 52 20 L 56 20 L 56 24 L 52 24 L 52 20 Z M 64 20 L 68 20 L 68 24 L 64 24 L 64 20 Z M 100 20 L 112 20 L 112 24 L 100 24 L 100 20 Z M 4 24 L 12 24 L 12 28 L 4 28 L 4 24 Z M 120 24 L 124 24 L 124 28 L 120 28 L 120 24 Z"
+        "itemSpacing": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:162:764"
         }
-      ],
-      "visible": true
-    },
-    {
-      "opacity": 0.10599999874830246,
-      "blendMode": "PASS_THROUGH",
-      "isMask": false,
-      "maskType": "ALPHA",
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
       },
-      "layoutPositioning": "AUTO",
-      "layoutAlign": "INHERIT",
-      "layoutGrow": 0,
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": true,
-          "opacity": 1,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 0.09019608050584793,
-            "g": 0.4117647111415863,
-            "b": 1
-          },
-          "boundVariables": {
-            "color": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:2:74477"
-            }
-          }
-        }
-      ],
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "strokeCap": "NONE",
-      "strokeJoin": "MITER",
-      "cornerRadius": 0,
-      "cornerSmoothing": 0,
-      "boundVariables": {
-        "fills": [
-          {
-            "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2:74477"
-          }
-        ]
-      },
-      "vectorPaths": [
-        {
-          "windingRule": "NONZERO",
-          "data": "M 8 0 L 12 0 L 12 4 L 8 4 L 8 0 Z M 12 4 L 16 4 L 16 8 L 12 8 L 12 4 Z M 24 4 L 28 4 L 28 8 L 24 8 L 24 4 Z M 36 4 L 40 4 L 40 8 L 36 8 L 36 4 Z M 48 4 L 52 4 L 52 8 L 48 8 L 48 4 Z M 120 4 L 124 4 L 124 8 L 120 8 L 120 4 Z M 12 8 L 16 8 L 16 12 L 12 12 L 12 8 Z M 36 8 L 40 8 L 40 12 L 36 12 L 36 8 Z M 104 8 L 116 8 L 116 12 L 104 12 L 104 8 Z M 120 8 L 124 8 L 124 12 L 120 12 L 120 8 Z M 12 12 L 16 12 L 16 16 L 12 16 L 12 12 Z M 24 12 L 28 12 L 28 16 L 24 16 L 24 12 Z M 36 12 L 40 12 L 40 16 L 36 16 L 36 12 Z M 56 12 L 60 12 L 60 16 L 56 16 L 56 12 Z M 120 12 L 124 12 L 124 16 L 120 16 L 120 12 Z M 0 16 L 4 16 L 4 20 L 0 20 L 0 16 Z M 12 16 L 16 16 L 16 20 L 12 20 L 12 16 Z M 60 16 L 64 16 L 64 20 L 60 20 L 60 16 Z M 68 16 L 72 16 L 72 20 L 68 20 L 68 16 Z M 120 16 L 124 16 L 124 20 L 120 20 L 120 16 Z M 8 20 L 16 20 L 16 24 L 8 24 L 8 20 Z M 32 20 L 40 20 L 40 24 L 32 24 L 32 20 Z M 60 20 L 64 20 L 64 24 L 60 24 L 60 20 Z M 120 20 L 128 20 L 128 24 L 120 24 L 120 20 Z M 4 24 L 8 24 L 8 28 L 4 28 L 4 24 Z M 28 24 L 32 24 L 32 28 L 28 28 L 28 24 Z M 56 24 L 60 24 L 60 28 L 56 28 L 56 24 Z M 64 24 L 68 24 L 68 28 L 64 28 L 64 24 Z M 120 24 L 124 24 L 124 28 L 120 28 L 120 24 Z"
-        }
-      ],
-      "visible": true
-    },
-    {
-      "opacity": 0.15700000524520874,
-      "blendMode": "PASS_THROUGH",
-      "isMask": false,
-      "maskType": "ALPHA",
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "layoutPositioning": "AUTO",
-      "layoutAlign": "INHERIT",
-      "layoutGrow": 0,
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": true,
-          "opacity": 1,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 0.09019608050584793,
-            "g": 0.4117647111415863,
-            "b": 1
-          },
-          "boundVariables": {
-            "color": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:2:74477"
-            }
-          }
-        }
-      ],
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "strokeCap": "NONE",
-      "strokeJoin": "MITER",
-      "cornerRadius": 0,
-      "cornerSmoothing": 0,
-      "boundVariables": {
-        "fills": [
-          {
-            "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2:74477"
-          }
-        ]
-      },
-      "vectorPaths": [
-        {
-          "windingRule": "NONZERO",
-          "data": "M 120 0 L 124 0 L 124 4 L 120 4 L 120 0 Z M 24 4 L 28 4 L 28 8 L 24 8 L 24 4 Z M 40 4 L 44 4 L 44 8 L 40 8 L 40 4 Z M 52 4 L 56 4 L 56 8 L 52 8 L 52 4 Z M 76 4 L 84 4 L 84 8 L 76 8 L 76 4 Z M 88 4 L 92 4 L 92 8 L 88 8 L 88 4 Z M 96 4 L 100 4 L 100 8 L 96 8 L 96 4 Z M 104 4 L 112 4 L 112 8 L 104 8 L 104 4 Z M 12 8 L 24 8 L 24 12 L 12 12 L 12 8 Z M 28 8 L 32 8 L 32 12 L 28 12 L 28 8 Z M 36 8 L 40 8 L 40 12 L 36 12 L 36 8 Z M 48 8 L 64 8 L 64 12 L 48 12 L 48 8 Z M 76 8 L 80 8 L 80 12 L 76 12 L 76 8 Z M 88 8 L 92 8 L 92 12 L 88 12 L 88 8 Z M 96 8 L 100 8 L 100 12 L 96 12 L 96 8 Z M 112 8 L 116 8 L 116 12 L 112 12 L 112 8 Z M 12 12 L 20 12 L 20 16 L 12 16 L 12 12 Z M 28 12 L 32 12 L 32 16 L 28 16 L 28 12 Z M 36 12 L 44 12 L 44 16 L 36 16 L 36 12 Z M 48 12 L 52 12 L 52 16 L 48 16 L 48 12 Z M 60 12 L 64 12 L 64 16 L 60 16 L 60 12 Z M 68 12 L 92 12 L 92 16 L 68 16 L 68 12 Z M 96 12 L 116 12 L 116 16 L 96 16 L 96 12 Z M 12 16 L 16 16 L 16 20 L 12 20 L 12 16 Z M 20 16 L 24 16 L 24 20 L 20 20 L 20 16 Z M 36 16 L 44 16 L 44 20 L 36 20 L 36 16 Z M 60 16 L 64 16 L 64 20 L 60 20 L 60 16 Z M 68 16 L 72 16 L 72 20 L 68 20 L 68 16 Z M 76 16 L 92 16 L 92 20 L 76 20 L 76 16 Z M 96 16 L 112 16 L 112 20 L 96 20 L 96 16 Z M 0 20 L 4 20 L 4 24 L 0 24 L 0 20 Z M 12 20 L 20 20 L 20 24 L 12 24 L 12 20 Z M 36 20 L 44 20 L 44 24 L 36 24 L 36 20 Z M 60 20 L 64 20 L 64 24 L 60 24 L 60 20 Z M 68 20 L 72 20 L 72 24 L 68 24 L 68 20 Z M 76 20 L 80 20 L 80 24 L 76 24 L 76 20 Z M 84 20 L 92 20 L 92 24 L 84 24 L 84 20 Z M 96 20 L 100 20 L 100 24 L 96 24 L 96 20 Z M 112 20 L 116 20 L 116 24 L 112 24 L 112 20 Z M 12 24 L 24 24 L 24 28 L 12 28 L 12 24 Z M 32 24 L 44 24 L 44 28 L 32 28 L 32 24 Z M 56 24 L 60 24 L 60 28 L 56 28 L 56 24 Z M 64 24 L 72 24 L 72 28 L 64 28 L 64 24 Z M 76 24 L 92 24 L 92 28 L 76 28 L 76 24 Z M 96 24 L 100 24 L 100 28 L 96 28 L 96 24 Z"
-        }
-      ],
-      "visible": true
-    },
-    {
-      "opacity": 0.22599999606609344,
-      "blendMode": "PASS_THROUGH",
-      "isMask": false,
-      "maskType": "ALPHA",
-      "constraints": {
-        "horizontal": "MIN",
-        "vertical": "MIN"
-      },
-      "layoutPositioning": "AUTO",
-      "layoutAlign": "INHERIT",
-      "layoutGrow": 0,
-      "layoutSizingHorizontal": "FIXED",
-      "layoutSizingVertical": "FIXED",
-      "fills": [
-        {
-          "type": "SOLID",
-          "visible": true,
-          "opacity": 1,
-          "blendMode": "NORMAL",
-          "color": {
-            "r": 0.09019608050584793,
-            "g": 0.4117647111415863,
-            "b": 1
-          },
-          "boundVariables": {
-            "color": {
-              "type": "VARIABLE_ALIAS",
-              "id": "VariableID:2:74477"
-            }
-          }
-        }
-      ],
-      "strokeWeight": 1,
-      "strokeAlign": "INSIDE",
-      "strokeCap": "NONE",
-      "strokeJoin": "MITER",
-      "cornerRadius": 0,
-      "cornerSmoothing": 0,
-      "boundVariables": {
-        "fills": [
-          {
-            "type": "VARIABLE_ALIAS",
-            "id": "VariableID:2:74477"
-          }
-        ]
-      },
-      "vectorPaths": [
-        {
-          "windingRule": "NONZERO",
-          "data": "M 16 0 L 24 0 L 24 4 L 16 4 L 16 0 Z M 32 0 L 36 0 L 36 4 L 32 4 L 32 0 Z M 72 0 L 80 0 L 80 4 L 72 4 L 72 0 Z M 88 0 L 92 0 L 92 4 L 88 4 L 88 0 Z M 104 0 L 108 0 L 108 4 L 104 4 L 104 0 Z M 116 0 L 120 0 L 120 4 L 116 4 L 116 0 Z M 28 4 L 32 4 L 32 8 L 28 8 L 28 4 Z M 44 4 L 52 4 L 52 8 L 44 8 L 44 4 Z M 72 4 L 80 4 L 80 8 L 72 8 L 72 4 Z M 84 4 L 92 4 L 92 8 L 84 8 L 84 4 Z M 28 8 L 32 8 L 32 12 L 28 12 L 28 8 Z M 48 8 L 52 8 L 52 12 L 48 12 L 48 8 Z M 20 12 L 24 12 L 24 16 L 20 16 L 20 12 Z M 28 12 L 36 12 L 36 16 L 28 16 L 28 12 Z M 48 12 L 52 12 L 52 16 L 48 16 L 48 12 Z M 56 12 L 60 12 L 60 16 L 56 16 L 56 12 Z M 76 12 L 80 12 L 80 16 L 76 16 L 76 12 Z M 116 12 L 120 12 L 120 16 L 116 16 L 116 12 Z M 0 16 L 4 16 L 4 20 L 0 20 L 0 16 Z M 28 16 L 32 16 L 32 20 L 28 20 L 28 16 Z M 48 16 L 52 16 L 52 20 L 48 20 L 48 16 Z M 76 16 L 80 16 L 80 20 L 76 20 L 76 16 Z M 84 16 L 88 16 L 88 20 L 84 20 L 84 16 Z M 32 20 L 36 20 L 36 24 L 32 24 L 32 20 Z M 48 20 L 52 20 L 52 24 L 48 24 L 48 20 Z M 76 20 L 80 20 L 80 24 L 76 24 L 76 20 Z M 104 20 L 120 20 L 120 24 L 104 24 L 104 20 Z"
-        }
-      ],
       "visible": true
     },
     {
@@ -1601,6 +1453,50 @@
       "textTruncation": "DISABLED",
       "paragraphIndent": 0,
       "paragraphSpacing": 0,
+      "visible": true
+    },
+    {
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "isMask": false,
+      "maskType": "ALPHA",
+      "clipsContent": false,
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutMode": "GRID",
+      "layoutWrap": "NO_WRAP",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "STRETCH",
+      "layoutGrow": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "counterAxisAlignContent": "AUTO",
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "strokeTopWeight": 1,
+      "strokeRightWeight": 1,
+      "strokeBottomWeight": 1,
+      "strokeLeftWeight": 1,
+      "cornerRadius": 0,
+      "cornerSmoothing": 0,
+      "topLeftRadius": 0,
+      "topRightRadius": 0,
+      "bottomLeftRadius": 0,
+      "bottomRightRadius": 0,
       "visible": true
     }
   ]

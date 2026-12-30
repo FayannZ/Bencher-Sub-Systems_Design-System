@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { getDomainIconName, Chevron, bencherIconSizes, LoadingImage, ContentEmptyImage, type ChevronTextStyle, Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
+import { PixelPageTitle, getDomainIconName, Chevron, bencherIconSizes, LoadingImage, ContentEmptyImage, type ChevronTextStyle, Navbar, useWorkspaceNavbar, WorkspaceLayout, WorkspaceCourse, WorkspaceCourseCover, WorkspaceDocumentButton,
   FilterRow, GlyphInspector, MarketingText, NumericText, Alert, Button, Card, Checkbox, Col, ConfigProvider, DataTable, DatePicker, Empty, EmptyImage, Form, Icon, Input, Menu,
   Modal, PageLayout, Pagination, Popconfirm, Row, Segmented, Select, Space, Switch, Tabs, Tag, Typography, message, type ButtonProps, type IconProps } from "@bencher/design-system";
 import { cardSize, cardGroupSize, type CardProps, bencherEffects, bencherSpacing, ClosedJobImage, closedJobImageSizes,
@@ -204,6 +204,14 @@ function App() {
   }
   const dark = location.hash === "#dark";
   document.documentElement.dataset.bencherTheme = dark ? "dark" : "light";
+  if (location.search === "?titles") {
+    const examples = ["我的题目", "领题中心", "项目必修", "复核工作台", "项目", "项目成员权限管理"];
+    return <div id="titles" style={{ background: dark ? "#181818" : "#fafbfc", padding: 16, width: 450 }}>
+      {examples.map(title => <PixelPageTitle key={title}>{title}</PixelPageTitle>)}
+      <div style={{ width: 112 }}><PixelPageTitle>项目成员权限管理</PixelPageTitle></div>
+      <div style={{ width: 420 }}><PixelPageTitle>把你的工作，变成模型做不出的题</PixelPageTitle></div>
+    </div>;
+  }
   if (location.search === "?domains") {
     const keys = ["finance", "legal", "healthcare", "manufacturing", "constructionRealEstate", "retail", "logistics",
       "media", "it", "education", "publicAdmin", "businessService", "game", "growth", "unknown"];

@@ -129,6 +129,69 @@ try {
       assert.deepEqual(actual, [run.fontSize, run.lineHeight.value, run.fontName.variationSettings.wght], selector);
     };
     await page.addInitScript(data => { window.chineseButtons = data; }, chineseButtons);
+    const brandPage = JSON.parse(readFileSync("figma/nodes/brand-components.json", "utf8"));
+    const titles = brandPage.layers.filter(n => n.parent === "808:830" || n.id === "809:777" || n.id === "809:796");
+    await page.goto(url + "?titles#" + mode);
+    await page.locator("#titles h1").last().waitFor();
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      await Promise.all([...document.images].map(image => image.decode()));
+    });
+    const headings = await page.locator("#titles h1").evaluateAll(nodes => nodes.map(h => {
+      const rect = h.getBoundingClientRect();
+      const text = h.querySelector("span").getBoundingClientRect();
+      const marker = h.querySelector("img");
+      const bar = marker.getBoundingClientRect();
+      const style = getComputedStyle(h.querySelector(".bencher-cjk"));
+      const canvas = document.createElement("canvas");
+      const ctx = canvas.getContext("2d");
+      canvas.width = bar.width;
+      ctx.drawImage(marker, 0, 0, bar.width, 4);
+      const pixels = ctx.getImageData(0, 0, bar.width, 4).data;
+      return {
+        text: h.textContent, geometry: [rect.width, rect.height, text.x - rect.x, text.y - rect.y,
+          text.height, bar.x - rect.x, bar.y - text.bottom, bar.width, bar.height],
+        font: [style.fontSize, style.lineHeight, style.fontWeight, style.color],
+        pixels: Array.from(pixels), decorations: h.querySelectorAll("canvas, img").length,
+      };
+    }));
+    assert.equal(headings.length, 8);
+    assert.equal(titles.length, headings.length);
+    for (const [index, heading] of headings.entries()) {
+      const narrow = index === 6;
+      if (narrow) assert.equal(heading.text, "项目成员权限管理");
+      const variant = titles.find(n => narrow ? n.id === "809:777" : index === 7
+        ? n.id === "809:796" : n.name === "标题=" + heading.text);
+      assert.ok(variant, heading.text);
+      assert.deepEqual(heading.geometry, [variant.width, variant.height, 0, 0, narrow ? 80 : 40, 0, 2, variant.width, 4], variant.id);
+      assert.deepEqual(heading.font, ["28px", "40px", "700", mode === "dark" ? "rgb(255, 255, 255)" : "rgba(0, 0, 0, 0.88)"]);
+      assert.equal(heading.decorations, 1);
+      const owner = variant.id;
+      const marker = brandPage.layers.find(l => l.parent === owner && l.source?.id === "805:766");
+      const group = brandPage.layers.find(l => l.parent === marker.id);
+      assert.equal(group.width, Math.fround(variant.width * .8));
+      // Check pixel centres away from fractional vector edges. The two
+      // square cells and their gaps must stay fixed as the rule grows.
+      for (let i = 0; i < variant.width * 4; i++) {
+        const x = i % variant.width;
+        const end = group.width;
+        if ([end - 16, end - 12, end - 8, end - 4, end].some(edge => x < edge && x + 1 > edge)) continue;
+        const expected = x < end - 16 ? [23, 105, 255, 255]
+          : x >= end - 12 && x < end - 8 ? [132, 175, 255, 255]
+          : x >= end - 4 && x < end ? [208, 225, 255, 255] : [0, 0, 0, 0];
+        const rgba = heading.pixels.slice(i * 4, i * 4 + 4);
+        assert.ok(rgba.every((v, c) => Math.abs(v - expected[c]) <= (c === 3 ? 0 : 1)), variant.id + " pixel " + i + " " + rgba);
+      }
+    }
+    const wrap = page.locator("#titles h1").nth(6);
+    for (const [available, longest] of [[125, 112], [250, 224], [112, 112]]) {
+      await wrap.evaluate((h, width) => { h.parentElement.style.width = width + "px"; }, available);
+      await page.waitForFunction(([width, line]) => {
+        const h = document.querySelectorAll("#titles h1")[6];
+        return h.parentElement.offsetWidth === width && h.querySelector("img").getBoundingClientRect().width === line;
+      }, [available, longest]);
+    }
+    console.log(mode, "six page titles, long title and narrow wrap match Figma");
     await page.goto(url + "?buttons#" + mode);
     await page.locator("#previous-page [data-bencher-icon]").waitFor();
     await page.waitForFunction(() => !document.querySelector("[data-bencher-loading]"));

@@ -6,7 +6,7 @@ export const PixelArrow = forwardRef(function PixelArrow({ alt = "", ...props },
 });
 /** Decorative marker for the primary page title. The heading owns the gap. */
 export const PixelBar = forwardRef(function PixelBar({ className }, ref) {
-    return _jsx("img", { ref: ref, className: className, src: brand["pixel-bar"], width: 12, height: 32, alt: "", "aria-hidden": "true", draggable: false, style: { display: "block", flex: "none", width: 12, height: 32, maxWidth: "none", pointerEvents: "none" } });
+    return _jsx("img", { ref: ref, className: className, src: brand["pixel-bar"], width: 100, height: 4, alt: "", "aria-hidden": "true", draggable: false, style: { display: "block", flex: "none", width: "var(--bencher-title-measure, 100px)", height: 4, maxWidth: "none", pointerEvents: "none" } });
 });
 export const HeroGridTile = forwardRef(function HeroGridTile({ active, className, ...props }, ref) {
     return _jsxs("span", { ...props, ref: ref, "data-active": active, className: ["bencher-hero-grid-tile", className].filter(Boolean).join(" "), children: [_jsx("img", { alt: "", width: 48, height: 48, src: brand["hero-tile-idle"] }), _jsx("img", { alt: "", width: 48, height: 48, src: brand["hero-tile-active"] })] });

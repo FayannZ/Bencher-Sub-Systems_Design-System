@@ -1,4 +1,4 @@
-// Keep the local Figma helper on the product's exact language and pixel algorithms.
+// Keep the local Figma helper on the product's exact language segmentation.
 // Edit the UI in tools/pixel-title.html, then regenerate the marked script with this file.
 import { readFileSync, writeFileSync } from "node:fs";
 import { transformSync } from "esbuild";
@@ -12,7 +12,7 @@ function section(source, start, end) {
 }
 
 const source = section("Typography.tsx", "export function dataRuns", "export const NumericText") +
-  section("PixelPageTitle.tsx", "const cell =", "export interface PixelPageTitleProps");
+  section("PixelPageTitle.tsx", "function measureTitle", "export interface PixelPageTitleProps");
 const { code } = transformSync(source, { loader: "tsx", target: "es2020", jsxFactory: "makeRun", charset: "utf8" });
 const url = new URL("../tools/pixel-title.html", import.meta.url);
 const html = readFileSync(url, "utf8");

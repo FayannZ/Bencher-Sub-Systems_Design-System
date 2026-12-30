@@ -1,55 +1,65 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { PixelPageTitle } from "@bencher/design-system";
-import { shadowRows } from "../dist/PixelPageTitle.js";
 
-test("one accessible heading survives server rendering without a canvas implementation", () => {
-  for (const title of ["概览", "我的题目", "复核工作台", "第 12 期 AI 复核", "项目质检与复核任务管理"]) {
+const { layers, styles } = JSON.parse(readFileSync(new URL("../figma/nodes/brand-components.json", import.meta.url)));
+const children = id => layers.filter(node => node.parent === id);
+const variants = children("808:830");
+
+test("all page title variants place the shared Figma underline below the last line", () => {
+  assert.equal(variants.length, 6);
+  for (const variant of variants) {
+    const [text, line] = children(variant.id);
+    assert.equal(text.text, variant.name.slice(3));
+    assert.equal(line.source.id, "805:766");
+    assert.deepEqual([text.transform[0][2], text.width, text.height], [0, variant.width, 40]);
+    assert.deepEqual([line.transform[0][2], line.transform[1][2], line.width, line.height], [0, 42, text.width, 4]);
+    assert.equal(styles[variant.style].itemSpacing, 2);
+    assert.equal(variant.height, 46);
+  }
+});
+
+test("server markup contains one semantic heading and one decorative underline, even for multiline titles", () => {
+  for (const title of [...variants.map(v => children(v.id)[0].text), "第 12 期 AI 复核", "项目成员\n权限管理"]) {
     const html = renderToStaticMarkup(createElement(PixelPageTitle, { id: "title", className: "local" }, title));
     assert.equal(html.replace(/<[^>]+>/g, ""), title);
     assert.equal(html.match(/<h1\b/g)?.length, 1);
     assert.match(html, /<h1 id="title" class="bencher-pixel-page-title bencher-heading-h1-latin local">/);
     assert.equal(html.match(/<img\b/g)?.length, 1);
-    assert.match(html, /width="12" height="32" alt="" aria-hidden="true"/);
-    assert.match(html, /<canvas aria-hidden="true"[^>]*><\/canvas>/);
+    assert.match(html, /<\/span><img [^>]*width="100" height="4" alt="" aria-hidden="true"/);
+    assert.doesNotMatch(html, /canvas/);
     assert.match(html, /class="bencher-cjk"/);
     if (title.includes("12")) assert.match(html, /class="bencher-numeric">12<\/span>/);
   }
 });
 
-// A cell is 4 CSS pixels and has 12 × 12 alpha samples at the design resolution.
-function mask(columns) {
-  const width = columns * 12;
-  return { width, data: new Uint8ClampedArray(width * 7 * 12 * 4) };
-}
-
-test("the A3 shadow quantizes glyph coverage with a one-cell offset", () => {
-  const image = mask(5);
-  for (let y = 0; y < 12; y++) {
-    for (let x = 0; x < image.width; x++) {
-      image.data[(y * image.width + x) * 4 + 3] = [23, 25, 52, 105, 189][Math.floor(x / 12)];
-    }
+test("the Figma marker has two separated blue tail cells backed by opaque white", () => {
+  const [group] = children("805:766");
+  const [line, first, second] = children(group.id);
+  assert.equal(group.width, 80);
+  const blue = "VariableID:2:74477";
+  assert.deepEqual([line.transform[0][2], line.width, line.height], [0, 64, 4]);
+  assert.equal(styles[line.style].boundVariables.fills[0].id, blue);
+  for (const [cell, x, opacity] of [[first, 68, .531], [second, 76, .2025]]) {
+    assert.deepEqual([cell.transform[0][2], cell.width, cell.height], [x, 4, 4]);
+    const bg = styles[cell.style].fills[0];
+    assert.deepEqual(bg.color, { r: 1, g: 1, b: 1 });
+    assert.equal(bg.opacity, 1);
+    const [overlay] = children(cell.id);
+    const paint = styles[overlay.style];
+    assert.equal(paint.boundVariables.fills[0].id, blue);
+    assert.ok(Math.abs(paint.opacity - opacity) < 1e-6);
   }
-  const rows = shadowRows(image, false, false);
-  assert.deepEqual(rows[0], [0, 0, 0, 0, 1, 2, 3, 4]);
-  assert.ok(rows.slice(1).flat().every(level => level === 0));
 });
 
-test("changing line length keeps fixed cell sizes and places the bar and tail fragments only once", () => {
-  for (const columns of [7, 14, 28, 35, 42, 56, 84]) {
-    const image = mask(columns);
-    const single = shadowRows(image, true, true);
-    const first = shadowRows(image, true, false);
-    const middle = shadowRows(image, false, false);
-    const last = shadowRows(image, false, true);
-    assert.equal(single.length, 7);
-    assert.equal(single[0].length * 4, columns * 4 + 16);
-    assert.ok(middle.flat().every(value => !value));
-    assert.deepEqual(single.map(row => row.at(-1)), [3, 1, 0, 0, 0, 2, 1]);
-    assert.deepEqual(first, single.map(row => row.slice(0, -1)));
-    assert.deepEqual(first[5].slice(0, 3), [4, 3, 2]);
-    assert.deepEqual(last, single.map(row => [0, 0, 0, ...row.slice(3)]));
-  }
+test("the two-line Figma layout has no marker between lines", () => {
+  const [top, bottom, marker] = children("809:777");
+  assert.deepEqual(children(top.id).map(n => n.type), ["TEXT"]);
+  assert.deepEqual(children(bottom.id).map(n => n.type), ["TEXT"]);
+
+  assert.equal(marker.source.id, "805:766");
+  assert.equal(marker.transform[1][2], 82);
 });

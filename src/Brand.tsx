@@ -14,9 +14,9 @@ export type PixelBarProps = Pick<ComponentPropsWithoutRef<"img">, "className">;
 export const PixelBar = forwardRef<HTMLImageElement, PixelBarProps>(function PixelBar(
   { className }, ref,
 ) {
-  return <img ref={ref} className={className} src={brand["pixel-bar"]} width={12} height={32}
+  return <img ref={ref} className={className} src={brand["pixel-bar"]} width={100} height={4}
     alt="" aria-hidden="true" draggable={false}
-    style={{ display: "block", flex: "none", width: 12, height: 32, maxWidth: "none", pointerEvents: "none" }} />;
+    style={{ display: "block", flex: "none", width: "var(--bencher-title-measure, 100px)", height: 4, maxWidth: "none", pointerEvents: "none" }} />;
 });
 
 export interface HeroGridTileProps extends Omit<ComponentPropsWithoutRef<"span">, "children"> {

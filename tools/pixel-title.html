@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bencher · 一级标题投影</title>
+<title>Bencher · 一级标题短线</title>
 <link href="../styles/styles.css" rel="stylesheet">
 <style>
 * { box-sizing: border-box }
@@ -38,7 +38,7 @@ details select, details input { width: 100%; margin: 8px 0 }
 #box { flex: none; position: relative }
 #title { position: absolute; top: 0; left: 0; transform-origin: top left; width: max-content; max-width: none }
 #title > img { flex: none; display: block }
-#title > canvas, #pattern img { image-rendering: pixelated }
+#pattern img { image-rendering: pixelated }
 #pattern { background-color: #fff; background-image: linear-gradient(45deg,#f2f4f7 25%,transparent 25%,transparent 75%,#f2f4f7 75%),linear-gradient(45deg,#f2f4f7 25%,transparent 25%,transparent 75%,#f2f4f7 75%); background-size: 16px 16px; background-position: 0 0,8px 8px }
 #pattern img { display: block; width: max-content }
 #size { font: 13px "Geist Mono",monospace; color: #445063 }
@@ -54,15 +54,15 @@ details select, details input { width: 100%; margin: 8px 0 }
 </head>
 <body>
 <main>
-  <header><h2><img src="../assets/brand/pixel-arrow.svg" width="32" height="32" alt="">一级标题投影</h2><small>Bencher DS　/　A3</small></header>
+  <header><h2><img src="../assets/brand/pixel-arrow.svg" width="32" height="32" alt="">一级标题短线</h2><small>Bencher DS　/　Pixel bar</small></header>
   <div class="grid">
     <section>
       <label for="copy">标题文字</label>
       <textarea rows="3" id="copy" maxlength="200" spellcheck="false">我的题目</textarea>
-      <nav aria-label="替换为示例标题"><button>概览</button><button>我的题目</button><button>复核工作台</button></nav>
+      <nav aria-label="替换为示例标题"><button>项目</button><button>我的题目</button><button>复核工作台</button></nav>
       <label for="width">文字区最大宽度（px）</label>
       <input id="width" type="number" min="28" max="5600" placeholder="按文字自然宽度">
-      <p>不含左侧竖标与间距占用的 20 px。可按回车指定换行位置。</p>
+      <p>短线宽度为最长行的 80%，位于末行下方。可按回车指定换行位置。</p>
       <div role="status" id="status">正在检查字体…</div>
       <details>
         <summary>选择本机字体</summary>
@@ -76,23 +76,22 @@ details select, details input { width: 100%; margin: 8px 0 }
       </details>
     </section>
     <section>
-      <div class="row"><b>叠加预览</b><div id="scales">
+      <div class="row"><b>标题预览</b><div id="scales">
         <button aria-pressed="false">1×</button>
         <button aria-pressed="false">2×</button>
         <button aria-pressed="true">3×</button>
       </div></div>
       <div id="view"><div id="box">
         <h1 id="title" class="bencher-pixel-page-title bencher-heading-h1-latin">
-          <img src="../assets/brand/pixel-bar.svg" width="12" height="32" alt="">
-          <canvas id="shadow" aria-hidden="true" width="0" height="0"></canvas>
           <span id="text"></span>
+          <img src="../assets/brand/pixel-bar.svg" width="100" height="4" alt="" aria-hidden="true">
         </h1>
       </div></div>
-      <div class="row"><b>透明底纹</b><output id="size"></output></div>
-      <div id="pattern"><img id="art" alt=""></div>
+      <div class="row"><b>像素短线</b><output id="size"></output></div>
+      <div id="pattern"><img id="art" src="../assets/brand/pixel-bar.svg" alt=""></div>
       <div class="actions">
-        <p>导入 Figma 后，以标题组件左上角为原点，将底纹放在 X = 12、Y = 0，置于文字下方。保持导出尺寸。</p>
-        <button class="button" id="save" disabled>下载底纹 SVG</button>
+        <p>在 Figma 中优先复用 Pixel bar 实例。将短线左缘与文字对齐，距末行行框 2 px。</p>
+        <a class="button" href="../assets/brand/pixel-bar.svg" download>下载自适应短线 SVG</a>
       </div>
     </section>
   </div>
@@ -116,99 +115,19 @@ function dataRuns(text, button = false) {
   if (offset < text.length) parts.push(text.slice(offset));
   return parts;
 }
-const cell = 4;
-const lineHeight = 40;
-const scale = 3;
-const sample = cell * scale;
-const alpha = [0, 0.078, 0.145, 0.215, 0.31].map((value) => +(value * 0.73).toFixed(3));
-function shadowRows(mask, first, last) {
-  const rows = [];
-  for (let y = 0; y < 7; y++) {
-    const row = [0, 0, 0];
-    for (let x = 0; x < mask.width; x += sample) {
-      let sum = 0;
-      for (let dy = 0; dy < sample; dy++) {
-        const start = ((y * sample + dy) * mask.width + x) * 4 + 3;
-        for (let dx = 0; dx < sample; dx++) sum += mask.data[start + dx * 4];
-      }
-      const coverage = sum / (255 * sample * sample);
-      row.push(coverage > 0.74 ? 4 : coverage > 0.41 ? 3 : coverage > 0.2 ? 2 : coverage > 0.094 ? 1 : 0);
-    }
-    if (last) row.push([3, 1, 0, 0, 0, 2, 1][y]);
-    rows.push(row);
-  }
-  if (first) {
-    rows[0].splice(0, 3, 0, 1, 2);
-    rows[4].splice(0, 3, 2, 0, 1);
-    rows[5].splice(0, 3, 4, 3, 2);
-    rows[6].splice(0, 3, 0, 2, 1);
-  }
-  return rows;
-}
-function measureLines(text) {
-  const doc = text.ownerDocument;
-  const bounds = text.getBoundingClientRect();
-  const walker = doc.createTreeWalker(text, NodeFilter.SHOW_TEXT);
-  const range = doc.createRange();
-  const lines = [];
-  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-    const style = getComputedStyle(node.parentElement);
-    const font = [style.fontWeight, style.fontSize, style.fontFamily].join(" ");
-    let offset = 0;
-    let run;
-    let previous = -1;
-    for (const char of node.textContent) {
-      range.setStart(node, offset);
-      offset += char.length;
-      range.setEnd(node, offset);
-      const box = range.getBoundingClientRect();
-      if (!box.width) continue;
-      const index = Math.floor((box.top + box.height / 2 - bounds.top) / lineHeight);
-      const line = lines[index] ?? (lines[index] = { width: 0, runs: [] });
-      if (previous !== index || !run) {
-        run = { font, text: "", x: box.left - bounds.left };
-        line.runs.push(run);
-        previous = index;
-      }
-      run.text += char;
-      line.width = Math.max(line.width, box.right - bounds.left);
-    }
-  }
-  return lines;
-}
-function paintShadow(text, canvas) {
-  const lines = measureLines(text);
-  const pixels = canvas.getContext("2d");
-  const scratch = text.ownerDocument.createElement("canvas");
-  const mask = scratch.getContext("2d", { willReadFrequently: true });
-  if (!pixels || !mask) return;
-  canvas.width = text.offsetWidth + 4 * cell;
-  canvas.height = lines.length * lineHeight;
-  pixels.fillStyle = getComputedStyle(text).getPropertyValue("--bencher-identity-blue").trim() || "#1769FF";
-  scratch.height = lineHeight * scale;
-  lines.forEach(({ runs, width }, index) => {
-    const columns = Math.floor(width / cell);
-    if (!columns) return;
-    scratch.width = columns * sample;
-    mask.scale(scale, scale);
-    for (const run of runs) {
-      mask.font = run.font;
-      mask.fillText(run.text, run.x, 30.2);
-    }
-    const image = mask.getImageData(0, sample, scratch.width, 7 * sample);
-    const rows = shadowRows(image, index === 0, index === lines.length - 1);
-    rows.forEach((row, y) => row.forEach((level, x) => {
-      if (!level) return;
-      pixels.globalAlpha = alpha[level];
-      pixels.fillRect(x * cell, index * lineHeight + (y + 2) * cell, cell, cell);
-    }));
-  });
+function measureTitle(text) {
+  const range = text.ownerDocument.createRange();
+  range.selectNodeContents(text);
+  const width = range.getBoundingClientRect().width;
+  const box = text.getBoundingClientRect().width;
+  const ratio = box ? Math.min(1, width / box) : 1;
+  text.parentElement.style.setProperty("--bencher-title-measure", ratio * 100 + "%");
 }
 </script>
 <script>
 const id = key => document.getElementById(key);
-const text = id("text"), title = id("title"), canvas = id("shadow"), save = id("save");
-let zoom = 3, revision = 0, downloadUrl = "";
+const text = id("text"), title = id("title");
+let zoom = 3, revision = 0;
 const families = { Chinese: "Noto Sans SC", English: "Inter", Numeric: "Geist Mono" };
 
 function makeRun(tag, { className }, value) {
@@ -218,37 +137,6 @@ function makeRun(tag, { className }, value) {
   return span;
 }
 
-// Use the product's fill commands for both the on-screen canvas and SVG.
-// Recording them directly keeps the original fractional opacity values.
-function renderShadow() {
-  const lines = measureLines(text);
-  if (!lines.length) return null;
-  const width = Math.ceil(Math.max(...lines.map(line => line?.width || 0))) + 16;
-  const ctx = canvas.getContext("2d");
-  const paths = new Map();
-  const brush = {
-    set fillStyle(value) { ctx.fillStyle = value; },
-    set globalAlpha(value) { ctx.globalAlpha = value; this.opacity = value; },
-    fillRect(x, y, w, h) {
-      ctx.fillRect(x, y, w, h);
-      const d = paths.get(this.opacity) || "";
-      paths.set(this.opacity, d + "M" + x + " " + y + "h" + w + "v" + h + "h-" + w + "Z");
-    }
-  };
-  paintShadow(text, {
-    getContext: () => ctx && brush,
-    set width(value) { canvas.width = value; },
-    set height(value) { canvas.height = value; }
-  });
-  if (!paths.size) return null;
-  const height = canvas.height;
-  const geometry = [...paths].map(([opacity, d]) =>
-    '<path fill-opacity="' + opacity + '" d="' + d + '"/>').join("");
-  const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height +
-    '" viewBox="0 0 ' + width + ' ' + height + '" fill="#1769FF" shape-rendering="crispEdges">' + geometry + "</svg>";
-  return { width, height, svg };
-}
-
 function setMessage(message, warn = false) {
   id("status").textContent = message;
   id("status").dataset.warning = String(warn);
@@ -256,18 +144,13 @@ function setMessage(message, warn = false) {
 
 async function refresh() {
   const current = ++revision;
-  save.disabled = true;
-  if (downloadUrl) URL.revokeObjectURL(downloadUrl);
-  downloadUrl = "";
-  id("art").removeAttribute("src");
   id("size").textContent = "";
-  canvas.width = 0;
   title.style.transform = "none";
   const value = id("copy").value.trim();
   const runs = dataRuns(value);
   text.replaceChildren(...[runs].flat());
   const width = id("width").valueAsNumber;
-  title.style.maxWidth = width ? (width + 20) + "px" : "none";
+  title.style.maxWidth = width ? width + "px" : "none";
   if (!value) return setMessage("请输入标题。", true);
   if (!id("width").validity.valid) return setMessage("文字区宽度须为 28 至 5600 px。", true);
   if (getComputedStyle(text).fontSize !== "28px") return setMessage("未加载设计系统样式。请从完整仓库的 tools 目录打开本页。", true);
@@ -286,26 +169,20 @@ async function refresh() {
     } catch { missing.push(key); }
   }));
   if (current !== revision) return;
-  const art = renderShadow();
-  if (!art) return setMessage("无法生成投影，请检查浏览器的画布权限。", true);
-  const { width: w, height, svg } = art;
+  measureTitle(text);
   const box = id("box");
-  box.style.width = (title.offsetWidth + 8) * zoom + "px";
-  box.style.height = height * zoom + "px";
+  box.style.width = title.offsetWidth * zoom + "px";
+  box.style.height = title.offsetHeight * zoom + "px";
   title.style.transform = "scale(" + zoom + ")";
-  id("size").textContent = w + " × " + height + " px";
-  downloadUrl = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
-  const image = id("art");
-  image.src = downloadUrl;
-  image.style.width = w * zoom + "px";
-  image.style.height = height * zoom + "px";
-  save.disabled = false;
+  const widthPx = title.querySelector("img").getBoundingClientRect().width / zoom;
+  id("size").textContent = Number((widthPx * .8).toFixed(2)) + " × 4 px";
+  id("art").style.width = widthPx + "px";
   setMessage(missing.length ? "当前为近似预览。未能加载 " + missing.map(key => families[key]).join("、") +
-    "，导出的轮廓可能有差异。请选取对应字体。" : "当前字体已加载。导出只包含透明像素底纹。", !!missing.length);
+    "。请选取对应字体。" : "当前字体已加载。", !!missing.length);
 }
 
 function update() {
-  refresh().catch(() => setMessage("无法生成底纹。请确认已加载仓库样式并允许本地画布。", true));
+  refresh().catch(() => setMessage("预览失败，请确认已加载仓库样式。", true));
 }
 id("copy").oninput = id("width").oninput = update;
 document.querySelectorAll("nav button").forEach(button => button.onclick = () => {
@@ -330,13 +207,7 @@ id("font").onchange = async event => {
     update();
   } catch { setMessage("字体文件无法读取，请选择本机可用的字体。", true); }
 };
-save.onclick = () => {
-  if (!downloadUrl) return;
-  const link = document.createElement("a");
-  link.href = downloadUrl;
-  link.download = "Bencher-Pixel-Shadow-" + id("size").textContent.replace(/ /g, "").replace("×", "x") + ".svg";
-  link.click();
-};
+
 update();
 </script>
 </body>

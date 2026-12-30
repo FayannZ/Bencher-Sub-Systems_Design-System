@@ -34,87 +34,83 @@
       <text id="2:74503" name="Heading" x="0" y="0" width="192" height="56" />
       <text id="2:74504" name="Intro" x="0" y="68" width="338" height="23" />
     </frame>
-    <frame id="805:760" name="04 / 全局一级页面标题 · A3 像素投影" x="32" y="408" width="1036" height="592">
+    <frame id="805:760" name="04 / 全局一级页面标题 · 像素短线" x="32" y="408" width="1036" height="598">
       <frame id="805:761" name="规范标题" x="16" y="16" width="1004" height="28">
         <text id="805:762" name="Index" x="0" y="5" width="95" height="18" />
         <text id="805:763" name="标题" x="111" y="0" width="160" height="28" />
-        <text id="809:818" name="样式" x="287" y="3" width="103" height="22" />
+        <text id="809:818" name="样式" x="287" y="3" width="56" height="22" />
       </frame>
       <frame id="805:764" name="主组件与应用示例" x="16" y="60" width="1004" height="112">
-        <frame id="805:765" name="主组件 · 原尺寸" x="0" y="0" width="176" height="112">
-          <symbol id="805:766" name="Bencher / Pixel bar" x="82" y="25" width="12" height="32" />
-          <text id="805:770" name="组件尺寸" x="18.5" y="65" width="139" height="22" />
+        <frame id="805:765" name="主组件 · 短线比例" x="0" y="0" width="160" height="112">
+          <symbol id="805:766" name="Bencher / Pixel bar" x="30" y="39" width="100" height="4" />
+          <text id="805:770" name="组件尺寸" x="28.5" y="51" width="103" height="22" />
         </frame>
-        <frame id="805:771" name="浅色示例 · 我的题目" x="188" y="0" width="264" height="112">
-          <instance id="809:796" name="全局一级页面标题" x="66" y="36" width="132" height="40" />
+        <frame id="805:771" name="浅色示例 · 长标题" x="172" y="0" width="456" height="112">
+          <instance id="809:796" name="全局一级页面标题" x="18" y="33" width="420" height="46" />
         </frame>
-        <frame id="805:776" name="深色示例 · 领题中心" x="464" y="0" width="264" height="112">
-          <instance id="809:807" name="全局一级页面标题" x="66" y="36" width="132" height="40" />
+        <frame id="805:776" name="深色示例 · 领题中心" x="640" y="0" width="176" height="112">
+          <instance id="809:807" name="全局一级页面标题" x="32" y="33" width="112" height="46" />
         </frame>
-        <frame id="809:776" name="窄屏 · 逐行投影" x="740" y="0" width="264" height="112">
-          <frame id="809:777" name="八字标题 · 双行" x="66" y="16" width="132" height="80">
-            <frame id="809:778" name="首行" x="0" y="0" width="132" height="40">
-              <frame id="809:779" name="竖标定位" x="0" y="0" width="12" height="40">
-                <instance id="809:780" name="Pixel bar" x="0" y="4" width="12" height="32" />
-              </frame>
-              <frame id="809:783" name="A3 / 像素投影 · 项目成员" x="12" y="0" width="128" height="40" />
-              <text id="809:788" name="一级页面主标题" x="20" y="0" width="112" height="40" />
+        <frame id="809:776" name="窄屏 · 末行下方一条短线" x="828" y="0" width="176" height="112">
+          <frame id="809:777" name="八字标题 · 双行" x="32" y="13" width="112" height="86">
+            <frame id="809:778" name="首行" x="0" y="0" width="112" height="40">
+              <text id="809:788" name="一级页面主标题" x="0" y="0" width="112" height="40" />
             </frame>
-            <frame id="809:789" name="续行" x="0" y="40" width="132" height="40">
-              <frame id="809:790" name="A3 / 像素投影 · 权限管理" x="12" y="0" width="128" height="40" />
-              <text id="809:795" name="一级页面主标题" x="20" y="0" width="112" height="40" />
+            <frame id="809:789" name="续行" x="0" y="40" width="112" height="42">
+              <text id="809:795" name="一级页面主标题" x="0" y="0" width="112" height="40" />
             </frame>
+            <instance id="809:780" name="像素短线" x="0" y="82" width="112" height="4" />
           </frame>
         </frame>
       </frame>
       <frame id="809:819" name="标题变体说明" x="16" y="188" width="1004" height="22">
         <text id="809:820" name="小标题" x="0" y="0" width="56" height="22" />
-        <text id="809:821" name="说明" x="72" y="0" width="588" height="22" />
+        <text id="809:821" name="说明" x="72" y="0" width="532" height="22" />
       </frame>
-      <frame id="808:830" name="Bencher / Pixel page title" x="16" y="226" width="1004" height="72">
-        <symbol id="808:764" name="标题=我的题目" x="14" y="16" width="132" height="40" />
-        <symbol id="808:775" name="标题=领题中心" x="166" y="16" width="132" height="40" />
-        <symbol id="808:786" name="标题=项目必修" x="318" y="16" width="132" height="40" />
-        <symbol id="808:797" name="标题=复核工作台" x="470" y="16" width="160" height="40" />
-        <symbol id="808:808" name="标题=项目" x="650" y="16" width="76" height="40" />
-        <symbol id="808:819" name="标题=项目成员权限管理" x="746" y="16" width="244" height="40" />
+      <frame id="808:830" name="Bencher / Pixel page title" x="16" y="226" width="1004" height="78">
+        <symbol id="808:764" name="标题=我的题目" x="14" y="16" width="112" height="46" />
+        <symbol id="808:775" name="标题=领题中心" x="170" y="16" width="112" height="46" />
+        <symbol id="808:786" name="标题=项目必修" x="326" y="16" width="112" height="46" />
+        <symbol id="808:797" name="标题=复核工作台" x="482" y="16" width="140" height="46" />
+        <symbol id="808:808" name="标题=项目" x="666" y="16" width="56" height="46" />
+        <symbol id="808:819" name="标题=项目成员权限管理" x="766" y="16" width="224" height="46" />
       </frame>
-      <frame id="805:781" name="一级页面标题使用规范" x="16" y="314" width="1004" height="262">
+      <frame id="805:781" name="一级页面标题使用规范" x="16" y="320" width="1004" height="262">
         <frame id="805:782" name="适用范围" x="0" y="0" width="1004" height="22">
           <text id="805:783" name="规则名称" x="0" y="0" width="96" height="22" />
           <text id="805:784" name="规则说明" x="112" y="0" width="479" height="22" />
         </frame>
-        <frame id="805:785" name="竖标位置" x="0" y="30" width="1004" height="22">
+        <frame id="805:785" name="短线位置" x="0" y="30" width="1004" height="22">
           <text id="805:786" name="规则名称" x="0" y="0" width="96" height="22" />
-          <text id="805:787" name="规则说明" x="112" y="0" width="685" height="22" />
+          <text id="805:787" name="规则说明" x="112" y="0" width="509" height="22" />
         </frame>
         <frame id="805:788" name="文字与操作" x="0" y="60" width="1004" height="22">
           <text id="805:789" name="规则名称" x="0" y="0" width="96" height="22" />
           <text id="805:790" name="规则说明" x="112" y="0" width="650" height="22" />
         </frame>
-        <frame id="805:791" name="像素投影" x="0" y="90" width="1004" height="22">
+        <frame id="805:791" name="短线尺寸" x="0" y="90" width="1004" height="22">
           <text id="805:792" name="规则名称" x="0" y="0" width="96" height="22" />
-          <text id="805:793" name="规则说明" x="112" y="0" width="736" height="22" />
+          <text id="805:793" name="规则说明" x="112" y="0" width="624" height="22" />
         </frame>
-        <frame id="809:822" name="长度变化" x="0" y="120" width="1004" height="22">
+        <frame id="809:822" name="自动布局" x="0" y="120" width="1004" height="22">
           <text id="809:823" name="规则名称" x="0" y="0" width="96" height="22" />
-          <text id="809:824" name="规则说明" x="112" y="0" width="669" height="22" />
+          <text id="809:824" name="规则说明" x="112" y="0" width="567" height="22" />
         </frame>
-        <frame id="809:825" name="同宽换字" x="0" y="150" width="1004" height="22">
+        <frame id="809:825" name="明暗主题" x="0" y="150" width="1004" height="22">
           <text id="809:826" name="规则名称" x="0" y="0" width="96" height="22" />
-          <text id="809:827" name="规则说明" x="112" y="0" width="602" height="22" />
+          <text id="809:827" name="规则说明" x="112" y="0" width="476" height="22" />
         </frame>
         <frame id="809:828" name="窄屏换行" x="0" y="180" width="1004" height="22">
           <text id="809:829" name="规则名称" x="0" y="0" width="96" height="22" />
-          <text id="809:830" name="规则说明" x="112" y="0" width="644" height="22" />
+          <text id="809:830" name="规则说明" x="112" y="0" width="518" height="22" />
         </frame>
         <frame id="809:831" name="组件使用" x="0" y="210" width="1004" height="22">
           <text id="809:832" name="规则名称" x="0" y="0" width="96" height="22" />
-          <text id="809:833" name="规则说明" x="112" y="0" width="658" height="22" />
+          <text id="809:833" name="规则说明" x="112" y="0" width="584" height="22" />
         </frame>
         <frame id="805:794" name="使用限制" x="0" y="240" width="1004" height="22">
           <text id="805:795" name="规则名称" x="0" y="0" width="96" height="22" />
-          <text id="805:796" name="规则说明" x="112" y="0" width="658" height="22" />
+          <text id="805:796" name="规则说明" x="112" y="0" width="672" height="22" />
         </frame>
       </frame>
     </frame>
